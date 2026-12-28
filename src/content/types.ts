@@ -108,8 +108,6 @@ export type Block =
       beside?: number
       wide?: true
       margin?: true
-      /** Whether its column headings stay in view on the web while its rows scroll. */
-      stickyHead?: true
     }
   | { type: "cartoon-title"; parts: { pular: Markup; english?: Markup }[] }
   | {

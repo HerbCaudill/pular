@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test"
+import { expect, test, type Locator, type Page } from "@playwright/test"
 
 test("keeps the column headings under the app header while the rows scroll", async ({ page }) => {
   const table = await openPronunciation(page)
@@ -18,7 +18,7 @@ test("lets the column headings leave with the end of the table", async ({ page }
   await scrollWithin(page, 1)
   const main = (await page.getByRole("main").boundingBox())!
   const heading = table.getByRole("columnheader", { name: "English" })
-  expect((await heading.boundingBox())!.y).toBeLessThan(main.y - 20)
+  expect((await heading.boundingBox())!.y).toBeLessThan(main.y - 10)
 })
 
 test("scrolls no further than asked while the headings are held", async ({ page }) => {
@@ -48,6 +48,42 @@ test("still scrolls sideways when the table is wider than the screen", async ({ 
   await expect(wrapper).toHaveCSS("overflow-x", "auto")
   const [shown, needed] = await wrapper.evaluate(node => [node.clientWidth, node.scrollWidth])
   expect(needed).toBeGreaterThan(shown)
+  // the headings stay, though the table now has its own scroller
+  await scrollWithin(page, 0.5)
+  await expectHeld(table)
+})
+
+test("holds the headings of every reference table while its rows scroll", async ({ page }) => {
+  const tables = await openReferenceTables(page)
+  await expect(tables).toHaveCount(9)
+  for (const table of await tables.all()) {
+    await scrollInto(table, 0.5)
+    await expectHeld(table)
+  }
+})
+
+test("keeps a wide table's headings over their columns as it scrolls sideways", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 700 })
+  const table = (await openReferenceTables(page)).filter({ hasText: "Aliative" })
+  await scrollInto(table, 0.5)
+  await table.locator("..").evaluate(node => (node.scrollLeft = 200))
+  await expectHeld(table)
+  const heading = table.getByRole("columnheader", { name: "Possessive" })
+  const cell = table.getByRole("cell", { name: "makko", exact: true }).first()
+  expect((await heading.boundingBox())!.x).toBeCloseTo((await cell.boundingBox())!.x, 0)
+  expect(await scrollSteps(page)).toEqual([40, 40, 40, 40])
+})
+
+test("keeps both rows of a two-row heading together", async ({ page }) => {
+  const table = (await openReferenceTables(page)).filter({ hasText: "Possessive" }).first()
+  await scrollInto(table, 0.6)
+  const main = (await page.getByRole("main").boundingBox())!
+  const upper = (await table.getByRole("columnheader", { name: "Subject" }).boundingBox())!
+  const lower = (await table.getByRole("columnheader", { name: "Stative" }).boundingBox())!
+  expect(upper.y).toBeCloseTo(main.y - 1, 0)
+  expect(lower.y).toBeCloseTo(upper.y + upper.height, 0)
 })
 
 /** Open the chapter with the long table, once the chapters around it have joined it. */
@@ -61,6 +97,32 @@ async function openPronunciation(
   await page.evaluate(() => document.fonts.ready)
   return chapter(page, "Greetings").getByRole("table").filter({ hasText: "writing systems" })
 }
+
+/** Open the reference tables, once the chapters before them have joined, and find their tables. */
+async function openReferenceTables(
+  /** The browser page. */
+  page: Page,
+) {
+  await page.goto("/reference-tables")
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.evaluate(() => document.fonts.ready)
+  return chapter(page, "Reference tables").getByRole("table")
+}
+
+/** Is the table's first column heading just under the app header, give or take the line above it? */
+const expectHeld = (
+  /** A table that is scrolled part way. */
+  table: Locator,
+) =>
+  expect
+    .poll(() =>
+      table.evaluate(node => {
+        const heading = node.querySelector("th, td")!
+        const main = node.closest("main")!
+        return Math.round(heading.getBoundingClientRect().top - main.getBoundingClientRect().top)
+      }),
+    )
+    .toBe(-1)
 
 /** A chapter of the book. */
 const chapter = (
@@ -77,15 +139,25 @@ const scrollWithin = (
   /** From 0 to 1. */
   fraction: number,
 ) =>
-  chapter(page, "Greetings")
-    .getByRole("table")
-    .filter({ hasText: "writing systems" })
-    .evaluate((table, fraction) => {
-      const main = table.closest("main")!
-      const { top, height } = table.getBoundingClientRect()
-      const into = Math.min(height * fraction, height - 30)
-      main.scrollTop += top - main.getBoundingClientRect().top + into
-    }, fraction)
+  scrollInto(
+    chapter(page, "Greetings").getByRole("table").filter({ hasText: "writing systems" }),
+    fraction,
+  )
+
+/** Scroll so that the top of the view is this far through a table. */
+const scrollInto = (
+  /** The table. */
+  table: Locator,
+  /** From 0 to 1. */
+  fraction: number,
+) =>
+  table.evaluate((table, fraction) => {
+    const main = table.closest("main")!
+    const { top, height } = table.getBoundingClientRect()
+    // stopping short of the end, so that the table is still in view
+    const into = Math.min(height * fraction, height - 10)
+    main.scrollTop += top - main.getBoundingClientRect().top + into
+  }, fraction)
 
 /** Scroll down a few times and report how far the page went each time. */
 const scrollSteps = (

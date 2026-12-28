@@ -29,8 +29,12 @@ test("ranks the lines of a table as the printed book does", async ({ page }) => 
   await expect(edges("Generic")).toHaveCSS("border-right-style", "solid")
   await expect(edges("bareeru")).toHaveCSS("border-right-style", "dashed")
   await expect(edges("bareeru")).toHaveCSS("border-bottom-style", "solid")
-  await expect(table).toHaveCSS("border-top-width", "1px")
-  await expect(table).toHaveCSS("border-bottom-width", "1px")
+  // the outer lines, which are the cells' own where the headings stay in view
+  await expect(edges("Singular")).toHaveCSS("border-top-width", "1px")
+  await expect(table.getByRole("row").last().getByRole("cell").first()).toHaveCSS(
+    "border-bottom-width",
+    "1px",
+  )
 })
 
 test("draws a line where a cell that covers several rows ends", async ({ page }) => {

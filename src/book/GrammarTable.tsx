@@ -1,11 +1,14 @@
-import { useRef } from "react"
+import { useRef, type CSSProperties } from "react"
 import { blockAnchor } from "@/content/blockAnchor"
 import type { BlockOf, TableCell } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { cellEdges, type CellEdges } from "./cellEdges"
+import { countHeadingRows } from "./countHeadingRows"
 import { InlineText } from "./InlineText"
+import { isColumnHeadings } from "./isColumnHeadings"
+import { isHeading } from "./isHeading"
 import { useAddress } from "./useAddress"
-import { useFitsWidth } from "./useFitsWidth"
+import { useHeldHeadings } from "./useHeldHeadings"
 
 /** A table of forms or endings. */
 export function GrammarTable(
@@ -17,11 +20,9 @@ export function GrammarTable(
   const edges = cellEdges(block.rows, block.rules)
   const hasSerif = block.rows.flat().some(isSerif)
   const wrapper = useRef<HTMLDivElement>(null)
-  const fits = useFitsWidth(wrapper, block.stickyHead === true)
-  // how many rows at the top stay in view
-  const held = block.stickyHead
-    ? block.rows.findIndex((_, index) => !isColumnHeadings(block.rows, index))
-    : 0
+  // how many rows at the top stay in view; a note in the margin is too short to need it
+  const held = block.margin ? 0 : countHeadingRows(block.rows)
+  const sideways = useHeldHeadings(wrapper, held > 0)
 
   /** One row, which is part of the held headings or of the rows that scroll under them. */
   const renderRow = (
@@ -60,8 +61,19 @@ export function GrammarTable(
     <div
       ref={wrapper}
       data-sideways
-      // headings can only stay in view if nothing between them and the page scrolls
-      className={cn("my-6", block.stickyHead && fits ? "flow-root" : "overflow-x-auto")}
+      // sticky headings can only stay in view if nothing between them and the page scrolls
+      className={cn(
+        "my-6",
+        held > 0 && !sideways ? "flow-root" : "overflow-x-auto",
+        sideways && "book-held-sideways",
+      )}
+      style={
+        sideways &&
+        ({
+          "--held-from": `${sideways.from}px`,
+          "--held-travel": `${sideways.travel}px`,
+        } as CSSProperties)
+      }
     >
       <table
         className={cn(
@@ -131,23 +143,6 @@ function Cell(
     </Tag>
   )
 }
-
-/** Does this row label the columns under it, rather than hold forms of its own? */
-const isColumnHeadings = (
-  /** The whole table. */
-  rows: TableCell[][],
-  /** Which row. */
-  index: number,
-) =>
-  rows[index].every(cell => isHeading(cell) || cell.text === "") ||
-  // a first row may head its columns with words, unless it only starts a column of row labels
-  (index === 0 && isHeading(rows[0][0]) && !rows.slice(1, 2).some(row => isHeading(row[0])))
-
-/** Is this cell a label? */
-const isHeading = (
-  /** The cell. */
-  cell: TableCell,
-) => /^(head|head2|vert)$/.test(cell.kind)
 
 /** Is this cell set in the serif? */
 const isSerifKind = (

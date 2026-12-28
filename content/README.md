@@ -28,4 +28,4 @@ Lines in a table are hairlines unless its `rules` say otherwise. They follow the
 
 A cell's `shade` is `true` for the usual tint, `"hatch"` where there is no such form, and `"dark"` in tables that the 2001 book shades in three steps: dark, then the usual tint, then white.
 
-A long table with `"stickyHead": true` keeps its column headings in view on the web while its rows scroll. Where the table is wider than the screen, as it can be with very large text, it scrolls sideways instead and the headings scroll with it. The PDFs ignore this.
+The rows of column headings at the top of a table stay in view on the web while the rows under them scroll, and are repeated on each page of the PDFs that a long table runs on to. Tables in the margin are left alone.

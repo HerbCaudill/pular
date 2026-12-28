@@ -166,6 +166,23 @@
     border-bottom-style: none;
   }
 
+  /*
+    A table's column headings stay under the app header while its rows scroll, by being sticky. In
+    a table wider than the screen, which scrolls sideways, they would stick to that scroller
+    instead, so there the page's scrolling carries them down. GrammarTable measures how far.
+  */
+  @supports (animation-timeline: view()) {
+    .book-held-sideways {
+      view-timeline: --held-table block;
+    }
+    .book-held-sideways thead > tr > * {
+      animation: hold-headings linear both;
+      animation-timeline: --held-table;
+      animation-range: exit-crossing var(--held-from) exit-crossing
+        calc(var(--held-from) + var(--held-travel));
+    }
+  }
+
   /* A table's name, in spaced serif capitals like the printed book's. The content has it in sentence case. */
   .book-table-caption {
     padding-bottom: 0.5rem;
@@ -430,6 +447,12 @@
   /* Where a search result or a cross-reference leads. */
   [data-arrived] {
     animation: arrived 2.4s ease-out;
+  }
+}
+
+@keyframes hold-headings {
+  to {
+    translate: 0 var(--held-travel);
   }
 }
 
