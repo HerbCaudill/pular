@@ -44,7 +44,8 @@
 #let inline(nodes, voice: "serif", plain: 400) = {
   let small(body, ..args) = if voice == "serif" { condensed(size: beside-serif, ..args, body) } else { condensed(..args, body) }
   for node in nodes {
-    if type(node) == str { node; continue }
+    // a line doesn't end between a hyphen and the marked-up ending it belongs to, as in -<term>ugol</term>
+    if type(node) == str { node.replace(regex("(^|[\\s(])-$"), it => it.text + sym.wj); continue }
     let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {

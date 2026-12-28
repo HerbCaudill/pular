@@ -257,6 +257,7 @@
         },
         {
           "type": "table",
+          "width": 0.58,
           "title": "Some sample plurals",
           "rules": {
             "columns": {
@@ -767,6 +768,7 @@
         },
         {
           "type": "table",
+          "width": 0.22,
           "title": "All 24 class articles",
           "rules": {
             "rows": {
@@ -915,6 +917,7 @@
         },
         {
           "type": "table",
+          "width": 0.46,
           "title": "Three types of verbs",
           "rules": {
             "rows": {
@@ -1065,6 +1068,7 @@
         },
         {
           "type": "table",
+          "width": 0.71,
           "title": "Imperative verb endings",
           "rules": {
             "columns": {

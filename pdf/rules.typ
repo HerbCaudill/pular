@@ -53,7 +53,8 @@
       }
       if width != none {
         let need = measure(pad(..options.at("inset", default: 0pt), body)).width
-        if column == start + 1 { natural.at(start) = calc.max(natural.at(start), need) } else {
+        // one across the whole table wraps to fit it instead
+        if column == start + 1 { natural.at(start) = calc.max(natural.at(start), need) } else if column - start < columns.len() {
           spanning.push((start: start, end: column, need: need))
         }
       }

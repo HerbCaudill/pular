@@ -81,6 +81,9 @@
   note: ("icon-lightbulb", "Please\nnote"),
 )
 
+/// The size of everything in the margin but titles and labels.
+#let margin-size = 7.8pt
+
 /// Put something in the margin beside the current line.
 #let in-margin(body) = marginalia.note(
   counter: none,
@@ -88,7 +91,7 @@
   shift: true,
   keep-order: true,
   alignment: "top",
-  text-style: (font: sans, stretch: 75%, weight: 300, size: 7.8pt, fill: ink, hyphenate: false),
+  text-style: (font: sans, stretch: 75%, weight: 300, size: margin-size, fill: ink, hyphenate: false),
   par-style: (leading: .66em, spacing: .95em, justify: false),
   body,
 )
@@ -259,7 +262,12 @@
   },
 )))
 
-/// A table. `small` is for the reference tables; with a `width`, it fills that, and needs `context`.
+/// How wide a table is at the least, given the width of the text it belongs to. It takes the same share
+/// of that as in the 2001 book, all of it unless its `width` says otherwise. One without lines is a list,
+/// and keeps its columns close together.
+#let table-width(item, available) = if item.rules != "none" { item.at("width", default: 1) * available }
+
+/// A table. `small` is for the reference tables; with a `width`, it is at least that wide, and needs `context`.
 /// `entries` marks a table that is a list in a vocabulary section, whose rows are spaced like one.
 #let data-table(item, small: false, width: none, entries: false) = {
   let scale = if small { .84 } else { 1 }
@@ -267,12 +275,12 @@
   let in-margin = item.at("margin", default: false)
   let heading-size = if in-margin { 6pt } else { 7.4pt }
   let serif-size = 9.6pt
-  let is-serif(cell) = cell.kind in ("text", "example") and not small
+  let is-serif(cell) = cell.kind in ("text", "example") and not small and not in-margin
   // sans words beside serif ones are set to match them
   let has-serif = item.rows.flatten().any(cell => is-serif(cell) and cell.text.len() > 0 and not is-brace(cell.text))
   let styled(cell) = {
     let kind = cell.kind
-    let sans-size(alone) = if has-serif and not is-handwritten(cell.text) { serif-size * beside-serif.em } else { alone * scale }
+    let sans-size(alone) = if in-margin { margin-size } else if has-serif and not is-handwritten(cell.text) { serif-size * beside-serif.em } else { alone * scale }
     // in a heading, what isn't bold is light
     let body = inline(
       cell.text,
@@ -290,7 +298,9 @@
       kind in ("thin", "english")
     ) { condensed(size: sans-size(9pt), weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: sans-size(9.2pt), body) } else if (
       kind == "list"
-    ) { condensed(size: sans-size(8.6pt), body) } else if small { text(font: sans, stretch: 75%, size: 7.8pt, body) } else {
+    ) { condensed(size: sans-size(8.6pt), body) } else if in-margin { condensed(size: margin-size, weight: 300, body) } else if small {
+      condensed(size: 7.8pt, body)
+    } else {
       text(size: serif-size, body)
     }
   }
@@ -330,12 +340,12 @@
 /// Is this a reference table too long to fit on a page?
 #let is-longer-than-a-page(item) = item.type == "table" and item.rows.len() > 40
 
-/// A reference table, as wide as the text, or as the text and the margin together if it needs more.
-#let reference-table(item) = layout(size => {
-  if measure(data-table(item, small: true)).width <= size.width { return data-table(item, small: true, width: size.width) }
+/// A reference table, as wide as the text, or as the text and the margin together if it is `wide`.
+#let reference-table(item) = {
+  let body = layout(size => data-table(item, small: true, width: table-width(item, size.width)))
   // white, to cover the dotted line beside the margin
-  marginalia.wideblock(block(fill: white, layout(size => data-table(item, small: true, width: size.width))))
-})
+  if item.at("wide", default: false) { marginalia.wideblock(block(fill: white, body)) } else { body }
+}
 
 // VOCABULARY
 
@@ -782,7 +792,10 @@
   } else if kind == "table" {
     if chapter.kind == "reference" {
       block(above: 12pt, below: 16pt, breakable: is-longer-than-a-page(item), reference-table(item))
-    } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
+    } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, layout(size => data-table(
+      item,
+      width: table-width(item, size.width),
+    ))) }
   } else if kind == "cartoon-title" {
     // a story starts on a page with room for a good part of it
     if chapter.kind == "text" { need-room(340pt) }
@@ -868,7 +881,7 @@
       if index < blocks.len() { continue }
     }
     if item.at("margin", default: false) {
-      notes.push(in-margin(data-table(item)))
+      notes.push(in-margin(layout(size => data-table(item, width: table-width(item, size.width)))))
       if index < blocks.len() { continue }
     }
     if "beside" in item {
@@ -877,13 +890,17 @@
       for partner in partners { if partner.type == "note" { notes.push(note(partner, chapter)) } }
       let text-column = for partner in partners { if partner.type != "note" { render(partner, chapter) } }
       let wide = item.at("wide", default: false)
-      // white, to cover the dotted line beside the margin, but only as far down as the table goes
-      let body = block(fill: if wide { white }, data-table(item))
-      let pair = block(above: 10pt, below: 12pt, breakable: false, {
+      let pair(width) = {
         for item in notes { item }
+        // white, to cover the dotted line beside the margin, but only as far down as the table goes
+        let body = block(fill: if wide { white }, data-table(item, width: width))
         grid(columns: (1fr, auto), column-gutter: 18pt, text-column, body)
-      })
-      if wide { marginalia.wideblock(pair) } else { pair }
+      }
+      block(above: 10pt, below: 12pt, breakable: false, layout(size => {
+        // a wide one runs into the margin, but its share is still of the text's own width
+        let body = pair(table-width(item, size.width))
+        if wide { marginalia.wideblock(body) } else { body }
+      }))
       notes = ()
     } else if item.type == "heading" {
       // notes wait for the text under the heading

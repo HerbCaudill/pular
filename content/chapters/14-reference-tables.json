@@ -22,6 +22,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "columns": {
               "double": [3],
@@ -577,6 +578,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "columns": {
               "double": [3]
@@ -1072,6 +1074,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "columns": {
               "double": [3]
@@ -1394,6 +1397,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "columns": {
               "double": [3]
@@ -1665,6 +1669,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "columns": {
               "double": [3]
@@ -3148,6 +3153,7 @@
         },
         {
           "type": "table",
+          "wide": true,
           "rules": {
             "rows": {
               "double": [1]

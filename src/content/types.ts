@@ -105,8 +105,16 @@ export type Block =
       title?: Markup
       rules: TableRules
       rows: TableCell[][]
+      /** Set beside this many of the blocks after it, in the PDFs. */
       beside?: number
+      /**
+       * The share of the text column it takes in the PDFs, as in the 2001 book, when that isn't all of
+       * it. A table that needs more room for its words takes more.
+       */
+      width?: number
+      /** Runs over the margin in the PDFs, as in the 2001 book. */
       wide?: true
+      /** Set in the margin. */
       margin?: true
       /** Give its cells more space than other tables' in the PDFs. */
       roomy?: true

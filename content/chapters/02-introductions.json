@@ -296,6 +296,7 @@
         },
         {
           "type": "table",
+          "width": 0.5,
           "title": "Subject &amp; independent pronouns",
           "rules": {
             "columns": {

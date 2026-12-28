@@ -1362,6 +1362,7 @@
         },
         {
           "type": "table",
+          "width": 0.74,
           "title": "Progressive verb endings",
           "rules": {
             "columns": {

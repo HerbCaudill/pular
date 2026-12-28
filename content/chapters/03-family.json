@@ -697,6 +697,7 @@
         },
         {
           "type": "table",
+          "width": 0.54,
           "rules": {
             "columns": {
               "double": [1],

@@ -305,6 +305,7 @@
         },
         {
           "type": "table",
+          "width": 0.42,
           "title": "Stative verb endings",
           "rules": {
             "columns": {
@@ -456,6 +457,7 @@
         },
         {
           "type": "table",
+          "width": 0.69,
           "title": "Stative pronouns",
           "rules": {
             "columns": {
