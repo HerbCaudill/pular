@@ -703,15 +703,15 @@
                 "kind": "head"
               },
               {
-                "text": "<n>Subject</n>",
+                "text": "<caps><n>Subject</n></caps>",
                 "kind": "head"
               },
               {
-                "text": "<n>Independent</n>",
+                "text": "<caps><n>Independent</n></caps>",
                 "kind": "head"
               },
               {
-                "text": "Possessive",
+                "text": "<caps>Possessive</caps>",
                 "kind": "head",
                 "shade": true
               }

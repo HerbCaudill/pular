@@ -44,7 +44,8 @@ function Cell(
       rowSpan={cell.rowspan}
       className={cn(
         "border border-border px-1.5 py-1.5 text-left align-middle",
-        heading && "text-sm font-bold",
+        // in a heading set in capitals, what isn't bold is light
+        heading && "text-sm font-bold [&_.book-caps_.font-normal]:font-light",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
         /^(text|example)$/.test(cell.kind) && "font-serif",
