@@ -4,11 +4,21 @@ test("opens a chapter from the contents", async ({ page }) => {
   await page.goto("/")
   await page
     .getByRole("navigation", { name: "Contents" })
-    .getByRole("link", { name: /Food/ })
+    .getByRole("link", { name: "Food", exact: true })
     .click()
   await expect(page.getByRole("heading", { level: 1, name: "Ɓeydu seeɗa!" })).toBeInViewport()
   await expect(page).toHaveURL("/food")
   await expect(page).toHaveTitle("Food – Miɗo waawi Pular!")
+})
+
+test("opens a heading from the overview", async ({ page }) => {
+  await page.goto("/")
+  await page
+    .getByRole("table", { name: "Overview" })
+    .getByRole("link", { name: "Intensifiers" })
+    .click()
+  await expect(page).toHaveURL("/food#intensifiers")
+  await expect(page.getByRole("heading", { name: "Intensifiers" })).toBeInViewport()
 })
 
 test("finds hooked letters from plain ones and leads to the word in its chapter", async ({

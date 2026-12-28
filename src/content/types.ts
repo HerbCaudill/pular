@@ -31,6 +31,22 @@ export type ContentsGroup = {
   items: { text: Markup; to: string }[]
 }
 
+/** What the overview at the front of the book says about one competence or text. */
+export type OverviewRow = {
+  /** The chapter's id. */
+  chapter: string
+  /** What its title means; the overview often puts it more briefly than the chapter does. */
+  english: Markup
+  /** Headings in the chapter, which give the entries their wording. */
+  vocabulary: string[]
+  /** The same for its grammar. */
+  grammar: string[]
+  /** The same for its cultural notes. */
+  culture: string[]
+  /** Pular words, and the notes that explain them. */
+  keyWords: { text: string; to: string }[]
+}
+
 /** A part of a chapter. */
 export type Section = {
   /** Which part it is; the opening has no title. */

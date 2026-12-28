@@ -1,0 +1,319 @@
+[
+  {
+    "chapter": "greetings",
+    "english": "What’s up?",
+    "vocabulary": [
+      "basic-greetings",
+      "questions-to-which-jam-tun-is-the-correct-answer",
+      "alternatives-to-jam-tun",
+      "taking-leave",
+      "polite-words",
+      "useful-phrases-for-the-beginner"
+    ],
+    "grammar": ["spelling-and-pronunciation"],
+    "culture": [
+      "respect",
+      "women-and-islam",
+      "body-language",
+      "greetings-during-prayertime",
+      "the-will-of-god",
+      "living-up-to-your-predecessor"
+    ],
+    "keyWords": []
+  },
+  {
+    "chapter": "introductions",
+    "english": "No, I’m not French!",
+    "vocabulary": [
+      "occupations",
+      "nationalities-ethnicities",
+      "social-roles",
+      "phrasebook-introductions",
+      "a-couple-of-handy-words",
+      "cest-madame-ou-mademoiselle"
+    ],
+    "grammar": ["personal-pronouns"],
+    "culture": ["will-you-marry-me", "last-name-games"],
+    "keyWords": [
+      {
+        "text": "ko",
+        "to": "ko-wonaa"
+      },
+      {
+        "text": "wonaa",
+        "to": "ko-wonaa"
+      }
+    ]
+  },
+  {
+    "chapter": "family",
+    "english": "How’s the family?",
+    "vocabulary": ["family-members", "phrasebook-introductions", "numbers-up-to-99"],
+    "grammar": ["possessive-pronouns"],
+    "culture": ["family-terminology", "polygamy", "age"],
+    "keyWords": [
+      {
+        "text": "woo",
+        "to": "woo"
+      }
+    ]
+  },
+  {
+    "chapter": "places-things",
+    "english": "What’s this?",
+    "vocabulary": [
+      "some-good-interjections-to-know",
+      "nouns-a-starter-kit",
+      "verbs-a-starter-kit",
+      "prepositions",
+      "phrasebook-places-things",
+      "more-useful-lines-for-the-beginner"
+    ],
+    "grammar": [
+      "plurals",
+      "generic-noun-forms",
+      "nouns-an-overview-of-the-class-system",
+      "articles",
+      "verbs-an-overview",
+      "the-imperative",
+      "prolocatives"
+    ],
+    "culture": [],
+    "keyWords": []
+  },
+  {
+    "chapter": "food",
+    "english": "Eat some more!",
+    "vocabulary": [
+      "some-stative-verbs",
+      "some-active-verbs",
+      "some-adjectives-and-adverbs",
+      "food-nouns",
+      "essential-everyday-objects",
+      "asking-questions",
+      "phrasebook-food-drink-basic-needs"
+    ],
+    "grammar": [
+      "the-stative",
+      "stative-pronouns-and-the-no-particle",
+      "the-focused-perfective",
+      "intensifiers"
+    ],
+    "culture": ["fasting-and-ramadan", "dinners-almost-ready"],
+    "keyWords": [
+      {
+        "text": "yo",
+        "to": "yo-wata"
+      },
+      {
+        "text": "wata",
+        "to": "yo-wata"
+      }
+    ]
+  },
+  {
+    "chapter": "body",
+    "english": "Are you better?",
+    "vocabulary": [
+      "nouns-gore-and-disease",
+      "verbs-sickness-and-pestilence",
+      "possibility",
+      "body-parts-things-you-only-have-one-of",
+      "body-parts-things-you-have-two-or-more-of",
+      "phrasebook-describing-people",
+      "phrasebook-health",
+      "physical-traits"
+    ],
+    "grammar": ["object-pronouns", "time-vs-aspect", "the-focused-imperfective", "the-progressive"],
+    "culture": ["visiting-the-sick", "are-you-better", "attitudes-towards-the-body"],
+    "keyWords": [
+      {
+        "text": "waawugol",
+        "to": "waawugol"
+      },
+      {
+        "text": "wonugol",
+        "to": "wonugol"
+      }
+    ]
+  },
+  {
+    "chapter": "shopping",
+    "english": "Come down a little.",
+    "vocabulary": [
+      "merchandise",
+      "verbs",
+      "nouns",
+      "numbers-over-100",
+      "measures",
+      "phrasebook-food-drink-basic-needs"
+    ],
+    "grammar": [
+      "the-asserted-perfective-and-imperfective",
+      "active-verbs-stative-verbs",
+      "demonstratives"
+    ],
+    "culture": ["cewdi-alaa", "how-to-bargain", "when-not-to-bargain"],
+    "keyWords": [
+      {
+        "text": "kaa",
+        "to": "kaa-maa"
+      },
+      {
+        "text": "maa",
+        "to": "kaa-maa"
+      },
+      {
+        "text": "marugol",
+        "to": "marugol-jogagol-hebugol"
+      },
+      {
+        "text": "jogagol",
+        "to": "marugol-jogagol-hebugol"
+      },
+      {
+        "text": "heɓugol",
+        "to": "marugol-jogagol-hebugol"
+      },
+      {
+        "text": "jeyugol, jon",
+        "to": "jeyugol-jon"
+      }
+    ]
+  },
+  {
+    "chapter": "travel-directions",
+    "english": "Hey, white boy, you lost?",
+    "vocabulary": [
+      "verbs",
+      "adverbs",
+      "directions",
+      "phrasebook-lost-and-found",
+      "places",
+      "everybody-talks-about-the-weather",
+      "phrasebook-weather",
+      "at-the-taxi-park",
+      "phrasebook-traveling"
+    ],
+    "grammar": ["introduction-to-infixes", "the-incremental-infix-it", "the-manner-infix-ir"],
+    "culture": ["gifts-and-village-hospitality", "bush-taxi-travel"],
+    "keyWords": [
+      {
+        "text": "ɗuuɗugol",
+        "to": "duudugol"
+      },
+      {
+        "text": "suusugol",
+        "to": "suusugol-hulugol"
+      },
+      {
+        "text": "hulugol",
+        "to": "suusugol-hulugol"
+      }
+    ]
+  },
+  {
+    "chapter": "daily-activities",
+    "english": "Everything in its own time.",
+    "vocabulary": [
+      "verbs",
+      "phrasebook-time",
+      "days-of-the-week",
+      "prayer-times",
+      "nouns",
+      "time-words"
+    ],
+    "grammar": [
+      "the-simple-imperfective",
+      "saying-when",
+      "putting-things-into-sequence",
+      "the-distantive-infix-oy",
+      "the-associative-infix-id"
+    ],
+    "culture": ["clock-time", "synchronize-your-watches"],
+    "keyWords": []
+  },
+  {
+    "chapter": "ceremonies",
+    "english": "Naming ceremonies, weddings, funerals.",
+    "vocabulary": [
+      "phrasebook-naming-ceremonies",
+      "phrasebook-weddings",
+      "phrasebook-funerals",
+      "phrasebook-holidays"
+    ],
+    "grammar": [
+      "the-benefactive-infix-an",
+      "the-causative-infix-in",
+      "participles",
+      "the-true-adjectives",
+      "subordination"
+    ],
+    "culture": ["gifts-at-ceremonies"],
+    "keyWords": [
+      {
+        "text": "goɗɗo",
+        "to": "goddo-goo"
+      },
+      {
+        "text": "goo",
+        "to": "goddo-goo"
+      },
+      {
+        "text": "gooto",
+        "to": "gooto"
+      }
+    ]
+  },
+  {
+    "chapter": "fable",
+    "english": "The advantages of being owned.",
+    "vocabulary": [],
+    "grammar": [
+      "talking-about-the-past",
+      "class-pronouns",
+      "the-aliative-pronoun",
+      "the-narrative-verb-form"
+    ],
+    "culture": [],
+    "keyWords": [
+      {
+        "text": "sikkugol",
+        "to": "sikkugol"
+      }
+    ]
+  },
+  {
+    "chapter": "useful-advice",
+    "english": "What every family should know about hygiene.",
+    "vocabulary": [],
+    "grammar": ["the-short-question-form", "haray-and-hara"],
+    "culture": [],
+    "keyWords": [
+      {
+        "text": "tawugol",
+        "to": "tawugol"
+      },
+      {
+        "text": "bee, maa",
+        "to": "bee-maa-haanugol-fotugol"
+      },
+      {
+        "text": "haanugol",
+        "to": "bee-maa-haanugol-fotugol"
+      },
+      {
+        "text": "fotugol",
+        "to": "bee-maa-haanugol-fotugol"
+      }
+    ]
+  },
+  {
+    "chapter": "oral-history",
+    "english": "The last Almaami.",
+    "vocabulary": [],
+    "grammar": [],
+    "culture": [],
+    "keyWords": []
+  }
+]

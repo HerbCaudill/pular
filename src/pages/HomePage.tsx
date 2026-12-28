@@ -3,19 +3,20 @@ import cover from "../../content/cover.json"
 import { CoverIncludes } from "@/book/CoverIncludes"
 import { Drawing } from "@/book/Drawing"
 import { InlineText } from "@/book/InlineText"
-import { chapters } from "@/content/chapters"
-import { partTitles } from "@/content/partTitles"
+import { OverviewTable } from "@/book/OverviewTable"
+import { findChapter } from "@/content/findChapter"
 import { pdfs } from "@/content/pdfs"
 import { Link } from "@/router/Link"
 
-/** The cover and the table of contents. */
+/** The cover and the overview of the book. */
 export function HomePage(
   /** No external configuration. */
   _props: Props,
 ) {
   return (
-    <div className="max-w-60rem @container">
-      <div className="book-page">
+    // the overview has as much room as the reference tables, and the rest the width of a chapter
+    <div className="@container max-w-6xl">
+      <div className="book-page [&>*]:max-w-220 [&>nav]:max-w-none">
         <h1 lang="ff" className="sr-only">
           Miɗo waawi Pular!
         </h1>
@@ -27,46 +28,14 @@ export function HomePage(
         </p>
         <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />
         <nav aria-label="Contents" className="mt-14">
-          {partTitles.map(([kind, title]) => (
-            <section key={kind} className="mb-6">
-              {title && <h2 className="book-ruled mb-2 font-sans text-base">{title}</h2>}
-              <ul>
-                {chapters
-                  .filter(chapter => chapter.kind === kind)
-                  .map(chapter => (
-                    <li key={chapter.id}>
-                      <Link
-                        href={`/${chapter.id}`}
-                        className="group hover:bg-muted -mx-3 flex items-baseline gap-3 rounded-md px-3 py-2"
-                      >
-                        {chapter.number && (
-                          <span className="w-5 shrink-0 font-sans text-xl font-black">
-                            {chapter.number}
-                          </span>
-                        )}
-                        <span className="min-w-0 flex-1">
-                          <span className="group-hover:text-link font-sans font-bold">
-                            <InlineText source={chapter.topic} />
-                          </span>
-                          {chapter.title && (
-                            <span className="block font-serif text-lg leading-snug">
-                              <span lang="ff">
-                                <InlineText source={chapter.title} />
-                              </span>{" "}
-                              <i className="text-muted-foreground">
-                                <InlineText source={chapter.english ?? ""} />
-                              </i>
-                            </span>
-                          )}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-              </ul>
-            </section>
-          ))}
+          <ChapterLink id="introduction" />
+          <h2 id="overview" className="mt-8 mb-4 font-serif text-4xl">
+            Overview
+          </h2>
+          <OverviewTable labelledBy="overview" />
+          <ChapterLink id="reference-tables" className="mt-6" />
         </nav>
-        <section className="mb-8">
+        <section className="mt-10 mb-8">
           <h2 className="book-ruled mb-4 font-sans text-base">Print the book</h2>
           <div className="flex flex-wrap gap-3">
             {pdfs.map(({ paper, href }) => (
@@ -88,6 +57,30 @@ export function HomePage(
       </div>
     </div>
   )
+}
+
+/** A link to a chapter that the overview leaves out. */
+function ChapterLink(
+  /** What to show. */
+  { id, className }: ChapterLinkProps,
+) {
+  return (
+    <p className={className}>
+      <Link
+        href={`/${id}`}
+        className="hover:bg-muted hover:text-link -mx-3 block rounded-md px-3 py-2 font-sans font-bold"
+      >
+        <InlineText source={findChapter(id)!.topic} />
+      </Link>
+    </p>
+  )
+}
+
+type ChapterLinkProps = {
+  /** The chapter's id. */
+  id: string
+  /** Classes for the line it is on. */
+  className?: string
 }
 
 type Props = Record<string, never>

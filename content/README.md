@@ -2,6 +2,8 @@
 
 The text of the book: `cover.json` for the cover and one JSON file per chapter. The web app and both PDFs are built from these files, so a correction made here reaches all three.
 
+`overview.json` is the table on the opening page, from pages vi–vii of the 2001 edition. It lists the headings in each chapter by address and takes their wording from the chapter. Only the web app reads it: the PDFs make their overview from the chapters' `contents`.
+
 `src/content/types.ts` describes the shape of a chapter. Strings use a small inline markup that `src/markup/parseMarkup.ts` reads:
 
 | Markup                                | Meaning                                                   |
