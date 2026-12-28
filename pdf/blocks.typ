@@ -92,9 +92,13 @@
   keep-order: true,
   alignment: "top",
   text-style: (font: sans, stretch: 75%, weight: 300, size: margin-size, fill: ink, hyphenate: false),
-  par-style: (leading: .66em, spacing: .95em, justify: false),
+  par-style: (leading: .66em, spacing: 1.5em, justify: false),
   body,
 )
+
+/// The space around an example in a margin note, and before a new explanation that follows examples.
+#let phrase-gap = 7.5pt
+#let explanation-gap = 14pt
 
 /// A margin note's own title, one size up from its label.
 #let note-heading(nodes, target: none) = {
@@ -102,9 +106,11 @@
   if target != none { place(top, [#metadata("note")#label(target)]) }
 }
 
-#let note-block(item, chapter) = {
+/// Part of a margin note. `previous` is the type of the part before it.
+#let note-block(item, chapter, previous: none) = {
   let kind = item.type
   if kind == "heading" { note-heading(item.text, target: chapter.id + "/" + item.id) } else if kind == "p" {
+    if previous == "phrase" { v(explanation-gap, weak: true) }
     par(inline(item.text, voice: "condensed"))
   } else if kind == "proverb" {
     block(above: 17pt, below: 14pt, text(font: hand, stretch: 100%, weight: 400, size: 21.5pt, {
@@ -113,7 +119,7 @@
     }))
     block(below: 16pt, text(weight: 300, style: "italic", inline(item.english, voice: "condensed")))
   } else if kind == "phrase" {
-    block(breakable: false, above: 6pt, below: 6pt, {
+    block(breakable: false, above: phrase-gap, below: phrase-gap, {
       set par(leading: .45em)
       text(weight: weights.strong, inline(item.pular, voice: "condensed"))
       linebreak()
@@ -156,11 +162,13 @@
   )
   // a proverb, in large handwriting, needs more room under the label than text does
   v(if item.blocks.first().type == "proverb" { 17pt } else { 13pt }, weak: true)
-  for part in item.blocks { note-block(part, chapter) }
+  for (index, part) in item.blocks.enumerate() {
+    note-block(part, chapter, previous: if index > 0 { item.blocks.at(index - 1).type })
+  }
 }))
 
 #let gloss(item) = in-margin({
-  set par(leading: .45em, spacing: .5em, hanging-indent: 7pt)
+  set par(leading: .45em, spacing: .95em, hanging-indent: 7pt)
   set text(weight: 300, style: "italic")
   for entry in item.entries { par(inline(entry, voice: "condensed")) }
 })
@@ -927,8 +935,11 @@
       notes = ()
     } else if item.type in ("p", "story") and "dropCap" not in item {
       let introduces = introducing and item.type == "p"
+      // a paragraph with a list of its words stays on one page, beside them
+      let glossed = index > 1 and blocks.at(index - 2).type == "gloss"
       let paragraph = {
         show: body => if introduces { introduction-text(body) } else if item.type == "story" or chapter.kind == "reference" { story-text(body) } else { body }
+        show: body => if glossed { block(above: 1.8em, below: 1.8em, breakable: false, body) } else { body }
         par({
           for item in notes { item }
           inline(item.text, voice: if introduces { "sans" } else { "serif" })
@@ -981,7 +992,9 @@
   if section.kind != "opening" {
     if section.kind == "vocabulary" { pagebreak(weak: true) } else {
       v(24pt, weak: true)
-      need-room(if chapter.id == "greetings" and section.kind == "grammar" { 600pt } else { 190pt })
+      // these two start on a new page, as in the 2001 book; Fable's has a long note for a margin of its own
+      let new-page = section.kind == "grammar" and chapter.id in ("greetings", "fable")
+      need-room(if new-page { 600pt } else { 190pt })
     }
     heading(level: 2, upper(section.kind.first()) + section.kind.slice(1))
   }

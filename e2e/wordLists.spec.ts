@@ -49,6 +49,7 @@ test("lines the translations up, clear of the words, in every list", async ({ pa
 test("lines up the translations of lists under the same heading", async ({ page }) => {
   for (const [path, chapter, heading, words] of listsTogether) {
     await page.goto(path)
+    await page.evaluate(() => document.fonts.ready.then(() => undefined))
     const starts = await page
       .getByRole("article", { name: chapter, exact: true })
       .locator("dl > div")
