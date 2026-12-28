@@ -35,8 +35,8 @@
       { "accept": ["Linetiiji an ɗin no ka taabal."] },
       { "accept": ["river", "stream"] },
       { "accept": ["Caangol ngol no ka ɓaawo fello."] },
-      { "accept": ["lover", "mistress", "girlfriend", "boyfriend"] },
-      { "accept": ["Keliraawo makko no Konakiri."] },
+      { "accept": ["friend"] },
+      { "accept": ["Njaatigi an on no Konakiri."] },
       { "accept": ["field"] },
       { "accept": ["Ngesa mban no takko laawol."] },
       { "accept": ["market"] },
@@ -78,7 +78,7 @@
           "My younger brothers and sisters are in Conakry."
         ]
       },
-      { "accept": ["Ñariiji ɗin no ka dow maadi."] },
+      { "accept": ["Ñaariiji ɗin no ka dow maadi."] },
       { "accept": ["The cats are on the wall.", "The cats are on top of the wall."] },
       { "accept": ["Laɗɗe ɗen no ka hoore taabal."] },
       { "accept": ["The knives are on the table.", "The knives are on top of the table."] },
@@ -94,7 +94,7 @@
           "The children are up in the tree."
         ]
       },
-      { "accept": ["Danɗe ɗen no ka takko maadi ndin."] },
+      { "accept": ["Danɗe ɗen no ka takko maadi."] },
       {
         "accept": [
           "The beds are next to the wall.",
@@ -145,10 +145,10 @@
     "modes": ["compare"],
     "answers": [
       { "accept": ["Mi waawataa Pular buy."] },
-      { "accept": ["Haliree doy.", "Doy."] },
+      { "accept": ["Haaliree doy.", "Doy."] },
       { "accept": ["Mi faamaali."] },
       { "accept": ["Ko honno ɗun innetee e Pular?"] },
-      { "accept": ["Ko honɗun woni “silɓaɗere”?"] },
+      { "accept": ["Ko honɗun woni “silɓadere”?"] },
       { "accept": ["Fillitee."] },
       { "accept": ["Ko honno “go away” innetee e Pular?"] },
       { "accept": ["Pular an lannii!"] },

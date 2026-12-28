@@ -469,7 +469,7 @@
                 "kind": "text"
               },
               {
-                "text": "✖",
+                "text": "-e<br/>✖<br/>-ee",
                 "kind": "text"
               }
             ]
@@ -680,7 +680,7 @@
           "rows": [
             ["Ñaamen <b>ado</b> o arde.", "Let’s eat <b>before</b> he gets here."],
             [
-              "Mi yahay Maamun <b>ado</b> Tabaski.",
+              "Mi yahay Maamu <b>ado</b> Tabaski.",
               "I’ll go to Mamou <b>between now and</b> Tabaski."
             ]
           ]
@@ -695,7 +695,7 @@
           "rows": [
             ["Ñaamen <b>ɗoo e</b> o arde.", "Let’s eat <b>before</b> he gets here."],
             [
-              "Mi yahay Maamun <b>ɗoo e</b> Tabaski.",
+              "Mi yahay Maamu <b>ɗoo e</b> Tabaski.",
               "I’ll go to Mamou <b>between now and</b> Tabaski."
             ]
           ]

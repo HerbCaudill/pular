@@ -392,7 +392,7 @@
                 "kind": "text"
               },
               {
-                "text": "-e<br/>✖<br/>✖",
+                "text": "-e<br/>✖<br/>-ee",
                 "kind": "text"
               }
             ],
@@ -1035,7 +1035,7 @@
                 "kind": "example"
               },
               {
-                "text": "✖",
+                "text": "yurm<b>e</b> lan!<br/><i>take pity on me!</i>",
                 "kind": "example"
               }
             ],

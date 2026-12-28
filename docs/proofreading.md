@@ -17,12 +17,15 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **labegol**, “be beautiful”, and **fandagol**, “give a gift”
 - **nangugol**, “catch”, keeps its n in every form, also in the proverbs with nangodotaako and nangataa, which the 2001 edition spelled nagodotaako and nagataa
 - **laaɓal**, “cleanliness”, and **huunde**, “thing”, in the titles of Text 3 and Competence 9; and **piindi**, “flower”
+- **haaliree**, “speak”; **silɓadere**; and the long vowel of **biiniiri** and **ñaariiru** in their plurals, **biiniije** and **ñaariiji**
+- **Alla** in Pular, “Allah” in English; and **Saajo** and **Maamu**, not Sajo and Maamun
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 
 ## Verb endings
 
 - “You” attached to the verb is **-ɗaa**, in the tables too; “we” and “you all” stay short (-ɗen, -ɗon).
-- The command to several people is **-ee** for every kind of verb.
+- The command to several people is **-ee** for every kind of verb. To one person it is **-u**, **-o** or, for the few **-egol** verbs that have one, **-e**: “Yurme lan!”
+- A noun after **ka** and a place word takes no article: “ka ley taabal”, not “ka ley taabal ngal”.
 - In focus, the imperfective is **-otoo** and **-etee**: “Ko Susan mi innetee.” Without focus it is **-oto** and **-ete**: “Mi hirtoto ka makko.”
 - The negative imperfective is **-otaako** and **-etaake**, and its preterite **-otanooko** and **-etanooke**.
 - The asserted preterite is **-iino**, **-inoke** and **-anooma**.
