@@ -76,6 +76,8 @@ export type TableCell = {
   rowspan?: number
   /** Whether it is shaded, or hatched to show there is no such form. */
   shade?: true | "hatch"
+  /** Draws the line to its right even though the table's rules leave that line out. */
+  ruledRight?: true
 }
 
 /** How a line between two columns or rows is drawn when it isn't a hairline; `none` leaves it out. */

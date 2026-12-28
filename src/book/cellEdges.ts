@@ -15,14 +15,14 @@ export function cellEdges(
   const filledTo: number[] = []
   return rows.map((row, index) => {
     let column = 0
-    return row.map(({ kind, colspan = 1, rowspan = 1 }) => {
+    return row.map(({ kind, colspan = 1, rowspan = 1, ruledRight }) => {
       while (filledTo[column] > index) column++
       const end = column + colspan
       while (column < end) filledTo[column++] = index + rowspan
       const right = ruleAt(columns, end)
       return {
         // columns without a line between them still have separate headings
-        "data-right": right === "none" && /^head/.test(kind) ? undefined : right,
+        "data-right": right === "none" && (/^head/.test(kind) || ruledRight) ? undefined : right,
         "data-bottom": ruleAt(across, index + rowspan),
       }
     })

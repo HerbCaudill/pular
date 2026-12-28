@@ -22,7 +22,8 @@
 }
 
 /// A table with the printed book's lines. Each cell is a dictionary with a `body` and whatever
-/// `table.cell` takes, plus `heading: true` for a column's heading.
+/// `table.cell` takes, plus `heading: true` for a column's heading and `ruled-right: true` for a cell
+/// that keeps the line to its right where the rules leave it out.
 #let ruled-table(rules: (:), columns: (), rows, ..args) = {
   let ruled = rules != "none"
   let (across, down) = if ruled { (rules.at("rows", default: (:)), rules.at("columns", default: (:))) } else { ((:), (:)) }
@@ -36,6 +37,7 @@
     let column = 0
     for (body, ..options) in entries {
       let heading = options.remove("heading", default: false)
+      let ruled-right = options.remove("ruled-right", default: false)
       while filled.at(column) > row { column += 1 }
       let (start, below) = (column, row + options.at("rowspan", default: 1))
       while column < start + options.at("colspan", default: 1) {
@@ -48,7 +50,7 @@
         stroke: (
           left: stroke(down, start),
           // columns without a line between them still have separate headings
-          right: if ruled and heading and right == none { rule-strokes.hairline } else { right },
+          right: if ruled and (heading or ruled-right) and right == none { rule-strokes.hairline } else { right },
           top: stroke(across, row),
           bottom: stroke(across, below),
         ),

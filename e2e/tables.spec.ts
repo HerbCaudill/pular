@@ -52,6 +52,15 @@ test("draws no lines around forms joined by braces", async ({ page }) => {
   expect(new Set(borders)).toEqual(new Set(["0px"]))
 })
 
+test("parts stative from the empty cell beside it", async ({ page }) => {
+  await page.goto("/reference-tables")
+  const table = page.getByRole("table").filter({ hasText: "with stative pronoun" })
+  await expect(table.getByRole("cell", { name: "stative", exact: true })).toHaveCSS(
+    "border-right-style",
+    "solid",
+  )
+})
+
 /**
  * Where the last line of text ends in the first cell holding each of these words. They are measured
  * together, because the page can move between one measurement and the next while chapters are added.

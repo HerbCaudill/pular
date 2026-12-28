@@ -259,6 +259,7 @@
       row.map(cell => (
         body: styled(cell),
         heading: cell.kind in ("head", "head2"),
+        ruled-right: cell.at("ruledRight", default: false),
         colspan: cell.at("colspan", default: 1),
         rowspan: cell.at("rowspan", default: 1),
         align: (if small { center } else { left }) + vertical,

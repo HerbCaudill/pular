@@ -178,7 +178,8 @@
               },
               {
                 "text": "<i>stative</i>",
-                "kind": "thin"
+                "kind": "thin",
+                "ruledRight": true
               },
               {
                 "text": "",
