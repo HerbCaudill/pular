@@ -1,5 +1,6 @@
 import type { Note } from "@/content/types"
 import { blockAnchor } from "@/content/blockAnchor"
+import { cn } from "@/lib/utils"
 import { Drawing } from "./Drawing"
 import { Icon } from "./Icon"
 import { InlineText } from "./InlineText"
@@ -34,8 +35,13 @@ export function MarginNote(
               </h4>
             )
           case "p":
+            // a new explanation stands clear of the examples before it
             return (
-              <p key={index} id={id} className="my-2">
+              <p
+                key={index}
+                id={id}
+                className={cn("my-2", note.blocks[index - 1]?.type === "phrase" && "mt-6")}
+              >
                 <InlineText source={block.text} />
               </p>
             )
