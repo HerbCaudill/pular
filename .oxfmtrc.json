@@ -9,5 +9,6 @@
   "useTabs": false,
   "printWidth": 100,
   "sortPackageJson": true,
-  "sortTailwindcss": {}
+  "sortTailwindcss": {},
+  "ignorePatterns": [".beads/**", "pdf/marginalia/**"]
 }

@@ -12,9 +12,9 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(import.meta.dirname, "./src"),
       "virtual:pwa-register": path.resolve(
-        __dirname,
+        import.meta.dirname,
         "node_modules/vite-plugin-pwa/dist/client/dev/register.js",
       ),
     },

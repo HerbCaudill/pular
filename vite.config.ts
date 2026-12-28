@@ -36,8 +36,8 @@ export default defineConfig({
       registerType: "prompt",
       includeAssets: ["icon.svg", "apple-touch-icon.png"],
       manifest: {
-        name: "Pular",
-        short_name: "pular",
+        name: "Miɗo waawi Pular!",
+        short_name: "Pular",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",
@@ -55,12 +55,13 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,ico,png,svg,woff2}"],
+        navigateFallbackDenylist: [/^\/pdf\//],
       },
     }),
   ],
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(import.meta.dirname, "./src"),
     },
   },
 })

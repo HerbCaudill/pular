@@ -1,0 +1,65 @@
+import { ChapterOutline } from "@/book/ChapterOutline"
+import { InlineText } from "@/book/InlineText"
+import { chapters } from "@/content/chapters"
+import { partTitles } from "@/content/partTitles"
+import { cn } from "@/lib/utils"
+import { Link } from "@/router/Link"
+import { useRoute } from "@/router/useRoute"
+
+/** Every chapter, with the one being read opened up to its headings. */
+export function ChapterList(
+  /** What to show. */
+  { onFollow }: Props,
+) {
+  const { path } = useRoute()
+  return (
+    <nav aria-label="Chapters" className="px-3 py-4 text-base">
+      {partTitles.map(([kind, title]) => (
+        <section key={kind} className="mb-3">
+          {title && (
+            <h2 className="text-muted-foreground px-3 pt-2 pb-1 text-xs font-bold">{title}</h2>
+          )}
+          <ul>
+            {chapters
+              .filter(chapter => chapter.kind === kind)
+              .map(chapter => {
+                const current = path === `/${chapter.id}`
+                return (
+                  <li key={chapter.id}>
+                    <Link
+                      href={`/${chapter.id}`}
+                      onClick={onFollow}
+                      aria-current={current ? "page" : undefined}
+                      className={cn(
+                        "flex gap-2 rounded-md px-3 py-2 hover:bg-hover lg:py-1.5",
+                        current && "bg-selected font-bold",
+                      )}
+                    >
+                      {chapter.number && (
+                        <span className="w-3 font-bold italic">{chapter.number}</span>
+                      )}
+                      <span>
+                        <InlineText source={chapter.topic} />
+                      </span>
+                    </Link>
+                    {current && (
+                      <ChapterOutline
+                        chapter={chapter}
+                        onFollow={onFollow}
+                        className="border-line mt-2 mb-4 ml-5 border-l-2 border-dotted pl-4 text-base lg:text-sm"
+                      />
+                    )}
+                  </li>
+                )
+              })}
+          </ul>
+        </section>
+      ))}
+    </nav>
+  )
+}
+
+type Props = {
+  /** Called when someone picks a chapter or heading. */
+  onFollow?: () => void
+}

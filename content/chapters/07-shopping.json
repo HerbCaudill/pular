@@ -1262,7 +1262,7 @@
               "items": [
                 {
                   "prompt": "Mi yahay Labe jango.",
-                  "answers": ["Mi yahataa Labe jango. <caps>(I won’t go to labé tomorrow.)</caps>"]
+                  "answers": ["Mi yahataa Labe jango. <caps>(I won’t go to Labé tomorrow.)</caps>"]
                 },
                 {
                   "prompt": "Mi yahii hanki jemma.",
@@ -1455,7 +1455,7 @@
               "items": [
                 {
                   "prompt": "Miɗo ñaamude.",
-                  "answers": ["Mi ñaamay woni. <caps>(i am eating.)</caps>"]
+                  "answers": ["Mi ñaamay woni. <caps>(I am eating.)</caps>"]
                 },
                 {
                   "prompt": "Hiɓe fijude.",

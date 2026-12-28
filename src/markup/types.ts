@@ -10,7 +10,6 @@ export type Tag =
   | "fr"
   | "hand"
   | "i"
-  | "label"
   | "n"
   | "page"
   | "print"

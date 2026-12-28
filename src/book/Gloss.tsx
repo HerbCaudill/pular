@@ -1,0 +1,32 @@
+import { blockAnchor } from "@/content/blockAnchor"
+import type { BlockOf } from "@/content/types"
+import { InlineText } from "./InlineText"
+
+/** The hard words of a story, explained beside it. */
+export function Gloss(
+  /** What to show. */
+  { block, path }: Props,
+) {
+  return (
+    <aside className="book-margin">
+      <ul className="columns-[13rem] gap-x-6 italic">
+        {block.entries.map((entry, index) => (
+          <li
+            key={index}
+            id={blockAnchor(path, index)}
+            className="mb-1 break-inside-avoid pl-3 -indent-3"
+          >
+            <InlineText source={entry} />
+          </li>
+        ))}
+      </ul>
+    </aside>
+  )
+}
+
+type Props = {
+  /** The words. */
+  block: BlockOf<"gloss">
+  /** Where they sit in the chapter. */
+  path: string
+}

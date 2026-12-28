@@ -68,15 +68,7 @@ function readBook() {
     .filter(file => file.endsWith(".json"))
     .sort()
     .map(file => parseText(JSON.parse(readFileSync(join(folder, file), "utf8"))))
-  const drawings = Object.fromEntries(
-    readdirSync(join(root, "art"))
-      .filter(file => file.endsWith(".svg"))
-      .map(file => {
-        const svg = readFileSync(join(root, "art", file), "utf8")
-        const [, , width, height] = /viewBox="([^"]+)"/.exec(svg)![1].split(" ").map(Number)
-        return [file.replace(".svg", ""), { width, height }]
-      }),
-  )
+  const drawings = JSON.parse(readFileSync(join(root, "content/drawings.json"), "utf8"))
   return { chapters, drawings }
 }
 

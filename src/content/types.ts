@@ -1,0 +1,148 @@
+/** A string in the book's inline markup; see content/README.md. */
+export type Markup = string
+
+/** One chapter of the book, as stored in content/chapters. */
+export type Chapter = {
+  /** Its address, such as `food`. */
+  id: string
+  /** Which part of the book it belongs to. */
+  kind: "introduction" | "competence" | "text" | "reference"
+  /** Its number within that part. */
+  number?: number
+  /** What it is about, such as "Food". */
+  topic: Markup
+  /** Its title in Pular. */
+  title?: Markup
+  /** What the title means. */
+  english?: Markup
+  /** "In this chapter", grouped as the book groups it. */
+  contents?: ContentsGroup[]
+  /** Its parts, in order. */
+  sections: Section[]
+  /** Notes at the foot of the page, which `<fn id="1"/>` numbers from one. */
+  footnotes?: Markup[]
+}
+
+/** One heading of "In this chapter" and what it lists. */
+export type ContentsGroup = {
+  /** Such as "Vocabulary". */
+  head: Markup
+  /** The entries and the headings they point to. */
+  items: { text: Markup; to: string }[]
+}
+
+/** A part of a chapter. */
+export type Section = {
+  /** Which part it is; the opening has no title. */
+  kind: "opening" | "vocabulary" | "grammar" | "exercises"
+  /** What it holds. */
+  blocks: Block[]
+}
+
+/** The language a column is in. */
+export type Language = "pular" | "english"
+
+/** A cell of an exercise grid: one string, or several lines. */
+export type GridCell = Markup | Markup[]
+
+/** An answer to write in, which may hold an example. */
+export type Answer = Markup | { label: Markup; text: Markup }
+
+/** A cell of a grammar table. */
+export type TableCell = {
+  /** What it says. */
+  text: Markup
+  /** How it is set, such as `head` or `form`. */
+  kind: string
+  /** How many columns it covers. */
+  colspan?: number
+  /** How many rows it covers. */
+  rowspan?: number
+  /** Whether it is shaded, or hatched to show there is no such form. */
+  shade?: true | "hatch"
+}
+
+/** What a chapter is made of. */
+export type Block =
+  | { type: "heading"; level?: 3 | 4; id: string; text: Markup; only?: "print" }
+  | { type: "p"; text: Markup; dropCap?: true }
+  | { type: "list"; items: Markup[] }
+  | { type: "vocab"; columns: Language[]; head?: Markup[]; rows: Markup[][] }
+  | { type: "phrases"; rows: Markup[][] }
+  | { type: "examples"; columns: Language[]; rows: Markup[][] }
+  | {
+      type: "table"
+      title?: Markup
+      rows: TableCell[][]
+      beside?: number
+      wide?: true
+      margin?: true
+    }
+  | { type: "cartoon-title"; parts: { pular: Markup; english?: Markup }[] }
+  | { type: "art"; art: string; caption?: Markup }
+  | { type: "panels"; spans?: number[]; panels: { text: Markup; reply?: true }[][] }
+  | { type: "dialogue"; art: string; lines: Markup[]; right?: Markup[] }
+  | Note
+  | { type: "gloss"; entries: Markup[] }
+  | { type: "story"; text: Markup; dropCap?: true }
+  | { type: "caption"; text: Markup }
+  | Exercise
+  | { type: "proverb"; pular: Markup; english: Markup }
+  | { type: "phrase"; pular: Markup; english: Markup }
+  | { type: "art-title"; text: Markup }
+  | { type: "items"; start?: number; items: { prompt: Markup; answers: Answer[] }[] }
+  | {
+      type: "grid"
+      columns: ("prompt" | "answer" | "given")[]
+      head?: Markup[]
+      rows: GridCell[][]
+    }
+  | { type: "matching"; columns: ("mark" | "prompt" | "answer" | "match")[]; rows: Markup[][] }
+  | { type: "word-bank"; words: Markup[] }
+  | { type: "lines"; count: number }
+  | { type: "art-lines"; art: string; lines: number }
+  | { type: "columns"; columns: { prompt: Markup; lines: number }[] }
+  | { type: "draw-box" }
+  | { type: "draw-panels"; captions: Markup[] }
+  | { type: "conversation"; lines: { speaker: Markup; text: Markup }[] }
+  | { type: "statements"; lines: Markup[] }
+  | { type: "instructions"; text: Markup }
+
+/** A note in the margin. */
+export type Note = {
+  /** Always `note`. */
+  type: "note"
+  /** Which of the four kinds it is. */
+  icon: "wisdom" | "key" | "culture" | "note"
+  /** A title over the first of a group. */
+  title?: Markup
+  /** What it says. */
+  blocks: Block[]
+}
+
+/** One exercise. */
+export type Exercise = {
+  /** Always `exercise`. */
+  type: "exercise"
+  /** Its address within the chapter. */
+  id: string
+  /** Its name. */
+  title: Markup
+  /** What to do. */
+  instructions?: Markup
+  /** Its parts and the notes beside it. */
+  blocks: Block[]
+}
+
+/** A block of one particular type. */
+export type BlockOf<T extends Block["type"]> = Extract<Block, { type: T }>
+
+/** The size of a drawing. */
+export type DrawingSize = {
+  /** Width in the drawing's own units; cartoons that fill the page are over 2,000. */
+  width: number
+  /** Height in the same units. */
+  height: number
+  /** The share of the column it takes, when that isn't all of it or its natural size. */
+  share?: number
+}

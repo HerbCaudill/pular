@@ -4,6 +4,19 @@
 
 Use pnpm. `pnpm dev` starts the app at its own HTTPS address, `https://<repo>.localhost`, through the shared `localhost-dev` proxy from dotfiles; `pnpm dev:url` prints it. `pnpm dev:app` runs the plain Vite server on port 5179 without the proxy. Before finishing a change, run `pnpm typecheck`, `pnpm test run` and `pnpm format`; `pnpm test:all` also runs the Playwright checks. Follow the shared `code-style`, `app-design` and `mobile-pwa` skills.
 
+## The book
+
+This is a learner's guide to Pular, published as a web app and as two PDFs (letter and A4).
+
+- `content/chapters/*.json` is the master copy of the text; edit it directly. The app and both PDFs are built from it. `content/README.md` describes the markup, and `src/content/types.ts` the structure. `source/` holds the 2001 manuscript and the one-time tools that extracted it, for reference only.
+- Don't change the wording without Herb's say-so. `docs/proofreading.md` lists possible slips that he hasn't decided on yet.
+- `art/*.svg` are the drawings. Their lettering is live text in the book's fonts. After changing one, run `pnpm art:measure`, which updates `content/drawings.json`, and `pnpm art:check`, which finds lettering that overlaps or is cut off.
+- After changing content, art or `pdf/`, run `pnpm pdf:build` and commit `public/pdf`. It needs the `typst` command, or its path in `TYPST`.
+- `fonts/yamberen-hand` has the handwriting font, a version of Caveat with the Pular letters added.
+- The search index gives every row an element id through `blockAnchor`, so a renderer in `src/book` must put that id on the row. `ChapterPage.test.tsx` checks that every one exists.
+
+The site is https://pular.herbcaudill.com, which Vercel deploys from `main`.
+
 ## Task tracking
 
 This repository uses beads (`bd`). Run `bd prime` for task-tracking context.

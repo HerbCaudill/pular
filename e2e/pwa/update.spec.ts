@@ -316,7 +316,7 @@ async function hide(
   })
 }
 
-const appTitle = "Pular"
+const appTitle = "Miɗo waawi Pular!"
 /** Headers that describe one connection, or would let the preview skip sending a changed worker. */
 const hopHeaders = new Set([
   "host",

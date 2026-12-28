@@ -1,0 +1,63 @@
+import type { BlockOf, GridCell } from "@/content/types"
+import { cn } from "@/lib/utils"
+import { InlineText } from "./InlineText"
+import { Written } from "./Written"
+
+/** An exercise laid out in columns, some of them for the reader to fill in. */
+export function AnswerGrid(
+  /** What to show. */
+  { block }: Props,
+) {
+  const drill = block.columns.every(column => column === "answer")
+  return (
+    <div data-sideways className="my-4 overflow-x-auto">
+      <table className={cn("w-full table-fixed", block.columns.length > 2 && "min-w-lg")}>
+        {block.head && (
+          <thead>
+            <tr>
+              {!drill && <th className="w-7" />}
+              {block.head.map((cell, index) => (
+                <th key={index} className="pr-4 text-left font-sans text-sm">
+                  <InlineText source={cell} />
+                </th>
+              ))}
+            </tr>
+          </thead>
+        )}
+        <tbody>
+          {block.rows.map((row, index) => (
+            <tr key={index}>
+              {!drill && (
+                <td className="w-7 pt-2.5 align-top font-sans text-xs font-bold">{index + 1}</td>
+              )}
+              {row.map((cell, column) => (
+                <td key={column} className="pr-4 pb-1 align-top">
+                  {toLines(cell).map((line, index) =>
+                    block.columns[column] === "answer" ? (
+                      <Written key={index} source={line} />
+                    ) : (
+                      <span key={index} className="block pt-1.5 leading-snug">
+                        <InlineText source={line} />
+                      </span>
+                    ),
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+/** A cell's lines. */
+const toLines = (
+  /** One string or several. */
+  cell: GridCell,
+) => (typeof cell === "string" ? [cell] : cell)
+
+type Props = {
+  /** The grid. */
+  block: BlockOf<"grid">
+}

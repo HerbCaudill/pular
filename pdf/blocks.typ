@@ -52,13 +52,10 @@
   [ \]]
 }
 
-/// Drawings that need less than the full column.
-#let art-shares = (greetings-fill-in: 86%, family-portrait: 58%, family-tree-exercise: 66%, professions: 88%, market-vendor: 60%, map-labe: 100%, map-maali: 100%)
-
 /// A drawing's width: the cartoons fill the column, small drawings keep their size.
 #let art-width(name, available) = {
   let drawn = book.drawings.at(name)
-  if name in art-shares { available * art-shares.at(name) } else if drawn.width > 2000 { available } else {
+  if "share" in drawn { available * drawn.share } else if drawn.width > 2000 { available } else {
     calc.min(drawn.width * .1288pt, available)
   }
 }

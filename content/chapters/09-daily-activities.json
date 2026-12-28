@@ -1026,7 +1026,7 @@
               "items": [
                 {
                   "prompt": "Mi yahii Pita.",
-                  "answers": ["Men yaadii Pita. <caps>(we went together to pita.)</caps>"]
+                  "answers": ["Men yaadii Pita. <caps>(We went together to Pita.)</caps>"]
                 },
                 {
                   "prompt": "O jangii ka <i>lycée</i>.",

@@ -1,0 +1,102 @@
+import type { Note } from "@/content/types"
+import { blockAnchor } from "@/content/blockAnchor"
+import { Drawing } from "./Drawing"
+import { Icon } from "./Icon"
+import { InlineText } from "./InlineText"
+
+/** A note beside the text, or boxed within it where there is no room for a margin. */
+export function MarginNote(
+  /** What to show. */
+  { note, path }: Props,
+) {
+  const { icon, label } = kinds[note.icon]
+  return (
+    <aside className="book-margin">
+      {note.title && (
+        <p className="mb-4 font-serif text-xl">
+          <InlineText source={note.title} />
+        </p>
+      )}
+      <p className="mb-2 flex items-center gap-2 font-sans text-xs leading-tight font-bold">
+        <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
+        <span className="max-w-28">{label}</span>
+      </p>
+      {note.blocks.map((block, index) => {
+        const id = blockAnchor(`${path}-${index}`)
+        switch (block.type) {
+          case "heading":
+            return (
+              <h4 key={index} id={block.id} className="book-ruled mt-4 mb-2 text-sm">
+                <InlineText source={block.text} />
+              </h4>
+            )
+          case "p":
+            return (
+              <p key={index} id={id} className="my-2">
+                <InlineText source={block.text} />
+              </p>
+            )
+          case "proverb":
+            return (
+              <div key={index} id={id} className="my-2">
+                <p lang="ff" className="font-hand text-3xl leading-[1.05]">
+                  <InlineText source={block.pular} />
+                </p>
+                <p className="mt-1.5 font-bold">
+                  <InlineText source={block.english} />
+                </p>
+              </div>
+            )
+          case "phrase":
+            return (
+              <div key={index} id={id} className="my-2">
+                <p lang="ff" className="font-bold">
+                  <InlineText source={block.pular} />
+                </p>
+                <p className="italic">
+                  <InlineText source={block.english} />
+                </p>
+              </div>
+            )
+          case "list":
+            return (
+              <ul key={index} className="book-list my-2">
+                {block.items.map((item, row) => (
+                  <li key={row} id={blockAnchor(`${path}-${index}`, row)}>
+                    <InlineText source={item} />
+                  </li>
+                ))}
+              </ul>
+            )
+          case "art-title":
+            return (
+              <p
+                key={index}
+                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-bold uppercase"
+              >
+                <InlineText source={block.text} />
+              </p>
+            )
+          case "art":
+            return <Drawing key={index} name={block.art} className="max-w-56" />
+          default:
+            throw new Error(`No margin style for ${block.type}`)
+        }
+      })}
+    </aside>
+  )
+}
+
+const kinds = {
+  wisdom: { icon: "cow", label: "Ancient wisdom of the Fulɓe" },
+  key: { icon: "key", label: "Key words" },
+  culture: { icon: "hut", label: "Cultural notes" },
+  note: { icon: "lightbulb", label: "Please note" },
+} as const
+
+type Props = {
+  /** The note. */
+  note: Note
+  /** Where it sits in the chapter. */
+  path: string
+}

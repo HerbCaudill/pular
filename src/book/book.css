@@ -1,0 +1,190 @@
+/* The look of the book's text. Tailwind utilities on an element win over these. */
+@layer components {
+  .book {
+    font-family: var(--font-serif);
+    font-size: 1.1875rem;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+  }
+
+  /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
+  .book :is(p, li, td, dd, figcaption, h4) > b,
+  .book :is(i, span) > b {
+    font-family: var(--font-condensed);
+  }
+  .book p > b {
+    font-size: 0.96em;
+  }
+
+  .book-words {
+    font-family: var(--font-condensed);
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+
+  .book-hand {
+    font-family: var(--font-hand);
+    font-size: 1.3em;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+  }
+
+  .book-hint {
+    font-family: var(--font-condensed);
+    font-size: 0.88em;
+    font-weight: 400;
+  }
+
+  .book-caps {
+    font-size: 0.85em;
+    text-transform: uppercase;
+  }
+
+  .book-defined {
+    border-bottom: 2px dotted var(--line);
+  }
+
+  .book-blank {
+    display: inline-block;
+    max-width: 100%;
+    min-height: 1.3em;
+    border-bottom: 2px dotted var(--line);
+    text-align: center;
+    vertical-align: baseline;
+    line-height: 1.1;
+  }
+
+  .book-disk {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.35em;
+    height: 1.35em;
+    border-radius: 50%;
+    background: var(--foreground);
+    color: var(--background);
+    font: 700 0.7em / 1 var(--font-sans);
+    vertical-align: 0.1em;
+  }
+
+  .book-link {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  /* A bold title over a dotted line. */
+  .book-ruled {
+    padding-bottom: 0.35em;
+    border-bottom: 2px dotted var(--foreground);
+    font-family: var(--font-sans);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .book-list > li {
+    position: relative;
+    margin-block: 0.35em;
+    padding-left: 1.1em;
+  }
+  .book-list > li::before {
+    content: "";
+    position: absolute;
+    top: 0.62em;
+    left: 0;
+    width: 0.32em;
+    height: 0.32em;
+    background: var(--foreground);
+  }
+
+  .book-numbered > li {
+    position: relative;
+    padding-left: 1.75rem;
+  }
+  .book-numbered > li::before {
+    content: counter(list-item);
+    position: absolute;
+    top: 0.35em;
+    left: 0;
+    font: 700 0.75rem / 1.5 var(--font-sans);
+  }
+
+  /* Its own formatting context, or a note still waiting for room in the margin holds the capital down. */
+  .book-drop-cap {
+    display: flow-root;
+  }
+  .book-drop-cap::first-letter {
+    float: left;
+    margin: 0.07em 0.08em 0 0;
+    font-size: 3.1em;
+    line-height: 0.75;
+  }
+
+  .book-hatched {
+    background: repeating-linear-gradient(135deg, transparent 0 5px, var(--border) 5px 6px);
+  }
+
+  /* Notes are boxed within the text until there is room to set them beside it. */
+  .book-margin {
+    margin-block: 1.75rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: var(--muted);
+    font-family: var(--font-condensed);
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .book-page {
+    padding: 2rem 1.25rem 4rem;
+  }
+  @container (min-width: 42rem) {
+    .book-page {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .book-with-margin {
+    --margin-column: 12.5rem;
+    --margin-gap: 3rem;
+  }
+  @container (min-width: 56rem) {
+    .book-with-margin {
+      padding-right: calc(var(--margin-column) + var(--margin-gap) + 1.5rem);
+      background: radial-gradient(circle, var(--line) 1px, transparent 1.2px) repeat-y;
+      background-size: 4px 6px;
+      background-position: right calc(var(--margin-column) + var(--margin-gap) / 2 + 1.5rem) top 0;
+    }
+    .book-with-margin .book-margin {
+      clear: right;
+      float: right;
+      width: var(--margin-column);
+      margin: 0.25rem calc(-1 * (var(--margin-column) + var(--margin-gap))) 2rem 0;
+      padding: 0;
+      background: none;
+    }
+  }
+
+  [id] {
+    scroll-margin-top: 1.25rem;
+  }
+  /* A row found by the search keeps a little of what comes before it in view. */
+  [id^="at-"] {
+    scroll-margin-top: 6rem;
+  }
+
+  /* Where a search result or a cross-reference leads. */
+  [data-arrived] {
+    animation: arrived 2.4s ease-out;
+  }
+}
+
+@keyframes arrived {
+  0%,
+  55% {
+    background-color: var(--found);
+    box-shadow: 0 0 0 4px var(--found);
+  }
+}

@@ -1,27 +1,127 @@
-import { test, expect } from "@playwright/test"
+import { expect, test } from "@playwright/test"
 
-test("displays hello message", async ({ page }) => {
+test("opens a chapter from the contents and moves on to the next one", async ({ page }) => {
   await page.goto("/")
-  await expect(page.getByRole("heading", { name: /Hello,/ })).toBeVisible()
+  await page
+    .getByRole("navigation", { name: "Contents" })
+    .getByRole("link", { name: /Food/ })
+    .click()
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ɓeydu seeɗa!")
+  await expect(page).toHaveTitle("Food – Miɗo waawi Pular!")
+  await page
+    .getByRole("navigation", { name: "Chapters before and after" })
+    .getByRole("link", { name: "Body" })
+    .click()
+  await expect(page).toHaveURL("/body")
+  await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
 })
 
-test("keeps the header still while long content scrolls", async ({ page }) => {
+test("finds hooked letters from plain ones and leads to the word in its chapter", async ({
+  page,
+}) => {
   await page.goto("/")
+  await page.getByRole("searchbox").fill("bendugol")
+  await expect(page).toHaveURL("/search?q=bendugol")
+  await page
+    .getByRole("link", { name: /ɓendugol/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/food#at-/)
+  await expect(page.getByRole("main").getByText("ɓendugol").first()).toBeInViewport()
+})
+
+test("finds Pular from English", async ({ page }) => {
+  await page.goto("/")
+  await page.getByRole("searchbox").fill("to be hungry")
+  await expect(page.getByRole("link", { name: /weelegol/ }).first()).toBeVisible()
+})
+
+test("goes back to the place the reader left", async ({ page }) => {
+  await page.goto("/food#the-stative")
+  await expect(page.getByRole("heading", { name: "The stative", exact: true })).toBeInViewport()
+  await page
+    .getByRole("link", { name: /^Table 1/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/reference-tables/)
+  await expect(page.getByRole("heading", { name: /^Table 1/ })).toBeInViewport()
+  await page.goBack()
+  await expect(page).toHaveURL("/food#the-stative")
+  await expect(page.getByRole("link", { name: /^Table 1/ }).first()).toBeInViewport()
+})
+
+test("keeps the reader's place through a reload", async ({ page }) => {
+  await page.goto("/food")
+  await page.getByRole("heading", { name: "The stative", exact: true }).scrollIntoViewIfNeeded()
+  await page.reload()
+  await expect(page.getByRole("heading", { name: "The stative", exact: true })).toBeInViewport()
+})
+
+test("offers a way out of an address that leads nowhere", async ({ page }) => {
+  await page.goto("/nothing-here")
+  await page.getByRole("link", { name: "Go to the contents" }).click()
+  await expect(page).toHaveURL("/")
+})
+
+test("keeps the header still, and the page no wider than the screen", async ({ page }) => {
+  await page.goto("/travel-directions")
   const header = page.getByRole("banner")
   const content = page.getByRole("main")
-  await expect(header).toBeVisible()
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
   const before = await header.boundingBox()
-  await content.evaluate(element => {
-    // Exercise the shell before the starter app has enough real content to scroll.
-    const fixture = document.createElement("div")
-    fixture.style.height = "2000px"
-    fixture.textContent = "Long content for the app shell check"
-    element.append(fixture)
-    element.scrollTop = 1000
-  })
+  await content.evaluate(element => (element.scrollTop = 1000))
   expect(await content.evaluate(element => element.scrollTop)).toBeGreaterThan(0)
   const after = await header.boundingBox()
   expect(after!.y).toBeCloseTo(before!.y, 0)
   expect(after!.width).toBeCloseTo(page.viewportSize()!.width, 0)
   expect(await page.evaluate(() => window.scrollY)).toBe(0)
+  expect(await content.evaluate(element => element.scrollWidth - element.clientWidth)).toBe(0)
+})
+
+test("shows the drawings", async ({ page }) => {
+  await page.goto("/food")
+  await expect(page.locator('[data-drawing="food-abdul-1"] svg')).toBeVisible()
+})
+
+test.describe("on a phone", () => {
+  test.skip(({ isMobile }) => !isMobile)
+
+  test("reaches a heading in another chapter from the drawer", async ({ page }) => {
+    await page.goto("/food")
+    await page.getByRole("button", { name: "Chapters" }).click()
+    const drawer = page.getByRole("dialog", { name: "Chapters" })
+    await drawer.getByRole("link", { name: "Intensifiers" }).click()
+    await expect(drawer).toBeHidden()
+    await expect(page.getByRole("heading", { name: "Intensifiers" })).toBeInViewport()
+  })
+})
+
+test.describe("from the keyboard", () => {
+  test.skip(({ isMobile }) => isMobile)
+
+  test("searches, opens a result and comes back", async ({ page }) => {
+    await page.goto("/greetings")
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+    await page.keyboard.press("/")
+    await page.keyboard.type("goat")
+    await expect(page.getByRole("link", { name: /mbeewa/ }).first()).toBeVisible()
+    await page.keyboard.press("ArrowDown")
+    await page.keyboard.press("Enter")
+    await expect(page).toHaveURL(/#at-/)
+    await page.goBack()
+    await expect(page.getByRole("searchbox")).toHaveValue("goat")
+    await page.keyboard.press("Escape")
+    await expect(page).toHaveURL("/greetings")
+  })
+
+  test("moves between chapters and shows the shortcuts", async ({ page }) => {
+    await page.goto("/greetings")
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+    await page.keyboard.press("ArrowRight")
+    await expect(page).toHaveURL("/introductions")
+    await page.keyboard.press("?")
+    await expect(page.getByRole("dialog", { name: "Keyboard shortcuts" })).toBeVisible()
+    await page.keyboard.press("Escape")
+    await expect(page.getByRole("dialog", { name: "Keyboard shortcuts" })).toBeHidden()
+  })
 })

@@ -64,7 +64,6 @@ const TAGS = new Set<Tag>([
   "fr",
   "hand",
   "i",
-  "label",
   "n",
   "page",
   "print",

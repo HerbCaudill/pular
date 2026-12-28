@@ -1,0 +1,245 @@
+{
+  "ailments-1": {
+    "width": 5984,
+    "height": 1486.6
+  },
+  "ailments-2": {
+    "width": 5984,
+    "height": 1682.2
+  },
+  "ailments-3": {
+    "width": 5984,
+    "height": 1532.6
+  },
+  "body-language-right": {
+    "width": 1197.5,
+    "height": 1147.6
+  },
+  "body-language-wrong": {
+    "width": 1197.5,
+    "height": 1084.9
+  },
+  "body-mamadu-aliu": {
+    "width": 1752.8,
+    "height": 1302.7
+  },
+  "body-parts": {
+    "width": 3247.7,
+    "height": 1431.7
+  },
+  "body-sick": {
+    "width": 3315,
+    "height": 1651.9
+  },
+  "body-types": {
+    "width": 4429,
+    "height": 1417.2
+  },
+  "buckets": {
+    "width": 3317.6,
+    "height": 1664
+  },
+  "cloth-1": {
+    "width": 3332.9,
+    "height": 1461.3
+  },
+  "cloth-2": {
+    "width": 3315,
+    "height": 1447.9
+  },
+  "cover": {
+    "width": 6199.6,
+    "height": 7367.8
+  },
+  "daily-1": {
+    "width": 3315,
+    "height": 866.7
+  },
+  "daily-2": {
+    "width": 3315,
+    "height": 928.6
+  },
+  "daily-3": {
+    "width": 3315,
+    "height": 1005.3
+  },
+  "directions-bush-1": {
+    "width": 3316.2,
+    "height": 1458.6
+  },
+  "directions-bush-2": {
+    "width": 3315.5,
+    "height": 1458.6
+  },
+  "directions-daka": {
+    "width": 3317.3,
+    "height": 1741.9
+  },
+  "family-brother": {
+    "width": 3325.4,
+    "height": 1840.2
+  },
+  "family-portrait": {
+    "width": 3435.7,
+    "height": 1519.4,
+    "share": 0.58
+  },
+  "family-tree-exercise": {
+    "width": 3588.1,
+    "height": 3436.7,
+    "share": 0.66
+  },
+  "family-tree-mine": {
+    "width": 4806.4,
+    "height": 3377.8
+  },
+  "family-tree-sellu": {
+    "width": 4671.3,
+    "height": 3544.2
+  },
+  "food-abdul-1": {
+    "width": 3315.6,
+    "height": 1413.4
+  },
+  "food-abdul-2": {
+    "width": 3396.1,
+    "height": 1457.6
+  },
+  "food-restaurant": {
+    "width": 3315,
+    "height": 1461.3
+  },
+  "greetings-binnta-aliu": {
+    "width": 1095.2,
+    "height": 1271.7
+  },
+  "greetings-bobo-susan": {
+    "width": 899.7,
+    "height": 1226.3
+  },
+  "greetings-elder": {
+    "width": 3345.7,
+    "height": 1609.4
+  },
+  "greetings-fill-in": {
+    "width": 3315,
+    "height": 2245.1,
+    "share": 0.86
+  },
+  "greetings-young": {
+    "width": 3315,
+    "height": 1700.1
+  },
+  "icon-book": {
+    "width": 37.9,
+    "height": 39.4
+  },
+  "icon-cow": {
+    "width": 53.2,
+    "height": 48.2
+  },
+  "icon-hut": {
+    "width": 48.4,
+    "height": 47.5
+  },
+  "icon-key": {
+    "width": 63.1,
+    "height": 26.9
+  },
+  "icon-lightbulb": {
+    "width": 43.3,
+    "height": 52
+  },
+  "icon-pencil": {
+    "width": 76.6,
+    "height": 20
+  },
+  "icon-speech": {
+    "width": 50.2,
+    "height": 31.2
+  },
+  "introductions-club": {
+    "width": 3420.8,
+    "height": 1446.5
+  },
+  "introductions-fill-in": {
+    "width": 3380.3,
+    "height": 2118.7
+  },
+  "introductions-taxi-park": {
+    "width": 3450.2,
+    "height": 2446.6
+  },
+  "introductions-trio": {
+    "width": 1648.1,
+    "height": 1366.1
+  },
+  "jeans": {
+    "width": 3315,
+    "height": 1996.8
+  },
+  "map-fuuta-jallon": {
+    "width": 503.1,
+    "height": 583.7
+  },
+  "map-labe": {
+    "width": 679.7,
+    "height": 554.6,
+    "share": 1
+  },
+  "map-maali": {
+    "width": 674.5,
+    "height": 583.6,
+    "share": 1
+  },
+  "market-vendor": {
+    "width": 2097,
+    "height": 1290.4,
+    "share": 0.6
+  },
+  "orange-book-keys": {
+    "width": 1278.8,
+    "height": 766.6
+  },
+  "parents-here": {
+    "width": 3315,
+    "height": 1468.9
+  },
+  "position-behind": {
+    "width": 1188.5,
+    "height": 526.6
+  },
+  "position-beside": {
+    "width": 1022.6,
+    "height": 526.6
+  },
+  "position-on-top": {
+    "width": 1022.1,
+    "height": 535.4
+  },
+  "position-under": {
+    "width": 1022.1,
+    "height": 651.6
+  },
+  "prayer-times": {
+    "width": 3104.9,
+    "height": 454
+  },
+  "professions": {
+    "width": 2194.3,
+    "height": 3381.8,
+    "share": 0.88
+  },
+  "we-exclusive": {
+    "width": 3756.6,
+    "height": 2772.2
+  },
+  "we-inclusive": {
+    "width": 3113.9,
+    "height": 2918.5
+  },
+  "where-is-fatu": {
+    "width": 3315,
+    "height": 1123
+  }
+}
