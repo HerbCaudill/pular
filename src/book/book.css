@@ -107,6 +107,18 @@
     line-height: 1.35;
   }
 
+  /* The words of every list under the same heading, unseen, which make their words' columns equally wide. */
+  .book-words-together::before {
+    content: attr(data-words);
+    grid-column: 1;
+    height: 0;
+    padding-right: var(--word-gap);
+    overflow: hidden;
+    visibility: hidden;
+    font-weight: var(--weight-strong);
+    white-space: pre-line;
+  }
+
   .book-hand {
     font-family: var(--font-hand);
     font-size: 1.3em;

@@ -450,7 +450,8 @@
 
 /// The rows of a word list, each its own unit. As on the web, the words' column is only as wide as the
 /// longest of them needs, so that a meaning is close to its word; a very long one wraps instead.
-#let vocabulary-units(item, chapter) = {
+/// `together` is the lists under the same heading, which line up with it.
+#let vocabulary-units(item, chapter, together: ()) = {
   let count = item.columns.len()
   // the widest each column but the last may be; examples keep to it, so that lists of them line up
   let limits = if count == 3 { (32%, 32%) } else { (44%,) }
@@ -463,9 +464,10 @@
     }
   }
   let rows = vocabulary-rows(item)
+  let shared = if count == 3 or together.len() == 0 { rows } else { together.map(vocabulary-rows).join() }
   let cells(row, head: false) = layout(size => {
     let widest(index) = calc.max(
-      ..rows.map(row => measure(styled(row.at(index), index)).width),
+      ..shared.map(row => measure(styled(row.at(index), index)).width),
       if "head" in item { measure(styled(item.head.at(index), index, head: true)).width } else { 0pt },
     )
     let widths = limits.enumerate().map(((index, limit)) => {
@@ -504,12 +506,23 @@
   if value.at("tag", default: none) == "fn" { (int(value.attributes.id),) } else { footnote-ids(value.values()) }
 } else { () }
 
+/// The lists of words and meanings that share a heading with one of them, itself included. The same rule
+/// as in src/book/listsTogether.ts.
+#let lists-together(blocks, index) = {
+  let headings = blocks.enumerate().filter(((_, item)) => item.type == "heading").map(((at, _)) => at)
+  let start = headings.rev().find(at => at < index)
+  let end = headings.find(at => at > index)
+  blocks
+    .slice(if start == none { 0 } else { start }, end)
+    .filter(item => item.type == "vocab" and item.columns.len() != 3)
+}
+
 #let vocabulary-section(blocks, chapter) = {
   let units = ()
   let notes = ()
   let lead = ()
   let after-table = false
-  for item in blocks {
+  for (index, item) in blocks.enumerate() {
     if item.type == "note" { notes.push(note(item, chapter)); continue }
     if item.type == "p" and units.len() == 0 { lead.push(par(inline(item.text))); continue }
     // more space over a heading than the gap that ends what is before it; inside that unit, so that
@@ -525,7 +538,9 @@
           #heading(level: 3, inline(item.text))#label(chapter.id + "/" + item.id)
         ]),
       )
-    } else if item.type == "vocab" { vocabulary-units(item, chapter) } else if item.type == "phrases" {
+    } else if item.type == "vocab" {
+      vocabulary-units(item, chapter, together: lists-together(blocks, index))
+    } else if item.type == "phrases" {
       phrase-units(item)
     } else if item.type == "p" { (unit(par(inline(item.text)), gap: 9pt),) } else if item.type == "examples" {
       vocabulary-units(item, chapter)

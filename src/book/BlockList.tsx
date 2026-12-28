@@ -1,8 +1,10 @@
 import type { Block } from "@/content/types"
 import { ArtBlock } from "./ArtBlock"
 import { BlockView } from "./BlockView"
+import { listsTogether } from "./listsTogether"
+import { Vocabulary } from "./Vocabulary"
 
-/** Some blocks in order, with each cartoon's lines kept under its panels. */
+/** Some blocks in order, with each cartoon's lines kept under its panels and neighboring lists in line. */
 export function BlockList(
   /** What to show. */
   { blocks, path }: Props,
@@ -18,6 +20,15 @@ export function BlockList(
           block={block}
           panels={after?.type === "panels" ? after : undefined}
           panelsPath={`${path}-${index + 1}`}
+        />
+      )
+    if (block.type === "vocab")
+      return (
+        <Vocabulary
+          key={index}
+          block={block}
+          path={`${path}-${index}`}
+          together={listsTogether(blocks, index)}
         />
       )
     const letter = block.type === "exercise" ? LETTERS[exercises++] : undefined

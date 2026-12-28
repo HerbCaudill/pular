@@ -8,7 +8,8 @@ test("starts the translations a short way after the longest word", async ({ page
     const rows = await measure(list)
     const gap = Math.min(...rows.map(row => row.gap))
     expect(gap, heading).toBeGreaterThanOrEqual(12)
-    expect(gap, heading).toBeLessThanOrEqual(56)
+    // a list may leave room for a longer word in another list under its heading
+    expect(gap, heading).toBeLessThanOrEqual(64)
   }
 })
 
@@ -42,6 +43,24 @@ test("lines the translations up, clear of the words, in every list", async ({ pa
     expect(starts, name).toBe(1)
     expect(overlaps, name).toBe(0)
     expect(squeezed, name).toBe(0)
+  }
+})
+
+test("lines up the translations of lists under the same heading", async ({ page }) => {
+  for (const [path, chapter, heading, words] of listsTogether) {
+    await page.goto(path)
+    const starts = await page
+      .getByRole("article", { name: chapter, exact: true })
+      .locator("dl > div")
+      .evaluateAll(
+        (rows, words) =>
+          rows
+            .filter(row => words.includes(row.querySelector("dt")!.textContent!))
+            .map(row => Math.round(row.querySelector("dd")!.getBoundingClientRect().left)),
+        [...words],
+      )
+    expect(starts, heading).toHaveLength(2)
+    expect(starts[1], heading).toBe(starts[0])
   }
 })
 
@@ -113,6 +132,13 @@ const shortLists = [
   ["/greetings", "Greetings", "Polite words"],
   ["/family", "Family", "Numbers (up to 99)"],
   ["/food", "Food", "Some adjectives and adverbs"],
+] as const
+
+/** The first word of each of two lists. */
+const listsTogether = [
+  ["/family", "Family", "Numbers (up to 99)", ["Amerikenɓe tato", "Amerikenɓe njelo"]],
+  ["/travel-directions", "Travel & directions", "Places", ["buruure nden", "farmasii on"]],
+  ["/travel-directions", "Travel & directions", "At the taxi park", ["paasi", "wayaasugol"]],
 ] as const
 
 const chapterCount = readdirSync("content/chapters").filter(file => file.endsWith(".json")).length
