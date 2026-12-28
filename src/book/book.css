@@ -74,6 +74,19 @@
   .book-answer-line {
     border-bottom: 2px dotted var(--line);
   }
+  /*
+    What is written there stays in one hand, translations included. Capitals set them apart, and
+    are written smaller because they look large beside small letters.
+  */
+  .book-answer-line .book-hint {
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  .book-answer-line .book-caps {
+    font-size: 0.7em;
+    letter-spacing: 0.04em;
+  }
   /* The drawings' own attributes are for print. Here the dots keep their size at any scale. */
   [data-drawing] .blank {
     stroke: var(--line);
