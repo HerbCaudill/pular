@@ -7,8 +7,8 @@ import type { Route } from "./types"
 import { useRoute } from "./useRoute"
 
 /**
- * Start each page or chapter at its top or at the element its address names, and go back to where
- * it was left. As the reader scrolls into another chapter, the address follows.
+ * Start each page or part of the book at its top or at the element its address names, and go back to
+ * where it was left. As the reader scrolls into another part, the address follows.
  */
 export function useScrollToRoute(
   /** The element that scrolls. */
@@ -25,7 +25,7 @@ export function useScrollToRoute(
     // typing more of a search stays on the same visit but shows new results
     const retyped = shown.current.visit === visit && shown.current.query !== query
     shown.current = { visit, query }
-    const chapter = findChapterElement(element, path)
+    const part = findPart(element, path)
     const target = hash ? document.getElementById(`${path.slice(1)}/${hash}`) : null
     const left = retyped ? 0 : scrollMemory.recall(memoryKey(route))
 
@@ -38,9 +38,9 @@ export function useScrollToRoute(
     const unmark = () => delete target?.dataset.arrived
     const timer = setTimeout(unmark, 2500)
 
-    const place = holdPlace(element, arriving ? target : chapter, () => {
-      const reading = chapterInView(element)
-      if (reading && `/${reading.id}` !== route.path) routeStore.follow(`/${reading.id}`)
+    const place = holdPlace(element, arriving ? target : part, () => {
+      const reading = partInView(element)?.dataset.address
+      if (reading && reading !== route.path) routeStore.follow(reading)
     })
     // the distance that was remembered only leads to the same text once its fonts have arrived
     let leaving = false
@@ -75,36 +75,36 @@ const memoryKey = (
   { visit, path }: Route,
 ) => `${visit}${path}`
 
-/** The chapters on the page, whose ids are their addresses. */
-const chapterElements = (
+/** The parts of the book on the page: the cover and overview, and the chapters. */
+const bookParts = (
   /** The element that scrolls. */
   scroller: HTMLElement,
-) => [...scroller.querySelectorAll("article[id]")]
+) => [...scroller.querySelectorAll<HTMLElement>("[data-address]")]
 
-/** The chapter at an address, if it is one. */
-const findChapterElement = (
+/** The part of the book at an address, if it is one. */
+const findPart = (
   /** The element that scrolls. */
   scroller: HTMLElement,
   /** Such as `/food`. */
   path: string,
-) => chapterElements(scroller).find(({ id }) => path === `/${id}`)
+) => bookParts(scroller).find(({ dataset }) => dataset.address === path)
 
-/** How far down a page starts: a chapter follows the ones before it. */
+/** How far down a page starts: a part of the book follows the ones before it. */
 const startOf = (
   /** The element that scrolls. */
   scroller: HTMLElement,
   /** Such as `/food`. */
   path: string,
 ) => {
-  const chapter = findChapterElement(scroller, path)
-  return chapter ? offsetIn(scroller, chapter) : 0
+  const part = findPart(scroller, path)
+  return part ? offsetIn(scroller, part) : 0
 }
 
-/** The chapter being read: the last one to have started in the top quarter of the view. */
-const chapterInView = (
+/** The part being read: the last one to have started in the top quarter of the view. */
+const partInView = (
   /** The element that scrolls. */
   scroller: HTMLElement,
 ) => {
   const line = scroller.scrollTop + scroller.clientHeight / 4
-  return chapterElements(scroller).findLast(chapter => offsetIn(scroller, chapter) <= line)
+  return bookParts(scroller).findLast(part => offsetIn(scroller, part) <= line)
 }

@@ -73,6 +73,7 @@ test("shows a footnote beside its marker, without moving the page", async ({ pag
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   // Playwright scrolls things about itself if the page is still growing when it clicks
   await expect(page.getByRole("article")).toHaveCount(15)
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await marker.evaluate(element => element.scrollIntoView({ block: "center" }))
   /** Where the marker is on the screen. */
   const top = async () => Math.round((await marker.boundingBox())!.y)

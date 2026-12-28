@@ -37,6 +37,8 @@ body {
 }
 
 .app-content {
+  /* Otherwise text that only screen readers see stays put as the rest scrolls, and `holdPlace` holds on to it. */
+  position: relative;
   flex: 1;
   min-height: 0;
   min-width: 0;

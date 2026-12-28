@@ -8,6 +8,6 @@ export type Route = {
   hash: string
   /** Identifies this visit, so its scroll position can be restored on the way back. */
   visit: string
-  /** Counts the times the reader was taken somewhere; reading on into another chapter leaves it alone. */
+  /** Counts the times the reader was taken somewhere; reading on into another part of the book leaves it alone. */
   arrival: number
 }

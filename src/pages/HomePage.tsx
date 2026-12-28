@@ -6,7 +6,7 @@ import { InlineText } from "@/book/InlineText"
 import { OverviewTable } from "@/book/OverviewTable"
 import { pdfs } from "@/content/pdfs"
 
-/** The cover and the overview of the book. */
+/** The cover and the overview, which open the book. */
 export function HomePage(
   /** No external configuration. */
   _props: Props,

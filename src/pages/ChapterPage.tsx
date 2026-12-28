@@ -20,7 +20,6 @@ export const ChapterPage = memo(function ChapterPage(
     <ChapterContext value={chapter}>
       <div className={cn("@container", reference ? "max-w-6xl" : "max-w-60rem")}>
         <article
-          id={chapter.id}
           aria-label={markupText(chapter.topic)}
           className={cn("book book-page", !reference && "book-with-margin")}
         >

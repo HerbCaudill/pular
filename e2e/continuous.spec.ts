@@ -19,6 +19,38 @@ test("reads on from one chapter into the next, through the whole book", async ({
   await expect(page).toHaveURL("about:blank")
 })
 
+test("reads on from the cover through the overview into the introduction, and back", async ({
+  page,
+}) => {
+  await page.goto("/")
+  const introduction = chapter(page, "Introduction")
+  await expect(introduction).toBeAttached()
+  await page.getByRole("table", { name: "Overview" }).evaluate(element => {
+    element.scrollIntoView({ block: "end" })
+  })
+  await expect(page).toHaveURL("/")
+  await introduction.evaluate(element => element.scrollIntoView())
+  await expect(page).toHaveURL("/introduction")
+  await expect(introduction.getByRole("heading", { level: 1 })).toBeInViewport()
+  await introduction.getByRole("figure").scrollIntoViewIfNeeded()
+  await expect(introduction.locator("[data-drawing] svg")).toBeVisible()
+
+  await page.getByRole("main").evaluate(element => (element.scrollTop = 0))
+  await expect(page).toHaveURL("/")
+  await expect(page).toHaveTitle("Miɗo waawi Pular!")
+})
+
+test("opens the introduction at its own address, below the cover and overview", async ({
+  page,
+}) => {
+  await page.goto("/introduction")
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await expect(page).toHaveURL("/introduction")
+  const main = (await page.getByRole("main").boundingBox())!
+  const introduction = (await chapter(page, "Introduction").boundingBox())!
+  expect(Math.abs(introduction.y - main.y)).toBeLessThan(ROUNDING)
+})
+
 test("adds the chapters before the one opened without moving the text", async ({ page }) => {
   await page.addInitScript(() => {
     const tops: number[] = []
@@ -41,7 +73,7 @@ test("adds the chapters before the one opened without moving the text", async ({
     requestAnimationFrame(watch)
   })
   await page.goto("/food#the-stative")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await expect(page).toHaveURL("/food#the-stative")
   const heading = page.getByRole("heading", { name: "The stative", exact: true })
   await expect(heading).toBeInViewport()
@@ -58,7 +90,7 @@ test("adds the chapters before the one opened without moving the text", async ({
 
 test("keeps the reader's place when the text is set to another width", async ({ page }) => {
   await page.goto("/ceremonies#gooto")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
   const { width, height } = page.viewportSize()!
   await page.setViewportSize({ width: Math.round(width * 0.8), height })
@@ -72,10 +104,10 @@ test("keeps the reader's place when the text changes width just after a reload",
   page,
 }) => {
   await page.goto("/ceremonies#gooto")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
   await page.reload()
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   const { width, height } = page.viewportSize()!
   await page.setViewportSize({ width: Math.round(width * 0.8), height })
@@ -86,7 +118,7 @@ test("keeps the reader's place when the text changes width just after a reload",
 
 test("tells apart the notes of different chapters", async ({ page }) => {
   await page.goto("/family#fn-1")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   const marker = chapter(page, "Family").getByRole("button", { name: "Footnote 1" })
   await expect(marker).toBeInViewport()
   await marker.click()
@@ -111,7 +143,7 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
     await route.continue()
   })
   await page.reload()
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   const reloaded = await top()
   expect(Math.abs(reloaded - read)).toBeLessThan(ROUNDING)
@@ -120,7 +152,7 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
   await expect(page).toHaveURL(/search/)
   await page.goBack()
   await expect(page).toHaveURL("/family")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   expect(Math.abs((await top()) - reloaded)).toBeLessThan(ROUNDING)
 })
 

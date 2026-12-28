@@ -9,7 +9,6 @@ import { ShortcutsDialog } from "@/layout/ShortcutsDialog"
 import { useShortcuts } from "@/layout/useShortcuts"
 import { markupText } from "@/markup/markupText"
 import { BookPage } from "@/pages/BookPage"
-import { HomePage } from "@/pages/HomePage"
 import { NotFoundPage } from "@/pages/NotFoundPage"
 import { SearchPage } from "@/pages/SearchPage"
 import { Link } from "@/router/Link"
@@ -81,10 +80,8 @@ export function App(
           <ChapterList />
         </div>
         <main ref={scroller} className="app-content">
-          {chapter ? (
-            <BookPage chapter={chapter} />
-          ) : path === "/" ? (
-            <HomePage />
+          {chapter || path === "/" ? (
+            <BookPage path={path} />
           ) : path === "/search" ? (
             <SearchPage query={query} />
           ) : (

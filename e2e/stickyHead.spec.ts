@@ -33,7 +33,7 @@ test("scrolls no further than asked after arriving at the heading row", async ({
   // a new hash alone wouldn't load the page afresh
   await page.goto("about:blank")
   await page.goto(`/${id!.replace("/", "#")}`)
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await expect(table.getByRole("row").first()).toBeInViewport()
   expect(await scrollSteps(page)).toEqual([40, 40, 40, 40])
 })
@@ -56,7 +56,7 @@ async function openPronunciation(
   page: Page,
 ) {
   await page.goto("/greetings")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
   await expect(chapter(page, "Reference tables")).toBeAttached()
   await page.evaluate(() => document.fonts.ready)
   return chapter(page, "Greetings").getByRole("table").filter({ hasText: "writing systems" })
