@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Fira Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./FiraSans-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./FiraSans-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./FiraSans-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./FiraSans-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("./FiraSans-ExtraBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("./FiraSans-ExtraBoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("./FiraSans-Black.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("./FiraSansCondensed-Light.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("./FiraSansCondensed-LightItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./FiraSansCondensed-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./FiraSansCondensed-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./FiraSansCondensed-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./FiraSansCondensed-BoldItalic.woff2") format("woff2");
+}

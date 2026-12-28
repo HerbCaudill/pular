@@ -21,12 +21,11 @@
     "pdf:build": "tsx scripts/build-pdf.ts",
     "art:check": "tsx scripts/check-art-text.ts",
     "art:measure": "tsx scripts/measure-drawings.ts",
+    "fonts:build": "tsx scripts/build-web-fonts.ts",
     "lint": "oxlint ."
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
-    "@fontsource/fira-sans": "^6.0.1",
-    "@fontsource/fira-sans-condensed": "^6.0.1",
     "@fontsource/gentium-plus": "^6.0.1",
     "@tabler/icons-react": "^3.62.0",
     "class-variance-authority": "^0.7.1",

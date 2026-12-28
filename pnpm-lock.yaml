@@ -11,12 +11,6 @@ importers:
       '@base-ui/react':
         specifier: ^1.10.0
         version: 1.10.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fontsource/fira-sans':
-        specifier: ^6.0.1
-        version: 6.0.1
-      '@fontsource/fira-sans-condensed':
-        specifier: ^6.0.1
-        version: 6.0.1
       '@fontsource/gentium-plus':
         specifier: ^6.0.1
         version: 6.0.1
@@ -896,12 +890,6 @@ packages:
 
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
-
-  '@fontsource/fira-sans-condensed@6.0.1':
-    resolution: {integrity: sha512-ja8nNUrG0sPkuLk/HKtKpQ6MTvXDcQIMVCWn3UPb+tQVJ1TpMzJEGlwVHqm56Z1j8ElBmhDLCaKBGjhB/6y5Pw==}
-
-  '@fontsource/fira-sans@6.0.1':
-    resolution: {integrity: sha512-HVo60cF+qqGHPkOq4qKsRaDlg0Glg7YTQVLmZd9s75qZiOQjArf/BdOrt/Er7q1ZPlAGXsTKFXNV4NAzVCGgdQ==}
 
   '@fontsource/gentium-plus@6.0.1':
     resolution: {integrity: sha512-7ZgmW6o+Mmdt7PYgYT5geXBREq/UAx6o56D7Vvyg6wXJcvRiE/S6qWCnlt28htqWzQOhXSp033bEcnd5MR2XhA==}
@@ -5042,10 +5030,6 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
 
   '@floating-ui/utils@0.2.13': {}
-
-  '@fontsource/fira-sans-condensed@6.0.1': {}
-
-  '@fontsource/fira-sans@6.0.1': {}
 
   '@fontsource/gentium-plus@6.0.1': {}
 
