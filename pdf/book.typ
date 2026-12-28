@@ -25,7 +25,7 @@
 #set footnote(numbering: "1")
 // the number stands upright, even beside an italic translation
 #show footnote: set text(style: "normal")
-#set footnote.entry(separator: line(length: 34%, stroke: .5pt + ink), gap: .5em)
+#set footnote.entry(separator: line(length: 34%, stroke: .5pt + ink), gap: .5em, indent: 0pt)
 #show footnote.entry: set text(font: sans, stretch: 75%, size: 7.8pt)
 #show regex("[❶❷❸❹❺❻❼❽❾]"): it => circled(it.text)
 #show regex("✖"): it => text(font: sans, weight: 700, size: 1.1em, "×")
