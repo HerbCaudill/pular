@@ -168,6 +168,8 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
   const reloaded = await top()
   expect(Math.abs(reloaded - read)).toBeLessThan(ROUNDING)
 
+  // a wide screen keeps the box behind an icon until "/" brings it out
+  await page.keyboard.press("/")
   await page.getByRole("searchbox").fill("goat")
   await expect(page).toHaveURL(/search/)
   await page.goBack()

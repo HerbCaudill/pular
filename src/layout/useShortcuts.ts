@@ -1,11 +1,12 @@
-import { useEffect, type RefObject } from "react"
+import { useEffect } from "react"
 import { chapters } from "@/content/chapters"
 import { routeStore } from "@/router/routeStore"
+import type { useSearchBox } from "./useSearchBox"
 
 /** Listen for the keys that `ShortcutsDialog` describes. */
 export function useShortcuts(
-  /** The search box. */
-  input: RefObject<HTMLInputElement | null>,
+  /** The search box, and the ways to open and close it. */
+  { input, open, show, dismiss }: ReturnType<typeof useSearchBox>,
   /** Called for `?`. */
   showHelp: () => void,
 ) {
@@ -18,13 +19,17 @@ export function useShortcuts(
       if (document.querySelector("dialog[open]")) return
       const { path } = routeStore.get()
       const inBox = event.target === input.current
-      const action =
-        path === "/search" && searchKeys[event.key]
+      // an open footnote has its own use for Escape
+      const closing =
+        event.key === "Escape" && open && !document.activeElement?.closest("[role=dialog]")
+      const action = closing
+        ? dismiss
+        : path === "/search" && searchKeys[event.key]
           ? () => searchKeys[event.key](input.current)
           : inBox
             ? undefined
             : {
-                "/": () => input.current?.select(),
+                "/": show,
                 "?": showHelp,
                 ArrowLeft: neighbor(path, -1),
                 ArrowRight: neighbor(path, 1),
@@ -35,7 +40,7 @@ export function useShortcuts(
     }
     window.addEventListener("keydown", press)
     return () => window.removeEventListener("keydown", press)
-  }, [input, showHelp])
+  }, [input, open, show, dismiss, showHelp])
 }
 
 /** Go to the chapter before or after this one, if there is one. */
@@ -72,5 +77,4 @@ const moveBy =
 const searchKeys: Record<string, (input: HTMLInputElement | null) => void> = {
   ArrowDown: moveBy(1),
   ArrowUp: moveBy(-1),
-  Escape: () => routeStore.leave(),
 }

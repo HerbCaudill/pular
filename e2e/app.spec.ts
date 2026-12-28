@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test"
+import { expect, test, type Page } from "@playwright/test"
 
 test("opens a chapter from the contents", async ({ page }) => {
   await page.goto("/")
@@ -23,8 +23,10 @@ test("opens a heading from the overview", async ({ page }) => {
 
 test("finds hooked letters from plain ones and leads to the word in its chapter", async ({
   page,
+  isMobile,
 }) => {
   await page.goto("/")
+  await openSearch(page, isMobile)
   await page.getByRole("searchbox").fill("bendugol")
   await expect(page).toHaveURL("/search?q=bendugol")
   await page
@@ -35,8 +37,9 @@ test("finds hooked letters from plain ones and leads to the word in its chapter"
   await expect(page.getByRole("main").getByText("ɓendugol").first()).toBeInViewport()
 })
 
-test("finds Pular from English", async ({ page }) => {
+test("finds Pular from English", async ({ page, isMobile }) => {
   await page.goto("/")
+  await openSearch(page, isMobile)
   await page.getByRole("searchbox").fill("to be hungry")
   await expect(page.getByRole("link", { name: /weelegol/ }).first()).toBeVisible()
 })
@@ -174,3 +177,13 @@ test.describe("from the keyboard", () => {
     await expect(page.getByRole("dialog", { name: "Keyboard shortcuts" })).toBeHidden()
   })
 })
+
+/** Bring out the search box, which a wide screen keeps behind an icon. */
+const openSearch = async (
+  /** The page they are on. */
+  page: Page,
+  /** Whether the box is in the header bar already. */
+  isMobile: boolean,
+) => {
+  if (!isMobile) await page.getByRole("button", { name: "Search", exact: true }).click()
+}

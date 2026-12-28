@@ -15,16 +15,18 @@ test.describe("on a wide screen", () => {
     expect(main.y).toBe(0)
     const parts = [
       page.getByRole("link", { name: "Miɗo waawi Pular!" }),
-      page.getByRole("search"),
+      page.getByRole("button", { name: "Search", exact: true }),
       page.getByRole("link", { name: "Letter", exact: true }),
     ]
-    /** Where the heading, search and first PDF link are. */
+    /** Where the heading, search icon and first PDF link are. */
     const boxes = () => Promise.all(parts.map(async part => (await part.boundingBox())!))
     const before = await boxes()
     for (const box of before) expect(box.x + box.width).toBeLessThan(main.x)
     const [heading, search, letter] = before
-    expect(search.y).toBeGreaterThan(heading.y + heading.height)
-    expect(letter.y).toBeGreaterThan(search.y + search.height)
+    // the search icon ends the heading's row
+    expect(search.x).toBeGreaterThan(heading.x + heading.width)
+    expect(search.y + search.height / 2).toBeCloseTo(heading.y + heading.height / 2, 0)
+    expect(letter.y).toBeGreaterThan(heading.y + heading.height)
     const last = page
       .getByRole("navigation", { name: "Chapters" })
       .getByRole("link", { name: "Reference tables" })

@@ -1,12 +1,13 @@
 import { IconSearch, IconX } from "@tabler/icons-react"
 import type { RefObject } from "react"
+import { cn } from "@/lib/utils"
 import { routeStore } from "@/router/routeStore"
 import { useRoute } from "@/router/useRoute"
 
 /** The search box; typing in it goes to the results. */
 export function SearchField(
   /** What to show. */
-  { inputRef }: Props,
+  { inputRef, className }: Props,
 ) {
   const { path, query } = useRoute()
   const searching = path === "/search"
@@ -20,7 +21,12 @@ export function SearchField(
     })
 
   return (
-    <search className="relative ml-auto min-w-0 flex-1 md:max-w-md lg:ml-0 lg:max-w-none lg:flex-none">
+    <search
+      className={cn(
+        "relative ml-auto min-w-0 flex-1 md:max-w-md lg:ml-0 lg:max-w-none lg:flex-none",
+        className,
+      )}
+    >
       <IconSearch className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2" />
       <input
         ref={inputRef}
@@ -63,4 +69,6 @@ export function SearchField(
 type Props = {
   /** The input, so that a shortcut can focus it. */
   inputRef: RefObject<HTMLInputElement | null>
+  /** Extra classes, such as when to hide it. */
+  className?: string
 }
