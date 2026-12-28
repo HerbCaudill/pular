@@ -128,7 +128,7 @@ export function BlockView(
               <b className="font-sans text-sm">
                 <InlineText source={line.speaker} />:
               </b>
-              <span>
+              <span className="min-w-0">
                 <InlineText source={line.text} />
               </span>
             </p>

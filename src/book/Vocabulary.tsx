@@ -35,37 +35,39 @@ export function Vocabulary(
 function Forms({ block, path }: Props) {
   const address = useAddress()
   return (
-    <table className="book-words my-4 w-full max-w-2xl">
-      {block.head && (
-        <thead>
-          <tr>
-            {block.head.map((cell, index) => (
-              <th key={index} className="book-label pr-3 pb-1 text-left">
-                <InlineText source={cell} />
-              </th>
-            ))}
-          </tr>
-        </thead>
-      )}
-      <tbody>
-        {block.rows.map((row, index) => (
-          <tr key={index} id={address(blockAnchor(path, index))}>
-            {row.map((cell, column) => (
-              <td
-                key={column}
-                {...languageProps[block.columns[column]]}
-                className={cn(
-                  "w-1/3 py-0.5 pr-3 align-top",
-                  block.columns[column] === "pular" ? "font-bold" : "font-light italic",
-                )}
-              >
-                <InlineText source={cell} />
-              </td>
-            ))}
-          </tr>
-        ))}
-      </tbody>
-    </table>
+    <div data-sideways className="my-4 overflow-x-auto">
+      <table className="book-words w-full max-w-2xl">
+        {block.head && (
+          <thead>
+            <tr>
+              {block.head.map((cell, index) => (
+                <th key={index} className="book-label pr-3 pb-1 text-left">
+                  <InlineText source={cell} />
+                </th>
+              ))}
+            </tr>
+          </thead>
+        )}
+        <tbody>
+          {block.rows.map((row, index) => (
+            <tr key={index} id={address(blockAnchor(path, index))}>
+              {row.map((cell, column) => (
+                <td
+                  key={column}
+                  {...languageProps[block.columns[column]]}
+                  className={cn(
+                    "w-1/3 py-0.5 pr-3 align-top",
+                    block.columns[column] === "pular" ? "font-bold" : "font-light italic",
+                  )}
+                >
+                  <InlineText source={cell} />
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   )
 }
 

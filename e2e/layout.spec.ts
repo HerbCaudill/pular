@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test"
+import { readdirSync } from "node:fs"
+
+const chapterCount = readdirSync("content/chapters").filter(file => file.endsWith(".json")).length
 
 test.describe("on a wide screen", () => {
   test.skip(({ isMobile }) => isMobile)
@@ -54,4 +57,13 @@ test("sets the introduction's map across the margin, with the text around it", a
   }
   expect(caption.x).toBeGreaterThan(map.x + map.width / 2)
   expect(caption.x + caption.width).toBeCloseTo(map.x + map.width, 0)
+})
+
+test("fits every chapter on the narrowest phones", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 900 })
+  await page.goto("/")
+  // the chapters join the page one by one
+  await expect(page.locator("main article")).toHaveCount(chapterCount, { timeout: 20_000 })
+  const main = page.getByRole("main")
+  expect(await main.evaluate(node => node.scrollWidth - node.clientWidth)).toBe(0)
 })

@@ -65,7 +65,7 @@ const renderElement = (
       return (
         <span
           className="book-answer-line book-blank"
-          style={{ minWidth: `${Math.max(Number(attributes?.w) * 0.42, 3)}em` }}
+          style={{ width: `${Math.max(Number(attributes?.w) * 0.42, 3)}em` }}
         >
           <span className="book-hand">{inside}</span>
         </span>
