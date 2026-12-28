@@ -10,7 +10,7 @@ This is a learner's guide to Pular, published as a web app and as two PDFs (lett
 
 - `content/chapters/*.json` is the master copy of the text; edit it directly. The app and both PDFs are built from it. `content/README.md` describes the markup, and `src/content/types.ts` the structure. `source/` holds the 2001 manuscript and the one-time tools that extracted it, for reference only.
 - Don't change the wording without Herb's say-so. `docs/proofreading.md` lists possible slips that he hasn't decided on yet.
-- `art/*.svg` are the drawings. Their lettering is live text in the book's fonts. After changing one, run `pnpm art:measure`, which updates `content/drawings.json`, and `pnpm art:check`, which finds lettering that overlaps or is cut off.
+- `art/*.svg` are the drawings. Their lettering is live text in the book's fonts. A gap for the reader to fill in is a `<line class="blank">`, not underscores, so that it matches the answer lines elsewhere. After changing one, run `pnpm art:measure`, which updates `content/drawings.json`, and `pnpm art:check`, which finds lettering that overlaps or is cut off.
 - After changing content, art or `pdf/`, run `pnpm pdf:build` and commit `public/pdf`. It needs the `typst` command, or its path in `TYPST`.
 - `fonts/yamberen-hand` has the handwriting font, a version of Caveat with the Pular letters added.
 - The search index gives every row an element id through `blockAnchor`, so a renderer in `src/book` must put that id on the row. `ChapterPage.test.tsx` checks that every one exists.

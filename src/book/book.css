@@ -69,11 +69,24 @@
     border-bottom: 2px dotted var(--line);
   }
 
+  /* Every place to write an answer has the same line: on its own, in a sentence or in a drawing. */
+  .book-answer-line {
+    border-bottom: 2px dotted var(--line);
+  }
+  /* The drawings' own attributes are for print. Here the dots keep their size at any scale. */
+  [data-drawing] .blank {
+    stroke: var(--line);
+    stroke-width: 2px;
+    stroke-dasharray: 2px;
+    stroke-linecap: butt; /* browsers draw the dots of a thin border square */
+    shape-rendering: crispEdges;
+    vector-effect: non-scaling-stroke;
+  }
+
   .book-blank {
     display: inline-block;
     max-width: 100%;
     min-height: 1.3em;
-    border-bottom: 2px dotted var(--line);
     text-align: center;
     vertical-align: baseline;
     line-height: 1.1;

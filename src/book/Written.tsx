@@ -7,7 +7,7 @@ export function Written(
   { source }: Props,
 ) {
   return (
-    <span className="border-line font-hand block min-h-9 border-b-2 border-dotted px-1 text-2xl leading-8">
+    <span className="book-answer-line font-hand block min-h-9 px-1 text-2xl leading-8">
       <InlineText source={source} />
     </span>
   )

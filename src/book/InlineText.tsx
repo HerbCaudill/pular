@@ -64,7 +64,7 @@ const renderElement = (
     case "blank":
       return (
         <span
-          className="book-blank"
+          className="book-answer-line book-blank"
           style={{ minWidth: `${Math.max(Number(attributes?.w) * 0.42, 3)}em` }}
         >
           <span className="book-hand">{inside}</span>
