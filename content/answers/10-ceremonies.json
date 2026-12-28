@@ -24,7 +24,7 @@
       { "accept": ["debbo sembuɗo"] },
       { "accept": ["bareeru kaanundu"] },
       { "accept": ["portooɓe juutuɓe"] },
-      { "accept": ["otowal keldungal", "oto kelduɗo"] },
+      { "accept": ["otowal kelɗungal", "oto kelɗuɗo"] },
       { "accept": ["sofer moƴƴo"] },
       { "accept": ["bareeru ɓaleeru"] },
       { "accept": ["jannoowo keso"] },
@@ -65,7 +65,7 @@
           "jannoowo arayɗo hikka aroore on"
         ]
       },
-      { "accept": ["ɗatal yahangal Somba ngal"] },
+      { "accept": ["ɗatal yahayngal Somba ngal"] },
       {
         "accept": [
           "paykoy fijaykoy ka ley leggal koy",
@@ -73,8 +73,8 @@
           "fayɓe fijooɓe ka ley leggal ɓen"
         ]
       },
-      { "accept": ["nebban wonnɗan ka biiniiri ɗan", "nebban wonnɗan ka nder biiniiri ɗan"] },
-      { "accept": ["maafe wonnko ka kuri kon"] },
+      { "accept": ["nebban wonɗan ka biiniiri ɗan", "nebban wonɗan ka nder biiniiri ɗan"] },
+      { "accept": ["maafe wonko ka kuri kon"] },
       { "accept": ["worɓe jooɗiiɓe ka yaasi ɓen"] }
     ]
   },
@@ -104,22 +104,22 @@
   "substitution-drill": {
     "modes": ["exact"],
     "answers": [
-      { "accept": ["dolokke mo mi jonnuma on"] },
-      { "accept": ["kaalisi mo mi jonnuma on"] },
-      { "accept": ["barehun kun mi jonnuma kun"] },
-      { "accept": ["mangoore nde mi jonnuma nden"] },
-      { "accept": ["lekki ki mi jonnuma kin"] },
-      { "accept": ["nebban ɗan mi jonnuma ɗan"] },
-      { "accept": ["karambol ngol mi jonnuma ngol"] },
-      { "accept": ["tiga mo mi jonnuma on"] },
-      { "accept": ["jiwo mo okkuɗammi on"] },
-      { "accept": ["ñaariiru ndu okkuɗammi ndun"] },
-      { "accept": ["ñiiri ndi okkuɗammi ndin"] },
-      { "accept": ["bagi mo okkuɗammi on"] },
-      { "accept": ["paɗe ɗe okkuɗammi ɗen"] },
-      { "accept": ["basalle mo okkuɗammi on"] },
-      { "accept": ["nagge nge okkuɗammi ngen"] },
-      { "accept": ["maaro ko okkuɗammi kon"] }
+      { "accept": ["dolokke mo mi jonnu maa on"] },
+      { "accept": ["kaalisi mo mi jonnu maa on"] },
+      { "accept": ["barehun kun mi jonnu maa kun"] },
+      { "accept": ["mangoore nde mi jonnu maa nden"] },
+      { "accept": ["lekki ki mi jonnu maa kin"] },
+      { "accept": ["nebban ɗan mi jonnu maa ɗan"] },
+      { "accept": ["karambol ngol mi jonnu maa ngol"] },
+      { "accept": ["tiga mo mi jonnu maa on"] },
+      { "accept": ["jiwo mo okkuɗaa mi on"] },
+      { "accept": ["ñaariiru ndu okkuɗaa mi ndun"] },
+      { "accept": ["ñiiri ndi okkuɗaa mi ndin"] },
+      { "accept": ["bagi mo okkuɗaa mi on"] },
+      { "accept": ["paɗe ɗe okkuɗaa mi ɗen"] },
+      { "accept": ["basalle mo okkuɗaa mi on"] },
+      { "accept": ["nagge nge okkuɗaa mi ngen"] },
+      { "accept": ["maaro ko okkuɗaa mi kon"] }
     ]
   },
   "my-one-and-only": {
@@ -189,17 +189,14 @@
     "answers": [
       { "accept": ["Ɓe haalataa haala woota.", "Wonaa haala woota ɓe haalata."] },
       {
-        "accept": [
-          "Ko bareeji gooti wari ɗii be’i ɗiɗi.",
-          "Ko bareeji gooti wari ɗii be’i ɗiɗi fow."
-        ]
+        "accept": ["Ko bareeji gooti wari ɗii be’i ɗiɗi."]
       },
       { "accept": ["Mi nangii dontonal gootal."] },
       { "accept": ["Hay caangol gootol alaa hakkunde Maali e Larewel."] },
       { "accept": ["Ko e hoɗo wooto ɓe iwi.", "Ko hoɗo wooto ɓe iwi."] },
       { "accept": ["Ko hunduko wooto tun mi mari.", "Miɗo mari hunduko wooto tun."] },
       {
-        "accept": ["Ko ndiyan gootan men yaridata e mo’on.", "Ko ndiyan gootan men yaridata e maa."]
+        "accept": ["Ko ndiyan gootan men yarata."]
       },
       { "accept": ["Ko e danki wooti ɓe waalii.", "Ko e danki wooti ɓe ɗaanii."] },
       {
@@ -209,6 +206,16 @@
         ]
       },
       { "accept": ["Ko e suudu wooturu men fow men hoɗi.", "Ko e suudu wooturu en fow hoɗuɗen."] }
+    ]
+  },
+  "infixes-in-the-readings": {
+    "modes": ["compare"],
+    "languages": ["english"],
+    "answers": [
+      { "accept": ["-an-: to get ready for something"] },
+      { "accept": ["-in-: someone who makes things known, an announcer"] },
+      { "accept": ["-in-: they honor, or show respect; literally, make heavy"] },
+      { "accept": ["-in-: she has not brought shame on; literally, made ashamed"] }
     ]
   }
 }

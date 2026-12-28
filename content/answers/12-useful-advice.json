@@ -6,11 +6,7 @@
       { "accept": ["Ko wi’unoɗaa?"], "english": "What did you say?" },
       { "accept": ["Ko wonɗaa e ñaamude?"], "english": "What are you eating?" },
       {
-        "accept": [
-          "Ko haɗunoɗaa halande lan?",
-          "Ko haɗi a halanaali lan?",
-          "Ko haɗunoɗaa halanude lan?"
-        ],
+        "accept": ["Ko haɗunoo haalanaa lan?", "Ko haɗi haalanaa lan?"],
         "english": "Why didn’t you tell me?"
       },
       { "accept": ["Ka iwruɗaa?"], "english": "Where are you coming from?" }
@@ -105,7 +101,7 @@
           "Himo fotunoo yaade Conakry."
         ]
       },
-      { "accept": ["Hiɗa foti yoɓude mo.", "Hiɗa haani yoɓude mo."] },
+      { "accept": ["Hiɗa foti yoɓitude mo.", "Hiɗa haani yoɓitude mo."] },
       {
         "accept": [
           "Gorko haanaa piyude ɓeyngu mun.",
@@ -138,6 +134,23 @@
         ]
       },
       { "accept": ["A yahii, hara a waynaaki.", "A yahi hara a waynaaki."] }
+    ]
+  },
+  "about-the-reading": {
+    "modes": ["compare"],
+    "languages": ["english"],
+    "answers": [
+      {
+        "accept": [
+          "After using the toilet, before eating, and after cleaning up a child or touching raw food"
+        ]
+      },
+      {
+        "accept": [
+          "It may still have microbes in it, especially if it comes from a stream or a well."
+        ]
+      },
+      { "accept": ["Reheat it before you eat it."] }
     ]
   }
 }

@@ -9,11 +9,15 @@
       "blocks": [
         {
           "type": "p",
-          "text": "This is an example of a <b>taalol</b>—a fable or tall tale, often involving animals, and often concluding with a moral. The moral of this story is that being someone’s property is not such a bad thing. One wonders if the Fulɓe nobility told this story to their <b>maccuɓe</b> (slaves) to lift their spirits."
+          "text": "This is an example of a <b>taalol</b>—a fable or tall tale, often involving animals, and often concluding with a moral. The moral of this story is that it’s better to be owned than to be free. I don’t think it was ever really about cows. The old Fuuta Jallon depended on slavery, and a large part of its people were <b>maccuɓe</b> (slaves). This is the story their owners would have wanted them to hear: a master protects you, and freedom gets you shot. As you read, notice who makes that argument, and who never gets to answer it."
         },
         {
           "type": "p",
           "text": "Abdalla Diallo has compiled nineteen <b>taali</b>, which make an excellent study tool (see page <page to=\"introduction/pular-texts\"/>). This story was taken from <i>Sitta Nde Dawi Wowti Jannde</i>, a literacy manual in Pular (<i>Labe: Mission Protestante, 1992</i>)."
+        },
+        {
+          "type": "p",
+          "text": "Watch the endings. On a verb, <b>-mi</b> means “I”: <b>faalaami</b>, <b>yaaraymi</b>. <b>-mmi</b> means “me”: <b>saanimmi</b>, “tied me up”; <b>fellimmi</b>, “shot me.”"
         },
         {
           "type": "gloss",
@@ -23,12 +27,15 @@
             "<b><r>angal</r></b> lack, absence",
             "<b><r>saanugol</r></b> to tie up an animal to graze",
             "<b><r>bonnugol</r></b> to do wrong",
+            "<b><r>hay fus</r></b> nothing at all",
             "<b><r>haylugol hoore</r></b> to shake one’s head",
+            "<b><r>fottugol</r></b> agree",
             "<b><r>sitta… edii…</r></b><br/>better to… than to…",
             "<b><r>ɓortugol</r></b> untie",
             "<b><r>laatagol</r></b> happen",
             "<b><r>fitagol</r></b> thrash about",
             "<b><r>Kori jam?</r></b> What’s wrong?",
+            "<b><r>wullugol</r></b> cry out",
             "<b><r>fellugol</r></b> shoot",
             "<b><r>kural</r></b> (pl. <b><r>kure</r></b>) bullet",
             "<b><r>ɓantugol</r></b> raise",
@@ -45,11 +52,11 @@
         },
         {
           "type": "story",
-          "text": "Sari jali nge, inni: “Enee ngeya, ko honɗun <def>bonnuɗaa</def>?” Nagge ngen inni: “Mi bonnaa hay fus. Ko jeyɗo lan on saanimmi ɗoo.” Kisan sari inni: “Min goy mi jeyaaka. Ko ka faalaami yaarude woo yaaraymi. Ko ko faalaami waɗude woo waɗaymi.” Nagge ngen <def>hayli hoore</def>, inni: “En fotti goy. Kono jooni yahu tun. Min non, miɗo sikki <def>sitta</def> jeyeede <def>edii</def> angal jeyeede, kono a faamoyay ontuma.”"
+          "text": "Sari jali nge, inni: “Enee ngeya, ko honɗun <def>bonnuɗaa</def>?” Nagge ngen inni: “Mi bonnaa <def>hay fus</def>. Ko jeyɗo lan on saanimmi ɗoo.” Kisan sari inni: “Min goy mi jeyaaka. Ko ka faalaami yaarude woo yaaraymi. Ko ko faalaami waɗude woo waɗaymi.” Nagge ngen <def>hayli hoore</def>, inni: “En <def>fotti</def> goy. Kono jooni yahu tun. Min non, miɗo sikki <def>sitta</def> jeyeede <def>edii</def> angal jeyeede, kono a faamoyay ontuma.”"
         },
         {
           "type": "story",
-          "text": "Woni seeɗa tun, jon nagge ngen ari, <def>ɓorti</def> nge. Nge yaari ka sari yaarunoo ton. <def>Laatii</def> nge yahi seeɗa tun, nge tawi sari no walii ka leydi no <def>fitoo</def>. Kisan nagge ngen inni: “Ee <def>kori jam</def>?” Sari wulli, inni: “Ko goɗɗo <def>fellimmi</def>.” Tawi <def>kure</def> buy naatii e mayre: goɗɗe ka ɓaawo, goɗɗe ka koyngal baawowal. Nagge ngen inni: “Si hiɗa jeyanoo, goɗɗo suusataano fellude ma.” No nagge ngen gaynirnoo wowlude ɗun, nge <def>ɓanti</def> gite, nge <def>haynii faliiɗo finkaari</def> no ara. Nge faami kisan ko on felli sari. Nge seytini buy, kono tawi alaa ko nge waawi. Nge artoyi kiikiiɗe, tawi nge ɓeydii faamugol <def>nafa</def> jeyeede."
+          "text": "Woni seeɗa tun, jon nagge ngen ari, <def>ɓorti</def> nge. Nge yaari ka sari yaarunoo ton. <def>Laatii</def> nge yahi seeɗa tun, nge tawi sari no waalii ka leydi no <def>fitoo</def>. Kisan nagge ngen inni: “Ee <def>kori jam</def>?” Sari <def>wulli</def>, inni: “Ko goɗɗo <def>fellimmi</def>.” Tawi <def>kure</def> buy naatii e mayre: goɗɗe ka ɓaawo, goɗɗe ka koyngal baawowal. Nagge ngen inni: “Si hiɗa jeyanoo, goɗɗo suusataano fellude ma.” No nagge ngen gaynirnoo wowlude ɗun, nge <def>ɓanti</def> gite, nge <def>haynii faliiɗo finkaari</def> no ara. Nge faami kisan ko on felli sari. Nge seytini buy, kono tawi alaa ko nge waawi. Nge artoyi kiikiiɗe, tawi nge ɓeydii faamugol <def>nafa</def> jeyeede."
         }
       ]
     },
@@ -203,7 +210,7 @@
           "title": "Preterite verb endings",
           "rules": {
             "columns": {
-              "dashed": [2, 3, 5]
+              "dashed": [2, 3, 4, 6, 7]
             },
             "rows": {
               "double": [1, 2]
@@ -219,15 +226,19 @@
               {
                 "text": "Perfective",
                 "kind": "head2",
-                "colspan": 3
+                "colspan": 4
               },
               {
                 "text": "Imperfective",
                 "kind": "head2",
-                "colspan": 2
+                "colspan": 3
               }
             ],
             [
+              {
+                "text": "Plain",
+                "kind": "head"
+              },
               {
                 "text": "Stative/<br/>focus/narrative",
                 "kind": "head"
@@ -241,7 +252,11 @@
                 "kind": "head"
               },
               {
-                "text": "Simple/<br/>asserted/focus",
+                "text": "Simple/<br/>asserted",
+                "kind": "head"
+              },
+              {
+                "text": "Focus",
                 "kind": "head"
               },
               {
@@ -253,6 +268,10 @@
               {
                 "text": "-ugol",
                 "kind": "form"
+              },
+              {
+                "text": "-uno",
+                "kind": "text"
               },
               {
                 "text": "-unoo",
@@ -271,6 +290,10 @@
                 "kind": "text"
               },
               {
+                "text": "-aynoo",
+                "kind": "text"
+              },
+              {
                 "text": "-ataano",
                 "kind": "text"
               }
@@ -279,6 +302,10 @@
               {
                 "text": "-agol",
                 "kind": "form"
+              },
+              {
+                "text": "-ino",
+                "kind": "text"
               },
               {
                 "text": "-inoo",
@@ -297,6 +324,10 @@
                 "kind": "text"
               },
               {
+                "text": "-otonoo",
+                "kind": "text"
+              },
+              {
                 "text": "-otanooko",
                 "kind": "text"
               }
@@ -305,6 +336,10 @@
               {
                 "text": "-egol",
                 "kind": "form"
+              },
+              {
+                "text": "-ano",
+                "kind": "text"
               },
               {
                 "text": "-anoo",
@@ -323,6 +358,10 @@
                 "kind": "text"
               },
               {
+                "text": "-etenoo",
+                "kind": "text"
+              },
+              {
                 "text": "-etanooke",
                 "kind": "text"
               }
@@ -337,29 +376,29 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Hande</b> mi yah<b>uno</b> ka saare.", "I’ve gone to town <b>today</b>."],
+            ["<b>Hande</b> mi yah<b>uno</b> ka saare.", "I went to town <b>today</b>."],
             [
               "Mi yah<b>aano</b> Conakry <b>hikka</b>.",
-              "I haven’t gone to Conakry <b>this year</b>."
+              "I haven’t been to Conakry <b>this year</b>."
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Questions involving recently completed actions use it:"
+          "text": "You can also use <term>-no-</term> to ask about something that is over:"
         },
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Ko honto o yah<b>unoo</b>?", "Where had she gone?"]]
+          "rows": [["Ko honto o yah<b>unoo</b>?", "Where did she go?"]]
         },
         {
           "type": "p",
-          "text": "(The implication is that she is back.)"
+          "text": "(You might ask this once she’s back.)"
         },
         {
           "type": "p",
-          "text": "The <term>no</term> marker is also necessary to talk about things that could have happened, but didn’t—along with their consequences. (There is also an example of this in the text.)"
+          "text": "The <term>-no-</term> marker is also necessary to talk about things that could have happened, but didn’t—along with their consequences. (There is also an example of this in the text.)"
         },
         {
           "type": "examples",
@@ -370,8 +409,23 @@
               "If I hadn’t come, I wouldn’t have seen you."
             ],
             [
-              "Si o yah<b>iino</b>, o sood<b>ayno</b> bireedi.",
+              "Si o yah<b>uno</b>, o sood<b>ayno</b> bireedi.",
               "If he had gone, he would have bought bread."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There are other ways to say “when” in the past (see page <page to=\"daily-activities/saying-when\"/>). Here are two:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["<b>Ɓay</b> lanɗo on maayii…", "<b>When</b> the king died…"],
+            [
+              "<b>No</b> nagge ngen gaynirnoo wowlude ɗun…",
+              "<b>Just as</b> the cow finished saying this…"
             ]
           ]
         },
@@ -383,7 +437,7 @@
         },
         {
           "type": "p",
-          "text": "We have learned to use the class appropriate articles (<term><n>bareeru</n></term> <term>ndun</term>) and demonstratives (<term>nduu</term> <term><n>bareeru</n></term>). Every pronoun form we have seen for people (possessive, independent, etc.) also has a set of forms appropriate to each class. This means that there are an awful lot of different pronoun forms out there (see the table on page <page to=\"reference-tables/table-5-class-pronouns\"/>). Don’t let this worry you, though; if you can master all the forms for one frequently-used noun class—say, for <term>ndun</term> or <term>ngal</term>—the rest will come more naturally."
+          "text": "We have learned to use the class appropriate articles (<term><n>bareeru</n></term> <term>ndun</term>) and demonstratives (<term>nduu</term> <term><n>bareeru</n></term>). Nearly every pronoun form we have seen for people (possessive, independent, etc.) also has a set of forms appropriate to each class. This means that there are an awful lot of different pronoun forms out there (see the table on page <page to=\"reference-tables/table-5-class-pronouns\"/>). Don’t let this worry you, though; if you can master all the forms for one frequently-used noun class—say, for <term>ndun</term> or <term>ngal</term>—the rest will come more naturally."
         },
         {
           "type": "p",
@@ -433,7 +487,7 @@
                 "kind": "pular"
               },
               {
-                "text": "<b>Ndu</b> ƴakki lan.",
+                "text": "<b>Ndu</b> ƴakkii lan.",
                 "kind": "pular"
               },
               {
@@ -564,6 +618,10 @@
           "text": "The aliative pronoun (from the Latin <i>alius</i>, “other”) is used when two items are being discussed, and one has already been referred to, to refer to the second one. It roughly means “the other one.”"
         },
         {
+          "type": "p",
+          "text": "To make it, add <term>-ya</term> to the class’s pronoun after a vowel (<term>ndu</term>, <term>nduya</term>) and <term>-a</term> after a consonant (<term>ngal</term>, <term>ngala</term>). A final <term>n</term> becomes <term>m</term> (<term>kun</term>, <term>kuma</term>). Table 5 has them all (page <page to=\"reference-tables/table-5-class-pronouns\"/>)."
+        },
+        {
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
@@ -596,7 +654,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Ko honto <b>oya</b> woni?", "Where’s <b>what’s-his-face</b>?"],
-            ["Mi ƴejjitii <b>ɗuma</b> an ka taxi.", "I left my <b>whatchamacallit</b> in the taxi."]
+            ["Mi yejjitii <b>ɗuma</b> an ka taxi.", "I left my <b>whatchamacallit</b> in the taxi."]
           ]
         },
         {
@@ -616,7 +674,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Nge yah<b>i</b> seeɗa nii…", "(The cow) went a little ways…"]]
+          "rows": [["Nge yah<b>i</b> seeɗa tun…", "(The cow) went a little ways…"]]
         },
         {
           "type": "p",
@@ -625,7 +683,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Nge yah<b>ii</b> seeɗa nii.", "(The cow) went a little ways."]]
+          "rows": [["Nge yah<b>ii</b> seeɗa tun.", "(The cow) went a little ways."]]
         },
         {
           "type": "p",
@@ -634,6 +692,10 @@
         {
           "type": "p",
           "text": "The narrative and the asserted perfective are both used to describe past events; the narrative, as the name suggests, is used in telling a story or recounting a sequence of events."
+        },
+        {
+          "type": "p",
+          "text": "You can see this in the fable. The first paragraph sets the scene with <term>-noo</term> (<term>yeddondirnoo</term>, <term>arnoo</term>). Then the marker drops away and the story runs on: <term>Sari jali nge, inni…</term> It returns when the story looks back: <term>ka sari yaarunoo</term>, “where the rabbit had gone.”"
         }
       ]
     },
@@ -653,7 +715,7 @@
                   "answers": ["Mi sikki ko jango o arata."]
                 },
                 {
-                  "prompt": "Do you think I’m an idiot?",
+                  "prompt": "Do you think I’m an idiot? <en>(Start with <b>A sikku ko…?</b> and use <b>njofo</b>, “idiot.”)</en>",
                   "answers": [""]
                 },
                 {
@@ -681,7 +743,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "He says he’ll pay me tomorrow, but I doubt it.",
+                  "prompt": "He says he’ll pay me tomorrow, but I’m not sure.",
                   "answers": [""]
                 },
                 {
@@ -717,13 +779,13 @@
                 ["", "ngesa", ""],
                 ["", "koyngal", ""],
                 ["", "debbo", ""],
-                ["", "cofun", ""],
+                ["", "cofun <en>(chick)</en>", ""],
                 ["", "ndiyan", ""],
                 ["", "saabiwal", ""],
                 ["", "gollooɓe", ""],
                 ["", "juulirde", ""],
                 ["", "paykoy", ""],
-                ["", "karamoko", ""],
+                ["", "karamoko <en>(teacher)</en>", ""],
                 ["", "galle", ""],
                 ["", "taalol", ""]
               ]
@@ -760,7 +822,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "<def>Ɓeyngu maa</def> no seytini.",
+                  "prompt": "<def>Ɓeyngu maa no</def> seytini.",
                   "answers": [""]
                 },
                 {
@@ -798,10 +860,7 @@
                 ],
                 [
                   ["O sikkaa si o yahay.", "O sikkaano si o yahay."],
-                  [
-                    "<caps>He’s not sure he’ll go.</caps>",
-                    "<caps>He wasn’t sure he would go.</caps>"
-                  ]
+                  ["<caps>He doubts he’ll go.</caps>", "<caps>He doubted he would go.</caps>"]
                 ],
                 [
                   ["Himo ɗuuɗi arsike.", ""],
@@ -824,7 +883,7 @@
                   ["", ""]
                 ],
                 [
-                  ["Hiɓe mari jawle buy.", ""],
+                  ["Hiɓe mari jawle buy. <en>(<b>jawle</b> = livestock)</en>", ""],
                   ["", ""]
                 ],
                 [
@@ -847,6 +906,27 @@
             }
           ],
           "instructions": "Move the following sentences to the past using either <b>hari</b> or the <b>-no-</b> marker. Give the English for both sentences."
+        },
+        {
+          "type": "exercise",
+          "id": "about-the-story",
+          "title": "About the story",
+          "instructions": "Answer these questions about the story.",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Why does the rabbit laugh at the cow?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Which two verbs say what the cow does just after she speaks to the wounded rabbit?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

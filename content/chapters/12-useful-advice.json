@@ -24,39 +24,44 @@
             "<b><r>hittugol</r></b> be important",
             "<b><r>ootigi</r></b> one, someone",
             "<b><r>laɓɓingol</r></b> clean up",
-            "<b><r>resagol</r></b> defecate (high respect)",
+            "<b><r>resagol</r></b> defecate (polite; also used of babies)",
+            "<b><r>meemugol</r></b> touch",
             "<b><r>hawkugol</r></b> discard, throw away",
             "<b><r>ɓennugol</r></b> swallow",
+            "<r>kullun (</r>pl. <b><r>kulloy</r></b><r>)</r> tiny creature",
             "<b><r>loowugol</r></b> pour",
-            "<b><r>e kene</r></b> sometimes",
+            "<b><r>ombagol</r></b> be closed",
+            "<b><r>e kene</r></b> on the outside",
             "<r>caangol (</r>pl. <b><r>canɗi</r></b><r>)</r> stream",
-            "<r>woyndu (</r>pl. <b><r>ɓoyli</r></b><r>)</r> well",
+            "<r>woyndu (</r>pl. <b><r>boyli</r></b><r>)</r> well",
             "<b><r>ko hasii kon</r></b> usually",
             "<b><r>fatingol</r></b> bring to a boil",
             "<b><r>ɓuttingol</r></b> allow to cool",
+            "<b><r>ƴoogugol</r></b> draw water",
             "<b><r>layugol</r></b> spread",
-            "<b><r>ko ɗun waɗi si…</r></b> that is why…"
+            "<b><r>ko ɗun waɗi si…</r></b> that is why…",
+            "<b><r>wulnitugol</r></b> reheat"
           ]
         },
         {
           "type": "story",
-          "text": "No <def>hitti</def> fota ka juuɗe ɗen sooɗoree ndiyan e saabunde, nde <def>ootigi</def> iwtiri ka hurgo maa ado o ñaamude e kadi nde ootigi gayniri <def>laɓɓingol</def> paykun maa boobo <def>resiiɗo</def>. No hitti kadi ka ootigi loota juuɗe mun si o meemii ñaameteeji ɗi defaaka."
+          "text": "No <def>hitti</def> fota ka juuɗe ɗen sooɗoree ndiyan e saabunde, nde <def>ootigi</def> iwtiri ka hurgo maa ado o ñaamude e kadi nde ootigi gayniri <def>laɓɓingol</def> paykun maa boobo <def>resiiɗo</def>. No hitti kadi ka ootigi loota juuɗe mun si o <def>meemii</def> ñaameteeji ɗi defaaka."
         },
         {
           "type": "story",
-          "text": "Feere ɓurnde moƴƴande, danda ɓeynguure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji ɗin ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
+          "text": "Feere ɓurnde moƴƴande, danda ɓeynguure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji ɗin ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy <def>kulloy</def> si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
         },
         {
           "type": "story",
-          "text": "Ɓeynguure nden no haani <def>loowugol</def> ndiyan yareteeɗan ɗan e ndere miran laaɓuɗo ombotooɗo."
+          "text": "Ɓeynguure nden no haani <def>loowugol</def> ndiyan yareteeɗan ɗan e nder miran laaɓuɗo <def>ombotooɗo</def>."
         },
         {
           "type": "story",
-          "text": "Hay si ndiyan ɗan no laaɓi, <def>e kene</def> hiɗan ara wondude e mikoroobuuji. Ndiyan ɓurɗan laaɓude ɗan ko ndiyan iwɗan e pompi. Si hawrii ko ka <def>canɗi</def> maa ka <def>ɓoyli</def> ɗan iwi, <def>ko hasii kon</def> haray hiɗan wondi e mikoroobu."
+          "text": "Hay si ndiyan ɗan no laaɓi <def>e kene</def>, hiɗan ara wondude e mikoroobuuji. Ndiyan ɓurɗan laaɓude ɗan ko ndiyan iwɗan e pompi. Si hawrii ko ka <def>canɗi</def> maa ka <def>boyli</def> ɗan iwi, <def>ko hasii kon</def> haray hiɗan wondi e mikoroobu."
         },
         {
           "type": "story",
-          "text": "Ko <def>fatingol</def> ndiyan ɗan warata mikoroobuuji ɗin. Ko yo ɗan fatine, ɗan <def>ɓuttinee</def>, woni ko e caangol, maa e woyndu, maa e pompi ɗan ƴooga."
+          "text": "Ko <def>fatingol</def> ndiyan ɗan warata mikoroobuuji ɗin. Ko yo ɗan fatine, ɗan <def>ɓuttinee</def>, woni ko e caangol, maa e woyndu, maa e pompi ɗan <def>ƴoogaa</def>."
         },
         {
           "type": "story",
@@ -64,7 +69,7 @@
         },
         {
           "type": "story",
-          "text": "Ko e nder ñaameteeji wulɗi, mikoroobuuji ɗin ɓurata <def>layude</def>. <def>Ko ɗun waɗi si</def> no haani ka ñaameteeji ɗin, no ɗi defiraa, ɗi ñaamee kisan. Si hawrii ñaameteeji ɗin marete, nde hiɗi ñaamee, ko yo ɗi wulnitee."
+          "text": "Ko e nder ñaameteeji wulɗi, mikoroobuuji ɗin ɓurata <def>layude</def>. <def>Ko ɗun waɗi si</def> no haani ka ñaameteeji ɗin, no ɗi defiraa, ɗi ñaamee kisan. Si hawrii ñaameteeji ɗin marete, nde hiɗi ñaamee, ko yo ɗi <def>wulnite</def>."
         }
       ]
     },
@@ -101,7 +106,7 @@
             {
               "type": "phrase",
               "pular": "Tawi o alaa ton.",
-              "english": "He wasn’t there."
+              "english": "(As it turns out) he wasn’t there."
             },
             {
               "type": "phrase",
@@ -138,6 +143,10 @@
         },
         {
           "type": "p",
+          "text": "For “where,” <term>ka</term> replaces <term>ko honto</term>. For “what,” <term>ko</term> replaces <term>ko honɗun</term>. The rest of the question stays the same."
+        },
+        {
+          "type": "p",
           "text": "This is perhaps a more brusque way of asking a question; in this case <term>Ko honto o yahi?</term> is possibly a more polite way."
         },
         {
@@ -146,7 +155,7 @@
           "rows": [
             ["<b>Ko faalaɗaa?</b>", "What do you want?"],
             [
-              "<b>Ko haɗunoɗaa arde?</b><fn id=\"1\"/>",
+              "<b>Ko haɗunoo araa?</b><fn id=\"1\"/>",
               "Why didn’t you come?<br/>(literally, What prevented you from coming?)"
             ],
             ["<b>Ka yahunoɗaa?</b>", "Where’d you go?"]
@@ -160,7 +169,7 @@
         },
         {
           "type": "p",
-          "text": "As we have seen (page <page to=\"fable/talking-about-the-past\"/>), <term>hari</term> can be used to situate a clause firmly in the past. A related word, <term>haray</term>, is used to make predictions, although it doesn’t mark the future as unambiguously as <term>hari</term> marks the past. Perhaps it is best translated as “probably.”"
+          "text": "As we have seen (page <page to=\"fable/talking-about-the-past\"/>), <term>hari</term> can be used to situate a clause firmly in the past. A related word, <term>haray</term>, marks something you assume or conclude rather than know. On its own, it often means “probably.” After a <term>si</term> clause, or when it draws a conclusion, it means “then” or “in that case.” With a completed action, it can mean that something will already have happened."
         },
         {
           "type": "examples",
@@ -168,7 +177,12 @@
           "rows": [
             ["<b>Haray mi artaali.</b>", "I probably won’t have returned."],
             ["<b>Haray himo ton.</b>", "He is probably there."],
-            ["<b>Haray himo jangude.</b>", "He is probably studying."]
+            ["<b>Haray himo jangude.</b>", "He is probably studying."],
+            ["<b>Haray mi artii.</b>", "I’ll have come back."],
+            [
+              "<b>Haray bee ɗi lootee maa ɗi defee.</b>",
+              "In that case, they must be washed or cooked."
+            ]
           ]
         },
         {
@@ -243,7 +257,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko fii honɗun a halanaali lan?",
+                  "prompt": "Ko fii honɗun a haalanaali lan?",
                   "answers": [""]
                 },
                 {
@@ -267,11 +281,11 @@
                 },
                 {
                   "type": "p",
-                  "text": "In Pular there are also several choices. The following are ordered from strongest to weakest obligation."
+                  "text": "In Pular there are also several choices. <b>Bee</b> and <b>maa</b> are the strongest. The others overlap, and the situation decides which one fits."
                 },
                 {
                   "type": "p",
-                  "text": "<b>Bee</b> and <b>maa</b> are interchangeable, and express strong obligation."
+                  "text": "<b>Bee</b> and <b>maa</b> are interchangeable."
                 },
                 {
                   "type": "phrase",
@@ -412,7 +426,7 @@
               ]
             }
           ],
-          "instructions": "The following words are all plurals. Match each plural with its corresponding singular below, and note the English meaning to the left of the singular word."
+          "instructions": "The following words are all plurals. Match each plural with its corresponding singular below, and note the English meaning to the left of the singular word. Four of them are new: <b>cofun</b>, chick; <b>fetere</b>, rock; <b>kaafa</b>, sword; <b>wuddere</b>, hole."
         },
         {
           "type": "exercise",
@@ -431,7 +445,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "They say we should plant corn now.",
+                  "prompt": "They say we should plant corn now. <en>(<b>aawugol</b> = to plant)</en>",
                   "answers": [""]
                 },
                 {
@@ -447,7 +461,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "You ought to pay him back.",
+                  "prompt": "You ought to pay him back. <en>(<b>yoɓitugol</b> = to repay)</en>",
                   "answers": [""]
                 },
                 {
@@ -500,17 +514,42 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "He went to Fougou carrying a bundle on his head.",
+                  "prompt": "He went to Fougou carrying a bundle on his head. <en>(<b>rondagol</b> = to carry a load)</en>",
                   "answers": [""]
                 },
                 {
-                  "prompt": "You left without saying goodbye.",
+                  "prompt": "You left without saying goodbye. <en>(<b>waynagol</b> = to say goodbye)</en>",
                   "answers": [""]
                 }
               ]
             }
           ],
-          "instructions": "Use <b>haray</b> and <b>hara</b> to translate the following."
+          "instructions": "Use <b>haray</b>, <b>harayno</b>, and <b>hara</b> to translate the following."
+        },
+        {
+          "type": "exercise",
+          "id": "about-the-reading",
+          "title": "About the reading",
+          "instructions": "Answer these questions in English.",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Name three times when you should wash your hands.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Why might water that looks clean still need boiling?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "What should you do with food left over from an earlier meal?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
@@ -549,5 +588,5 @@
       ]
     }
   ],
-  "footnotes": ["In rapid speech, you will hear <b>Ko hannoɗaa arde?</b>"]
+  "footnotes": ["In rapid speech, you will hear <b>Ko hannoo araa?</b>"]
 }

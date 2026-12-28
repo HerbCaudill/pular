@@ -33,6 +33,8 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **ɗaɓɓugol laawol** for asking the way, because **ɗaɓɓitugol** is for something you had and lost; and **mi yaarata** for “how do I get to”
 - **artirgol**, “bring back”, as in “Artir oto an on”
 - **hebulagol**, “get ready”; **nanugol**, “understand”, against **naana**, “mint”; **juulugol**, “pray”, against **jullugol**, “dip”; **alansaraa**; **Talaata**; and **siiwugol**, “pour”
+- **tiggaare**, “veil”, against **tigaare**, “peanut”; **jombajjo**, “bride”; **loowannde**, “shot”; **nokkun**, “place”; **yejjitugol**, “forget”; and **waalagol**, “lie down”, against **wallugol**, “help”
+- **boyli**, “wells”; **e nder**, “in”; and **e kene**, “outside, openly”, which the 2001 edition took for “sometimes”
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -46,6 +48,11 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - “You” attached to the verb is **-ɗaa**, in the tables too; “we” and “you all” stay short (-ɗen, -ɗon).
 - The command to several people is **-ee** for every kind of verb. To one person it is **-u**, **-o** or, for the few **-egol** verbs that have one, **-e**: “Yurme lan!”
 - In a sequence, **a**, **en** and **on** go on the end of the simple imperfective: “Yahu, artaa”, and so “si yahen”, not “si yahɗen”.
+- A participle ends in its class marker: **conci wonɗi**, **ndiyan wonɗan**, **ñiiri wondi**, **laawol yahayngol Labe**.
+- After **-or-** a verb takes the active endings, in the past too: “laɓarki ki mi femboraynoo kin”, like huutoraynoo in Barrie’s grammar.
+- **Si o yahuno**, “if he had gone”, rather than yahiino
+- In “what kept you from…”, the person goes with the second verb: **Ko haɗunoo araa?**, said fast as **Ko hannoo araa?** Barrie’s grammar has “ko hannoo yahaa”.
+- The command loses its **-u** after **-an-** and **-oy-**: “Aran deftere maa”, “Soodoy maafeeji!”
 - A noun after **ka** and a place word takes no article: “ka ley taabal”, not “ka ley taabal ngal”.
 - In focus, the imperfective is **-otoo** and **-etee**: “Ko Susan mi innetee.” Without focus it is **-oto** and **-ete**: “Mi hirtoto ka makko.”
 - A plain statement about something finished has the short pronoun and **-ii**: “Mi haarii”, not “Mi haari”.
@@ -91,6 +98,7 @@ The sources don't settle these, so each follows what seemed most likely, or what
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.
 - **traawo**, “public road”, although Barrie’s dictionary has tarawo
 - “Mi taƴiri bireedi on kii laɓi”, with the short ending. Barrie’s grammar has it only inside a longer sentence, so taƴirii may be right too.
+- **koyngal baawowal**, “hind leg”, in the fable, and **caɗi**, “rabbits”, in the proverb with nangodotaako. No other source has either word, so both stay as they were in 2001.
 - **siyon** for siyooru, in the exercise “Mixed demonstratives”
 - **mbasan** for basan, though Barrie's grammar has basan
 - **Almaami on felli mo** for “Almaamii felli mo”, in the oral history

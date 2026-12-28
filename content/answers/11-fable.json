@@ -2,7 +2,7 @@
   "i-think-i-can": {
     "modes": ["compare"],
     "answers": [
-      { "accept": ["A sikki miɗo komiɗi?"] },
+      { "accept": ["A sikku ko mi njofo?"] },
       { "accept": ["Mi sikkaa si ɓe yahay.", "Mi sikkaa si ɓe yaha."] },
       {
         "accept": [
@@ -142,6 +142,17 @@
           "He would have bought sugar.",
           "She was going to buy sugar."
         ]
+      }
+    ]
+  },
+  "about-the-story": {
+    "modes": ["compare"],
+    "languages": ["english", "pular"],
+    "answers": [
+      { "accept": ["She’s tied up, so he thinks she’s being punished for something."] },
+      {
+        "accept": ["ɓanti, haynii"],
+        "english": "She raised her eyes, and saw someone in the distance."
       }
     ]
   }

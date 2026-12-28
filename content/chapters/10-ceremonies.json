@@ -8,6 +8,10 @@
       "kind": "opening",
       "blocks": [
         {
+          "type": "p",
+          "text": "Customs vary from place to place, and these accounts are from 2001. As you read, find out who the baby is named after, who carries the bride, and who washes the body when a woman dies."
+        },
+        {
           "type": "cartoon-title",
           "parts": [
             {
@@ -39,8 +43,8 @@
             "<b><r>hebulagol</r></b> get ready",
             "<b><r>cobbal</r></b> treat made of rice and honey",
             "<r>ñiiri (</r>pl. <b><r>ñi’e</r></b><r>)</r> cooked grain",
-            "<b><r>fewndagol</r></b> be present",
-            "<b><r>futuuɓe</r></b> relatives on one side",
+            "<b><r>fewndagol</r></b> be the right time (<b>saa’i on fewndike</b>, the time has come)",
+            "<b><r>futuuɓe</r></b> in-laws",
             "<b><r>feññinoowo</r></b> announcer",
             "<b><r>hunagol</r></b> explain one’s reason for coming",
             "<b><r>innitirgol</r></b> name after",
@@ -89,7 +93,7 @@
             "<b><r>ƴamugol</r></b> ask for a woman’s hand",
             "<b><r>toragol</r></b> beg",
             "<r>ɓoggol (</r>pl. <b><r>ɓoggi</r></b><r>)</r> rope",
-            "<b><r>si neeɓi seeɗa…</r></b> after a while…",
+            "<b><r>si neeɓii seeɗa…</r></b> after a while…",
             "<b><r>humpitagol</r></b> find out about",
             "<b><r>dewgal</r></b> marriage",
             "<b><r>haɓɓugol</r></b> tie",
@@ -98,36 +102,38 @@
             "<b><r>daneejo</r></b> white (<b>on</b> class)",
             "<b><r>raneere</r></b> white (<b>nden</b> class)",
             "<b><r>dadorgol</r></b> belt",
-            "<b><r>jomba</r></b> <r>(</r>sing. <b><r>jombaajo</r></b><r>)</r> bride",
+            "<b><r>tiggaare</r></b> veil",
+            "<b><r>jomba</r></b> <r>(</r>sing. <b><r>jombajjo</r></b><r>)</r> bride",
             "<b><r>fawugol</r></b> put on top of",
             "<b><r>dambugal</r></b> entrance",
             "<b><r>bambugol</r></b> carry on back",
             "<b><r>ɗowtugol</r></b> guide",
-            "<b><r>fellugol loowande</r></b> fire off a shot",
-            "<b><r>jiwo</r></b> virgin",
+            "<b><r>fellugol loowannde</r></b> fire off a shot",
+            "<b><r>jiwo</r></b> girl, young woman; here, “virgin”",
             "<b><r>hersingol</r></b> embarrass, shame",
-            "<b><r>kaŋŋe</r></b> gold"
+            "<b><r>kaŋŋe</r></b> gold",
+            "<b><r>miranji</r></b> <r>(sing.</r> <b><r>miran</r></b><r>)</r> dishes"
           ]
         },
         {
           "type": "story",
-          "text": "Si tawi <def>tiggugol</def> ngol hewtii, futuuɓe ɓen addora wudere haddeteende e dolokke <def>daneejo</def> e tigaare <def>raneere</def> e <def>dadorgol</def>. Fow aray ka suudu yaaye maa ka suudu yumma <def>jombaajo</def> on."
+          "text": "Si tawi <def>tiggugol</def> ngol hewtii, futuuɓe ɓen addora wudere haddeteende e dolokke <def>daneejo</def> e <def>tiggaare</def> <def>raneere</def> e <def>dadorgol</def>. Fow aray ka suudu yaaye maa ka suudu yumma <def>jombajjo</def> on."
         },
         {
           "type": "story",
-          "text": "Ɓe loota <def>jomba</def> on, ɓe ɓorna mo, ɓe <def>fawa</def> tigaare nden ka hoore makko. Tuma jombaajo on addaa haa ka <def>dambugal</def>, musiɓɓe gorko on ƴetta jombaajo on, <def>bamba</def> mo."
+          "text": "Ɓe loota <def>jomba</def> on, ɓe ɓorna mo, ɓe <def>fawa</def> tiggaare nden ka hoore makko. Tuma jombajjo on addaa haa ka <def>dambugal</def>, musiɓɓe gorko on ƴetta jombajjo on, <def>bamba</def> mo."
         },
         {
           "type": "story",
-          "text": "Tuma jombaajo on yaltinaa, ɓe <def>ɗowta</def> mo ka galle gorko makko on. Si ɓe hewtii ton, ɓe fija, ɓe ñaama."
+          "text": "Tuma jombajjo on yaltinaa, ɓe <def>ɗowta</def> mo ka galle gorko makko on. Si ɓe hewtii ton, ɓe fija, ɓe ñaama."
         },
         {
           "type": "story",
-          "text": "Si jombaajo on naatii ka suudu moodi makko, ɓe <def>fella loowande</def>. Bimbi, si ko o <def>jiwo</def>, futuuɓe ɓen ama ɓe weltoo. Ɓe inna, “O <def>hersinaali</def> mawɓe ɓen.”"
+          "text": "Si jombajjo on naatii ka suudu moodi makko, ɓe <def>fella loowannde</def>. Bimbi, si ko o <def>jiwo</def>, futuuɓe ɓen ama ɓe weltoo. Ɓe inna, “O <def>hersinaali</def> mawɓe ɓen.”"
         },
         {
           "type": "story",
-          "text": "Ɓe addida jombaajo on e conci e <def>kaŋŋe</def> e kaalisi e miranji e piiji buy. Si ɗun feƴƴi, ɓe ɗowtita mo ka galle moodi makko."
+          "text": "Ɓe addida jombajjo on e conci e <def>kaŋŋe</def> e kaalisi e <def>miranji</def> e piiji buy. Si ɗun feƴƴi, ɓe ɗowtita mo ka galle moodi makko."
         },
         {
           "type": "cartoon-title",
@@ -147,12 +153,13 @@
             "<b><r>qaburu</r></b> grave",
             "<b><r>berɗe</r></b> cemetery",
             "<b><r>juulugol</r></b> pray",
+            "<b><r>ɗoo yo</r></b> before",
             "<b><r>surrugol</r></b> bury"
           ]
         },
         {
           "type": "story",
-          "text": "Si mayde waɗii e galle, ko ko yimɓe ɓen wullata kon noddata kawtal ngal. Si mayde waɗi wanaa haaju ɓeynguure nden tun, ko <def>haaju</def> hoddiiɓe ɓen e saare nden fow. Yimɓe ɓen iwray <def>nokkeeli</def> ɗin fow. Si yimɓe ɓen arii, ko mawɓe ɓen lootata <def>furee</def> on. Si ko debbo maayi ko rewɓe ɓen lootata. Ko worɓe ɓen <def>jasata qaburu</def> on ka <def>berɗe</def>. Si qaburu on gaynama jaseede, furee on <def>juule</def> ɗoo yo o <def>surre</def>.",
+          "text": "Si mayde waɗii e galle, ko ko yimɓe ɓen wullata kon noddata kawtal ngal. Si mayde waɗii wonaa haaju ɓeynguure nden tun, ko <def>haaju</def> hoddiiɓe ɓen e saare nden fow. Yimɓe ɓen iwray <def>nokkeeli</def> ɗin fow. Si yimɓe ɓen arii, ko mawɓe ɓen lootata <def>furee</def> on. Si ko debbo maayi ko rewɓe ɓen lootata. Ko worɓe ɓen <def>jasata qaburu</def> on ka <def>berɗe</def>. Si qaburu on gaynaama jaseede, furee on <def>juulee</def> <def>ɗoo yo</def> o <def>surre</def>.",
           "dropCap": true
         }
       ]
@@ -218,7 +225,7 @@
         {
           "type": "phrases",
           "rows": [
-            ["Men torike on muññagol.", "We beg you to hold up."],
+            ["Men torike on muññagol.", "Please be strong."],
             ["Kori on muññike?", "Are you holding up?"],
             ["No yurmi!", "It’s sad!"],
             ["Yo Alla hinno mo yaafoo.", "May God forgive her/him."],
@@ -268,7 +275,7 @@
             ],
             [
               "Mi yahay ton.<br/>Mi yah<b>an</b>ay mo ton.",
-              "I’ll go there.<br/>I’ll go <b>for</b> him there. (I’ll go get him)."
+              "I’ll go there.<br/>I’ll go <b>for</b> him there. (I’ll go get him.)"
             ],
             [
               "Miɗo gollude.<br/>Miɗo goll<b>an</b>de mo.",
@@ -283,7 +290,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Ar<b>an</b>u deftere maa.", "Come get your book."]]
+          "rows": [["Ar<b>an</b> deftere maa.", "Come get your book."]]
         },
         {
           "type": "p",
@@ -308,7 +315,7 @@
             },
             {
               "type": "p",
-              "text": "You should bring a gift to naming ceremonies, weddings, funerals, etc. Cash is usually your best bet: it’s easy to carry, it’s always welcome, and you don’t have to worry about unintended symbolism. A thousand francs or two is usually appropriate."
+              "text": "You should bring a gift to naming ceremonies, weddings, funerals, etc. Cash is usually your best bet: it’s easy to carry, it’s always welcome, and you don’t have to worry about unintended symbolism. Ask a friend who knows the family what guests usually bring. If people are pooling money, ask how much and whom to give it to."
             }
           ]
         },
@@ -320,7 +327,7 @@
         },
         {
           "type": "p",
-          "text": "This infix is very widely used. It turns an idle, intransitive verb into a <i>causative</i> one."
+          "text": "This infix is very widely used. It is <i>causative</i>: it shows that someone makes something happen."
         },
         {
           "type": "examples",
@@ -379,7 +386,7 @@
           "type": "examples",
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
-            ["jalugol", "to laugh", "Himo jal<b>n</b>i.", "He is funny."],
+            ["jalugol", "to laugh", "Himo jal<b>n</b>ii.", "He is funny."],
             ["aanugol", "to worry", "No aan<b>in</b>i.", "It’s worrying."]
           ]
         },
@@ -500,7 +507,7 @@
         },
         {
           "type": "p",
-          "text": "It also depends on the <i>aspect</i> of the verb: perfective (past actions) or imperfective (ongoing, habitual, or future actions)."
+          "text": "It also depends on the <i>aspect</i> of the verb: perfective (completed actions or states) or imperfective (ongoing, habitual, or future actions)."
         },
         {
           "type": "examples",
@@ -509,6 +516,10 @@
             ["gertogal hirs<b>aa</b>ngal", "a chicken that <b>was</b> slaughtered"],
             ["gertogal hirs<b>etee</b>ngal", "a chicken that <b>will be</b> slaughtered"]
           ]
+        },
+        {
+          "type": "p",
+          "text": "An <term>-ugol</term> verb has two imperfective participles. The one in <term>-oowo</term> is for someone who does something regularly, and the one in <term>-ayɗo</term> is for someone who is going to do it."
         },
         {
           "type": "p",
@@ -751,20 +762,6 @@
                 "text": "",
                 "kind": "word"
               }
-            ],
-            [
-              {
-                "text": "goɗɗo",
-                "kind": "word"
-              },
-              {
-                "text": "someone",
-                "kind": "english"
-              },
-              {
-                "text": "",
-                "kind": "word"
-              }
             ]
           ],
           "beside": 5
@@ -957,7 +954,7 @@
         },
         {
           "type": "p",
-          "text": "The end bracket (or definite article) is left off if the sentence is indefinite."
+          "text": "The end bracket (or definite article) is left off if the sentence is indefinite. It’s also often left off after a negative, as after <term>mi andaa</term>."
         },
         {
           "type": "examples",
@@ -1019,14 +1016,14 @@
                 ["tall Portos", ""],
                 ["solid car", ""],
                 ["good driver", ""],
-                ["black dog", ""],
+                ["black dog <en>(<b>ɓaleeru</b>)</en>", ""],
                 ["new teacher", ""],
                 ["big candle", ""],
                 ["short woman", ""],
-                ["white kitten", ""],
+                ["white kitten <en>(<b>danehun</b>)</en>", ""],
                 ["little jar", ""],
                 ["hungry girl", ""],
-                ["old clothes", ""],
+                ["old clothes <en>(<b>kiɗɗi</b>)</en>", ""],
                 ["skinny child", ""]
               ]
             },
@@ -1041,7 +1038,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "The word <b>goɗɗo</b> shouldn’t be confused with <b>gooto</b>. It is a <i>noun</i> meaning “someone” or “something.”"
+                  "text": "The word <b>goɗɗo</b> shouldn’t be confused with <b>gooto</b>. It is a <i>pronoun</i> meaning “someone” or “something.”"
                 },
                 {
                   "type": "phrase",
@@ -1070,7 +1067,7 @@
                 {
                   "type": "phrase",
                   "pular": "Mi hirsay <def>wonnge e ɗii na’i</def>.",
-                  "english": "I’ll slaughter <def>one of those cows</def>."
+                  "english": "I’ll slaughter <def>one of these cows</def>."
                 },
                 {
                   "type": "p",
@@ -1092,7 +1089,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "O yahi nookun goo.",
+                  "pular": "O yahi nokkun goo.",
                   "english": "He went somewhere (else)."
                 },
                 {
@@ -1121,17 +1118,17 @@
               "rows": [
                 [
                   "<caps>c</caps>",
-                  "conci wonnɗi ka siyon ɗin",
+                  "conci wonɗi ka siyon ɗin",
                   "the children who were going to town"
                 ],
                 ["", "cuuɗi ñappiraaɗi huɗo ɗin", "the child who was beaten at school"],
                 ["", "debbo arnooɗo gaa on", "the clothes in the bucket"],
                 ["", "galle dariiɗe ka tumbo saare ɗen", "the cow to be slaughtered tomorrow"],
-                ["", "laawol yahangol Labe ngol", "the goat tied up outside"],
-                ["", "mbeewa humaamba ka yaasi mban", "the house built in the middle of town"],
+                ["", "laawol yahayngol Labe ngol", "the goat tied up outside"],
+                ["", "mbeewa humaamba ka yaasi mban", "the family compound in the middle of town"],
                 ["", "nagge hirseteenge jango ngen", "the huts with thatch roofs"],
-                ["", "ndiyan wonnɗan ka woyndu ɗan", "the kid who stole my money"],
-                ["", "ñiiri wonnɗi ka nder fayande ɗin", "the people who are going to Dalaba"],
+                ["", "ndiyan wonɗan ka woyndu ɗan", "the kid who stole my money"],
+                ["", "ñiiri wondi ka nder fayande ndin", "the people who are going to Dalaba"],
                 ["", "payane waɗorɗe naseele ɗen", "the pots filled with medicine"],
                 ["", "paykoy yahaynookoy ka saare koy", "the rice in the pot"],
                 ["", "paykun piyaakun ka lekkol kun", "the road to Labe"],
@@ -1151,7 +1148,7 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["the dog that bit me", "bareeru ƴakkunoondu lan ndun"],
+                ["the dog that had bitten me", "bareeru ƴakkunoondu lan ndun"],
                 ["the teacher who will come next year", ""],
                 ["the trail to Somba", ""],
                 ["the children playing under the tree", ""],
@@ -1172,28 +1169,32 @@
               "type": "matching",
               "columns": ["mark", "prompt", "match"],
               "rows": [
-                ["", "ɓoggol ngol mi humirno mbeewa mban ngol", "the kid I kicked out of class"],
+                ["", "ɓoggol ngol mi humirnoo mbeewa mban ngol", "the kid I kicked out of class"],
                 ["", "debbo mo araali hanki on", "the book I gave you"],
-                ["", "debbo mo mi jaɓɓoytoono Conakry on", "the story I heard on the radio"],
-                ["", "deftere nde hoolunoɗammi nden", "the student that didn’t get up"],
-                ["", "deftere nde mi jonnuma nden", "the water you washed the house with"],
+                ["", "debbo mo mi jaɓɓoytonoo Conakry on", "the story I heard on the radio"],
+                ["", "deftere nde hollunoɗaa mi nden", "the student that didn’t get up"],
+                ["", "deftere nde mi jonnu maa nden", "the water you washed the house with"],
                 ["", "dontonal ngal hirsaaka ngal", "the woman I was to meet in Conakry"],
-                ["", "goreeɓe an ɓe mi wonduno ka lycée ɓen", "the book you showed me"],
+                ["", "goreeɓe an ɓe mi wondunoo ka lycée ɓen", "the book you showed me"],
                 ["", "jiwo mo jonnunoomi deftere on", "the cow you brought us"],
-                ["", "kaalisi mo mi ñawlunoma on", "the friends I went to lycée with"],
-                ["", "kaydi ndi jonnuɗammi ndin", "the stick I beat the dog with"],
-                ["", "laɓarki ki mi fembortono kin", "the girl I gave the book to"],
+                ["", "kaalisi mo mi ñawluno maa on", "the friends I went to lycée with"],
+                ["", "kaydi ndi jonnuɗaa mi ndin", "the stick I beat the dog with"],
+                ["", "laɓarki ki mi femboraynoo kin", "the girl I gave the book to"],
                 ["", "lekkoljo mo immaaki on", "the money I lent you"],
                 ["", "nagge nge addannoɗon men ngen", "the monkey that didn’t die"],
-                ["", "ndiyan ɗan lootirɗa suudu ndun ɗan", "the paper you gave me"],
+                ["", "ndiyan ɗan lootirɗaa suudu ndun ɗan", "the paper you gave me"],
                 ["", "paykun kun mi yaltini ka klaas kun", "the razor I used to shave with"],
                 [
                   "",
-                  "sawru ndu mi piiruno bareeru ndun ndun",
+                  "sawru ndu mi piirunoo bareeru ndun ndun",
                   "the rooster that wasn’t slaughtered"
                 ],
-                ["", "taalol ngol mi heɗino ka radio ngol", "the rope I had tied the goat up with"],
-                ["", "waandu ndu mayaali ndun", "the woman that didn’t come yesterday"]
+                [
+                  "",
+                  "taalol ngol mi heɗinoo ka radio ngol",
+                  "the rope I had tied the goat up with"
+                ],
+                ["", "waandu ndu maayaali ndun", "the woman that didn’t come yesterday"]
               ]
             }
           ],
@@ -1208,8 +1209,8 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["deftere", "deftere nde mi jonnuma nden"],
-                ["gertogal", "gertogal ngal mi jonnuma ngal"],
+                ["deftere", "deftere nde mi jonnu maa nden"],
+                ["gertogal", "gertogal ngal mi jonnu maa ngal"],
                 ["dolokke", ""],
                 ["kaalisi", ""],
                 ["barehun", ""],
@@ -1222,14 +1223,14 @@
             },
             {
               "type": "instructions",
-              "text": "Again."
+              "text": "Now switch from “I gave you” to “you gave me.”"
             },
             {
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["leemunneere", "leemunneere nde okkuɗammi nden"],
-                ["laɓi", "laɓi ki okkuɗammi kin"],
+                ["leemunneere", "leemunneere nde okkuɗaa mi nden"],
+                ["laɓi", "laɓi ki okkuɗaa mi kin"],
                 ["jiwo", ""],
                 ["ñaariiru", ""],
                 ["ñiiri", ""],
@@ -1300,7 +1301,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "The same dogs killed both of these goats.",
+                  "prompt": "The same dogs killed these two goats.",
                   "answers": [""]
                 },
                 {
@@ -1320,7 +1321,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "We drink the same water as you.",
+                  "prompt": "We drink the same water.",
                   "answers": [""]
                 },
                 {
@@ -1328,7 +1329,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "We dreamt the same dream last night.",
+                  "prompt": "We dreamt the same dream last night. <en>(<b>hoyɗugol</b> = to dream)</en>",
                   "answers": [""]
                 },
                 {
@@ -1339,6 +1340,35 @@
             }
           ],
           "instructions": "Translate the following into Pular."
+        },
+        {
+          "type": "exercise",
+          "id": "infixes-in-the-readings",
+          "title": "Infixes in the readings",
+          "instructions": "Find each of these words in the readings. What does the infix <b>-an-</b> or <b>-in-</b> add to its meaning?",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "hebulanagol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "feññinoowo",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "teddinira",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "hersinaali",
+                  "answers": [""]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
@@ -1416,6 +1446,6 @@
   ],
   "english": "Naming ceremonies, weddings, and funerals.",
   "footnotes": [
-    "Blessings (<b>du’aa</b>) all begin with <b>Yo Alla…</b> The appropriate response is always <b>Aamiina</b> (so be it)."
+    "Many blessings (<b>du’aa</b>) begin with <b>Yo Alla…</b> The usual response is <b>Aamiina</b> (so be it)."
   ]
 }
