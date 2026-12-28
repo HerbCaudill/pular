@@ -11,7 +11,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Ka fulawa",
+              "pular": "Ka fulawaa",
               "english": "In the countryside"
             }
           ]
@@ -72,7 +72,8 @@
             ["woɗɗugol", "be far"],
             ["ɓadagol", "be near"],
             ["yiltagol", "turn back"],
-            ["lumbugol", "cross (river, village)"]
+            ["lumbugol", "cross (river, village)"],
+            ["majjugol", "get lost"]
           ]
         },
         {
@@ -103,7 +104,11 @@
           "rows": [
             ["nano", "left"],
             ["ñaamo", "right"],
-            ["telen", "towards"]
+            ["telen", "towards"],
+            ["ka sengo ñaamo", "on the right"],
+            ["no yeeso ton", "it’s up ahead"],
+            ["haa", "until, as far as"],
+            ["ontuma", "then"]
           ]
         },
         {
@@ -116,21 +121,25 @@
           "type": "phrases",
           "rows": [
             ["Ko Tensira mi faalaa yahude.", "I want to go to Tensira."],
-            ["Ko honno mi yahirta Tensira?", "How do I get to Tensira?"],
-            ["Miɗo ɗaɓɓitude laawol Tensira.", "I’m looking for the road to Tensira."],
+            ["Ko honno mi yaarata Tensira?", "How do I get to Tensira?"],
+            ["Miɗo ɗaɓɓude laawol Tensira.", "I’m looking for the road to Tensira."],
             ["No woɗɗi?", "Is it far?"],
             ["No woɗɗi.", "It is far."],
             ["Woɗɗaa.", "It is not far."],
-            ["Ko haa honto?", "To what point?"],
+            ["Ko haa honto?", "How far?"],
             ["Jokku ngol laawol ɗoo.", "Follow this road here."],
             ["Selir ka ñaamo.", "Turn right."],
             ["Selir ka nano.", "Turn left."],
-            ["Yahu hara a selaali.", "Go without turning."],
+            ["Yahu hara a selaali.", "Go straight ahead."],
             ["Ko honno ɗoo innetee?", "What is this place called?"],
             ["Ko honto nii?", "Where am I?"],
             ["Mi majjii.", "I’ve gotten lost."],
             ["Yo Alla welnu laawol ngol.", "May God make your path easy."]
           ]
+        },
+        {
+          "type": "p",
+          "text": "<term>A majju?</term>, in this chapter’s title, means “Are you lost?” It is a short past form that asks whether something has happened."
         },
         {
           "type": "heading",
@@ -143,10 +152,11 @@
           "columns": ["pular", "english"],
           "rows": [
             ["buruure <n>nden</n>", "bush"],
-            ["fulawa <n>on</n>", "countryside"],
+            ["fulawaa <n>on</n>", "countryside"],
             ["traawo <n>on</n>", "public road (from “travaux publics”)"],
             ["laawol <n>ngol</n>", "road, path"],
             ["ɗatal <n>ngal</n>", "path"],
+            ["ɗate-cele <n>ɗen</n>", "crossroads"],
             ["hoɗo <n>ngon</n>", "village"],
             ["fello <n>ngon</n>", "hill, mountain"],
             ["caangol <n>ngol</n>", "river"],
@@ -165,7 +175,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["farmasii <n>on</n>", "pharmacy"],
-            ["garwatiir <n>on</n>", "taxi park"],
+            ["gaar watiir <n>on</n>", "taxi park"],
             ["restoran <n>on</n>", "restaurant"],
             ["", "etc."]
           ]
@@ -244,7 +254,7 @@
             ["wayaasugol", "to travel"],
             ["yaawugol", "to be quick"],
             ["neeɓugol", "to take a long time"],
-            ["keldugol", "to be solid or in good condition"],
+            ["kelɗugol", "to be solid or in good condition"],
             ["paanugol", "to break down (car, etc.)"],
             ["muññagol", "to be patient"],
             ["tampugol", "to suffer"]
@@ -262,13 +272,13 @@
             ["Ko oto hombo woni e yahude Labe?", "Which car is going to Labé?"],
             ["Ko Labe mi yahata.", "I’m going to Labé."],
             ["Mi yoɓay pilaasi ɗiɗi.", "I’ll pay for two seats."],
-            ["Oto on heewi?", "Is the car full?"],
+            ["Oto on no heewi?", "Is the car full?"],
             ["On siwaa yahude?", "Will it be a while before you leave?"],
             ["Ko kilyanɓe njelo manki?", "How many more passengers do you need?"],
             ["En yahay kisan?", "Will we leave immediately?"],
             ["Mi hoolaaki ɗun.", "Yeah, right."],
             ["Paasi on ko jelu?", "How much is the fare?"],
-            ["Kun sakun yoɓetaake.", "I shouldn’t have to pay for that little bag."],
+            ["Kun saakun yoɓetaake.", "I shouldn’t have to pay for that little bag."],
             ["Ko ka hakkunde mi wonata.", "I’ll sit in the middle."],
             ["Mahen.", "Let’s go."]
           ]
@@ -465,7 +475,7 @@
         },
         {
           "type": "p",
-          "text": "You will notice that the weak vowels <term>i</term> and <term>u</term> are often swallowed when a verb receives an infix:"
+          "text": "The vowels <term>i</term> and <term>u</term> are often swallowed when a verb receives an infix. Sometimes only part of the infix is left: in <term>artugol</term>, <term>-it-</term> has become <term>-t-</term>, and in <term>iwrugol</term>, <term>-ir-</term> has become <term>-r-</term>. In <term>selirgol</term> the infix is whole, but the <term>u</term> of <term>-ugol</term> has dropped out. That’s why the command is <term>Selir!</term>"
         },
         {
           "type": "examples",
@@ -483,9 +493,13 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["Ko honto mi jooɗ<b>or</b>taa?", "Whereabouts will I sit?"],
+            ["Ko honto jooɗ<b>or</b>taa?", "Whereabouts will you sit?"],
             ["O cipp<b>or</b>i doy.", "He got down carefully."]
           ]
+        },
+        {
+          "type": "p",
+          "text": "With some active verbs, <term>-or-</term> adds the idea of “along” or “some of”: <term>naɓorgol</term>, take along; <term>okkorgol</term>, give some of."
         },
         {
           "type": "heading",
@@ -526,7 +540,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Hii-hi, mi neldi ma pompiteeri.",
+              "pular": "Hii-hi, mi neldii ma pompiteeri.",
               "english": "I brought you potatoes."
             },
             {
@@ -535,7 +549,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko weltaare mi maranimaa.",
+              "pular": "Ko weltaare mi maran maa.",
               "english": "I saved you some happiness."
             },
             {
@@ -554,7 +568,7 @@
           "rows": [
             ["<b>moƴƴa</b>", "well", "<b>Oo ɗoo defay moƴƴa.</b>", "He cooks well."],
             ["<b>tinna</b>", "quickly", "<b>Yahu tinna!</b>", "Go quickly!"],
-            ["<b>kisan</b>", "immediately", "<b>O yalti kisan.</b>", "He left immediately."],
+            ["<b>kisan</b>", "immediately", "<b>O yaltii kisan.</b>", "He left immediately."],
             [
               "<b>karahan</b>",
               "with difficulty",
@@ -581,7 +595,7 @@
             [
               "<b>wayrugol</b>",
               "to be a long time since",
-              "<b>Mi wayrii maa yi’ude.</b>",
+              "<b>Mi wayrii ma yi’ude.</b>",
               "I haven’t seen you for a while."
             ],
             [
@@ -610,7 +624,7 @@
         },
         {
           "type": "p",
-          "text": "The verb <term>ɓurugol</term> is used to make comparisons. By itself, it means “to be better.”"
+          "text": "The verb <term>ɓurugol</term> is used to make comparisons. It means “to be more.” By itself it often means “to be better,” but it can also mean “bigger,” depending on the context."
         },
         {
           "type": "examples",
@@ -726,7 +740,8 @@
                 {
                   "prompt": "taksi/kaar; yaawugol",
                   "answers": [
-                    "Taksi no ɓuri kaar yaawude. <caps>(A taxi is quicker than a bus.)</caps>"
+                    "Taksi no ɓuri kaar yaawude. <caps>(A taxi is quicker than a bus.)</caps>",
+                    "Taksi e kaar no fota yaawude. <caps>(A taxi is as quick as a bus.)</caps>"
                   ]
                 },
                 {
@@ -750,7 +765,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "moto/welo; uuyugol",
+                  "prompt": "moto/welo; uuyugol <en>(go at top speed)</en>",
                   "answers": [""]
                 },
                 {
@@ -766,7 +781,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Pullo/Sosoojo; yeeyugol",
+                  "prompt": "Fatu/Binta; yeeyugol",
                   "answers": [""]
                 },
                 {
@@ -806,7 +821,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "All vehicles leave only when full (and we do mean full). There are no fixed schedules."
+                  "text": "All vehicles leave only when full (and we do mean full). There are no fixed schedules. On some main routes you can arrange a pickup in advance."
                 },
                 {
                   "type": "p",
@@ -814,7 +829,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "As a rule, fares are fixed. You will, however, need to bargain with the boys in the <i>gare voiture</i> who handle your bags, on the price for oversized or unusual luggage (e.g. bikes). A single reasonably-sized bag should cost nothing."
+                  "text": "As a rule, fares are fixed. You will, however, need to bargain with the boys in the <i>gare voiture</i> who handle your bags, on the price for oversized or unusual luggage (e.g. bikes). Ask whether the fare includes your bag."
                 }
               ]
             }
@@ -1007,7 +1022,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Don’t be afraid, we won’t have an accident.",
+                  "prompt": "Don’t be afraid, we won’t get lost.",
                   "answers": [""]
                 },
                 {
@@ -1115,7 +1130,7 @@
               ]
             }
           ],
-          "instructions": "Ask a native Pular speaker to explain the difference in nuance between the following words with and without the <b>-it-</b> infix."
+          "instructions": "Explain the difference in nuance between the following words with and without the <b>-it-</b> infix. If you know a Pular speaker, ask them."
         },
         {
           "type": "exercise",
@@ -1196,7 +1211,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandagol</b>; the gift is <b>fandaare nden</b>)."
+                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaari ndin</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandagol</b>; the gift is <b>fanda</b>)."
                 },
                 {
                   "type": "phrase",
@@ -1205,12 +1220,12 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ɓe fandii lan gertogal.",
+                  "pular": "Ɓe fandike lan gertogal.",
                   "english": "They gave me a chicken (to take home)."
                 },
                 {
                   "type": "p",
-                  "text": "If you are going from a town to a village, take items that aren’t readily available in the <b>fulawa</b>: bread, tea, sugar, kola nuts, candy. Sardines and other canned things are well received; so is cash. In return you may be given peanuts, fonio, rice, or even a chicken or a goat if they really like you."
+                  "text": "If you are going from a town to a village, take items that aren’t readily available in the <b>fulawaa</b>: bread, tea, sugar, kola nuts, candy. Sardines and other canned things are well received; so is cash. In return you may be given peanuts, fonio, rice, or even a chicken or a goat if they really like you."
                 },
                 {
                   "type": "p",
@@ -1223,7 +1238,7 @@
                 {
                   "type": "phrase",
                   "pular": "Ko teddungal mo’on.",
-                  "english": "Out of respect to you."
+                  "english": "Out of respect for you."
                 },
                 {
                   "type": "p",
@@ -1241,8 +1256,8 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ko min weltike.",
-                  "english": "It is I who is pleased."
+                  "pular": "Ko min weltii.",
+                  "english": "I’m the one who’s pleased."
                 },
                 {
                   "type": "phrase",
@@ -1282,7 +1297,7 @@
               "art": "map-labe"
             }
           ],
-          "instructions": "The following map shows some of the highlights of the city of Labe. Give directions in Pular for someone wanting to go:"
+          "instructions": "The following map shows some of the highlights of the city of Labe around 2000. Give directions in Pular for someone wanting to go:"
         },
         {
           "type": "exercise",
@@ -1307,7 +1322,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "O hooti. <en>(welo)</en>",
+                  "prompt": "O hootii. <en>(welo; <b>hootugol</b> = go home)</en>",
                   "answers": [""]
                 }
               ]
@@ -1360,7 +1375,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Fowto.",
+                  "prompt": "Fowto. <en>(<b>fowtagol</b> = rest)</en>",
                   "answers": [""]
                 }
               ]
@@ -1371,7 +1386,7 @@
               "blocks": [
                 {
                   "type": "proverb",
-                  "pular": "Wayno waynito ko daɓɓere fannda.",
+                  "pular": "Waynoo waynitoo ko ɗaɓɓere fanda.",
                   "english": "Too many goodbyes mean you’re waiting for a gift."
                 }
               ]
@@ -1394,7 +1409,7 @@
                   ]
                 },
                 {
-                  "prompt": "Artir e oto an on.",
+                  "prompt": "Artir oto an on.",
                   "answers": [""]
                 },
                 {

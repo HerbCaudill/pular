@@ -39,8 +39,8 @@
         "english": "Hand-woven cloth is prettier than white cotton."
       },
       {
-        "accept": ["Pullo no ɓuri Sosoojo yeeyude.", "Sosoojo no ɓuri Pullo yeeyude."],
-        "english": "A Pullo sells more than a Soussou."
+        "accept": ["Fatu no ɓuri Binta yeeyude.", "Binta no ɓuri Fatu yeeyude."],
+        "english": "Fatou sells more than Binta."
       },
       {
         "accept": ["Alfa no ɓuri Bubakar gollude.", "Bubakar no ɓuri Alfa gollude."],
@@ -90,7 +90,7 @@
       { "accept": ["Ko Pita mi yahata."] },
       { "accept": ["Paasi Maali on ko jelu?", "Paasi on ko jelu haa Maali?"] },
       { "accept": ["On siwaa yahude?", "En siwaa yahude?"] },
-      { "accept": ["Oto on heewi?", "Oto on heewii?"] },
+      { "accept": ["Oto on no heewi?", "Oto on heewii?"] },
       { "accept": ["Mi yoɓay pilaasi tati; mahen.", "Mi yoɓay pilaasi tati; yahen."] }
     ]
   },
@@ -104,7 +104,7 @@
       { "accept": ["Paykun maa kun no huli reedu.", "Ɓiɗɗo maa no huli reedu."] },
       { "accept": ["Mi suusataa taku."] },
       { "accept": ["Miɗo huli ɓeyngu maa.", "Mi suusataa ɓeyngu maa."] },
-      { "accept": ["Wata a hulu, en heɓataa kasaara.", "Wata a hulu, men heɓataa kasaara."] },
+      { "accept": ["Wata a hulu, en majjataa.", "Wata a hulu, men majjataa."] },
       { "accept": ["Miɗo huli wata o wujju kaalisi an.", "Miɗo huli wata o wujju kaalisi an on."] }
     ]
   },
@@ -139,12 +139,12 @@
     "modes": ["compare"],
     "languages": ["english"],
     "answers": [
-      { "accept": ["to assist"] },
+      { "accept": ["to help with part of the work", "to assist"] },
       { "accept": ["to quench one’s thirst"] },
       { "accept": ["to finish off something already started"] },
       { "accept": ["to think something over", "to reflect"] },
-      { "accept": ["to cut across"] },
-      null,
+      { "accept": ["to cut up; to cross", "to cut across"] },
+      { "accept": ["to add more"] },
       { "accept": ["to become"] }
     ]
   },
@@ -238,7 +238,7 @@
   "another-way-to-give-instructions": {
     "modes": ["exact"],
     "answers": [
-      { "accept": ["A artiray e oto an on."], "english": "You will come back in my car." },
+      { "accept": ["A artiray oto an on."], "english": "You will bring back my car." },
       {
         "accept": ["A adday mbuuɗi makko jango."],
         "english": "You will bring his money tomorrow."

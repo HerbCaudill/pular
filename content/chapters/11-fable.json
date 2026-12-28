@@ -790,7 +790,7 @@
               "columns": ["prompt", "answer"],
               "rows": [
                 [
-                  ["Miɗo yahude ka fulawa.", "Hari miɗo yahude ka fulawa."],
+                  ["Miɗo yahude ka fulawaa.", "Hari miɗo yahude ka fulawaa."],
                   [
                     "<caps>I am going to the country.</caps>",
                     "<caps>I was going to the country.</caps>"

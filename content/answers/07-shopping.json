@@ -227,7 +227,7 @@
       { "accept": ["Ɗee leemunneeje welaa."], "english": "These oranges don’t taste good." },
       { "accept": ["Mi hirtotaako ka makko."], "english": "I won’t eat dinner at his place." },
       {
-        "accept": ["Mi yarataa ndiyan ka fulawa."],
+        "accept": ["Mi yarataa ndiyan ka fulawaa."],
         "english": "I won’t drink the water in the countryside."
       },
       { "accept": ["Ndiyan soodetaake ka saare."], "english": "Water isn’t bought in town." }

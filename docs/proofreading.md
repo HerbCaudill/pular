@@ -29,6 +29,9 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **kotoo**, “older brother”, not koto, and **siina**, “co-wife”, not siinaa
 - **neenegootooɓe** have the same mother, and **baabagootooɓe** have the same father but different mothers.
 - **jeegoo**, “six”. Counting people, five to nine are **njowo, njeegoo, njeeɗiɗo, njeetato** and **njeenayo**, and the tens change too: **cappanɗe tato e njowo**. **Noogayo** is for exactly twenty people; otherwise it is **noogay e njowo**.
+- **fulawaa**, “countryside”; **gaar watiir**, “taxi park”; **ɗate-cele**, “crossroads”; **kelɗugol**, “be solid”; **saaku**, “bag”, and so **kun saakun**; and **neldaari ndin** and **fanda**, the two kinds of gift
+- **ɗaɓɓugol laawol** for asking the way, because **ɗaɓɓitugol** is for something you had and lost; and **mi yaarata** for “how do I get to”
+- **artirgol**, “bring back”, as in “Artir oto an on”
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -65,10 +68,9 @@ The answers in `content/answers` were written in December 2026, and no native sp
 
 These answers are the least certain:
 
-- **hitaande aroore**, “next year”; **heɓugol kasaara**, “have an accident”; and **Susu**, the language, which is what Herb remembers hearing
+- **hitaande aroore**, “next year”, and **Susu**, the language, which is what Herb remembers hearing
 - **neene** for a mother’s sister or a father’s other wife, and **soro** for the father of one
 - “This field” is **mban ngesa** in the New Testament but **mbaa ngesa** by the book’s rule
-- **ɓeyditugol** has no answer, because no source has it
 
 ## Judgment calls
 
@@ -85,6 +87,8 @@ The sources don't settle these, so each follows what seemed most likely, or what
 - **Anglee** for “English”, which was also spelled Angele, Angle and anglee
 - **Seetare** for the village in the “directions” cartoons, which was also spelled Setaare
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.
+- **traawo**, “public road”, although Barrie’s dictionary has tarawo
+- “Mi taƴiri bireedi on kii laɓi”, with the short ending. Barrie’s grammar has it only inside a longer sentence, so taƴirii may be right too.
 - **siyon** for siyooru, in the exercise “Mixed demonstratives”
 - **mbasan** for basan, though Barrie's grammar has basan
 - **Almaami on felli mo** for “Almaamii felli mo”, in the oral history
