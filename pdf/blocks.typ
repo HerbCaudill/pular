@@ -276,7 +276,7 @@
   let ruled = item.rules != "none"
   let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else {
     // a table with many columns needs the room for its words
-    (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else if small { 5pt } else { 7.5pt }, if ruled { 4.4pt } else { 1.6pt })
+    (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else if small { 5pt } else if ruled { 7.5pt } else { 6pt }, if ruled { 4.4pt } else { 1.6pt })
   }
   let rows = item
     .rows
