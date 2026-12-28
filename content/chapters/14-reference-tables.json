@@ -1908,6 +1908,7 @@
         },
         {
           "type": "table",
+          "roomy": true,
           "rules": {
             "columns": {
               "double": [3]

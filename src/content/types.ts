@@ -108,6 +108,8 @@ export type Block =
       beside?: number
       wide?: true
       margin?: true
+      /** Give its cells more space than other tables' in the PDFs. */
+      roomy?: true
     }
   | { type: "cartoon-title"; parts: { pular: Markup; english?: Markup }[] }
   | {

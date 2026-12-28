@@ -273,8 +273,8 @@
     }
   }
   let ruled = item.rules != "none"
-  let (x, y) = if small { (4pt, 3.2pt) } else {
-    (if in-margin { 2pt } else if count > 8 { 3.6pt } else { 6pt }, if ruled { 3.4pt } else { 1.6pt })
+  let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else if small { (5.5pt, 4.4pt) } else {
+    (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else { 7.5pt }, if ruled { 4.4pt } else { 1.6pt })
   }
   let rows = item
     .rows

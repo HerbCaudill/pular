@@ -29,3 +29,5 @@ Lines in a table are hairlines unless its `rules` say otherwise. They follow the
 A cell's `shade` is `true` for the usual tint, `"hatch"` where there is no such form, and `"dark"` in tables that the 2001 book shades in three steps: dark, then the usual tint, then white.
 
 The rows of column headings at the top of a table stay in view on the web while the rows under them scroll, and are repeated on each page of the PDFs that a long table runs on to. Tables in the margin are left alone.
+
+A table with `"roomy": true` has more space inside its cells in the PDFs than the others do. The web ignores it.
