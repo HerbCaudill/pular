@@ -45,7 +45,7 @@ export function GrammarTable(
             isHeading(cell) &&
               isColumnHeadings(block.rows, index) &&
               row.some(it => !isHeading(it) && it.text !== "") &&
-              "pb-2",
+              "pb-2.25",
             // a row with a brace of its own starts a new group
             !ruled && index > 0 && row.some(isBrace) && "pt-4",
             // the table's own top line scrolls away, so held headings bring theirs

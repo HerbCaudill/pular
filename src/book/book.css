@@ -131,7 +131,7 @@
     font-family: var(--font-condensed);
     font-size: 0.75rem;
     font-weight: var(--weight-label);
-    line-height: 1.05; /* a heading's lines are set tightly, as in the printed book */
+    line-height: 0.9; /* a heading's lines are set tightly, leaving just clear of its capitals */
     letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
     text-transform: uppercase;
   }
