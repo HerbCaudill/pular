@@ -24,9 +24,6 @@
 /// The square that marks a list item.
 #let square-marker = box(baseline: -.16em, rect(width: .28em, height: .28em, fill: ink))
 
-/// The chapter whose footnotes `inline` should look in.
-#let current-footnotes = state("footnotes", ())
-
 /// How large Fira Sans is set beside Gentium, so that their lowercase letters are the same height.
 /// The web edition's `--sans-beside-serif` in src/book/book.css is the same.
 #let beside-serif = .86em
@@ -70,8 +67,7 @@
       )))
       h(2pt, weak: true)
     } else if tag == "fn" {
-      let id = int(node.attributes.id)
-      context footnote(inline(current-footnotes.get().at(id - 1), voice: "condensed"))
+      footnote(inline(node.note, voice: "condensed"))
     } else if tag == "page" {
       let target = label(node.attributes.to)
       context link(target, numbering(

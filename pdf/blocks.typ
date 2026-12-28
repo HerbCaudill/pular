@@ -7,6 +7,10 @@
 #let book = json("/pdf/.build/book.json")
 #let art-path(name) = "/pdf/.build/art/" + name + ".svg"
 
+/// The margins above and below the text.
+#let page-top = 42pt
+#let page-bottom = 62pt
+
 /// Start a new page unless there is this much room left on this one. An empty block that size moves
 /// to the next page by itself, so nothing has to look up its own position.
 #let need-room(height) = {
@@ -326,8 +330,8 @@
 #let balanced(units, n: 2, gutter: 18pt, below-title: none, reserve: 0pt) = layout(size => context {
   let width = (size.width - gutter * (n - 1)) / n
   let heights = units.map(unit => measure(width: width, unit.body).height)
-  let full = page.height - 42pt - 62pt
-  let bottom = full + 42pt
+  let full = page.height - page-top - page-bottom
+  let bottom = full + page-top
   let here-left = if below-title == none { bottom - here().position().y } else {
     full - 66pt - reserve - measure(width: size.width, below-title).height
   }
@@ -656,6 +660,9 @@
   body
 }
 
+/// The space between two items of a list.
+#let list-gap = 6pt
+
 #let render(item, chapter) = {
   let kind = item.type
   if kind == "heading" {
@@ -663,9 +670,14 @@
   } else if kind == "p" {
     if item.at("dropCap", default: false) { drop-cap(item.text) } else { par(inline(item.text)) }
   } else if kind == "list" {
-    list(indent: 4pt, body-indent: 6pt, spacing: 6pt, marker: square-marker, ..item.items.map(entry => inline(
+    let body = list(indent: 4pt, body-indent: 6pt, spacing: list-gap, marker: square-marker, ..item.items.map(entry => inline(
       entry,
     )))
+    block(
+      above: if item.at("joinsPrevious", default: false) { list-gap } else { auto },
+      below: if item.at("joinsNext", default: false) { list-gap } else { auto },
+      body,
+    )
   } else if kind == "note" { note(item, chapter) } else if kind == "examples" {
     examples(item)
   } else if kind == "table" {
@@ -733,11 +745,13 @@
 /// Something with no height that stays with what follows it.
 #let anchored(body) = block(sticky: true, above: 0pt, below: 0pt, height: 0pt, body)
 
-/// Lay blocks out in order, putting a table that sits `beside` its text in a second column.
-#let render-all(blocks, chapter) = {
+/// Lay blocks out in order, putting a table that sits `beside` its text in a second column. `before`
+/// makes something to put ahead of the block at an index.
+#let render-all(blocks, chapter, before: index => none) = {
   let index = 0
   let notes = ()
   while index < blocks.len() {
+    before(index)
     let item = blocks.at(index)
     index += 1
     let next = if index < blocks.len() { blocks.at(index).type }
@@ -864,7 +878,6 @@
 })
 
 #let chapter-opening(chapter) = {
-  current-footnotes.update(chapter.at("footnotes", default: ()))
   if "contents" in chapter and chapter.contents.len() > 0 { chapter-contents(chapter) }
   if "number" in chapter { block(below: 10pt, running-label(chapter, scale: 1.35)) }
   set par(leading: .35em)
@@ -891,19 +904,74 @@
   })
 }))
 
+/// Make each item of a list a block of its own, spaced as before.
+#let split-lists(blocks) = blocks.map(item => if item.type != "list" { (item,) } else {
+  item.items.enumerate().map(((index, entry)) => (
+    type: "list",
+    items: (entry,),
+    joinsPrevious: index > 0,
+    joinsNext: index < item.items.len() - 1,
+  ))
+}).flatten()
+
+/// Text that runs on over pages of two columns, with the columns on its last page about as tall as each
+/// other. An empty block at the foot of that page, as wide as both columns, makes them that short.
+///
+/// The height comes from where the first block to start on the last page does, and from measuring the
+/// text from there on. Shortening the columns changes neither, so the layout settles.
+#let balanced-ending(blocks, chapter, width, gutter) = {
+  let starts = label(chapter.id + "/block-start")
+  let end = label(chapter.id + "/text-end")
+  let spacer(index) = context {
+    let ends = query(end)
+    if ends.len() == 0 { return }
+    let last-page = ends.first().location().page()
+    let first = query(starts).find(mark => mark.location().page() == last-page)
+    // the first page has the title and the map to make room for
+    if first == none or first.value != index or query(starts).first().location().page() == last-page { return }
+    let full = page.height - page-top - page-bottom
+    // what is left of a block that started on the page before
+    let carried = first.location().position().y - page-top
+    let rest = render-all(blocks.slice(index).filter(item => item.type != "note"), chapter)
+    // text too long for its columns is measured as filling them exactly
+    let fits(height) = measure(width: width, height: height, columns(2, gutter: gutter, {
+      block(height: carried, spacing: 0pt)
+      rest
+    })).height < height
+    // this block has to start in the first column still
+    let (low, high) = (calc.min(carried + 70pt, full), full)
+    if not fits(high) { return }
+    for _ in range(12) {
+      let middle = (low + high) / 2
+      if fits(middle) { high = middle } else { low = middle }
+    }
+    // a smaller one could fit at the foot of the page before
+    if full - high > 60pt {
+      place(bottom, scope: "parent", float: true, clearance: 0pt, block(height: full - high))
+    }
+  }
+  render-all(blocks, chapter, before: index => {
+    [#metadata(index)#starts]
+    spacer(index)
+  })
+  [#metadata("end")#end]
+}
+
 /// The introduction, in two columns as in the 2001 book. Its map belongs at the head of the second
-/// column, so it comes after the first topic: by then it no longer fits in the first one.
-#let in-two-columns(chapter, reach) = {
+/// column, so it comes after the first topic: by then it no longer fits in the first one. `width` is that
+/// of the two columns together.
+#let in-two-columns(chapter, width, reach) = {
+  let gutter = 20pt
   set page(columns: 2)
-  set columns(gutter: 20pt)
+  set columns(gutter: gutter)
   set text(hyphenate: true)
   set par(justify: true)
   place(top, scope: "parent", float: true, clearance: 16pt, block(width: 100%, chapter-opening(chapter)))
   let into-margin(item) = item.at("intoMargin", default: false)
   let blocks = chapter.sections.map(section => section.blocks).flatten()
-  let running = blocks.filter(item => not into-margin(item))
+  let running = split-lists(blocks.filter(item => not into-margin(item)))
   let second-topic = running.enumerate().filter(((_, item)) => item.type == "heading").at(1).at(0)
   render-all(running.slice(0, second-topic), chapter)
   for item in blocks.filter(into-margin) { art-into-margin(item, reach) }
-  render-all(running.slice(second-topic), chapter)
+  balanced-ending(running.slice(second-topic), chapter, width, gutter)
 }

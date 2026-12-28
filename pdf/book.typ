@@ -36,8 +36,8 @@
 #show: marginalia.setup.with(
   inner: (far: size.inner / 2, width: 0pt, sep: size.inner / 2),
   outer: (far: size.edge, width: size.note, sep: size.gap),
-  top: 42pt,
-  bottom: 62pt,
+  top: page-top,
+  bottom: page-bottom,
   book: true,
   // between one margin note and the next, clearly more than between the parts of one
   clearance: 28pt,
@@ -90,7 +90,8 @@
   if plain or chapter.at("number", default: 0) == 1 and chapter.kind == "competence" { counter(page).update(1) }
   counter(footnote).update(0)
   if plain {
-    in-two-columns(chapter, size.gap + size.note)
+    let reach = size.gap + size.note
+    in-two-columns(chapter, size.width - size.inner - reach - size.edge, reach)
     overview(book, size, running-foot)
   } else {
     chapter-opening(chapter)

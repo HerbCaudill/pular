@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process"
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"
 import { join, resolve } from "node:path"
 import { parseMarkup } from "../src/markup/parseMarkup"
+import type { Element, Inline } from "../src/markup/types"
 import { setPageLayout } from "./setPageLayout"
 
 /* Build the letter and A4 editions of the book from the same content files the web app reads. The
@@ -70,7 +71,7 @@ function readBook() {
   const chapters = readdirSync(folder)
     .filter(file => file.endsWith(".json"))
     .sort()
-    .map(file => parseText(JSON.parse(readFileSync(join(folder, file), "utf8"))))
+    .map(file => placeFootnotes(parseText(JSON.parse(readFileSync(join(folder, file), "utf8")))))
   const drawings = JSON.parse(readFileSync(join(root, "content/drawings.json"), "utf8"))
   const cover = parseText(JSON.parse(readFileSync(join(root, "content/cover.json"), "utf8")))
   return { chapters, cover, drawings }
@@ -89,6 +90,28 @@ function parseText(
   return Object.fromEntries(
     Object.entries(value).map(([name, item]) => [name, parseText(item, name)]),
   )
+}
+
+/**
+ * Give each footnote's mark the text of its note. Typst then knows how tall the notes are from its
+ * first pass, and it has only five passes to settle the layout.
+ */
+function placeFootnotes(
+  /** A chapter with its text parsed. */
+  chapter: unknown,
+): unknown {
+  const { footnotes = [] } = chapter as { footnotes?: Inline[][] }
+  const place = (value: unknown): unknown => {
+    if (Array.isArray(value)) return value.map(place)
+    if (value === null || typeof value !== "object") return value
+    const placed = Object.fromEntries(
+      Object.entries(value).map(([name, item]) => [name, place(item)]),
+    )
+    if (placed.tag !== "fn") return placed
+    const { id } = (value as Element).attributes ?? {}
+    return { ...placed, note: footnotes[Number(id) - 1] }
+  }
+  return place(chapter)
 }
 
 /** Properties that hold names rather than text. A grid's `columns` are names too. */
