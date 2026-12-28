@@ -774,7 +774,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Pular/Faransi; sattugol ekitaade",
+                  "prompt": "Pular/Faransi; sattugol ekkitaade",
                   "answers": [""]
                 },
                 {
@@ -1227,7 +1227,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "You can always give thanks by saying <b>on jaraama buy</b>; there are more effusive ways as well."
+                  "text": "You can always give thanks by saying <b>on jaaraama buy</b>; there are more effusive ways as well."
                 },
                 {
                   "type": "phrase",

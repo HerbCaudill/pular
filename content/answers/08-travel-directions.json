@@ -48,8 +48,8 @@
       },
       {
         "accept": [
-          "Faransi no ɓuri Pular sattude ekitaade.",
-          "Pular no ɓuri Faransi sattude ekitaade."
+          "Faransi no ɓuri Pular sattude ekkitaade.",
+          "Pular no ɓuri Faransi sattude ekkitaade."
         ],
         "english": "French is harder to learn than Pular."
       },
@@ -113,7 +113,7 @@
     "answers": [
       { "accept": ["Mi neeɓataa. Mi artay Labe jango."] },
       { "accept": ["O’o, mi andaa Pita."] },
-      { "accept": ["Hii-hi, mi yahay ton jango, si Alla jaɓi."] },
+      { "accept": ["Hii-hi, mi yahay ton jango, si Alla jaɓii."] },
       { "accept": ["Miɗo waawi Pular seeɗa tun."] },
       { "accept": ["Hii-hi, mi gollii Amerik."] },
       { "accept": ["O’o, pilaasi alaa!"] },

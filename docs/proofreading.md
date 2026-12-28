@@ -19,6 +19,11 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **laaɓal**, “cleanliness”, and **huunde**, “thing”, in the titles of Text 3 and Competence 9; and **piindi**, “flower”
 - **haaliree**, “speak”; **silɓadere**; and the long vowel of **biiniiri** and **ñaariiru** in their plurals, **biiniije** and **ñaariiji**
 - **Alla** in Pular, “Allah” in English; and **Saajo** and **Maamu**, not Sajo and Maamun
+- **jaaraama**, with a long first a, from **jaarugol**, “praise”. The 2001 edition had jaraama throughout, but no other source does.
+- The greetings **A waalii e jam?**, **On ñallii e jam?**, **On hiirii e jam?**, **On belike e jam?** and **Beloɗen e jam**; **Si Alla jaɓii**; **Alhamdulillaahi**; and **oo-o!** for “bye”
+- **yettugol**, “thank”, as in **Ko yettude Alla**, against **ƴettugol**, “take”
+- **salmingol**, “greet”; **ekkitagol**, “learn”; and **neeɓugol**, “take a long time”
+- **Ko honno** in questions, as in “Ko honno ɓeyngu maa waɗi?”, never Honno alone
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -70,6 +75,8 @@ The sources don't settle these, so each follows what seemed most likely, or what
 - **Aamiina** for “amen”, which was also spelled Amiina and Amina
 - **Ko honto mi heɓata farin?**, which was “heɓotoo”. The New Testament asks nearly the same question with heɓata.
 - **buudi on**, “papaya”. The university's dictionary has it as a plural, with ɗin, but the book treats it as one fruit.
+- **nani** at the end of a request, as in “A jaaraama, nani!”, which was naani. Barrie's grammar has it once, with a short a.
+- **Ko fii honɗun a waawataa Pular?**, “Why don’t you speak Pular?”, was put together from phrases elsewhere in the book.
 - **Anglee** for “English”, which was also spelled Angele, Angle and anglee
 - **Seetare** for the village in the “directions” cartoons, which was also spelled Setaare
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.

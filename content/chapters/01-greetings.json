@@ -11,7 +11,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Salminagol mawɓe",
+              "pular": "Salmingol mawɓe",
               "english": "Greeting an old person"
             }
           ]
@@ -24,7 +24,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Salminagol sukaajo",
+              "pular": "Salmingol sukaajo",
               "english": "Greeting a young person"
             }
           ]
@@ -60,7 +60,7 @@
             },
             {
               "type": "p",
-              "text": "As in French, older people, authority figures, and strangers are referred to in the plural. In Pular this also applies when referring to someone in the third person; when referring to your father, for instance, you would say respectfully “they are sleeping” rather than “he is sleeping.”"
+              "text": "Use <b>on</b> when you greet several people, or to show respect to one person, especially an elder. Use <b>a</b> with friends and people you know well. It’s like French <i>vous</i> and <i>tu</i>, except that you’ll hear <b>a</b> more often than <i>tu</i>. Pular also uses the plural when referring to someone in the third person; when referring to your father, for instance, you would say respectfully “they are sleeping” rather than “he is sleeping.”"
             },
             {
               "type": "p",
@@ -82,14 +82,14 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["A jaraama.", "I greet you."],
-            ["On jaraama.", "I greet you.<br/>[plural or respectful]"],
-            ["Tanaa alaa?", "Is there no evil?"],
+            ["A jaaraama.", "Hello; thank you.<br/>(literally, “you are praised”)"],
+            ["On jaaraama.", "Hello; thank you.<br/>[plural or respectful]"],
+            ["Tanaa alaa?", "Is everything OK?<br/>(literally, “is there no evil?”)"],
             ["Jam tun.", "Peace only."],
             ["No wa’i?", "What’s up?"],
-            ["No marsude?", "Ça marche?"],
-            ["No marsude seeɗa.", "Ça marche un peu."],
-            ["No marsude fota.", "Ça marche bien."]
+            ["No marsude?", "How’s it going?"],
+            ["No marsude seeɗa.", "It’s going OK."],
+            ["No marsude fota.", "It’s going well."]
           ]
         },
         {
@@ -105,17 +105,17 @@
             ["Tanaa alaa gaa?", "Is there no evil here? <fn id=\"2\"/>"],
             ["Ɓeynguure nden no e jam?", "Is the family well?"],
             ["Fayɓe ɓen no e jam?", "Are the children well?"],
-            ["Boobo on no selli?", "Is your baby healthy?"],
-            ["Honno ɓeyngu maa waɗi?", "How is your wife doing?"],
+            ["Boobo on no selli?", "Is the baby healthy?"],
+            ["Ko honno ɓeyngu maa waɗi?", "How is your wife doing?"],
             ["Golle ɗen?", "[And your] work?"],
             ["Paykoy koy?", "[And] the children?"],
-            ["A walli e jam?", "Did you sleep in peace?"],
+            ["A waalii e jam?", "Did you sleep in peace?"],
             ["On belike e jam?", "Did you sleep in peace? [respectful]"],
-            ["On ñalli e jam?", "Have you spent the day in peace?"],
-            ["On hiiri e jam?", "Have you spent the evening in peace?"],
+            ["On ñallii e jam?", "Have you spent the day in peace?"],
+            ["On hiirii e jam?", "Have you spent the evening in peace?"],
             ["Hiɗa e jam?", "Are you well?"],
             ["Kori hiɗon e jam?", "I hope you are well? [respectful]"],
-            ["Onon le?", "And you?"]
+            ["An le? Onon le?", "And you?"]
           ]
         },
         {
@@ -129,8 +129,8 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Hiɓe e jam.", "They are well."],
-            ["Ko ƴettude Alla.", "Thanks be to God."],
-            ["Alhamdullilahi.", "Thanks be to God."]
+            ["Ko yettude Alla.", "Thanks be to God."],
+            ["Alhamdulillaahi.", "Thanks be to God."]
           ]
         },
         {
@@ -148,14 +148,14 @@
             ["En bimbi.", "See you in the morning."],
             ["En ontuma.", "See you later."],
             ["En ñalorma.", "See you later today."],
-            ["En kiikiiɗe.", "See you this afternoon."],
+            ["En kiikiiɗe.", "See you this evening."],
             ["En jemma.", "See you tonight."],
-            ["Si Alla jaɓi.", "God willing."],
-            ["A jaraama, naani?", "Thanks, hear?"],
+            ["Si Alla jaɓii.", "God willing."],
+            ["A jaaraama, nani?", "Thanks, hear?"],
             ["Ñallen e jam.", "Let’s pass the day in peace."],
             ["Hiiren e jam.", "Let’s pass the evening in peace."],
             ["Waalen e jam.", "Let us sleep well."],
-            ["Ɓeloɗen e jam.", "Let us sleep well. [respectful]"]
+            ["Beloɗen e jam.", "Let us sleep well. [respectful]"]
           ]
         },
         {
@@ -172,7 +172,7 @@
             ["Eyyo.<fn id=\"4\"/>", "Yes."],
             ["O’o.", "No."],
             ["O’owooye.", "No."],
-            ["A jaraama.", "Thank you."],
+            ["A jaaraama.", "Thank you."],
             ["Awa.", "OK."],
             ["Accee hakkee.", "Please excuse me."]
           ]
@@ -190,7 +190,7 @@
             ["Mi waawataa Pular buy.", "I don’t speak much Pular."],
             ["Miɗo waawi Pular seeɗa tun.", "I speak Pular small-small."],
             ["Mi faamaali.", "I don’t understand."],
-            ["Miɗo ekitaade.", "I am learning."]
+            ["Miɗo ekkitaade.", "I am learning."]
           ]
         }
       ]
@@ -539,7 +539,7 @@
                 "kind": "text"
               },
               {
-                "text": "<term>l</term>ekki <en>(tree)</en>",
+                "text": "<term>l</term>eggal <en>(tree)</en>",
                 "kind": "text"
               },
               {
@@ -711,7 +711,7 @@
                 "kind": "form"
               },
               {
-                "text": "te<term>n</term>ure",
+                "text": "ca<term>ny</term>on",
                 "kind": "text"
               },
               {
@@ -825,7 +825,7 @@
                 "kind": "text"
               },
               {
-                "text": "<term>t</term>eew <en>(meat)</en>",
+                "text": "<term>t</term>eewu <en>(meat)</en>",
                 "kind": "text"
               },
               {
@@ -949,7 +949,7 @@
         },
         {
           "type": "p",
-          "text": "Pular is written the way it is pronounced. The orthography used in this book was adopted in 1966 at a UNESCO conference in Bamako, and abides by the principle of one symbol/one sound.",
+          "text": "Pular is written the way it is pronounced. The orthography used in this book was recommended by a UNESCO conference in Bamako in 1966 and adopted by Guinea in 1988. It has one symbol for each sound.",
           "dropCap": true
         },
         {
@@ -958,7 +958,7 @@
         },
         {
           "type": "p",
-          "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>ng</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
+          "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>ng</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. A final <term>n</term> also has this <term>ng</term> sound, as in <term>jam tun</term>. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
         },
         {
           "type": "p",
@@ -966,7 +966,7 @@
         },
         {
           "type": "p",
-          "text": "Double vowels (<b>aa</b>, <b>ee</b>, etc.) indicate a long vowel; double consonants (<b>bb</b>, <b>cc</b>, etc.) indicate a stressed consonant. These differences are very important in Pular and can be frustratingly subtle for the beginner."
+          "text": "Double vowels (<b>aa</b>, <b>ee</b>, etc.) indicate a long vowel; double consonants (<b>bb</b>, <b>cc</b>, etc.) indicate a consonant held longer. These differences are very important in Pular and can be frustratingly subtle for the beginner."
         },
         {
           "type": "p",
@@ -978,7 +978,7 @@
         },
         {
           "type": "p",
-          "text": "There are other writing systems for Pular in use; the correspondences are listed in the above table. Most Fulɓe use a form of Arabic script to write Pular; if you need to communicate in writing with people, and feel up to a challenge, have someone teach you the letters. It’s not that hard and it can earn you a lot of respect."
+          "text": "The table also lists other spellings, such as <i>bh</i>, <i>dh</i>, and <i>yh</i> from an older alphabet. Many Fulɓe write Pular in a form of Arabic script; if you need to write to people, and feel up to a challenge, have someone teach you the letters. It’s not that hard and it can earn you a lot of respect."
         }
       ]
     },
@@ -1021,7 +1021,7 @@
             },
             {
               "type": "p",
-              "text": "Often older men pray while walking home around sunset. They cannot interrupt their prayer, and will answer a greeting with a nod or a grunt. If you see someone walking home holding prayer beads and with their lips moving, you may greet them by smiling, nodding, or clasping your hands together in front of your chest."
+              "text": "Often older men pray while walking home around sunset. They won’t break off to talk, but may answer with a nod or a murmur. If you see someone walking home holding prayer beads and with their lips moving, you may greet them by smiling, nodding, or clasping your hands together in front of your chest."
             }
           ]
         },
@@ -1070,11 +1070,11 @@
                   "answers": []
                 },
                 {
-                  "prompt": "moƴƴa <en>(well [adv.])</en><br/>moƴƴaa <en>(bad [adj.])</en>",
+                  "prompt": "moƴƴa <en>(well [adv.])</en><br/>moƴƴaa <en>(it’s not good)</en>",
                   "answers": []
                 },
                 {
-                  "prompt": "yettugol <en>(to greet)</en><br/>ƴettugol <en>(to take)</en>",
+                  "prompt": "yettugol <en>(to thank)</en><br/>ƴettugol <en>(to take)</en>",
                   "answers": []
                 },
                 {
@@ -1128,7 +1128,7 @@
               ]
             }
           ],
-          "instructions": "Have someone pronounce the following sets of words; notice the stressed/non-stressed consonants (b/bb, etc.), long/short vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
+          "instructions": "Have someone pronounce the following sets of words; notice the short/long consonants (b/bb, etc.), short/long vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. Start with sets 1, 2, 11, and 13. (Don’t worry about the meaning of the words, just their pronunciation.)"
         },
         {
           "type": "exercise",
@@ -1142,13 +1142,13 @@
                 ["d", "En ontuma.", "How’s the family?"],
                 ["", "Jam tun.", "Did you sleep well?"],
                 ["", "Tanaa alaa?", "What’s up?"],
-                ["", "A ñalli e jam?", "See you later."],
+                ["", "A ñallii e jam?", "See you later."],
                 ["", "Ɓeynguure nden?", "Yes."],
                 ["", "No wa’i?", "Have you spent the day in peace?"],
                 ["", "On belike e jam?", "Peace only."],
                 ["", "En bimbi.", "God willing."],
                 ["", "Hii-hi.", "Is everything OK?"],
-                ["", "Si Alla jaɓi.", "See you in the morning."]
+                ["", "Si Alla jaɓii.", "See you in the morning."]
               ]
             }
           ],
@@ -1186,7 +1186,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "<b>Si Alla jaɓi</b> means “God willing” (literally, “If God accepts”) and is a common response to “see you tomorrow” or other assertions about the future. Even the firmest of arrangements with someone will always have this caveat."
+                  "text": "<b>Si Alla jaɓii</b> means “God willing” (literally, “If God accepts”) and is a common response to “see you tomorrow” or other assertions about the future. Even the firmest of arrangements with someone will always have this caveat."
                 },
                 {
                   "type": "heading",
@@ -1195,7 +1195,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "If you replace another volunteer, you will soon learn what a remarkable human being they were. In particular you will be told that they spoke Pular like a native-born Pullo, even if all they could say was <b>jaraama</b>. Here are some appropriate responses to the question “Why don’t you speak Pular?”"
+                  "text": "If you replace another volunteer, you will soon learn what a remarkable human being they were. In particular you will be told that they spoke Pular like a native-born Pullo, even if all they could say was <b>jaaraama</b>. Here are some appropriate responses to the question “Why don’t you speak Pular?” (<b>Ko fii honɗun a waawataa Pular?</b>)"
                 },
                 {
                   "type": "phrase",
@@ -1204,18 +1204,18 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Miɗo ekitaade.",
+                  "pular": "Miɗo ekkitaade.",
                   "english": "I’m learning."
                 },
                 {
                   "type": "phrase",
-                  "pular": "Muñño, neebata mi waawa.",
+                  "pular": "Muñño, neeɓataa mi waawa.",
                   "english": "Be patient, I’ll learn soon."
                 },
                 {
                   "type": "phrase",
-                  "pular": "Miɗo ekitaade haala Faransi taho.",
-                  "english": "I need to learn French first."
+                  "pular": "Miɗo ekkitaade haala Faransi taho.",
+                  "english": "I’m learning French first."
                 }
               ]
             }
@@ -1250,11 +1250,11 @@
                 },
                 {
                   "type": "p",
-                  "text": "The Fulɓe are not as strict with women as other Islamic societies; women are not segregated from men in day-to-day life, and they are not required to cover their heads or faces."
+                  "text": "The Fulɓe are devout Muslims, but women and men mix freely in day-to-day life, and women are not required to cover their heads or faces."
                 },
                 {
                   "type": "p",
-                  "text": "In general, in the Fuuta as in most of the world, women have a harder time than men getting respect and being taken seriously outside traditional feminine roles. Although white women receive more respect simply for being white, and in some cases are treated as honorary men, they will still likely find that they are accorded less respect than their male peers."
+                  "text": "In general, in the Fuuta as in most of the world, women have a harder time than men getting respect and being taken seriously outside traditional feminine roles. Women volunteers will likely find that they are accorded less respect than their male peers."
                 }
               ]
             },
@@ -1350,6 +1350,6 @@
     "Said upon arriving at s/o’s home or place of work.",
     "Have a native speaker say <b>o’o</b> (no) and then <b>oo-o</b> (goodbye) to see the difference in intonation.",
     "Northern Fuuta Jallon; Senegal.",
-    "The palatal <b>ñ</b> is usually written <b>ɲ</b>; this is the glyph adopted by the Bamako conference. We have chosen to go against convention here for three reasons: ❶ because American learners are more likely to be familiar with the <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ɲ</b> mixed up with <b>ŋ</b>."
+    "The palatal <b>ñ</b> is officially <b>ɲ</b> in Guinea. We go against convention here for three reasons: ❶ because American learners are more likely to know <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ɲ</b> mixed up with <b>ŋ</b>."
   ]
 }

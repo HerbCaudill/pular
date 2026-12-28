@@ -505,9 +505,9 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>A</b> jaraama.", "Hello. (familiar)"],
-            ["<b>On</b> jaraama.", "Hello. (respectful)"],
-            ["<b>On</b> jaraama.", "Hello. (to two or more people)"]
+            ["<b>A</b> jaaraama.", "Hello. (familiar)"],
+            ["<b>On</b> jaaraama.", "Hello. (respectful)"],
+            ["<b>On</b> jaaraama.", "Hello. (to two or more people)"]
           ]
         }
       ]

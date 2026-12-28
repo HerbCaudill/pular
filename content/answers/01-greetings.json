@@ -18,10 +18,10 @@
     "answers": [
       { "accept": ["En ontuma."] },
       { "accept": ["Golle ɗen?", "Golle ɗen no marsude?", "Golle ɗen no e jam?"] },
-      { "accept": ["Ko ƴettude Alla.", "Alhamdullilahi."] },
+      { "accept": ["Ko yettude Alla.", "Alhamdulillaahi."] },
       { "accept": ["No marsude?", "No wa’i?"] },
       { "accept": ["En jemma."] },
-      { "accept": ["A jaraama.", "On jaraama.", "Albarka."] },
+      { "accept": ["A jaaraama.", "On jaaraama.", "Albarka."] },
       { "accept": ["Boobo on no selli?", "Boobo on no e jam?"] },
       { "accept": ["Fayɓe ɓen no e jam?", "Paykoy koy?", "Paykoy koy no e jam?", "Fayɓe ɓen?"] },
       { "accept": ["Oo-o!"] }
@@ -30,7 +30,7 @@
   "fill-in-the-blanks": {
     "modes": ["compare"],
     "answers": [
-      { "accept": ["A jaraama", "On jaraama"] },
+      { "accept": ["A jaaraama", "On jaaraama"] },
       { "accept": ["alaa"] },
       { "accept": ["Jam tun"] },
       { "accept": ["tun"] },
@@ -40,7 +40,7 @@
       { "accept": ["seeɗa", "fota"] },
       { "accept": ["Awa", "Oo-o"] },
       { "accept": ["en ñalorma", "en ontuma"] },
-      { "accept": ["Alla jaɓi"] }
+      { "accept": ["Alla jaɓii"] }
     ]
   },
   "write-your-own": {
@@ -48,12 +48,12 @@
     "answers": [
       {
         "accept": [
-          "Binnta: On jaraama, Moodi Aliu.\nAliu: A jaraama, Binnta. Tanaa alaa?\nBinnta: Jam tun. On belike e jam?\nAliu: Jam tun. Boobo on no selli?\nBinnta: Ko ƴettude Alla. Ɓeynguure nden no e jam?\nAliu: Jam tun.\nBinnta: Awa, en ontuma, si Alla jaɓi."
+          "Binnta: On jaaraama, Moodi Aliu.\nAliu: A jaaraama, Binnta. Tanaa alaa?\nBinnta: Jam tun. On belike e jam?\nAliu: Jam tun. Boobo on no selli?\nBinnta: Ko yettude Alla. Ɓeynguure nden no e jam?\nAliu: Jam tun.\nBinnta: Awa, en ontuma, si Alla jaɓii."
         ]
       },
       {
         "accept": [
-          "Bobo: A jaraama, Susan. No wa’i?\nSusan: A jaraama, Bobo. No marsude. An le?\nBobo: No marsude seeɗa. Golle ɗen?\nSusan: Jam tun. Ɓeynguure nden no e jam?\nBobo: Hiɓe e jam. Awa, en jango!\nSusan: En jango, si Alla jaɓi."
+          "Bobo: A jaaraama, Susan. No wa’i?\nSusan: A jaaraama, Bobo. No marsude. An le?\nBobo: No marsude seeɗa. Golle ɗen?\nSusan: Jam tun. Ɓeynguure nden no e jam?\nBobo: Hiɓe e jam. Awa, en jango!\nSusan: En jango, si Alla jaɓii."
         ]
       }
     ]
