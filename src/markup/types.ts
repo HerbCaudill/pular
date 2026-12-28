@@ -5,6 +5,7 @@ export type Tag =
   | "br"
   | "caps"
   | "def"
+  | "email"
   | "en"
   | "fn"
   | "fr"

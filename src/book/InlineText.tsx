@@ -91,6 +91,12 @@ const renderElement = (
           {inside}
         </Link>
       )
+    case "email":
+      return (
+        <a href={`mailto:${children.join("")}`} className="book-reference">
+          {inside}
+        </a>
+      )
     case "web":
       return inside
     case "print":

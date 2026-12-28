@@ -18,6 +18,7 @@ The text of the book: `cover.json` for the cover and one JSON file per chapter. 
 | `<blank w="12"/>`                     | A gap to fill in, `w` characters wide; may hold an answer |
 | `<fn id="1"/>`                        | A mark for the chapter's nth footnote                     |
 | `<page to="food/the-stative"/>`       | A page number in print, a link on the web                 |
+| `<email>`                             | An email address, which opens a message to it             |
 | `<print>`, `<web>`                    | Wording for one edition only                              |
 
 Write `&amp;`, `&lt;` and `&gt;` for those characters.

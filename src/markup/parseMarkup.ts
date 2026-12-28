@@ -59,6 +59,7 @@ const TAGS = new Set<Tag>([
   "br",
   "caps",
   "def",
+  "email",
   "en",
   "fn",
   "fr",

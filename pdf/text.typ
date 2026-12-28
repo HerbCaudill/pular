@@ -89,6 +89,8 @@
         if node.attributes.to.starts-with("introduction") { "i" } else { "1" },
         ..counter(page).at(target),
       ))
+    } else if tag == "email" {
+      link("mailto:" + node.children.join(), context small(weight: bold-weight(), hyphenate: false, inside(voice: small-voice)))
     } else { panic("No style for " + tag) }
   }
 }
