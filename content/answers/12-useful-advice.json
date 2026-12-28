@@ -18,6 +18,7 @@
   },
   "review-strange-plurals": {
     "modes": ["compare", "exact"],
+    "languages": ["english", "pular"],
     "answers": [
       { "accept": ["wife"] },
       { "accept": ["ɓeynguuli"] },

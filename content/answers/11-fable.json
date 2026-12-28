@@ -73,6 +73,7 @@
   },
   "past-sentences": {
     "modes": ["compare", "exact", "compare"],
+    "languages": ["english", "pular", "english"],
     "answers": [
       { "accept": ["He is very lucky.", "She is very lucky.", "He has a lot of luck."] },
       { "accept": ["Hari himo ɗuuɗi arsike.", "Himo ɗuuɗunoo arsike."] },

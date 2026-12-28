@@ -31,6 +31,7 @@ Each exercise is listed by its id. Its `answers` are in reading order, one for e
 - `accept` lists the wordings to take as right, in plain text. The reader is shown the first. Capitals, punctuation, English contractions and a “Hii-hi” or “O’o” at the start make no difference, and a missing hook or apostrophe is right but pointed out.
 - `english` is what it means, for exercises that ask for a translation too.
 - `modes` says how to judge the exercise's answers: `exact` if there is only one right answer, `compare` if there could be others, so that the reader sees ours beside theirs, or `example` if everyone's is different. Two or more take turns, as when each question has a line for Pular and one for English. An answer can have a `mode` of its own.
+- `languages` says what the answers are written in, `pular` or `english`, if they aren’t all in Pular. Two or more take turns. English is shown in small handwritten capitals, as `<caps>` sets it in the samples.
 - `paragraphs` makes all the empty lines of a cell or question one answer.
 - `solution` is the answer to an exercise with nowhere to write.
 

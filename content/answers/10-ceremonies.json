@@ -124,6 +124,7 @@
   },
   "my-one-and-only": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["wootu"] },
       { "accept": ["one price"] },

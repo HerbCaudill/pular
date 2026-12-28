@@ -1,4 +1,4 @@
-import type { AnswerMode, KeyAnswer } from "@/content/types"
+import type { AnswerLanguage, AnswerMode, KeyAnswer } from "@/content/types"
 
 /** A place in an exercise for the reader to write. */
 export type Slot = {
@@ -16,6 +16,8 @@ export type AnswerSlot = Slot & {
   number: number
   /** How it is judged. */
   mode: AnswerMode
+  /** What it is written in. */
+  language: AnswerLanguage
   /** Our answer, if we have one. */
   answer: KeyAnswer | null
   /** Whether answers here can need the letters that most keyboards lack. */

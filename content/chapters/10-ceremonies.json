@@ -1252,8 +1252,8 @@
               "type": "grid",
               "columns": ["prompt", "answer", "answer"],
               "rows": [
-                ["bareeru", "wooturu", "one dog"],
-                ["ndiyan", "gootan", "the same water"],
+                ["bareeru", "wooturu", "<caps>one dog</caps>"],
+                ["ndiyan", "gootan", "<caps>the same water</caps>"],
                 ["coggu", "", ""],
                 ["ñande", "", ""],
                 ["woofoonde", "", ""],

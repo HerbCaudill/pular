@@ -51,6 +51,9 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--foreground);
   --color-destructive: var(--destructive);
+  --color-right-answer: var(--right-answer);
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
   --color-border: var(--border);
   --color-input: var(--border);
   --color-ring: var(--ring);
@@ -84,6 +87,11 @@
   --hover: #e9efea;
   --selected: #dbe7de;
   --found: #fbe58a;
+  --right-answer: #27834f;
+  --button: #d9e7dd;
+  --button-hover: #c6d9cc;
+  --ink: #1f4e9e; /* what the reader writes */
+  --pencil: #6b736d; /* our answer beside it */
 }
 
 @layer base {

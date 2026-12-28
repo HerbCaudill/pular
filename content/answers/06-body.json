@@ -30,6 +30,7 @@
   },
   "matching": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["l"] },
       { "accept": ["buttock"] },

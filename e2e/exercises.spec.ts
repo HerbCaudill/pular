@@ -17,7 +17,12 @@ const lettering = (
 ) =>
   text.evaluate(element => {
     const style = getComputedStyle(element)
-    return { family: style.fontFamily, size: parseFloat(style.fontSize) }
+    return {
+      family: style.fontFamily,
+      size: parseFloat(style.fontSize),
+      case: style.textTransform,
+      weight: style.webkitTextStrokeWidth,
+    }
   })
 
 test("marks answers as they are written, and still has them on the next visit", async ({
@@ -33,6 +38,37 @@ test("marks answers as they are written, and still has them on the next visit", 
   await expect(page.getByLabel("Right")).toBeVisible()
   await page.reload()
   await expect(fields.nth(0)).toHaveValue("sappo e ɗiɗi")
+})
+
+test("writes English answers in the same small capitals as the book's", async ({ page }) => {
+  await page.goto("/places-things#one-goat-many-goats")
+  const goats = exercise(page, "places-things/one-goat-many-goats")
+  const [pular, english] = [goats.getByRole("textbox").nth(0), goats.getByRole("textbox").nth(1)]
+  await english.fill("the goats are in the field")
+  const sample = await lettering(goats.getByText("The pens are on the table."))
+  expect(await lettering(english)).toEqual(sample)
+  expect(await lettering(pular)).toEqual(await lettering(goats.getByText("Karambi ɗin")))
+  await english.blur()
+  await expect(goats.getByLabel("Right")).toBeVisible()
+})
+
+test("marks an answer and gives ours without taking another line", async ({ page, isMobile }) => {
+  await page.goto("/places-things#one-goat-many-goats")
+  const goats = exercise(page, "places-things/one-goat-many-goats")
+  const field = goats.getByRole("textbox").nth(0)
+  const before = (await field.boundingBox())!
+  await field.fill("Be’i ɗin")
+  await field.blur()
+  const mark = (await goats.getByLabel("Not quite").boundingBox())!
+  expect(mark.y).toBeGreaterThanOrEqual(before.y)
+  expect(mark.y + mark.height).toBeLessThanOrEqual(before.y + before.height)
+  expect(mark.x).toBeLessThan(before.x + before.width / 2)
+
+  await goats.getByRole("button", { name: "Show answers" }).click()
+  const ours = (await goats.getByText("Be’i ɗin no ka ngesa.").boundingBox())!
+  const clear = ours.x >= mark.x + mark.width || ours.y >= mark.y + mark.height
+  expect(clear).toBe(true)
+  if (!isMobile) expect((await field.boundingBox())!.height).toBe(before.height)
 })
 
 test("puts a special letter where the cursor is", async ({ page }) => {

@@ -1724,7 +1724,7 @@
               "type": "matching",
               "columns": ["mark", "prompt", "answer", "match"],
               "rows": [
-                ["h", "hondu", "finger", "<i>gite</i>"],
+                ["h", "hondu", "<caps>finger</caps>", "<i>gite</i>"],
                 ["", "fowre", "", "<i>ƴi’e</i>"],
                 ["", "howru", "", "<i>toni</i>"],
                 ["", "jungo", "", "<i>teppe</i>"],

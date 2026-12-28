@@ -116,6 +116,7 @@
   },
   "baby-please-dont-go": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["Wata on yahu fijugol ka yaasi."] },
       {

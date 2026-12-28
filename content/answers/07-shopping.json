@@ -16,6 +16,7 @@
   },
   "plural-demonstratives": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["ɓee"] },
       { "accept": ["these old people", "these elders", "these parents"] },

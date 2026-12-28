@@ -82,7 +82,7 @@ describe("answering an exercise", () => {
     type(first, "En ontuma kadi")
     fireEvent.blur(first)
     expect(screen.queryByLabelText("Not quite")).not.toBeInTheDocument()
-    expect(screen.getByText("Compare:")).toBeInTheDocument()
+    expect(screen.getByText("En ontuma.")).toBeInTheDocument()
   })
 
   it("matches a prompt with the answer that is pressed", () => {
@@ -97,7 +97,8 @@ describe("answering an exercise", () => {
     const [first] = show("family", "fun-with-numbers-part-1")
     type(first, "sappo")
     fireEvent.click(screen.getByRole("button", { name: "Show answers" }))
-    expect(screen.getAllByText("Answer:").length).toBeGreaterThan(10)
+    expect(screen.getByText("cappande nay e tati")).toBeInTheDocument()
+    expect(screen.getByText("nogay e ɗiɗi")).toBeInTheDocument()
     fireEvent.click(screen.getByRole("button", { name: "Clear mine" }))
     expect(first.value).toBe("")
     fireEvent.click(screen.getByRole("button", { name: "Undo clear" }))

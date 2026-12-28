@@ -216,6 +216,9 @@ export type DrawingBlank = {
  */
 export type AnswerMode = "exact" | "compare" | "example"
 
+/** What an answer is written in, which decides how its handwriting looks. */
+export type AnswerLanguage = "pular" | "english"
+
 /** What the answer key says about one place to write. */
 export type KeyAnswer = {
   /** The wordings to accept, in plain text; the reader is shown the first. */
@@ -230,6 +233,8 @@ export type KeyAnswer = {
 export type ExerciseKey = {
   /** How its answers are judged; more than one take turns, as when each row has Pular then English. */
   modes: AnswerMode[]
+  /** What its answers are written in, if not all in Pular; more than one take turns too. */
+  languages?: AnswerLanguage[]
   /** Treats all the empty lines of a cell or question as one answer. */
   paragraphs?: true
   /** One for each place to write, in reading order, or null where we have no answer to give. */

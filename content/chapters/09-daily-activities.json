@@ -801,7 +801,9 @@
               "items": [
                 {
                   "prompt": "En yahay nde Alansara on juulaa.",
-                  "answers": ["We’ll go as soon as the mid-afternoon prayers are done."]
+                  "answers": [
+                    "<caps>We’ll go as soon as the mid-afternoon prayers are done.</caps>"
+                  ]
                 },
                 {
                   "prompt": "O yi’ay mo tuma o yahi ton.",

@@ -328,9 +328,11 @@
     font-size: inherit;
     font-weight: inherit;
   }
-  .book-answer-line .book-caps {
+  :is(.book-answer-line .book-caps, .book-hand-english) {
     font-size: 0.7em;
     letter-spacing: 0.04em;
+    text-transform: uppercase;
+    -webkit-text-stroke: 0.022em; /* smaller letters need thicker strokes to look as heavy */
   }
   /* The drawings' own attributes are for print. Here the dots keep their size at any scale. */
   [data-drawing] .blank {
@@ -346,7 +348,6 @@
     display: inline-block;
     max-width: 100%;
     min-height: 1.3em;
-    text-align: center;
     vertical-align: baseline;
     line-height: 1.1;
   }
@@ -366,6 +367,7 @@
     flex: 1;
     min-width: 0;
     padding: 0 0.25rem;
+    font-size: 1.5rem;
     line-height: var(--field-line);
     overflow-wrap: anywhere;
     white-space: pre-wrap;
@@ -377,16 +379,102 @@
       )
       0 0 / 4px var(--field-line);
   }
-  .book-blank-field,
-  .book-drawing-field {
-    min-width: 100%;
+  /* writing stands as far above its line as in the examples, which have the line as a border */
+  .book-field > :is(textarea, .book-field-flow) {
+    top: -2px;
+  }
+  /* the smaller capitals would sit higher in a line of their own than beside the larger writing */
+  .book-field > .book-hand-english {
+    padding-top: 0.2em;
+  }
+  /* beside it, their own line box would hang below the line's and make it taller */
+  .book-field-flow .book-hand-english {
+    line-height: 1;
+  }
+  /* What the reader wrote, its mark, and our answer at the other end of the line. */
+  .book-field-flow {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    pointer-events: none; /* the field is under it */
+  }
+  .book-field-copy {
+    max-width: 100%;
+    &:has(.book-mark) {
+      padding-right: 1.25rem;
+    }
+  }
+  .book-field-flow > :last-child:not(:first-child) {
+    max-width: 100%;
+    margin-left: auto;
+    white-space: pre-line;
+  }
+  .book-field-flow[data-several-lines] > :last-child {
+    width: 100%;
+  }
+
+  /* In a gap they are set in the middle together, or at the left where the gap heads a line. */
+  .book-blank-flow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    column-gap: 0.25em;
     white-space: pre;
   }
+  .book-blank-matching {
+    display: block;
+    padding: 0 0.25rem;
+    font-size: 1.5rem;
+    line-height: calc(2.25rem - 2px);
+    .book-blank-flow {
+      flex-wrap: nowrap; /* only a letter or two */
+      justify-content: flex-start;
+      column-gap: 0.12em;
+    }
+  }
+  .book-blank-field {
+    min-width: 0.6em;
+    max-width: 100%;
+    text-align: inherit;
+    &:only-child {
+      flex: 1;
+      text-align: center;
+    }
+    .book-blank-matching & {
+      text-align: left;
+    }
+  }
+
+  .book-mark {
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    flex: none;
+    margin-left: 0.3rem;
+    vertical-align: -0.2rem;
+  }
+  .book-blank-flow .book-mark {
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-left: 0;
+    align-self: center;
+  }
+  .book-drawing-field .book-mark {
+    position: absolute;
+    right: 0;
+    bottom: 0.1rem;
+    pointer-events: none;
+  }
+
   .book-drawing-field {
     flex: none; /* longer answers run on past the line */
+    min-width: 100%;
+    white-space: pre;
     padding: 0 0.1em;
     &[data-judged] {
-      padding-right: 1.2rem; /* room for the tick or the cross */
+      padding-right: 1.4rem; /* room for the tick or the cross */
     }
     /* a field cuts its text off at the edge, and the slanted letters lean past the end of theirs */
     > span:first-child {
@@ -397,7 +485,13 @@
   /* a gap can be no wider than its line, and past that the text scrolls */
   .book-blank-field > span {
     display: block;
+    padding-right: 0.2em; /* for the slant, as in a drawing */
     overflow: hidden;
+  }
+  /* Holds a gap open. A minimum width wouldn't count toward the width of the table it is in. */
+  .book-blank-width {
+    display: block;
+    max-width: 100%;
   }
   :is(.book-field, .book-blank-field, .book-drawing-field) > :is(input, textarea) {
     position: absolute;
@@ -410,10 +504,17 @@
     border-radius: 0.25rem 0.25rem 0 0;
     background: none;
     outline: none;
+    color: var(--ink);
     font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
     text-align: inherit;
     overflow-wrap: inherit;
     white-space: inherit;
+  }
+  .book-pencil,
+  .book-pencil.book-pencil > input {
+    color: var(--pencil);
   }
   /* A tint shows the place without a box around it, which the lines would run into. */
   :is(.book-field, .book-blank-field, .book-drawing-field) > :is(input, textarea):focus {

@@ -11,7 +11,7 @@ export function exerciseSlots(
   /** What to save its answers under, such as `food/no-its-not`. */
   address: string,
   /** Its answers. */
-  { modes, paragraphs, answers = [] }: ExerciseKey,
+  { modes, languages = ["pular"], paragraphs, answers = [] }: ExerciseKey,
 ): AnswerSlot[] {
   const hooked = modes.map((_, turn) =>
     answers.some(
@@ -27,6 +27,7 @@ export function exerciseSlots(
       id: `${address}/${index}`,
       number: index + 1,
       mode: answer?.mode ?? modes[turn],
+      language: languages[index % languages.length],
       answer,
       hooked: hooked[turn],
     }

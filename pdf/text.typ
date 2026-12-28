@@ -65,7 +65,10 @@
     } else if tag == "hand" { text(font: hand, stretch: 100%, weight: 400, size: 1.35em, inside(voice: "hand")) } else if (
       tag == "caps"
     ) {
-      if voice == "hand" { text(size: .66em, tracking: .04em, upper(inside())) } else { text(size: .88em, upper(inside())) }
+      if voice == "hand" {
+        // smaller letters need thicker strokes to look as heavy as the others
+        text(size: .66em, tracking: .04em, stroke: .022em + ink, upper(inside()))
+      } else { text(size: .88em, upper(inside())) }
     } else if tag == "u" { underline(offset: 1.5pt, inside()) } else if tag == "sup" { super(inside()) } else if (
       tag == "sub"
     ) { sub(inside()) } else if tag == "print" { inside() } else if tag == "web" { } else if tag == "blank" {

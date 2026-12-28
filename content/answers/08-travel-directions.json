@@ -137,6 +137,7 @@
   },
   "incremental-infix": {
     "modes": ["compare"],
+    "languages": ["english"],
     "answers": [
       { "accept": ["to assist"] },
       { "accept": ["to quench one’s thirst"] },

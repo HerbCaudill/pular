@@ -10,6 +10,7 @@
   },
   "pular-english-translation": {
     "modes": ["compare"],
+    "languages": ["english"],
     "answers": [
       {
         "accept": [

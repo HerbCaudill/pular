@@ -1,5 +1,6 @@
 import { use } from "react"
 import type { Markup } from "@/content/types"
+import { AnswerBlank } from "./AnswerBlank"
 import { AnswerField } from "./AnswerField"
 import { ExerciseContext } from "./ExerciseContext"
 import { Written } from "./Written"
@@ -13,7 +14,8 @@ export function AnswerLine(
   if (source || !slots) return <Written source={source} />
   const slot = slots.get(at)
   // the other lines of a paragraph are part of its first
-  return slot ? <AnswerField slot={slot} matching={matching} /> : null
+  if (!slot) return null
+  return matching ? <AnswerBlank slot={slot} matching /> : <AnswerField slot={slot} />
 }
 
 type Props = {

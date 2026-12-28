@@ -21,6 +21,7 @@
   },
   "fun-with-nouns": {
     "modes": ["compare", "example"],
+    "languages": ["english", "pular"],
     "answers": [
       { "accept": ["village"] },
       { "accept": ["Hoɗo ngon no takko caangol."] },
@@ -56,6 +57,7 @@
   },
   "one-goat-many-goats": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["Be’i ɗin no ka ngesa."] },
       { "accept": ["The goats are in the field."] },
@@ -104,6 +106,7 @@
   },
   "hes-not-here": {
     "modes": ["exact", "compare"],
+    "languages": ["pular", "english"],
     "answers": [
       { "accept": ["Ɓeyngu maa alaa ka an."] },
       { "accept": ["Your wife is not at my place.", "Your wife is not at my house."] },

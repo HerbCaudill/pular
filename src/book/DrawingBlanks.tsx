@@ -1,12 +1,12 @@
 import { use } from "react"
 import drawings from "../../content/drawings.json"
+import { answerResult } from "@/answers/answerResult"
 import { slotAt } from "@/answers/slotAt"
 import type { AnswerSlot } from "@/answers/types"
 import { useAnswerField } from "@/answers/useAnswerField"
-import { verdictOn } from "@/answers/verdictOn"
 import type { DrawingBlank, DrawingSize } from "@/content/types"
 import { cn } from "@/lib/utils"
-import { AnswerVerdict } from "./AnswerVerdict"
+import { AnswerMark } from "./AnswerMark"
 import { ExerciseContext } from "./ExerciseContext"
 
 /** Fields over the gaps in a drawing's lettering. */
@@ -29,8 +29,8 @@ function BlankInDrawing(
 ) {
   const { saved, props } = useAnswerField(slot)
   // there is no room beside a gap in a drawing, so our answer takes the place of the reader’s
-  const verdict = verdictOn(slot, saved)
-  const ours = saved.shown && verdict !== "right" && slot.answer?.accept[0]
+  const result = answerResult(slot, saved)
+  const ours = saved.shown && result.ours?.text
   const across = (length: number) => `${(length / drawing.width) * 100}%`
   return (
     <span
@@ -43,19 +43,15 @@ function BlankInDrawing(
       }}
     >
       <span
-        data-judged={(!ours && verdict) || undefined}
-        className={cn("book-drawing-field font-hand", ours && "text-link")}
+        data-judged={(!ours && result.mark) || undefined}
+        className={cn("book-drawing-field font-hand", ours && "book-pencil")}
         style={{ fontSize: `max(1rem, ${(LETTERING / drawing.width) * 100}cqw)` }}
       >
         <span aria-hidden className="invisible">
           {ours || saved.text || "\u00a0"}
         </span>
         <input {...props} {...(ours && { value: ours, readOnly: true })} />
-        {!ours && (
-          <span className="pointer-events-none absolute right-0 bottom-0.5">
-            <AnswerVerdict slot={slot} brief />
-          </span>
-        )}
+        {!ours && <AnswerMark mark={result.mark} />}
       </span>
     </span>
   )
