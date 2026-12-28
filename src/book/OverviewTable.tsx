@@ -1,8 +1,7 @@
 import { findChapter } from "@/content/findChapter"
 import { overview } from "@/content/overview"
-import { partTitles } from "@/content/partTitles"
 import { targetTitles } from "@/content/targetTitles"
-import type { OverviewRow } from "@/content/types"
+import type { Chapter, OverviewRow, Rule } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { Link } from "@/router/Link"
 import { InlineText } from "./InlineText"
@@ -18,29 +17,37 @@ export function OverviewTable(
   return (
     <table
       aria-labelledby={labelledBy}
-      className="font-condensed border-line block w-full border text-base leading-snug @4xl:table @4xl:text-sm"
+      className="book-table font-condensed block w-full text-base leading-snug @4xl:table @4xl:text-sm"
     >
       <thead className="hidden @4xl:table-header-group">
         <tr>
-          <td colSpan={2} />
-          <th className={HEADING}>Theme</th>
-          <th colSpan={2} className={cn(HEADING, "border-l")}>
+          <td data-right="heavy" data-bottom="double" />
+          <td data-bottom="double" />
+          <th data-bottom="double" className={HEADING}>
+            Theme
+          </th>
+          <th colSpan={2} data-bottom="double" className={HEADING}>
             Title
           </th>
-          {lists.map(({ name, title, rule }) => (
-            <th key={name} className={cn(HEADING, rule)}>
+          {lists.map(({ name, title, right }) => (
+            <th key={name} data-right={right} data-bottom="double" className={HEADING}>
               {title}
             </th>
           ))}
         </tr>
       </thead>
-      {parts.map(({ title, rows }) => (
+      {parts.map(part => (
         <tbody
-          key={title}
-          className="border-foreground block border-t-3 border-double first-of-type:border-t-0 @4xl:table-row-group @4xl:first-of-type:border-t-3"
+          key={part.title}
+          className="@max-4xl:border-foreground block @max-4xl:border-double @max-4xl:not-first-of-type:border-t-3 @4xl:table-row-group"
         >
-          {rows.map((row, index) => (
-            <Row key={row.chapter} row={row} part={index === 0 ? { title, rows } : undefined} />
+          {part.rows.map((row, index) => (
+            <Row
+              key={row.chapter}
+              row={row}
+              part={index === 0 ? part : undefined}
+              below={index === part.rows.length - 1 ? part.below : undefined}
+            />
           ))}
         </tbody>
       ))}
@@ -51,29 +58,44 @@ export function OverviewTable(
 /** One competence or text. */
 function Row(
   /** What to show. */
-  { row, part }: RowProps,
+  { row, part, below }: RowProps,
 ) {
   const { id, number, topic, title } = findChapter(row.chapter)!
   const filled = lists.filter(({ name }) => row[name].length > 0)
   return (
-    <tr className="border-line grid grid-cols-[2.75rem_minmax(0,1fr)_minmax(0,1fr)] border-t first:border-t-0 @4xl:table-row">
+    <tr className="grid grid-cols-[2.75rem_minmax(0,1fr)_minmax(0,1fr)] @max-4xl:border-(--rule) @max-4xl:not-first:border-t @4xl:table-row">
       {part && (
         <th
           scope="rowgroup"
           rowSpan={part.rows.length}
-          className="border-line col-span-3 border-b px-3 py-2 text-center font-serif text-lg font-normal tracking-[0.4em] uppercase @4xl:border-b-0 @4xl:p-1"
+          data-right="heavy"
+          data-bottom={part.below}
+          className={cn(
+            BLOCK_CELL,
+            "col-span-3 px-3 py-2 text-center font-serif text-lg font-normal tracking-[0.4em] uppercase @4xl:p-1 @max-4xl:border-b",
+          )}
         >
           <span className="@4xl:mx-auto @4xl:block @4xl:rotate-180 @4xl:tracking-[1em] @4xl:[writing-mode:vertical-rl]">
             {part.title}
           </span>
         </th>
       )}
-      <td className="border-foreground row-span-2 pt-3 text-center text-lg @4xl:border-l-2 @4xl:px-1.5 @4xl:py-2 @4xl:text-base">
+      <td
+        data-bottom={below}
+        className={cn(
+          BLOCK_CELL,
+          "row-span-2 pt-3 text-center text-lg @4xl:px-1.5 @4xl:py-2 @4xl:text-base",
+        )}
+      >
         <span className="book-disk">{number}</span>
       </td>
       <th
         scope="row"
-        className="border-line col-span-2 pt-2.5 pr-3 text-left font-sans text-sm font-extrabold uppercase @4xl:border-l @4xl:px-2 @4xl:py-2 @4xl:text-center @4xl:text-xs"
+        data-bottom={below}
+        className={cn(
+          BLOCK_CELL,
+          "col-span-2 pt-2.5 pr-3 text-left font-sans text-sm font-extrabold uppercase @4xl:px-2 @4xl:py-2 @4xl:text-center @4xl:text-xs",
+        )}
       >
         <Link href={`/${id}`} className={LINK}>
           <InlineText source={topic} />
@@ -81,28 +103,41 @@ function Row(
       </th>
       <td
         lang="ff"
-        className="border-line pr-2 pb-2.5 font-serif text-lg leading-tight text-balance @4xl:border-l @4xl:p-2 @4xl:text-center @4xl:text-base @4xl:leading-tight"
+        data-right="dashed"
+        data-bottom={below}
+        className={cn(
+          BLOCK_CELL,
+          "pr-2 pb-2.5 font-serif text-lg leading-tight text-balance @4xl:p-2 @4xl:text-center @4xl:text-base @4xl:leading-tight",
+        )}
       >
         <Link href={`/${id}`} className={LINK}>
           <InlineText source={title ?? ""} />
         </Link>
       </td>
-      <td className="border-line pr-3 pb-2.5 font-serif text-balance italic @4xl:border-l @4xl:border-dashed @4xl:p-2 @4xl:text-center">
+      <td
+        data-bottom={below}
+        className={cn(
+          BLOCK_CELL,
+          "pr-3 pb-2.5 font-serif text-balance italic @4xl:p-2 @4xl:text-center",
+        )}
+      >
         <InlineText source={row.english} />
       </td>
-      {lists.map(({ name, title, rule }) => {
+      {lists.map(({ name, title, right }) => {
         const place = filled.findIndex(list => list.name === name)
-        const right = place % 2 === 1
+        const second = place % 2 === 1
         return (
           <td
             key={name}
+            data-right={right}
+            data-bottom={below}
             className={cn(
-              "border-line border-t px-3 py-2 align-top @4xl:table-cell @4xl:border-t-0 @4xl:px-2",
+              BLOCK_CELL,
+              "px-3 py-2 align-top @4xl:table-cell @4xl:px-2 @max-4xl:border-t",
               // two lists to a line, and nothing for an empty one
               place < 0 && "hidden",
-              !right && (place === filled.length - 1 ? "col-span-3" : "col-span-2"),
-              right && "border-l [border-left-style:dashed]",
-              rule,
+              !second && (place === filled.length - 1 ? "col-span-3" : "col-span-2"),
+              second && "@max-4xl:border-l @max-4xl:[border-left-style:dashed]",
             )}
           >
             <p aria-hidden className="book-label mb-1 @4xl:hidden">
@@ -140,6 +175,14 @@ const entriesOf = (
     ? row.keyWords
     : row[name].map(to => ({ to, text: targetTitles.get(`${row.chapter}/${to}`) ?? to }))
 
+/** The rows for one part of the book. */
+function rowsOf(
+  /** Which part. */
+  kind: Chapter["kind"],
+) {
+  return overview.filter(({ chapter }) => findChapter(chapter)?.kind === kind)
+}
+
 /** Keep an infix such as -it- on one line, where a browser would break it at its hyphens. */
 const keepInfixes = (
   /** The entry it is in. */
@@ -155,36 +198,46 @@ const keepInfixes = (
     ),
   )
 
-/** The lists in each row, and the line before each where they stand side by side. */
-const lists: { name: ListName; title: string; rule: string }[] = [
-  { name: "vocabulary", title: "Vocabulary", rule: "@4xl:border-l @4xl:[border-left-style:solid]" },
-  { name: "grammar", title: "Grammar", rule: "@4xl:border-l @4xl:[border-left-style:dashed]" },
-  {
-    name: "culture",
-    title: "Cultural notes",
-    rule: "@4xl:border-l @4xl:[border-left-style:dashed]",
-  },
-  { name: "keyWords", title: "Key words", rule: "@4xl:border-l @4xl:[border-left-style:solid]" },
+/** The lists in each row, and the line to the right of each where it isn't a hairline. */
+const lists: { name: ListName; title: string; right?: Rule }[] = [
+  { name: "vocabulary", title: "Vocabulary", right: "dashed" },
+  { name: "grammar", title: "Grammar", right: "dashed" },
+  { name: "culture", title: "Cultural notes" },
+  { name: "keyWords", title: "Key words" },
 ]
 
 /** The parts of the book that the overview covers. */
-const parts = partTitles
-  .map(([kind, title]) => ({
-    title,
-    rows: overview.filter(({ chapter }) => findChapter(chapter)?.kind === kind),
-  }))
-  .filter(({ rows }) => rows.length > 0)
+const parts: Part[] = [
+  // a double line parts the competences from the texts
+  { title: "Competences", rows: rowsOf("competence"), below: "double" },
+  { title: "Texts", rows: rowsOf("text") },
+]
 
-const HEADING = "border-line book-label px-2 py-2.5 text-center"
+const HEADING = "book-label px-2 py-2.5 text-center"
+
+/** Where a row is a block of its own, its cells swap the table's lines for a few of their own. */
+const BLOCK_CELL = "@max-4xl:border-0 @max-4xl:border-(--rule)"
+
 const LINK = "hover:text-link hover:underline"
 
 type ListName = "vocabulary" | "grammar" | "culture" | "keyWords"
+
+type Part = {
+  /** What it is called. */
+  title: string
+  /** Its competences or texts. */
+  rows: OverviewRow[]
+  /** The line below it, if that isn't a hairline. */
+  below?: Rule
+}
 
 type RowProps = {
   /** The competence or text. */
   row: OverviewRow
   /** The part of the book it begins, if it begins one. */
-  part?: { title: string; rows: OverviewRow[] }
+  part?: Part
+  /** The line below it, if that isn't a hairline. */
+  below?: Rule
 }
 
 type Props = {
