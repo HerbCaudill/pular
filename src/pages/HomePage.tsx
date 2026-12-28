@@ -3,6 +3,7 @@ import { Cover } from "@/book/Cover"
 import { OverviewTable } from "@/book/OverviewTable"
 import { pdfs } from "@/content/pdfs"
 import { repository } from "@/content/repository"
+import { ExternalLink } from "@/router/ExternalLink"
 
 /** The cover and the overview, which open the book. */
 export function HomePage(
@@ -27,13 +28,13 @@ export function HomePage(
           <h2 className="book-ruled mb-4 font-sans text-base">Print the book</h2>
           <div className="flex flex-wrap gap-3">
             {pdfs.map(({ paper, href }) => (
-              <a
+              <ExternalLink
                 key={paper}
                 href={href}
                 className="border-line hover:bg-muted flex items-center gap-2 rounded-md border px-4 py-2"
               >
                 <IconDownload className="size-5" /> {paper} PDF
-              </a>
+              </ExternalLink>
             ))}
           </div>
         </section>
@@ -44,9 +45,9 @@ export function HomePage(
         </p>
         <p className="font-condensed text-muted-foreground mt-2 text-sm">
           The book’s text, drawings and code are{" "}
-          <a href={repository} className="underline">
+          <ExternalLink href={repository} className="underline">
             on GitHub
-          </a>
+          </ExternalLink>
           .
         </p>
       </div>

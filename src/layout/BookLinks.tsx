@@ -2,6 +2,7 @@ import { IconBrandGithub, IconFileTypePdf } from "@tabler/icons-react"
 import { pdfs } from "@/content/pdfs"
 import { repository } from "@/content/repository"
 import { cn } from "@/lib/utils"
+import { ExternalLink } from "@/router/ExternalLink"
 
 /** The printed editions and the source, at the foot of the chapter list. */
 export function BookLinks(
@@ -11,23 +12,23 @@ export function BookLinks(
   return (
     <div className={cn("border-border flex shrink-0 items-center gap-1 border-t p-2", className)}>
       {pdfs.map(({ paper, href }) => (
-        <a
+        <ExternalLink
           key={paper}
           href={href}
           title={`Download the book as a PDF for ${paper} paper`}
           className={link}
         >
           <IconFileTypePdf className={icon} /> {paper}
-        </a>
+        </ExternalLink>
       ))}
-      <a
+      <ExternalLink
         href={repository}
         aria-label="Source on GitHub"
         title="Source on GitHub"
         className={cn(link, "ml-auto")}
       >
         <IconBrandGithub className={icon} /> Source
-      </a>
+      </ExternalLink>
     </div>
   )
 }
