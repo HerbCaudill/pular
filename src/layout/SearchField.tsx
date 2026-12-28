@@ -20,7 +20,7 @@ export function SearchField(
     })
 
   return (
-    <search className="relative ml-auto min-w-0 flex-1 md:max-w-md">
+    <search className="relative ml-auto min-w-0 flex-1 md:max-w-md lg:ml-0 lg:max-w-none lg:flex-none">
       <IconSearch className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2" />
       <input
         ref={inputRef}
@@ -33,7 +33,7 @@ export function SearchField(
         spellCheck={false}
         aria-label="Search in Pular or English"
         aria-keyshortcuts="/"
-        placeholder="Search in Pular or English"
+        placeholder="Search"
         value={searching ? query : ""}
         onChange={event => search(event.target.value)}
         onKeyDown={event => event.key === "Enter" && event.currentTarget.blur()}

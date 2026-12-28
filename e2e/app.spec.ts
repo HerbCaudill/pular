@@ -100,7 +100,10 @@ test("offers a way out of an address that leads nowhere", async ({ page }) => {
   await expect(page).toHaveURL("/")
 })
 
-test("keeps the header still, and the page no wider than the screen", async ({ page }) => {
+test("keeps the header still, and the page no wider than the screen", async ({
+  page,
+  isMobile,
+}) => {
   await page.goto("/travel-directions")
   const header = page.getByRole("banner")
   const content = page.getByRole("main")
@@ -110,7 +113,8 @@ test("keeps the header still, and the page no wider than the screen", async ({ p
   expect(await content.evaluate(element => element.scrollTop)).toBeGreaterThan(0)
   const after = await header.boundingBox()
   expect(after!.y).toBeCloseTo(before!.y, 0)
-  expect(after!.width).toBeCloseTo(page.viewportSize()!.width, 0)
+  // on a wide screen the header heads the sidebar instead of spanning the page
+  if (isMobile) expect(after!.width).toBeCloseTo(page.viewportSize()!.width, 0)
   expect(await page.evaluate(() => window.scrollY)).toBe(0)
   expect(await content.evaluate(element => element.scrollWidth - element.clientWidth)).toBe(0)
 })
@@ -130,6 +134,14 @@ test.describe("on a phone", () => {
     await drawer.getByRole("link", { name: "Intensifiers" }).click()
     await expect(drawer).toBeHidden()
     await expect(page.getByRole("heading", { name: "Intensifiers" })).toBeInViewport()
+  })
+
+  test("finds the PDFs and the source at the foot of the drawer", async ({ page }) => {
+    await page.goto("/food")
+    await page.getByRole("button", { name: "Chapters" }).click()
+    const drawer = page.getByRole("dialog", { name: "Chapters" })
+    for (const name of ["Letter", "A4", "Source on GitHub"])
+      await expect(drawer.getByRole("link", { name, exact: true })).toBeInViewport()
   })
 })
 

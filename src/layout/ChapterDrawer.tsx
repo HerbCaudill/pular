@@ -1,4 +1,5 @@
 import { IconX } from "@tabler/icons-react"
+import { BookLinks } from "./BookLinks"
 import { ChapterList } from "./ChapterList"
 import { useDialog } from "./useDialog"
 
@@ -23,9 +24,10 @@ export function ChapterDrawer(
         >
           <IconX className="size-6" />
         </button>
-        <div className="-mt-6 min-h-0 flex-1 overflow-y-auto overscroll-contain pb-[env(safe-area-inset-bottom)]">
+        <div className="-mt-6 min-h-0 flex-1 overflow-y-auto overscroll-contain">
           {open && <ChapterList onFollow={onClose} />}
         </div>
+        <BookLinks className="pb-[max(0.5rem,env(safe-area-inset-bottom))]" />
       </div>
     </dialog>
   )

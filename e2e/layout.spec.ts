@@ -6,15 +6,32 @@ const chapterCount = readdirSync("content/chapters").filter(file => file.endsWit
 test.describe("on a wide screen", () => {
   test.skip(({ isMobile }) => isMobile)
 
-  test("keeps the search beside the PDF links", async ({ page }) => {
-    await page.setViewportSize({ width: 1920, height: 1080 })
+  test("keeps the search and the PDF links in the sidebar while the contents scroll", async ({
+    page,
+  }) => {
     await page.goto("/greetings")
-    const search = await page.getByRole("search").boundingBox()
-    const letter = await page
-      .getByRole("banner")
-      .getByRole("link", { name: "Letter" })
-      .boundingBox()
-    expect(letter!.x - (search!.x + search!.width)).toBeLessThan(20)
+    const main = (await page.getByRole("main").boundingBox())!
+    // there is no bar across the top of the page
+    expect(main.y).toBe(0)
+    const parts = [
+      page.getByRole("link", { name: "Miɗo waawi Pular!" }),
+      page.getByRole("search"),
+      page.getByRole("link", { name: "Letter", exact: true }),
+    ]
+    /** Where the heading, search and first PDF link are. */
+    const boxes = () => Promise.all(parts.map(async part => (await part.boundingBox())!))
+    const before = await boxes()
+    for (const box of before) expect(box.x + box.width).toBeLessThan(main.x)
+    const [heading, search, letter] = before
+    expect(search.y).toBeGreaterThan(heading.y + heading.height)
+    expect(letter.y).toBeGreaterThan(search.y + search.height)
+    const last = page
+      .getByRole("navigation", { name: "Chapters" })
+      .getByRole("link", { name: "Reference tables" })
+    await last.scrollIntoViewIfNeeded()
+    await expect(last).toBeInViewport()
+    // only where they start, since their widths change as their fonts arrive
+    expect((await boxes()).map(({ y }) => y)).toEqual(before.map(({ y }) => y))
   })
 
   for (const path of ["/", "/greetings", "/reference-tables", "/search?q=goat"])

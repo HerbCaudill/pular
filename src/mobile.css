@@ -36,6 +36,11 @@ body {
   border-bottom: 1px solid var(--border, #ddd);
 }
 
+/* Out of the way below the width of Tailwind's `lg`, so that only the header shows, above the page. */
+.app-side {
+  display: contents;
+}
+
 .app-content {
   /* Otherwise text that only screen readers see stays put as the rest scrolls, and `holdPlace` holds on to it. */
   position: relative;
@@ -56,5 +61,29 @@ body {
   select,
   [contenteditable="true"] {
     font-size: 16px;
+  }
+}
+
+/* From Tailwind's `lg` up there is room for a sidebar, with the header's contents at its head. */
+@media (min-width: 64rem) {
+  .app-shell {
+    flex-direction: row;
+  }
+
+  .app-side {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: 18rem;
+    min-height: 0;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem;
+    background: var(--sidebar);
   }
 }
