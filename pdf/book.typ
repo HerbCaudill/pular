@@ -45,7 +45,7 @@
 #show heading: set text(font: sans, stretch: 100%, weight: 800, fill: ink)
 #show heading.where(level: 1): set text(font: serif, weight: 400, size: 32pt)
 #show heading.where(level: 2): it => section-title(it.body)
-#show heading.where(level: 3): it => ruled-title(it.body, size: 11.5pt, above: 15pt, below: 7pt)
+#show heading.where(level: 3): it => ruled-title(it.body, size: 11.5pt, above: 23pt, below: 10pt)
 #show heading.where(level: 4): it => block(above: 13pt, below: 7pt, sticky: true, it.body)
 #show heading.where(level: 4): set text(font: serif, weight: 400, size: 12pt)
 

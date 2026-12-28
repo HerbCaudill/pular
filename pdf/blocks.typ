@@ -30,16 +30,18 @@
   ))
 }
 
-/// A bold title over a dotted line.
-#let ruled-title(body, size: 10pt, above: 17pt, below: 8pt) = block(
+/// A bold title over a dotted line. There is more space above it than below, so that it reads with
+/// the text that follows.
+#let ruled-title(body, size: 10pt, above: 22pt, below: 10pt) = block(
   width: 100%,
   above: above,
   below: below,
   sticky: true,
-  inset: (bottom: size * .4),
+  inset: (bottom: size * .58),
   stroke: (bottom: dotted(thickness: size * .12)),
   {
-    set par(justify: false)
+    // the lines of a heading that wraps are set tightly, so that they read as one
+    set par(justify: false, leading: .4em)
     text(font: sans, stretch: 100%, weight: 800, size: size, hyphenate: false, body)
   },
 )
@@ -89,7 +91,7 @@
 
 /// A margin note's own title, one size up from its label.
 #let note-heading(nodes, target: none) = {
-  ruled-title(inline(nodes, voice: "condensed"), size: 8.4pt, above: 10pt, below: 7pt)
+  ruled-title(inline(nodes, voice: "condensed"), size: 8.4pt, above: 16pt, below: 9.5pt)
   if target != none { place(top, [#metadata("note")#label(target)]) }
 }
 
@@ -143,7 +145,7 @@
       label-capitals(tracking: .05em, label)
     }),
   )
-  v(9pt, weak: true)
+  v(13pt, weak: true)
   for part in item.blocks { note-block(part, chapter) }
 })
 
@@ -418,9 +420,14 @@
   for item in blocks {
     if item.type == "note" { notes.push(note(item, chapter)); continue }
     if item.type == "p" and units.len() == 0 { lead.push(par(inline(item.text))); continue }
+    // more space over a heading than the gap that ends what is before it; inside that unit, so that
+    // it takes no room over a heading at the top of a column
+    if item.type == "heading" and units.len() > 0 {
+      units.last().body = block(width: 100%, inset: (bottom: 6pt), units.last().body)
+    }
     let made = if item.type == "heading" {
       (
-        unit(sticky: true, gap: 5pt, [
+        unit(sticky: true, gap: 7.5pt, [
           #show heading: it => ruled-title(it.body, size: 9.4pt, above: 0pt, below: 0pt)
           #heading(level: 3, inline(item.text))#label(chapter.id + "/" + item.id)
         ]),
@@ -823,7 +830,7 @@
 #let chapter-contents(chapter) = in-margin({
   text(font: serif, stretch: 100%, size: 13pt)[In this chapter]
   for group in chapter.contents {
-    ruled-title(inline(group.head), size: 7.6pt, above: 13pt, below: 6pt)
+    ruled-title(inline(group.head), size: 7.6pt, above: 18pt, below: 8pt)
     set par(leading: .45em)
     list(
       spacing: 5pt,
