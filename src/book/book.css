@@ -245,6 +245,49 @@
     }
   }
 
+  /*
+    A large drawing with the text wrapped around it. Where there is a margin, the drawing runs
+    across into it and the caption sits below in the margin itself, as in the printed book.
+  */
+  .book-into-margin {
+    margin-bottom: 1.75rem;
+  }
+  .book-into-margin > figcaption {
+    margin-top: 0.75rem;
+  }
+  @container (min-width: 42rem) {
+    .book-into-margin {
+      float: right;
+      width: 55%;
+      margin: 0 0 1.5rem 2rem;
+    }
+    /* Keeps the heading's dotted line from running under the drawing. */
+    .book-into-margin ~ .book-ruled {
+      display: flow-root;
+    }
+  }
+  @container (min-width: 56rem) {
+    .book-into-margin {
+      --into-margin: calc(var(--margin-column) + var(--margin-gap));
+      float: none;
+      width: auto;
+      margin: 0;
+    }
+    .book-into-margin > * {
+      clear: right;
+      float: right;
+      margin-right: calc(-1 * var(--into-margin));
+    }
+    .book-into-margin > [data-drawing] {
+      width: calc(38% + var(--into-margin));
+      margin-left: 2rem;
+    }
+    .book-into-margin > figcaption {
+      width: var(--margin-column);
+      margin-bottom: 2rem;
+    }
+  }
+
   [id] {
     scroll-margin-top: 1.25rem;
   }

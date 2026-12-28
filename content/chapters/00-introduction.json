@@ -7,15 +7,16 @@
       "kind": "opening",
       "blocks": [
         {
+          "type": "art",
+          "art": "map-fuuta-jallon",
+          "intoMargin": true,
+          "caption": "<r>Approximate extent of the Islamic kingdom of the Fuuta Jallon, 19th century. Towns established or made important by the French are in parentheses.</r>"
+        },
+        {
           "type": "heading",
           "level": 3,
           "id": "about-pular",
           "text": "About Pular"
-        },
-        {
-          "type": "art",
-          "art": "map-fuuta-jallon",
-          "caption": "<r>Approximate extent of the Islamic kingdom of the Fuuta Jallon, 19th century. Towns established or made important by the French are in parentheses.</r>"
         },
         {
           "type": "p",

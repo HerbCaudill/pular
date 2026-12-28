@@ -12,6 +12,17 @@ export function ArtBlock(
   { block, panels, panelsPath = "" }: Props,
 ) {
   const address = useAddress()
+  if (block.intoMargin)
+    return (
+      <figure className="book-into-margin">
+        <Drawing name={block.art} />
+        {block.caption && (
+          <figcaption className="font-condensed text-base leading-snug font-bold">
+            <InlineText source={block.caption} />
+          </figcaption>
+        )}
+      </figure>
+    )
   const width = drawingWidth(block.art)
   const figure = (
     <figure>

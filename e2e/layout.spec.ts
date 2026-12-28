@@ -27,3 +27,31 @@ test.describe("on a wide screen", () => {
       expect(await inset()).toBe(0)
     })
 })
+
+test("sets the introduction's map across the margin, with the text around it", async ({
+  page,
+  isMobile,
+}) => {
+  await page.goto("/introduction")
+  const chapter = page.getByRole("article", { name: "Introduction", exact: true })
+  const figure = chapter.getByRole("figure")
+  const map = (await figure.locator("[data-drawing]").boundingBox())!
+  const caption = (await figure.locator("figcaption").boundingBox())!
+  const heading = (await chapter.getByRole("heading", { name: "About Pular" }).boundingBox())!
+  const text = (await chapter.getByText("Pular is in the Atlantic branch").boundingBox())!
+
+  expect(caption.y).toBeGreaterThanOrEqual(map.y + map.height)
+  if (isMobile) {
+    // there is no margin, so the map fills the column above the text
+    expect(map.width).toBeCloseTo(text.width, 0)
+    expect(heading.y).toBeGreaterThan(caption.y + caption.height)
+    return
+  }
+  expect(map.width).toBeGreaterThan(450)
+  for (const beside of [heading, text]) {
+    expect(beside.y).toBeLessThan(map.y + map.height)
+    expect(beside.x + beside.width).toBeLessThan(map.x)
+  }
+  expect(caption.x).toBeGreaterThan(map.x + map.width / 2)
+  expect(caption.x + caption.width).toBeCloseTo(map.x + map.width, 0)
+})

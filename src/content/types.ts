@@ -79,7 +79,13 @@ export type Block =
       margin?: true
     }
   | { type: "cartoon-title"; parts: { pular: Markup; english?: Markup }[] }
-  | { type: "art"; art: string; caption?: Markup }
+  | {
+      type: "art"
+      art: string
+      caption?: Markup
+      /** Set large across the edge of the text and the margin, with its caption in the margin. */
+      intoMargin?: true
+    }
   | { type: "panels"; spans?: number[]; panels: { text: Markup; reply?: true }[][] }
   | { type: "dialogue"; art: string; lines: Markup[]; right?: Markup[] }
   | Note
