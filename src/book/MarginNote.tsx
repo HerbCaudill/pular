@@ -22,7 +22,7 @@ export function MarginNote(
       {/* the label's last line stands level with the foot of its drawing */}
       <p className="mb-3 flex items-baseline-last gap-2.5 font-sans text-xs leading-tight font-extrabold tracking-wider uppercase">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
-        <span className="whitespace-pre-line">{label}</span>
+        <span className="whitespace-pre">{label}</span>
       </p>
       {note.blocks.map((block, index) => {
         const id = address(blockAnchor(`${path}-${index}`))
