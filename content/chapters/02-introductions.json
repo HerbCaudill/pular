@@ -77,9 +77,9 @@
             ["ñamakalaajo", "ñamakalaaɓe", "praise singer (griot)"],
             ["golloowo", "gollooɓe", "worker"],
             ["feetuɗo", "feetuɓe", "crazy person"],
-            ["wañoowo", "wañooɓe", "hunter"],
+            ["waañoowo", "waañooɓe", "hunter"],
             ["karamokoojo", "karamokooɓe", "marabout; teacher"],
-            ["ngaynaako", "ngaynaaɓe", "herdsman"],
+            ["ngaynaako", "ngaynaakooɓe", "herdsman"],
             ["wolonteerjo", "wolonteerɓe", "volunteer"],
             ["tutoowo leɗɗe", "tutooɓe leɗɗe", "tree-planter"],
             ["wolonteerjo<br/>cellal", "wolonteerɓe<br/>cellal", "health<br/>volunteer"],
@@ -87,7 +87,9 @@
             ["fijoowo", "fijooɓe", "actor; player"],
             ["dogoowo", "dogooɓe", "runner;<br/>athlete"],
             ["meniisiyeejo", "meniisiyeeɓe", "carpenter"],
-            ["polisiijo", "polisiiɓe", "policeman"]
+            ["poliisiijo", "poliisiiɓe", "policeman"],
+            ["mekanisiyenjo", "mekanisiyenɓe", "mechanic"],
+            ["soferjo", "soferɓe", "driver"]
           ]
         },
         {
@@ -126,7 +128,7 @@
             },
             {
               "type": "p",
-              "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>)."
+              "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>). <b>Ko</b> goes before a pronoun (<b>Ko mi jannoowo</b>) but after a name (<b>Susan ko jannoowo</b>)."
             }
           ]
         },
@@ -142,9 +144,9 @@
           "head": ["Singular", "Plural", ""],
           "rows": [
             ["pullo", "fulɓe", "Peulh"],
-            ["pullo-fuuta", "fulɓe-fuuta", "Guinean Peulh"],
-            ["maninkaajo", "maninkaaɓe", "Malinké"],
-            ["sosoojo", "sosooɓe", "Soussou"],
+            ["pullo-fuuta", "fulɓe-fuuta", "Pullo from the<br/>Fuuta Jallon"],
+            ["maninkaajo", "maninkaaɓe", "Maninka (Malinké)"],
+            ["sosoojo", "sosooɓe", "Susu (Soussou)"],
             ["forestieejo", "forestieeɓe", "Forestier"],
             ["portojo", "portooɓe", "White"],
             ["ɓaleejo", "ɓaleeɓe", "Black"],
@@ -187,9 +189,13 @@
             ["Ko honno inneteɗaa?", "What is your name?"],
             ["Ko honno wi’eteɗaa?", "What is your name?"],
             ["Ko honno yetteteɗaa?", "What is your last name?"],
+            ["Ko honno inneteɗon?", "What is your name? (respectful)"],
+            ["Ko Susan mi innetee.", "My name is Susan."],
             ["Innde maa?", "Your name?"],
             ["Yettoore maa?", "Your last name?"],
+            ["Ko Bah mi yettetee.", "My last name is Bah."],
             ["Ko honto iwuɗaa?", "Where do you come from?"],
+            ["Ko honto iwuɗon?", "Where are you from? (respectful)"],
             ["Ko Amerik mi iwi.", "I come from America."],
             ["Ko mo a honto?", "Where are you from?"],
             ["Ko mo mi Dakar.", "I’m from Dakar."],
@@ -222,9 +228,13 @@
           "text": "C’est madame … ou mademoiselle?"
         },
         {
+          "type": "p",
+          "text": "In Pular a man marries and a woman is married, so the endings differ."
+        },
+        {
           "type": "vocab",
           "columns": ["pular", "pular", "english"],
-          "head": ["Men", "Women", ""],
+          "head": ["About a man", "About a woman", ""],
           "rows": [
             ["A jombii?", "A jombaama?", "Are you married?"],
             ["Mi jombaali.", "Mi jombaaka.", "I’m not married."],
@@ -276,7 +286,7 @@
         },
         {
           "type": "p",
-          "text": "We will introduce two types of personal pronouns now: the subject and the independent. (We give the French here because the independent pronoun is used similarly in Pular)."
+          "text": "We will introduce two types of personal pronouns now: the subject and the independent. The independent pronouns are for stress, or for standing alone, as in <term>An le?</term> (We give the French here because the independent pronoun is used similarly in Pular.)"
         },
         {
           "type": "examples",
@@ -499,7 +509,7 @@
         },
         {
           "type": "p",
-          "text": "Note that the plural pronouns also serve to denote respect, as they do in French."
+          "text": "Use <term>on</term> to address one person respectfully, like <i>vous</i> in French. Pular goes further: use <term>ɓe</term> when you talk <i>about</i> someone you respect."
         },
         {
           "type": "examples",
@@ -535,7 +545,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Female volunteers will likely deal with marriage proposals on a nearly daily basis. This is almost always done in a joking manner, and the best response is to not take things too seriously; play along with the joke. If someone really wants to propose, they will do it privately or through someone else."
+                  "text": "Female volunteers will likely deal with marriage proposals, perhaps often. This is almost always done in a joking manner, and the best response is to not take things too seriously; play along with the joke. If you don’t feel like joking, just say no or walk away. If someone really wants to propose, they will do it privately or through someone else. And if someone keeps pushing after you’ve said no, it’s no longer a joke. Tell someone you trust."
                 },
                 {
                   "type": "p",
@@ -558,7 +568,7 @@
                 {
                   "type": "phrase",
                   "pular": "Ko honto teŋe an woni?",
-                  "english": "Where’s my dowry?"
+                  "english": "Where’s my bridal gift?"
                 },
                 {
                   "type": "phrase",
@@ -605,8 +615,8 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi faalaaka maa.",
-                  "english": "I don’t like you."
+                  "pular": "Mi faalaaka ma.",
+                  "english": "I don’t want you."
                 },
                 {
                   "type": "phrase",
@@ -620,7 +630,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ko sagata mi faalaa.",
+                  "pular": "Ko sagataa mi faalaa.",
                   "english": "I want a young man."
                 },
                 {
@@ -857,15 +867,15 @@
                 },
                 {
                   "type": "p",
-                  "text": "An interesting custom in the Fuuta is <b>sanakuyaagal</b> or joking between clans. Here’s how it works: the Diallos tease the Baldes (or Bahs) and the Sows joke with the Barrys. These are the four “noble” last names of the Fulɓe-Fuuta; people with humbler last names (who are often descendants of slaves from other ethnic groups) don’t get to play."
+                  "text": "An interesting custom in the Fuuta is <b>sanakuyaagal</b> or joking between clans. Here’s how it works: the Diallos tease the Baldes (or Bahs) and the Sows joke with the Barrys. These are the four “noble” last names of the Fulɓe-Fuuta."
                 },
                 {
                   "type": "p",
-                  "text": "For example, a Barry might call a Sow a thief (<b>gujjo</b>) or a slave (<b>maccuɗo</b>) and otherwise ridicule their character and lineage, all in good fun. The cross-cousins don’t have to know each other well to start play-insulting each other."
+                  "text": "For example, a Barry might call a Sow a thief (<b>gujjo</b>) or a slave (<b>maccuɗo</b>) and otherwise ridicule their character and lineage, all in good fun. These joking cousins, or <b>sanakuuɓe</b>, don’t have to know each other well to start play-insulting each other."
                 },
                 {
                   "type": "p",
-                  "text": "Some portos take a Pullo last name and jump into the <b>sanakuyaagal</b> game with enthusiasm; this is usually good for laughs. Others are uncomfortable making jokes about slavery and the Fulɓe social hierarchy."
+                  "text": "Some Portos take a Pullo last name and jump into the <b>sanakuyaagal</b> game with enthusiasm; this is usually good for laughs. Others are uncomfortable making jokes about slavery and the Fulɓe social hierarchy."
                 }
               ]
             },
@@ -874,7 +884,7 @@
               "art": "professions"
             }
           ],
-          "instructions": "Write the Pular word for each of the following characters’ profession."
+          "instructions": "Name one occupation in each picture. Some have more than one right answer."
         },
         {
           "type": "exercise",
@@ -899,7 +909,7 @@
               "rows": [
                 ["g", "Ko Lynne mi innetee. Ko honno inneteɗaa?", "Ko Diallo mi yettetee."],
                 ["", "Tanaa alaa?", "O’o, ko mi tutoowo leɗɗe."],
-                ["", "An ko a jannoowo?", "O’o, ko mi Maninkaajo."],
+                ["", "An, ko a jannoowo?", "O’o, ko mi Maninkaajo."],
                 ["", "A jombaama?", "O’o, mi jombaaka taho."],
                 ["", "Ko a Pullo?", "Ko mo mi Labe."],
                 ["", "Ko Faransi iwuɗaa?", "Hii-hi, mi jombii."],
@@ -926,11 +936,11 @@
                 ["Ablaye lives in Mamou.", ""],
                 ["I am not a doctor.", ""],
                 ["She is American.", ""],
-                ["We are from America. <i>(said to a Guinean)</i>", ""],
+                ["We come from America. <i>(said to a Guinean)</i>", ""],
                 ["They are teachers.", ""],
                 ["She is not married.", ""],
                 ["Me, I’m from New York.", ""],
-                ["We <i>(you and I)</i> are old.", ""]
+                ["We <i>(you and I)</i> are old people.", ""]
               ]
             }
           ],
@@ -947,12 +957,12 @@
               "lines": 7
             }
           ],
-          "instructions": "Write a dialog between these three people."
+          "instructions": "Mr. Thiam introduces Susan to Mr. Barry, the school principal. Have them greet each other, exchange names, and find out what Susan does. Remember to show respect."
         }
       ]
     }
   ],
-  "title": "Wonaa mi Faranseejo, ɗey!",
+  "title": "Wonaa mi Faranseejo, dey!",
   "english": "No, I’m not French!",
   "contents": [
     {

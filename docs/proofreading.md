@@ -24,6 +24,8 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **yettugol**, “thank”, as in **Ko yettude Alla**, against **ƴettugol**, “take”
 - **salmingol**, “greet”; **ekkitagol**, “learn”; and **neeɓugol**, “take a long time”
 - **Ko honno** in questions, as in “Ko honno ɓeyngu maa waɗi?”, never Honno alone
+- **dey**, as in “Wonaa mi Faranseejo, dey!”, not ɗey
+- **waañoowo**, “hunter”; **ngaynaakooɓe**, “herdsmen”; **poliisiijo**, “policeman”; and **sagataa**, “young man”
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**

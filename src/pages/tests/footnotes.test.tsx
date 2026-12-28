@@ -13,7 +13,7 @@ describe("a footnote marker", () => {
     const address = location.href
     await press(screen.getByRole("button", { name: "Footnote 5" }))
     const note = await screen.findByRole("dialog", { name: "Footnote 5" })
-    expect(note).toHaveTextContent(/^The palatal ñ is usually .*reasons: 1 because .*with ŋ\.$/)
+    expect(note).toHaveTextContent(/^The palatal ñ is officially .*reasons: 1 because .*with ŋ\.$/)
     expect(within(note).getAllByText("ñ")[0].tagName).toBe("B")
     expect(location.href).toBe(address)
   })
