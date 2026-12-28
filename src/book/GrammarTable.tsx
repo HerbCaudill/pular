@@ -64,7 +64,7 @@ function Cell(
         "px-1.5 text-left",
         className,
         // in a heading, what isn't bold is light
-        heading && "text-sm font-bold [&_.font-normal]:font-light",
+        heading && "book-label [&_.font-normal]:font-light",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
         /^(text|example)$/.test(cell.kind) && "font-serif",
@@ -75,7 +75,7 @@ function Cell(
       )}
     >
       {cell.kind === "vert" ? (
-        <span className="book-label mx-auto block rotate-180 whitespace-nowrap [writing-mode:vertical-rl]">
+        <span className="mx-auto block rotate-180 whitespace-nowrap [writing-mode:vertical-rl]">
           <InlineText source={cell.text} />
         </span>
       ) : (

@@ -22,7 +22,7 @@ export function HomePage(
         <div aria-hidden>
           <Drawing name="cover" />
         </div>
-        <p className="mt-6 text-center text-xl font-bold text-balance">
+        <p className="mt-6 text-center text-lg font-bold tracking-wide text-balance uppercase">
           <InlineText source={cover.subtitle} />
         </p>
         <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />

@@ -409,7 +409,7 @@
             ],
             [
               {
-                "text": "Active subject pronoun",
+                "text": "<caps>Active subject pronoun</caps>",
                 "kind": "pular"
               },
               {
@@ -432,7 +432,7 @@
             ],
             [
               {
-                "text": "Object pronoun",
+                "text": "<caps>Object pronoun</caps>",
                 "kind": "pular"
               },
               {
@@ -455,7 +455,7 @@
             ],
             [
               {
-                "text": "Stative subject pronoun",
+                "text": "<caps>Stative subject pronoun</caps>",
                 "kind": "pular"
               },
               {
@@ -478,7 +478,7 @@
             ],
             [
               {
-                "text": "Interrogative",
+                "text": "<caps>Interrogative</caps>",
                 "kind": "pular"
               },
               {
@@ -501,7 +501,7 @@
             ],
             [
               {
-                "text": "Independent",
+                "text": "<caps>Independent</caps>",
                 "kind": "pular"
               },
               {
@@ -524,7 +524,7 @@
             ],
             [
               {
-                "text": "Possessive",
+                "text": "<caps>Possessive</caps>",
                 "kind": "pular"
               },
               {

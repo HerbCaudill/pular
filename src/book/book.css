@@ -67,11 +67,13 @@
     text-transform: uppercase;
   }
 
-  /* The small bold type that labels a column or a group of rows. */
+  /* The small spaced capitals of every heading in a table. The content has them in sentence case. */
   .book-label {
     font-family: var(--font-condensed);
-    font-size: 0.875rem;
+    font-size: 0.75rem;
     font-weight: 700;
+    letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
+    text-transform: uppercase;
   }
 
   /* Column headings sit at the foot of their row, so long ones and short ones share a line. */
