@@ -59,6 +59,8 @@ const faces: Face[] = [
       ["LightItalic", 300, "italic"],
       ["Regular", 400, "normal"],
       ["Italic", 400, "italic"],
+      ["SemiBold", 600, "normal"],
+      ["SemiBoldItalic", 600, "italic"],
       ["Bold", 700, "normal"],
       ["BoldItalic", 700, "italic"],
     ] as const

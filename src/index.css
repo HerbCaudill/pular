@@ -80,7 +80,7 @@
   /* Tailwind's "bolder" would set a word at 400 within light text, and at 900 within bold. */
   b,
   strong {
-    font-weight: 700;
+    font-weight: var(--bold, 700);
   }
   button {
     cursor: pointer;

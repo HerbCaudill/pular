@@ -31,6 +31,10 @@
 /// The web edition's `--sans-beside-serif` in src/book/book.css is the same.
 #let beside-serif = .86em
 
+/// How heavy a bold word is. Within light text it is semi-bold, because full bold is too great a jump.
+/// The web edition's `--bold` in src/book/book.css is the same. Needs `context`.
+#let bold-weight() = if text.weight in (300, "light") { 600 } else { 700 }
+
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
 /// `plain` is the weight of words marked as not bold.
 #let inline(nodes, voice: "serif", plain: 400) = {
@@ -40,7 +44,7 @@
     let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {
-      if voice == "hand" { inside() } else { small(weight: 700, hyphenate: false, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { context small(weight: bold-weight(), hyphenate: false, inside(voice: "condensed")) }
     } else if tag == "i" { text(style: "italic", inside()) } else if tag == "r" {
       text(style: "normal", inside())
     } else if tag == "n" { text(weight: plain, inside()) } else if tag == "fr" {

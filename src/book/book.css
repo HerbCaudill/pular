@@ -6,10 +6,10 @@
     800 (font-extrabold)  headings, the first words of black captions and “Includes” on the cover, in the
                           normal-width sans
     700 (font-bold)       Pular words and phrases, and small labels
+    600                   bold words within light text
     400                   text to read at length
     300 (font-light)      translations and hints beside Pular, and the text of margin notes, in the
                           condensed sans
-  Lettering in the drawings that asks for 600 is drawn with the 700 file.
 */
 @layer components {
   .book {
@@ -67,6 +67,17 @@
     font-family: var(--font-condensed);
     font-size: var(--sans-beside-serif);
     line-height: 1; /* the serif around it sets the height of its lines */
+  }
+
+  /*
+    A bold word within light text is semi-bold, because full bold is too great a jump. Text that is
+    bold throughout keeps its weight. The PDFs' `bold-weight` in pdf/text.typ is the same.
+  */
+  .book :is(.font-light, .book-hint, .book-margin) {
+    --bold: 600;
+  }
+  .book :is(.font-bold, .font-extrabold, .book-ruled) {
+    --bold: 700;
   }
 
   /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
@@ -187,6 +198,10 @@
     font-size: 0.7em;
     letter-spacing: 0.04em;
   }
+  /* Much of the drawings' lettering asks for 600, which is for bold within light text here. */
+  [data-drawing] [font-weight="600"] {
+    font-weight: 700;
+  }
   /* The drawings' own attributes are for print. Here the dots keep their size at any scale. */
   [data-drawing] .blank {
     stroke: var(--line);
@@ -231,7 +246,7 @@
     color: var(--link);
     font-family: var(--font-condensed);
     font-size: var(--beside-serif);
-    font-weight: 700;
+    font-weight: var(--bold, 700);
   }
   .book-reference:hover {
     text-decoration: underline;
