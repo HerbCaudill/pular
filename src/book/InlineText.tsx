@@ -74,7 +74,7 @@ const renderElement = (
       return <FootnoteMark number={Number(attributes?.id)} />
     case "page":
       return (
-        <Link href={`/${attributes?.to.replace("/", "#")}`} className="book-link">
+        <Link href={`/${attributes?.to.replace("/", "#")}`} className="book-reference">
           {inside}
         </Link>
       )

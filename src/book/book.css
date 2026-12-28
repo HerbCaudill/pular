@@ -27,7 +27,8 @@
   .book :is(i, span) > b {
     font-family: var(--font-condensed);
   }
-  .book p > b {
+  .book p > b,
+  .book p > .book-reference {
     font-size: 0.96em;
   }
 
@@ -107,6 +108,18 @@
 
   .book-link {
     color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  /* A reference to another part of the book is set like a Pular word, told apart by its color. */
+  .book-reference {
+    color: var(--link);
+    font-family: var(--font-condensed);
+    font-weight: 700;
+  }
+  .book-reference:hover {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
