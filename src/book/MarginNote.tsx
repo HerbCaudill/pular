@@ -45,7 +45,7 @@ export function MarginNote(
                 <p lang="ff" className="font-hand text-3xl leading-[0.95] font-normal">
                   <InlineText source={block.pular} />
                 </p>
-                <p className="mt-3 font-light">
+                <p className="mt-3 font-light italic">
                   <InlineText source={block.english} />
                 </p>
               </div>

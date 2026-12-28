@@ -102,7 +102,7 @@
       set par(leading: .28em)
       inline(item.pular, voice: "hand")
     }))
-    block(text(weight: 300, inline(item.english, voice: "condensed")))
+    block(text(weight: 300, style: "italic", inline(item.english, voice: "condensed")))
   } else if kind == "phrase" {
     block(breakable: false, above: 6pt, below: 6pt, {
       set par(leading: .45em)
