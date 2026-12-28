@@ -1,6 +1,7 @@
 import { IconCheck, IconX } from "@tabler/icons-react"
 import type { ReactNode } from "react"
 import { answerStore } from "@/answers/answerStore"
+import { judgeAnswer } from "@/answers/judgeAnswer"
 import type { AnswerSlot } from "@/answers/types"
 import { useSavedAnswer } from "@/answers/useSavedAnswer"
 import { verdictOn } from "@/answers/verdictOn"
@@ -16,7 +17,11 @@ export function AnswerVerdict(
   const verdict = verdictOn(slot, saved)
   if (!answer || (!verdict && !saved.shown)) return null
 
-  const [ours] = answer.accept
+  // when only the spelling is off, the wording to show is the one the reader meant
+  const meant =
+    verdict === "spelling" &&
+    answer.accept.find(wording => judgeAnswer(saved.text, { accept: [wording] }) === "spelling")
+  const ours = meant || answer.accept[0]
   const right = verdict === "right" || verdict === "spelling"
   const text = <Ours text={ours} english={answer.english} />
   return (

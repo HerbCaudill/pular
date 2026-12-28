@@ -29,7 +29,8 @@ function BlankInDrawing(
 ) {
   const { saved, props } = useAnswerField(slot)
   // there is no room beside a gap in a drawing, so our answer takes the place of the reader’s
-  const ours = saved.shown && verdictOn(slot, saved) !== "right" && slot.answer?.accept[0]
+  const verdict = verdictOn(slot, saved)
+  const ours = saved.shown && verdict !== "right" && slot.answer?.accept[0]
   const across = (length: number) => `${(length / drawing.width) * 100}%`
   return (
     <span
@@ -42,6 +43,7 @@ function BlankInDrawing(
       }}
     >
       <span
+        data-judged={(!ours && verdict) || undefined}
         className={cn("book-drawing-field font-hand", ours && "text-link")}
         style={{ fontSize: `max(1rem, ${(LETTERING / drawing.width) * 100}cqw)` }}
       >
@@ -49,12 +51,12 @@ function BlankInDrawing(
           {ours || saved.text || "\u00a0"}
         </span>
         <input {...props} {...(ours && { value: ours, readOnly: true })} />
+        {!ours && (
+          <span className="pointer-events-none absolute right-0 bottom-0.5">
+            <AnswerVerdict slot={slot} brief />
+          </span>
+        )}
       </span>
-      {!ours && (
-        <span className="absolute right-0 bottom-1">
-          <AnswerVerdict slot={slot} brief />
-        </span>
-      )}
     </span>
   )
 }

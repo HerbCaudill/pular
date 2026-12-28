@@ -69,6 +69,14 @@ describe("answering an exercise", () => {
     expect(screen.getByText("sappo e ɗiɗi")).toBeInTheDocument()
   })
 
+  it("corrects the spelling of the wording the reader chose, not of the first one we list", () => {
+    const fields = show("family", "how-many-of-them-are-there")
+    type(fields[2], "Ko be gooto")
+    fireEvent.blur(fields[2])
+    expect(screen.getByText("Ko ɓe gooto.")).toBeInTheDocument()
+    expect(screen.queryByText("Ko o gooto.")).not.toBeInTheDocument()
+  })
+
   it("sets ours beside an answer that could be right in other words", () => {
     const [first] = show("greetings", "translation-drill")
     type(first, "En ontuma kadi")

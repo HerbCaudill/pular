@@ -385,6 +385,13 @@
   .book-drawing-field {
     flex: none; /* longer answers run on past the line */
     padding: 0 0.1em;
+    &[data-judged] {
+      padding-right: 1.2rem; /* room for the tick or the cross */
+    }
+    /* a field cuts its text off at the edge, and the slanted letters lean past the end of theirs */
+    > span:first-child {
+      padding-right: 0.3em;
+    }
     line-height: 1.15;
   }
   /* a gap can be no wider than its line, and past that the text scrolls */
