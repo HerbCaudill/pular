@@ -74,7 +74,7 @@
             {
               "type": "proverb",
               "pular": "Unidooɓe ɗiɗo wata suuɗondir ley nolki.",
-              "english": "Two women pounding at the same pestle shouldn’t try to hide their armpits from each other."
+              "english": "Two women pounding grain together shouldn’t try to hide their armpits from each other."
             }
           ]
         },
@@ -125,13 +125,16 @@
             ["dogugol", "run"],
             ["sikkugol", "think, believe"],
             ["taƴugol", "cut"],
-            ["barmugol", "wound"],
+            ["barmugol", "be wounded, get hurt"],
             ["ɓuttugol", "be better<br/>(LIT. cool down)"],
+            ["ndikkugol", "get better, recover"],
             ["helugol", "break"],
             ["ñaabegol", "have pinkeye"],
             ["durmegol", "have a cold"],
-            ["soofugol", "urinate"],
-            ["bu’ugol", "defecate"],
+            ["soofugol", "urinate (blunt)"],
+            ["bawlugol", "urinate (respectful)"],
+            ["bu’ugol", "defecate (blunt)"],
+            ["resagol", "defecate (respectful)"],
             ["tuutugol", "vomit"],
             ["maayugol", "die"],
             ["ɗojjugol", "cough"],
@@ -165,15 +168,17 @@
             ["reedu <n>ndun</n>", "stomach"],
             ["daande <n>nden</n>", "throat, neck"],
             ["yeeso <n>ngon</n>", "face"],
-            ["sukkundu <n>ndun</n>", "back of neck"],
-            ["bernde <n>nden</n>", "heart"],
+            ["sukundu <n>ndun</n>", "hair"],
+            ["ɓernde <n>nden</n>", "heart"],
             ["heyre <n>nden</n>", "liver"],
             ["ƴiiƴan <n>ɗan</n>", "blood"],
             ["gurii <n>ngin</n>", "skin"],
             ["ɓandu <n>ndun</n>", "body"],
             ["ɓaawo <n>ngon</n>", "back"],
             ["kinal <n>ngal</n>", "nose"],
-            ["ɗengal <n>ngal</n>", "tongue"]
+            ["hunduko <n>kon</n>", "mouth"],
+            ["ɗengal <n>ngal</n>", "tongue"],
+            ["ley nolki", "armpit"]
           ]
         },
         {
@@ -191,7 +196,7 @@
             ["jungo <n>ngon</n>", "juuɗe <n>ɗen</n>", "arm; hand"],
             ["hondu <n>ndun</n>", "kolli <n>ɗin</n>", "finger"],
             ["walbo <n>ngon</n>", "balbe <n>ɗen</n>", "shoulder"],
-            ["koyngal <n>ngal</n>", "koyɗe <n>ɗen</n>", "leg"],
+            ["koyngal <n>ngal</n>", "koyɗe <n>ɗen</n>", "leg; foot"],
             ["fowre <n>nden</n>", "boɓi <n>ɗin</n>", "buttock"],
             ["ñiire <n>nden</n>", "ñiiƴe <n>ɗen</n>", "tooth"],
             ["howru <n>ndun</n>", "koppi <n>ɗin</n>", "knee"],
@@ -212,7 +217,7 @@
           "type": "phrases",
           "rows": [
             ["Ko honno o wa’i?", "What is he/she like?"],
-            ["Enee, himo njanɗi?", "Is he/she tall?"],
+            ["Enee, himo juuti?", "Is he/she tall?"],
             ["Himo juuti.", "He is tall."],
             ["O juutaa.", "He is not tall."],
             ["Himo mari hakkil.", "He is smart."],
@@ -235,14 +240,16 @@
             ["Ko hoore nden muusata lan.", "It’s my head that hurts."],
             ["Hoore an nden no muusude lan.", "My head is hurting me."],
             ["Ko honɗun nangu maa?", "What do you have?<br/>(LIT. What caught you?)"],
-            ["Ko jonte nangu lan.", "I’ve got malaria."],
+            ["Ko jonte nangi lan.", "I’ve got malaria."],
             ["Miɗo wondi e jalbi.", "I have worms."],
             ["Goɗɗun ŋatii lan.", "Something bit me."],
             ["Ɓandu an ndun no wuli.", "I have a fever. (LIT. My body is hot.)"],
             ["No ɓutti seeɗa?", "Are you better?"],
             ["No ndikki seeɗa?", "Are you better?"],
-            ["A jayti seeɗa?", "Are you better?"],
-            ["Yo Alla ɓeydu aafiya.", "May God bring you peace."]
+            ["A jaytii seeɗa?", "Are you better?"],
+            ["Hii-hi, no ɓutti seeɗa.", "Yes, a little better."],
+            ["Yo Alla ɓeydu aafiya.", "May God give you better health."],
+            ["Aamiina.", "Amen."]
           ]
         },
         {
@@ -266,6 +273,7 @@
             ["kaanugol", "be ugly"],
             ["nawyugol", "be old"],
             ["weltagol", "be happy"],
+            ["monagol", "be angry"],
             ["komiɗugol", "be stupid"],
             ["ƴoƴugol", "be clever"],
             ["moƴƴugol", "be good"],
@@ -406,7 +414,7 @@
                 "kind": "text"
               },
               {
-                "text": "ma",
+                "text": "ma, maa",
                 "kind": "text",
                 "shade": true
               }
@@ -566,6 +574,15 @@
               "type": "phrase",
               "pular": "Ɓe waawataa Pular.",
               "english": "They can’t (speak) Pular."
+            },
+            {
+              "type": "p",
+              "text": "When there’s an object pronoun, it usually goes between the two verbs:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Hiɗa waawi lan ñawndude?",
+              "english": "Can you cure me?"
             }
           ]
         },
@@ -578,14 +595,14 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Hoore nden no muusude <b>lan</b>.", "(My) head is hurting <b>me</b>."],
-            ["Ko hombo jonni <b>ma</b> ɗun?", "Who gave <b>you</b> that?"],
+            ["Ko hombo jonnu <b>maa</b> ɗun?", "Who gave <b>you</b> that?"],
             ["Jonnu <b>mo</b> lekki kin.", "Give <b>him</b> the medicine."],
             ["Ko kanko ñawndata <b>men</b>.", "He will heal <b>us</b>."]
           ]
         },
         {
           "type": "p",
-          "text": "To make up for the fact that we only have three new pronouns, we have a number of irregular forms to deal with; we’ll only look at the two most common ones here."
+          "text": "To make up for the fact that we only have three new pronouns, we have a number of irregular forms to deal with; we’ll only look at the three most common ones here."
         },
         {
           "type": "p",
@@ -603,6 +620,18 @@
         },
         {
           "type": "p",
+          "text": "This works after <b>wata</b> too. The plural command, in <term>-ee</term>, keeps <term>lan</term>."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Wata a ƴakk<b>an</b>!", "Don’t bite me!"],
+            ["Holl<b>ee lan</b>!", "Show me!"]
+          ]
+        },
+        {
+          "type": "p",
           "text": "Exception ❷: -<term>ay</term> + <term>ma</term> = <term>-ete</term> <i>(future: see page <page to=\"shopping/the-asserted-perfective-and-imperfective\"/>)</i>"
         },
         {
@@ -611,6 +640,30 @@
           "rows": [
             ["<b>wrong:</b>", "Mi piy<b>ay ma</b>!", ""],
             ["<b>right:</b>", "Mi piy<b>ete</b>!", "I will beat you!"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "<b>Mi piyete</b> can also mean “I’ll be beaten.” The context tells you which one is meant."
+        },
+        {
+          "type": "p",
+          "text": "Exception ❸: In the focus form, <term>ma</term> becomes <term>maa</term>, and the ending of the verb changes."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "pular", "english"],
+          "rows": [
+            [
+              "-<term>i</term> + <term>ma</term> = <term>-u maa</term>",
+              "Ko hombo jonn<b>u maa</b> ɗun?",
+              "Who gave you that?"
+            ],
+            [
+              "-<term>ata</term> + <term>ma</term> = <term>-ay maa</term>",
+              "Ko honɗun muus<b>ay maa</b>?",
+              "What hurts you?"
+            ]
           ]
         },
         {
@@ -678,7 +731,7 @@
         },
         {
           "type": "p",
-          "text": "The imperfective focus form is used to discuss <i>incomplete</i> actions—generally taking place now or in the future—and not states or <i>complete</i> (past) actions."
+          "text": "The imperfective focus form is used to discuss <i>incomplete</i> actions—taking place now, in the future or as a habit—and not states or <i>complete</i> (past) actions."
         },
         {
           "type": "examples",
@@ -1247,14 +1300,14 @@
         },
         {
           "type": "p",
-          "text": "Again, questions are asked and answered in the focus form."
+          "text": "Questions with words like <i>who</i>, <i>what</i> and <i>where</i> are usually asked and answered in the focus form. For a yes-or-no question, just change your intonation."
         },
         {
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
             [
-              "Ko honɗun muus<b>ata</b> ma?<br/>Ko reedu ndun muus<b>ata</b> lan.",
+              "Ko honɗun muus<b>ay</b> maa?<br/>Ko reedu ndun muus<b>ata</b> lan.",
               "What hurts you?<br/>My stomach hurts me."
             ],
             [
@@ -1319,7 +1372,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko honɗun wonuɗaa e ñaamude?",
+              "pular": "Ko honɗun wonɗaa e ñaamude?",
               "english": "What are you eating?"
             },
             {
@@ -1423,7 +1476,7 @@
                 "kind": "text"
               },
               {
-                "text": "-aa",
+                "text": "-aa<br/>-aali",
                 "kind": "text"
               },
               {
@@ -1494,6 +1547,18 @@
                 "kind": "text"
               }
             ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Verbs in <term>-ugol</term> have two negatives: <term>-aa</term> for a state, and <term>-aali</term> for something that didn’t happen."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["O juut<b>aa</b>.", "He isn’t tall."],
+            ["O yah<b>aali</b>.", "He didn’t go."]
           ]
         },
         {
@@ -1598,15 +1663,15 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Ko honɗun woni e muusude maa?",
-                  "answers": ["Ko hoore an nden woni e muusude lan."]
+                  "prompt": "Ko honɗun muusay maa?",
+                  "answers": ["Ko hoore an nden muusata lan."]
                 },
                 {
                   "prompt": "Ko honɗun ƴettuɗaa?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko jonte nangumaa?",
+                  "prompt": "Ko jonte nangu maa?",
                   "answers": [""]
                 },
                 {
@@ -1614,7 +1679,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun nangumaa?",
+                  "prompt": "Ko honɗun nangu maa?",
                   "answers": [""]
                 },
                 {
@@ -1630,7 +1695,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Wonno ko jonte nangumaa.",
+                  "prompt": "Wonno ko jonte nangu maa.",
                   "answers": [""]
                 },
                 {
@@ -1662,7 +1727,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "The correct answer is “Yes”, regardless of how you feel. They are wishing you well, not really inquiring as to your health. By saying “Yes” you are really saying “If God wills it I will soon be better.”"
+                  "text": "The correct answer is “Yes”, regardless of how you feel. They are wishing you well, not really inquiring as to your health. By saying “Yes” you are really saying “If God wills it I will soon be better.” At a clinic, of course, say how you really feel."
                 }
               ]
             },
@@ -1713,7 +1778,7 @@
               ]
             }
           ],
-          "instructions": "Write a sentence or two describing the condition of each of the following unhappy individuals."
+          "instructions": "Write a sentence or two about how each person feels. One of them seems to be feeling better."
         },
         {
           "type": "exercise",
@@ -1759,7 +1824,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ka buruure mi haylotoo.",
+                  "prompt": "Ko ka buruure mi haylotoo. <en>(haylagol: wander around)</en>",
                   "answers": [""]
                 },
                 {
@@ -1812,7 +1877,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun o jalata?",
+                  "prompt": "Ko honɗun o jalata? <en>(jalugol: laugh at)</en>",
                   "answers": [""]
                 },
                 {
@@ -1824,7 +1889,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun woni e muusude ma?",
+                  "prompt": "Ko honɗun woni e muusude mo?",
                   "answers": [""]
                 },
                 {
@@ -1832,7 +1897,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo woni yoɓaali?",
+                  "prompt": "Ko hombo woni yoɓaali? <en>(yoɓugol: pay)</en>",
                   "answers": [""]
                 },
                 {
@@ -1844,7 +1909,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo defata hiraande nden?",
+                  "prompt": "Ko hombo defata hiraande nden? <en>(hiraande: supper)</en>",
                   "answers": [""]
                 },
                 {
@@ -1885,7 +1950,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Hiɓe darnude <u>lekkol</u> ton.",
+                  "prompt": "Hiɓe darnude <u>lekkol</u> ton. <en>(darnugol: build)</en>",
                   "answers": [""]
                 },
                 {
@@ -1893,7 +1958,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "<u>Ngal baafal</u> ombaaki taho.",
+                  "prompt": "<u>Baafal ngal</u> ombaaki taho.",
                   "answers": [""]
                 },
                 {
@@ -1914,8 +1979,8 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "They are thrashing him. <en>(beppingol)</en>",
-                  "answers": ["Hiɓe beppinde mo."]
+                  "prompt": "They’re treating him. <en>(ñawndugol)</en>",
+                  "answers": ["Hiɓe ñawndude mo."]
                 },
                 {
                   "prompt": "What did he tell you? <en>(innugol)</en>",
@@ -1942,11 +2007,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Don’t bite me. <en>(ƴakkingol)</en>",
+                  "prompt": "Don’t bite me. <en>(ƴakkugol)</en>",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Give me the rice. <en>(okkorgol)</en>",
+                  "prompt": "Give me some rice. <en>(okkorgol)</en>",
                   "answers": [""]
                 },
                 {
@@ -1983,7 +2048,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ndiyan tun o faalaa.",
+                  "prompt": "Ko ka lekkol o piyaa.",
                   "answers": [""]
                 },
                 {
@@ -2021,12 +2086,9 @@
                   "type": "list",
                   "items": [
                     "Picking one’s nose in public is OK.",
-                    "Holding hands is not sexual; men hold hands with men, women with women, men with women, all in a friendly manner.",
-                    "Breasts are not erotic.",
-                    "Fat = prosperous, healthy, attractive.",
-                    "Skinny = poor, sick, ugly.",
-                    "Every illness is probably malaria.",
-                    "Contagion is not understood."
+                    "Friends often hold hands, whether they’re men or women. It isn’t sexual.",
+                    "Breasts aren’t seen as erotic, and women breastfeed in public.",
+                    "Being called fat is usually a compliment. Being thin can suggest that you’re poor or sick."
                   ]
                 }
               ]
@@ -2051,7 +2113,7 @@
                   "answers": ["", "", ""]
                 },
                 {
-                  "prompt": "Cerno Iburahima",
+                  "prompt": "Cerno Ibrahima",
                   "answers": ["", "", ""]
                 },
                 {
@@ -2069,7 +2131,7 @@
               ]
             }
           ],
-          "instructions": "Write a sentence or two describing each of the following individuals."
+          "instructions": "Write a sentence or two describing each of these people. Their names are in order, from left to right."
         },
         {
           "type": "exercise",
@@ -2113,7 +2175,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Ask someone about their health or about the health of a family member. Take notes; report back to class.",
+                  "prompt": "Ask someone how they would greet a sick friend, and what the friend would say in reply. Write down the conversation and act it out in class.",
                   "answers": []
                 },
                 {

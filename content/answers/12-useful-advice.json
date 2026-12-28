@@ -4,7 +4,7 @@
     "answers": [
       { "accept": ["Ka Usmani woni?"], "english": "Where is Ousmane?" },
       { "accept": ["Ko wi’unoɗaa?"], "english": "What did you say?" },
-      { "accept": ["Ko wonuɗaa e ñaamude?"], "english": "What are you eating?" },
+      { "accept": ["Ko wonɗaa e ñaamude?"], "english": "What are you eating?" },
       {
         "accept": [
           "Ko haɗunoɗaa halande lan?",

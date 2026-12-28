@@ -3,9 +3,9 @@
     "modes": ["example"],
     "answers": [
       { "accept": ["Ko lekki jonte mi ƴetti."] },
-      { "accept": ["Hii-hi, ko jonte nangu lan."] },
+      { "accept": ["Hii-hi, ko jonte nangi lan."] },
       { "accept": ["Hii-hi, ko hoore nden muusata lan."] },
-      { "accept": ["Ko durma nangu lan."] },
+      { "accept": ["Ko durma nangi lan."] },
       { "accept": ["Hii-hi, no ɓutti seeɗa."] },
       { "accept": ["Aamiina."] },
       { "accept": ["Hii-hi, ɓandu an ndun no wuli."] },
@@ -18,7 +18,7 @@
     "paragraphs": true,
     "answers": [
       { "accept": ["Mboddi ŋatii mo. Koyngal makko ngal no muusude mo."] },
-      { "accept": ["Himo ɗojjude buy. Wonno ko durma nangu mo."] },
+      { "accept": ["Himo ɗojjude buy. Wonno ko durma nangi mo."] },
       { "accept": ["Himo wondi e dogu reedu. Himo dogude ka hurgo."] },
       { "accept": ["Himo selli. Himo weltii buy."] },
       { "accept": ["Himo tuutude. Reedu makko ndun no muusude mo."] },
@@ -79,7 +79,7 @@
       { "accept": ["Ko min o jalata."] },
       { "accept": ["Ko jannoowo on windata leter on."] },
       { "accept": ["Ko takko an jooɗotoɗaa."] },
-      { "accept": ["Ko reedu ndun woni e muusude lan."] },
+      { "accept": ["Ko reedu makko ndun woni e muusude mo."] },
       { "accept": ["Ko Mamadu woni e arude too."] },
       { "accept": ["Ko Umar woni yoɓaali."] },
       { "accept": ["Ko Labe ɓe woni e yahude."] },
@@ -96,23 +96,23 @@
       { "accept": ["Ko Bubakar woni andaa Porto."] },
       { "accept": ["Ko lekkol ɓe woni e darnude ton."] },
       { "accept": ["Ko baaba an woni yiɗaa maafe haako."] },
-      { "accept": ["Ko ngal baafal woni ombaaki taho."] },
+      { "accept": ["Ko baafal ngal woni ombaaki taho."] },
       { "accept": ["Ko lacciri e kosan mi woni e ñaamude."] }
     ]
   },
   "object-pronouns-2": {
     "modes": ["compare"],
     "answers": [
-      { "accept": ["Ko honɗun o inni ma?"] },
+      { "accept": ["Ko honɗun o innu maa?"] },
       { "accept": ["Naɓor men ka saare.", "Naɓoree men ka saare."] },
       { "accept": ["Yo Alla dandu en.", "Yo Alla dandu men."] },
       { "accept": ["Hollan kaalisi on.", "Hollan mbuuɗi ndin."] },
       { "accept": ["Himo faalaa yo ɓe accitu men.", "Himo faalaa yo ɓe accitu en."] },
       { "accept": ["Howru makko ndun no muusude mo.", "Howru makko no muusude mo."] },
-      { "accept": ["Wata a ƴakkinan."] },
-      { "accept": ["Okkoran maaro kon.", "Okkoran ñiiri ndin."] },
+      { "accept": ["Wata a ƴakkan."] },
+      { "accept": ["Okkoran maaro.", "Okkoran ñiiri."] },
       { "accept": ["Jonnu ɓe defte maɓɓe ɗen.", "Jonnu ɓe defte maɓɓe."] },
-      { "accept": ["Hiɗa waawi ñawndude lan?", "Hiɗa waawi ñawndugol lan?"] }
+      { "accept": ["Hiɗa waawi lan ñawndude?", "Hiɗa waawi lan ñawndugol?"] }
     ]
   },
   "boring-grammar-drill-part-three": {
@@ -120,7 +120,7 @@
     "answers": [
       { "accept": ["Ko honɗun wi’ataa?"], "english": "What will you say?" },
       { "accept": ["Ko ka hakkunde ɓe wonata."], "english": "They will be in the middle." },
-      { "accept": ["Ko ndiyan tun o faaletee."], "english": "He will only want water." },
+      { "accept": ["Ko ka lekkol o piyetee."], "english": "He gets beaten at school." },
       { "accept": ["Ko takko an o jooɗotoo."], "english": "He will sit next to me." },
       {
         "accept": ["Ko kanko tun heɓata Bacc on."],

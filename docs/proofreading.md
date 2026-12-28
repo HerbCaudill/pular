@@ -33,10 +33,13 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - The negative imperfective is **-otaako** and **-etaake**, and its preterite **-otanooko** and **-etanooke**.
 - The asserted preterite is **-iino**, **-inoke** and **-anooma**.
 - The stative and focus preterite is **-unoo**, **-inoo** and **-anoo**. A plain statement has the short **-uno**: “Hande mi yahuno ka saare.”
+- In the focus form, “you” as an object is **maa**, and the verb’s ending changes: “Ko hombo jonnu maa ɗun?”, “Ko honɗun muusay maa?” Everywhere else the ending is -i or -ata: “Ko jonte nangi lan.” It is two words, **nangu maa**.
+- **Ko honɗun wonɗaa e ñaamude?**, not “wonuɗaa”. Barrie's dictionary and the New Testament have wonɗaa.
+- After a helper verb, the object pronoun goes before the second verb: “Hiɗa waawi lan ñawndude?”
 
 ## The answer key
 
-The answers in `content/answers` were written in December 2026, and no native speaker has checked them. Herb left the doubtful ones to be settled from the sources above. Writing them turned up these slips in the exercises, now corrected:
+The answers in `content/answers` were written in December 2026, and no native speaker has checked them. None is available, so the same goes for the corrections made since. Herb left the doubtful ones to be settled from the sources above. Writing them turned up these slips in the exercises, now corrected:
 
 - **ɗowdi**, “shade”, was dowɗi; **ngesa** was nges; **hollugol**, “show”, was holugol; **arnooɗo** was arnoodo
 - **Ben an**, not “Ɓen an”, in the dialogue about parents, and **a jombii?**, not “a jombi?”, in a drawing
@@ -54,6 +57,10 @@ These answers are the least certain:
 
 The sources don't settle these, so each follows what seemed most likely, or what the rest of the book does.
 
+- **bu’ugol** for “defecate”. Barrie's dictionary has “urinate”, but Oumar Bah's reportedly agrees with the book, so it stays, marked as blunt, with **resagol** beside it.
+- **A jaytii seeɗa?**, because Barrie's grammar has “jaytii”
+- **Enee, himo juuti?** for “Is he/she tall?”, which was “himo njanɗi?”, “Is he/she big?”
+- **Aamiina** for “amen”, which was also spelled Amiina and Amina
 - **Anglee** for “English”, which was also spelled Angele, Angle and anglee
 - **Seetare** for the village in the “directions” cartoons, which was also spelled Setaare
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.
