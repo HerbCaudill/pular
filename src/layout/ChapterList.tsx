@@ -35,9 +35,7 @@ export function ChapterList(
                         current && "bg-selected font-bold",
                       )}
                     >
-                      {chapter.number && (
-                        <span className="w-3 font-bold italic">{chapter.number}</span>
-                      )}
+                      {chapter.number && <span className="w-3 font-black">{chapter.number}</span>}
                       <span>
                         <InlineText source={chapter.topic} />
                       </span>

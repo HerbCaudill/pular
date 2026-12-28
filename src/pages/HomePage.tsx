@@ -34,7 +34,7 @@ export function HomePage(
                         className="group hover:bg-muted -mx-3 flex items-baseline gap-3 rounded-md px-3 py-2"
                       >
                         {chapter.number && (
-                          <span className="w-5 shrink-0 font-sans text-xl font-bold italic">
+                          <span className="w-5 shrink-0 font-sans text-xl font-black">
                             {chapter.number}
                           </span>
                         )}

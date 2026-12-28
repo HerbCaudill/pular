@@ -26,7 +26,7 @@ export const ChapterPage = memo(function ChapterPage(
           {chapter.number && (
             <p className="flex items-baseline gap-2 font-sans text-sm font-bold">
               {chapterLabel(chapter).replace(/ \d+$/, "")}
-              <span className="text-3xl italic">{chapter.number}</span>
+              <span className="text-3xl font-black">{chapter.number}</span>
               <span className="uppercase">
                 [ <InlineText source={chapter.topic} /> ]
               </span>
