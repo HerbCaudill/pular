@@ -17,7 +17,7 @@ export function GrammarTable(
     <div data-sideways className="my-6 overflow-x-auto">
       <table className={cn("font-condensed text-base leading-snug", ruled && "book-table")}>
         {block.title && (
-          <caption className="pb-2 text-left font-sans text-sm font-bold">
+          <caption className="book-table-caption">
             <InlineText source={block.title} />
           </caption>
         )}

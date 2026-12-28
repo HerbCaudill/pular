@@ -121,6 +121,17 @@
     border-bottom-style: none;
   }
 
+  /* A table's name, in spaced serif capitals like the printed book's. The content has it in sentence case. */
+  .book-table-caption {
+    padding-bottom: 0.5rem;
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    line-height: 1.35;
+    letter-spacing: 0.18em;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
   .book-defined {
     border-bottom: 2px dotted var(--line);
   }
