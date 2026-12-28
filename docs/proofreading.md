@@ -32,6 +32,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **fulawaa**, “countryside”; **gaar watiir**, “taxi park”; **ɗate-cele**, “crossroads”; **kelɗugol**, “be solid”; **saaku**, “bag”, and so **kun saakun**; and **neldaari ndin** and **fanda**, the two kinds of gift
 - **ɗaɓɓugol laawol** for asking the way, because **ɗaɓɓitugol** is for something you had and lost; and **mi yaarata** for “how do I get to”
 - **artirgol**, “bring back”, as in “Artir oto an on”
+- **hebulagol**, “get ready”; **nanugol**, “understand”, against **naana**, “mint”; **juulugol**, “pray”, against **jullugol**, “dip”; **alansaraa**; **Talaata**; and **siiwugol**, “pour”
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -44,6 +45,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 
 - “You” attached to the verb is **-ɗaa**, in the tables too; “we” and “you all” stay short (-ɗen, -ɗon).
 - The command to several people is **-ee** for every kind of verb. To one person it is **-u**, **-o** or, for the few **-egol** verbs that have one, **-e**: “Yurme lan!”
+- In a sequence, **a**, **en** and **on** go on the end of the simple imperfective: “Yahu, artaa”, and so “si yahen”, not “si yahɗen”.
 - A noun after **ka** and a place word takes no article: “ka ley taabal”, not “ka ley taabal ngal”.
 - In focus, the imperfective is **-otoo** and **-etee**: “Ko Susan mi innetee.” Without focus it is **-oto** and **-ete**: “Mi hirtoto ka makko.”
 - A plain statement about something finished has the short pronoun and **-ii**: “Mi haarii”, not “Mi haari”.

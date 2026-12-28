@@ -74,7 +74,7 @@
           "panels": [
             [
               {
-                "text": "Kiikide kala si o hootii ka suudu himo yara attaya si o hirtike."
+                "text": "Kiikiiɗe kala si o hootii ka suudu himo yara attaya si o hirtike."
               }
             ],
             [
@@ -96,7 +96,7 @@
             {
               "type": "proverb",
               "pular": "Findinaa piyaa, bonnuno si ɗaanii.",
-              "english": "If you’re woken up with a beating, you must have done something before sleeping."
+              "english": "If you’re woken up with a beating, you must have done something wrong before going to sleep."
             }
           ]
         },
@@ -126,7 +126,11 @@
             ["jentagol", "listen"],
             ["lannugol", "finish"],
             ["fuɗɗagol", "start"],
-            ["hoɗugol", "live (somewhere)"]
+            ["hoɗugol", "live (somewhere)"],
+            ["accugol", "let, allow"],
+            ["jaɓugol", "accept"],
+            ["wulnangol", "heat for"],
+            ["yonugol", "be enough; arrive (of a time)"]
           ]
         },
         {
@@ -140,7 +144,7 @@
             },
             {
               "type": "p",
-              "text": "Clock time is always given in French."
+              "text": "Clock time is usually given in French."
             },
             {
               "type": "p",
@@ -148,7 +152,7 @@
             },
             {
               "type": "p",
-              "text": "However the prayer times (<b>subaka</b>, <b>fanaa</b>, <b>alansara</b>, <b>futuroo</b>, <b>geeƴe</b>) are more often used to refer to time when precision is not necessary."
+              "text": "However the prayer times (<b>subaka</b>, <b>fanaa</b>, <b>alansaraa</b>, <b>futuroo</b>, <b>geeƴe</b>) are more often used to refer to time when precision is not necessary."
             }
           ]
         },
@@ -166,7 +170,7 @@
             ["Ko waqtu hombo arataa?", "What time will you come?"],
             ["Ko e subaka mi arata.", "I will come at dawn."],
             ["Mi artay e nder balɗe nayi.", "I’ll come back within four days."],
-            ["A heɓulike?", "Are you ready?"]
+            ["A hebulike?", "Are you ready?"]
           ]
         },
         {
@@ -181,7 +185,7 @@
           "rows": [
             ["Alat", "Sunday"],
             ["Tenen", "Monday"],
-            ["Talata", "Tuesday"],
+            ["Talaata", "Tuesday"],
             ["Alarba", "Wednesday"],
             ["Alkamisa", "Thursday"],
             ["Juma", "Friday"],
@@ -198,9 +202,9 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["subaka", "sunrise"],
+            ["subaka", "dawn"],
             ["fanaa", "early afternoon"],
-            ["alansara", "late afternoon"],
+            ["alansaraa", "late afternoon"],
             ["futuroo", "sunset"],
             ["geeƴe", "nighttime"]
           ]
@@ -221,7 +225,8 @@
             ["ñalaande <n>nden</n>", "balɗe <n>ɗen</n>", "day"],
             ["yontere <n>nden</n>", "jonte <n>ɗen</n>", "week"],
             ["lewru <n>ndun</n>", "lebbi <n>ɗin</n>", "month"],
-            ["hitaande <n>nden</n>", "duuɓi <n>ɗin</n>", "year"]
+            ["hitaande <n>nden</n>", "duuɓi <n>ɗin</n>", "year"],
+            ["ittirdi kooƴe", "", "breakfast"]
           ]
         },
         {
@@ -243,16 +248,17 @@
             ["woo", "each; every"],
             ["kala", "each; every"],
             ["ado", "before"],
+            ["haa", "until"],
             ["ɗoo e…", "between now and…"],
             ["si", "if, when, before"],
             ["tuma", "when (habitual; future)"],
-            ["nde", "when (future)"],
+            ["nde", "when (past or future)"],
             ["fewndo", "when (past)"],
             ["wonde wonde", "sometimes"],
             ["saa’i goo", "sometimes"],
             ["tuma goo", "sometimes"],
-            ["soono woo", "sometimes"],
-            ["kenen", "often"],
+            ["soono woo", "often, continually"],
+            ["kenen", "sometimes"],
             ["si tawii…", "if it turns out that…"],
             ["ko adii kon…", "first of all…"],
             ["si ɗun feƴƴi…", "after that happens…"],
@@ -507,7 +513,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Himo</b> naan<b>a</b> Pular.", "He understands Pular."],
+            ["<b>Himo</b> nan<b>a</b> Pular.", "He understands Pular."],
             ["<b>Miɗo</b> hiwr<b>oo</b> mawɓe maa.", "I greet your parents."]
           ]
         },
@@ -527,7 +533,7 @@
         },
         {
           "type": "p",
-          "text": "This is an interesting structure: notice that the first verb is asserted (<term>-ay</term>), and the rest are simple (<term>-a</term>). Anytime you have two or more verbs in sequence, you will see this pattern. The same applies for sequences of actions in the imperative."
+          "text": "This is an interesting structure: notice that the first verb is asserted (<term>-ay</term>), and the rest are simple (<term>-a</term>). Whenever you link two or more future actions, you will see this pattern. The same applies for sequences of actions in the imperative."
         },
         {
           "type": "examples",
@@ -539,7 +545,102 @@
         },
         {
           "type": "p",
-          "text": "❸ Third, the simple imperfective functions as a sort of subjunctive. We translate into French here since English lacks a proper subjunctive."
+          "text": "In a sequence, the short pronouns <term>a</term>, <term>en</term>, and <term>on</term> don’t come before the simple imperfective. They go on the end of the verb instead. The same is true in ❸ below."
+        },
+        {
+          "type": "table",
+          "width": 0.54,
+          "rules": {
+            "columns": {
+              "double": [1]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "head"
+              },
+              {
+                "text": "a",
+                "kind": "form"
+              },
+              {
+                "text": "en",
+                "kind": "form"
+              },
+              {
+                "text": "on",
+                "kind": "form"
+              }
+            ],
+            [
+              {
+                "text": "-ugol",
+                "kind": "form"
+              },
+              {
+                "text": "-aa",
+                "kind": "text"
+              },
+              {
+                "text": "-en",
+                "kind": "text"
+              },
+              {
+                "text": "-on",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-agol",
+                "kind": "form"
+              },
+              {
+                "text": "-oɗaa",
+                "kind": "text"
+              },
+              {
+                "text": "-oɗen",
+                "kind": "text"
+              },
+              {
+                "text": "-oɗon",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-egol",
+                "kind": "form"
+              },
+              {
+                "text": "-eɗaa",
+                "kind": "text"
+              },
+              {
+                "text": "-eɗen",
+                "kind": "text"
+              },
+              {
+                "text": "-eɗon",
+                "kind": "text"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Yahu, art<b>aa</b> kiikiiɗe.", "Go and come back this evening."]]
+        },
+        {
+          "type": "p",
+          "text": "❸ Third, the simple imperfective functions as a sort of subjunctive. If you know French, you’ll recognize the subjunctive in these examples."
         },
         {
           "type": "examples",
@@ -584,7 +685,7 @@
             },
             {
               "type": "p",
-              "text": "Punctuality is not a particularly important concept in African society. Nevertheless you will find people in the remotest villages who set their watches obsessively with the short-wave radio, and who are fascinated with comparing the time on their watch with the time on other people’s watches."
+              "text": "In the villages of the Fuuta, the day tends to run by the prayers rather than the clock. Nevertheless you would find people in the remotest villages who set their watches obsessively with the short-wave radio, and who were fascinated with comparing the time on their watch with the time on other people’s watches."
             }
           ]
         },
@@ -596,7 +697,7 @@
         },
         {
           "type": "p",
-          "text": "The word “when” is not simple to render in Pular. There is a different set of words for talking about past (perfective) events (“When I arrived…”) and future or habitual (imperfective) events (“When I get home…”). We will look at the imperfective forms now; the perfective forms can wait until the next chapter."
+          "text": "The word “when” is not simple to render in Pular. There is a different set of words for talking about past events (“When I arrived…”) and future or habitual events (“When I get home…”). Here we’ll look at “when” for future events and things that happen regularly. The verb after “when” is often perfective, even when you’re talking about the future."
         },
         {
           "type": "p",
@@ -606,6 +707,18 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [["<b>Si</b> mi hewtoyii, mi ñaamay.", "<b>When</b> I get there, I’ll eat."]]
+        },
+        {
+          "type": "p",
+          "text": "With the simple imperfective, <term>si</term> means “before.” Compare two phrases from Susan’s story:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["<b>si</b> o hoot<b>ii</b> ka suudu", "<b>when</b> she gets home"],
+            ["<b>si</b> o hoot<b>a</b> ka suudu", "<b>before</b> she goes home"]
+          ]
         },
         {
           "type": "p",
@@ -642,6 +755,15 @@
           ]
         },
         {
+          "type": "p",
+          "text": "For the past, there is <term>fewndo</term>:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["<b>Fewndo</b> mi hewti Conakry…", "<b>As</b> I arrived in Conakry…"]]
+        },
+        {
           "type": "heading",
           "level": 3,
           "id": "putting-things-into-sequence",
@@ -657,7 +779,7 @@
           "rows": [
             [
               "<b>Himo fina law, o lootoo, o itta kooƴe, o salmina kawtal.</b>",
-              "She gets up early, (then) she bathes, (then) she eats breakfast, (then) she greets her neighbors."
+              "She wakes up early, (then) she bathes, (then) she eats breakfast, (then) she greets her neighbors."
             ]
           ]
         },
@@ -724,7 +846,7 @@
         },
         {
           "type": "p",
-          "text": "The <term>-oy-</term> infix indicates that the action requires prior physical movement; it can translate the English construction “to go and …” do something."
+          "text": "The <term>-oy-</term> infix usually indicates that the action requires prior physical movement; it can translate the English construction “to go and …” do something."
         },
         {
           "type": "examples",
@@ -733,6 +855,24 @@
             ["O sood<b>oy</b>i maafeeji.", "She went and bought vegetables."],
             ["Mi jann<b>oy</b>ay Conakry.", "I’ll go to Conakry to teach."]
           ]
+        },
+        {
+          "type": "p",
+          "text": "It can also put an action later in time."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Mi yah<b>oy</b>ay.", "I’ll go later."]]
+        },
+        {
+          "type": "p",
+          "text": "The command loses its <term>-u</term>."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Sood<b>oy</b> maafeeji!", "Go buy vegetables!"]]
         },
         {
           "type": "heading",
@@ -753,12 +893,25 @@
             ["haalugol", "talk", "hal<b>d</b>ugol", "talk together; negotiate"],
             ["yi’ugol", "see", "yi<b>id</b>ugol", "see each other; meet"],
             ["yahugol", "go", "yaa<b>d</b>ugol", "go together"],
-            ["hoɗugol", "live", "hod<b>d</b>ugol", "live together"]
+            ["hoɗugol", "live", "hod<b>d</b>ugol", "live together"],
+            ["arugol", "come", "ar<b>d</b>ugol", "come together"]
           ]
         },
         {
           "type": "p",
           "text": "You will notice that the infix often affects the form of the root verb."
+        },
+        {
+          "type": "p",
+          "text": "When you name the other person separately, put <term>e</term> before them."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Men yi<b>id</b>ii.", "We met."],
+            ["Mi yi<b>id</b>ii <b>e</b> makko.", "I met with him."]
+          ]
         },
         {
           "type": "p",
@@ -800,7 +953,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "En yahay nde Alansara on juulaa.",
+                  "prompt": "En yahay nde Alansaraa on juulaa.",
                   "answers": [
                     "<caps>We’ll go as soon as the mid-afternoon prayers are done.</caps>"
                   ]
@@ -814,7 +967,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Muñño haa jango si yahɗen.",
+                  "prompt": "Muñño haa jango si yahen.",
                   "answers": [""]
                 },
                 {
@@ -838,7 +991,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi artay ɗoo e Jombente.",
+                  "prompt": "Mi artay ɗoo e Jombente. <en>(the first month of the Muslim year)</en>",
                   "answers": [""]
                 },
                 {
@@ -885,7 +1038,7 @@
                 ["Wednesday", ""],
                 ["Thursday", ""],
                 ["Friday", ""],
-                ["Saturday", ["", ""]]
+                ["Saturday", ""]
               ]
             }
           ],
@@ -908,7 +1061,7 @@
                   "answers": []
                 },
                 {
-                  "prompt": "Jango ko Talata.<br/>Hande ko <blank w=\"21\"/>.<br/>Hanki ko <blank w=\"21\"/>.<br/>Hecci-hanki ko <blank w=\"21\"/>.<br/>Faɗɗi-jango ko <blank w=\"21\"/>.",
+                  "prompt": "Jango ko Talaata.<br/>Hande ko <blank w=\"21\"/>.<br/>Hanki ko <blank w=\"21\"/>.<br/>Hecci-hanki ko <blank w=\"21\"/>.<br/>Faɗɗi-jango ko <blank w=\"21\"/>.",
                   "answers": []
                 }
               ]
@@ -934,7 +1087,7 @@
               "type": "draw-panels",
               "captions": [
                 "Kajatu ko jom suudu. Himo hoɗi Telimele. Bimbi kala, himo fina law,",
-                "o julla Subaka,",
+                "o juula Subaka,",
                 "o ƴooga ka woyndu,"
               ]
             },
@@ -1080,7 +1233,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "They didn’t let them cross the border.",
+                  "prompt": "They didn’t let them cross the river.",
                   "answers": [""]
                 },
                 {

@@ -2,7 +2,7 @@
   "name-that-prayertime": {
     "modes": ["exact"],
     "answers": [
-      { "accept": ["alansara"] },
+      { "accept": ["alansaraa"] },
       { "accept": ["subaka"] },
       { "accept": ["fanaa"] },
       { "accept": ["geeƴe"] }
@@ -88,7 +88,7 @@
     "paragraphs": true,
     "answers": [
       { "accept": ["Tenen miɗo golla ka lekkol."] },
-      { "accept": ["Talata miɗo yaha ka maakiti."] },
+      { "accept": ["Talaata miɗo yaha ka maakiti."] },
       { "accept": ["Alarba miɗo janga Pular."] },
       { "accept": ["Alkamisa miɗo hiwroo goreeɓe an."] },
       { "accept": ["Juma miɗo fowtoo ka suudu."] },
@@ -98,7 +98,7 @@
   "but-tuesdays-just-as-bad": {
     "modes": ["exact"],
     "answers": [
-      { "accept": ["Talata"] },
+      { "accept": ["Talaata"] },
       { "accept": ["Alkamisa"] },
       { "accept": ["Tenen"] },
       { "accept": ["Asewe"] },
@@ -114,7 +114,7 @@
   "english-pular-translation": {
     "modes": ["compare"],
     "answers": [
-      { "accept": ["Himo naana Sosoore.", "Himo naana Soso."] },
+      { "accept": ["Himo nana Susu."] },
       { "accept": ["Salminanan ɓeyngu maa."] },
       { "accept": ["O jaɓataa mi yaha Labe.", "O accataa mi yaha Labe."] },
       {
@@ -180,7 +180,7 @@
     "answers": [
       { "accept": ["O jaɓataa o yaha.", "O accataa o yaha."] },
       { "accept": ["Accu o ñaama."] },
-      { "accept": ["Ɓe jaɓaali ɓe lumba keerol ngol.", "Ɓe accaali ɓe lumba keerol ngol."] },
+      { "accept": ["Ɓe jaɓaali ɓe lumba caangol ngol.", "Ɓe accaali ɓe lumba caangol ngol."] },
       { "accept": ["O jaɓataa ɓe jooɗoo.", "O accataa ɓe jooɗoo."] },
       {
         "accept": [
