@@ -24,7 +24,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Ɓeyngure an",
+              "pular": "Ɓeynguure an",
               "english": "My family"
             }
           ]
@@ -56,7 +56,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Ɓeyngure Sellu",
+              "pular": "Ɓeynguure Sellu",
               "english": "Sellu’s family"
             }
           ]
@@ -139,8 +139,8 @@
             ["Ko hombo nii?", "Who is that?"],
             ["Ko Saliu nii.", "That is Saliou."],
             ["Ko koto an nii.", "That is my older brother."],
-            ["Ko miñiraaɓe njelo maruɗaa?", "How many younger siblings do you have?"],
-            ["Ko miñiraaɓe tato mi mari.", "I have three younger siblings."],
+            ["Ko miññiraaɓe njelo maruɗaa?", "How many younger siblings do you have?"],
+            ["Ko miññiraaɓe tato mi mari.", "I have three younger siblings."],
             ["Ko duuɓi jelu maruɗaa?", "How old are you?"],
             ["Ko duuɓi nogay e jeetati mi mari.", "I am twenty-eight years old."],
             ["Ko duuɓi jelu o mari?", "How old is he?"],
@@ -1297,7 +1297,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Hawa, ko miñiraaɓe njelo mari?",
+                  "prompt": "Hawa, ko miññiraaɓe njelo mari?",
                   "answers": [""]
                 },
                 {
@@ -1433,7 +1433,7 @@
               "lines": [
                 "Aliu e Harissatu ko mawɓe Kajatu.",
                 "Mamudu ko soro Alfa e Sellu.",
-                "Kajatu e Baata ko miñiraaɓe Jan.",
+                "Kajatu e Baata ko miññiraaɓe Jan.",
                 "Samba ko baaba Sori.",
                 "Alfa e Idrissa ko baabagotooɓe.",
                 "Idrissa ko taanira Assiatu.",
@@ -1464,7 +1464,7 @@
               "rows": [
                 [
                   "How many (younger) brothers and sisters do you have?",
-                  "Ko miñiraaɓe njelo maruɗaa?"
+                  "Ko miññiraaɓe njelo maruɗaa?"
                 ],
                 ["How old are you?", ""],
                 ["I have three (older) sisters.", ""],
@@ -1504,7 +1504,7 @@
       ]
     }
   ],
-  "title": "Ɓeyngure nden no e jam?",
+  "title": "Ɓeynguure nden no e jam?",
   "english": "Is your family well?",
   "contents": [
     {

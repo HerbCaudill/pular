@@ -161,7 +161,7 @@
             ["kosan <n>ɗan</n>", "sour milk"],
             ["lacciri <n>ndin</n>", "corn couscous"],
             ["lanɗan <n>ɗan</n>", "salt"],
-            ["leemune <n>on</n>", "orange"],
+            ["leemunne <n>on</n>", "orange"],
             ["liƴƴi <n>ɗin</n>", "fish"],
             ["maafe <n>kon</n>", "sauce"],
             ["maafe haako", "leaf sauce"],
@@ -1804,7 +1804,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko miñiraaɓe tato o mari.",
+                  "prompt": "Ko miññiraaɓe tato o mari.",
                   "answers": [""]
                 }
               ]
@@ -1865,7 +1865,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Aliu no faalaa yarugol leemune.",
+                  "prompt": "Aliu no faalaa yarugol leemunne.",
                   "answers": [""]
                 },
                 {
@@ -1893,11 +1893,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Miñan maa no mari coonci buy.",
+                  "prompt": "Miñan maa no mari conci buy.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Leemuneere nden welaa.",
+                  "prompt": "Leemunneere nden welaa.",
                   "answers": [""]
                 }
               ]
@@ -2015,7 +2015,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Ko honto yeeyoowo leemune on woni? <en>(over there)</en>",
+                  "prompt": "Ko honto yeeyoowo leemunne on woni? <en>(over there)</en>",
                   "answers": []
                 }
               ],

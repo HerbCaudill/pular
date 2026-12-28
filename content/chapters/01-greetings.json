@@ -44,7 +44,7 @@
           "blocks": [
             {
               "type": "proverb",
-              "pular": "Lekkun ɓee e ɗowkal mun.",
+              "pular": "Lekkun bee e ɗowkal mun.",
               "english": "Every little tree gives its little bit of shade."
             }
           ]
@@ -84,7 +84,7 @@
           "rows": [
             ["A jaraama.", "I greet you."],
             ["On jaraama.", "I greet you.<br/>[plural or respectful]"],
-            ["Tanna alaa?", "Is there no evil?"],
+            ["Tanaa alaa?", "Is there no evil?"],
             ["Jam tun.", "Peace only."],
             ["No wa’i?", "What’s up?"],
             ["No marsude?", "Ça marche?"],
@@ -101,9 +101,9 @@
         {
           "type": "phrases",
           "rows": [
-            ["Tanna alaa ton?", "Is there no evil there? <fn id=\"1\"/>"],
-            ["Tanna alaa gaa?", "Is there no evil here? <fn id=\"2\"/>"],
-            ["Ɓeyngure nden no e jam?", "Is the family well?"],
+            ["Tanaa alaa ton?", "Is there no evil there? <fn id=\"1\"/>"],
+            ["Tanaa alaa gaa?", "Is there no evil here? <fn id=\"2\"/>"],
+            ["Ɓeynguure nden no e jam?", "Is the family well?"],
             ["Fayɓe ɓen no e jam?", "Are the children well?"],
             ["Boobo on no selli?", "Is your baby healthy?"],
             ["Honno ɓeyngu maa waɗi?", "How is your wife doing?"],
@@ -148,7 +148,7 @@
             ["En bimbi.", "See you in the morning."],
             ["En ontuma.", "See you later."],
             ["En ñalorma.", "See you later today."],
-            ["En kiikiide.", "See you this afternoon."],
+            ["En kiikiiɗe.", "See you this afternoon."],
             ["En jemma.", "See you tonight."],
             ["Si Alla jaɓi.", "God willing."],
             ["A jaraama, naani?", "Thanks, hear?"],
@@ -1130,7 +1130,7 @@
                 ["", "Jam tun.", "Did you sleep well?"],
                 ["", "Tanaa alaa?", "What’s up?"],
                 ["", "A ñalli e jam?", "See you later."],
-                ["", "Ɓeyngure nden?", "Yes."],
+                ["", "Ɓeynguure nden?", "Yes."],
                 ["", "No wa’i?", "Have you spent the day in peace?"],
                 ["", "On belike e jam?", "Peace only."],
                 ["", "En bimbi.", "God willing."],

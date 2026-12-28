@@ -85,7 +85,7 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["ɗoy", "slowly, carefully"],
+            ["doy", "slowly, carefully"],
             ["tinna", "quickly"],
             ["karahan", "with difficulty"],
             ["kisan", "immediately"]
@@ -425,7 +425,7 @@
           "type": "examples",
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
-            ["waɗugol", "do", "waɗ<b>ir</b>gol ɗoy", "do slowly or carefully"],
+            ["waɗugol", "do", "waɗ<b>ir</b>gol doy", "do slowly or carefully"],
             ["faamugol", "understand", "faam<b>ir</b>gol karahan", "understand with difficulty"]
           ]
         },
@@ -561,7 +561,7 @@
               "<b>Ko karahan mi laawori.</b>",
               "I barely escaped."
             ],
-            ["<b>ɗoy</b>", "slowly, carefully", "<b>Waɗu ɗoy!</b>", "Be careful!"]
+            ["<b>doy</b>", "slowly, carefully", "<b>Waɗu doy!</b>", "Be careful!"]
           ]
         },
         {

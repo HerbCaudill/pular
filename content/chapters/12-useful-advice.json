@@ -13,7 +13,7 @@
         },
         {
           "type": "story",
-          "text": "S<def>ooɗorgol</def> ndiyan e saabunde waray mikoroobuuji gasayɗi maraade e ɓandu ndun. Ko ɗun <def>haɗata</def> ɗi wonde e ñaametee e naatugol majji ka hunduko. Ɓeyngure kala no haani jogaade ndiyan laaɓuɗan e saabunde fii no fow lootira juuɗe e mun.",
+          "text": "S<def>ooɗorgol</def> ndiyan e saabunde waray mikoroobuuji gasayɗi maraade e ɓandu ndun. Ko ɗun <def>haɗata</def> ɗi wonde e ñaametee e naatugol majji ka hunduko. Ɓeynguure kala no haani jogaade ndiyan laaɓuɗan e saabunde fii no fow lootira juuɗe e mun.",
           "dropCap": true
         },
         {
@@ -44,11 +44,11 @@
         },
         {
           "type": "story",
-          "text": "Feere ɓurnde moƴƴande, danda ɓeyngure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji ɗin ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
+          "text": "Feere ɓurnde moƴƴande, danda ɓeynguure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji ɗin ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
         },
         {
           "type": "story",
-          "text": "Ɓeyngure nden no haani <def>loowugol</def> ndiyan yareteeɗan ɗan e ndere miran laaɓuɗo ombotooɗo."
+          "text": "Ɓeynguure nden no haani <def>loowugol</def> ndiyan yareteeɗan ɗan e ndere miran laaɓuɗo ombotooɗo."
         },
         {
           "type": "story",
@@ -60,7 +60,7 @@
         },
         {
           "type": "story",
-          "text": "Ñaameteeji ɗi defaaka ɗin, kenen haray no wondi e mikoroobuuji. Haray ɓee ɗi lootee maa ɗi defee."
+          "text": "Ñaameteeji ɗi defaaka ɗin, kenen haray no wondi e mikoroobuuji. Haray bee ɗi lootee maa ɗi defee."
         },
         {
           "type": "story",
@@ -258,7 +258,7 @@
               "blocks": [
                 {
                   "type": "heading",
-                  "text": "ɓee – maa<br/>haanugol – fotugol",
+                  "text": "bee – maa<br/>haanugol – fotugol",
                   "id": "bee-maa-haanugol-fotugol"
                 },
                 {
@@ -271,11 +271,11 @@
                 },
                 {
                   "type": "p",
-                  "text": "<b>Ɓee</b> and <b>maa</b> are interchangeable, and express strong obligation."
+                  "text": "<b>Bee</b> and <b>maa</b> are interchangeable, and express strong obligation."
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ɓee mi yaha.",
+                  "pular": "Bee mi yaha.",
                   "english": "I must go."
                 },
                 {
@@ -424,7 +424,7 @@
               "items": [
                 {
                   "prompt": "I have to go home.",
-                  "answers": ["Ɓee mi hoota."]
+                  "answers": ["Bee mi hoota."]
                 },
                 {
                   "prompt": "You shouldn’t have said that.",
@@ -515,7 +515,7 @@
       ]
     }
   ],
-  "title": "Ko ɓeyngure kala haani andude fii laabal.",
+  "title": "Ko ɓeynguure kala haani andude fii laabal.",
   "english": "What every family should know about hygiene.",
   "contents": [
     {
@@ -539,7 +539,7 @@
           "to": "tawugol"
         },
         {
-          "text": "ɓee – maa",
+          "text": "bee – maa",
           "to": "bee-maa-haanugol-fotugol"
         },
         {

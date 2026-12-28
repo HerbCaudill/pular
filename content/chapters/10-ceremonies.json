@@ -1104,7 +1104,7 @@
               "rows": [
                 [
                   "<caps>c</caps>",
-                  "coonci wonnɗi ka siyon ɗin",
+                  "conci wonnɗi ka siyon ɗin",
                   "the children who were going to town"
                 ],
                 ["", "cuuɗi ñappiraaɗi huɗo ɗin", "the child who was beaten at school"],
@@ -1211,7 +1211,7 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["leemuneere", "leemuneere nde okkuɗammi nden"],
+                ["leemunneere", "leemunneere nde okkuɗammi nden"],
                 ["laɓi", "laɓi ki okkuɗammi kin"],
                 ["jiwo", ""],
                 ["ñaariiru", ""],

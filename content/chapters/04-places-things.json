@@ -11,7 +11,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Leemuneere nden, deftere nden, e caabiije ɗen",
+              "pular": "Leemunneere nden, deftere nden, e caabiije ɗen",
               "english": "The orange, the book, and the keys"
             }
           ]
@@ -20,7 +20,7 @@
           "type": "dialogue",
           "art": "orange-book-keys",
           "lines": [
-            "Leemuneere nden no ka hoore deftere.",
+            "Leemunneere nden no ka hoore deftere.",
             "Deftere nden no ka ley karambol.",
             "Caabiije ɗen no ka takko deftere."
           ]
@@ -71,7 +71,7 @@
                 "text": "Ko honto Fatu woni?"
               },
               {
-                "text": "Fatu no ka ɗow taabal ngal.",
+                "text": "Fatu no ka dow taabal ngal.",
                 "reply": true
               }
             ]
@@ -240,7 +240,7 @@
             ["Ko honno ɗun innete e Pular?", "What’s this called in Pular?"],
             ["Ko honno “livre” innete e Pular?", "How do you say “book” in Pular?"],
             ["Ko honɗun woni “fijugol”?", "What does “fijugol” mean?"],
-            ["Haliree ɗoy.", "Speak slowly."],
+            ["Haliree doy.", "Speak slowly."],
             ["Fillitee.", "Please repeat."]
           ]
         }
@@ -634,7 +634,7 @@
         },
         {
           "type": "p",
-          "text": "The generic always takes the <term>on</term> article (<term><n>leemune</n></term> <term>on</term>) regardless of the class of the singular (<term><n>leemuneere</n></term> <term>nden</term>)."
+          "text": "The generic always takes the <term>on</term> article (<term><n>leemunne</n></term> <term>on</term>) regardless of the class of the singular (<term><n>leemunneere</n></term> <term>nden</term>)."
         },
         {
           "type": "heading",
@@ -1292,7 +1292,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "coonci  <blank w=\"26\"/>",
+                  "prompt": "conci  <blank w=\"26\"/>",
                   "answers": [""]
                 },
                 {
@@ -1344,11 +1344,11 @@
                   "answers": ["", ""]
                 },
                 {
-                  "prompt": "Miñirawo an no Konakiri.",
+                  "prompt": "Miññiraawo an no Konakiri.",
                   "answers": ["", ""]
                 },
                 {
-                  "prompt": "Ñaariiru ndun no ka ɗow maadi.",
+                  "prompt": "Ñaariiru ndun no ka dow maadi.",
                   "answers": ["", ""]
                 },
                 {

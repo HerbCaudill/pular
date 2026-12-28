@@ -848,15 +848,15 @@
                 "kind": "thin"
               },
               {
-                "text": "ɓee <b>o</b> yah<b>a</b><br/><i>she must go</i>",
+                "text": "bee <b>o</b> yah<b>a</b><br/><i>she must go</i>",
                 "kind": "example"
               },
               {
-                "text": "ɓee <b>o</b> loot<b>oo</b><br/><i>she must wash herself</i>",
+                "text": "bee <b>o</b> loot<b>oo</b><br/><i>she must wash herself</i>",
                 "kind": "example"
               },
               {
-                "text": "ɓee <b>o</b> piy<b>ee</b><br/><i>he must be beaten</i>",
+                "text": "bee <b>o</b> piy<b>ee</b><br/><i>he must be beaten</i>",
                 "kind": "example"
               }
             ],
@@ -2262,7 +2262,7 @@
             ],
             [
               {
-                "text": "leemune, ñaari",
+                "text": "leemunne, ñaari",
                 "kind": "text",
                 "shade": true
               },
@@ -2368,7 +2368,7 @@
             ],
             [
               {
-                "text": "woofoonde, mangoore, leemuneere",
+                "text": "woofoonde, mangoore, leemunneere",
                 "kind": "text",
                 "shade": true
               },
