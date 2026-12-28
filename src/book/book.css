@@ -22,14 +22,23 @@
     letter-spacing: -0.015em;
   }
 
-  /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
+  /*
+    Bold in running text is condensed sans, which keeps Pular words apart from the English. Fira's
+    lowercase letters are taller than Gentium's, so beside the serif it is set smaller to match.
+    The PDFs' `beside-serif` in pdf/text.typ is the same.
+  */
+  .book,
+  .book .font-serif {
+    --beside-serif: 0.86em;
+  }
+  .book :is(.book-words, .book-hint, .book-margin, .book-ruled, .font-condensed, .font-sans),
+  .book.font-condensed {
+    --beside-serif: 1em;
+  }
   .book :is(p, li, td, dd, figcaption, h4) > b,
   .book :is(i, span) > b {
     font-family: var(--font-condensed);
-  }
-  .book p > b,
-  .book p > .book-reference {
-    font-size: 0.96em;
+    font-size: var(--beside-serif);
   }
 
   .book-words {
@@ -135,6 +144,7 @@
   .book-reference {
     color: var(--link);
     font-family: var(--font-condensed);
+    font-size: var(--beside-serif);
     font-weight: 700;
   }
   .book-reference:hover {

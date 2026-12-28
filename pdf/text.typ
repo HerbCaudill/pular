@@ -24,9 +24,13 @@
 /// The chapter whose footnotes `inline` should look in.
 #let current-footnotes = state("footnotes", ())
 
+/// How large Fira Sans is set beside Gentium, so that their lowercase letters are the same height.
+/// The web edition's `--beside-serif` in src/book/book.css is the same.
+#let beside-serif = .86em
+
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
 #let inline(nodes, voice: "serif") = {
-  let small(body, ..args) = if voice == "serif" { condensed(size: .94em, ..args, body) } else { condensed(..args, body) }
+  let small(body, ..args) = if voice == "serif" { condensed(size: beside-serif, ..args, body) } else { condensed(..args, body) }
   for node in nodes {
     if type(node) == str { node; continue }
     let inside(voice: voice) = inline(node.children, voice: voice)
