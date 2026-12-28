@@ -43,6 +43,6 @@ A cell's `shade` is `true` for the usual tint, `"hatch"` where there is no such 
 
 The rows of column headings at the top of a table stay in view on the web while the rows under them scroll, and are repeated on each page of the PDFs that a long table runs on to. Tables in the margin are left alone.
 
-A table fills the text column in the PDFs, or the margin if it is set there, unless its `width` gives a smaller share, such as `0.74`. A table that needs more than its share to hold its words takes more. The shares are those of the 2001 book, except for the spelling table in “Greetings”: it had 0.78, which would no longer leave the text beside it enough room to stay on one page. A table with `"wide": true` runs over the margin too, and one with no lines is only as wide as its words. The web ignores all of this.
+A table fills the text column in the PDFs, or the margin if it is set there, unless its `width` gives a smaller share, such as `0.74`. A table that needs more than its share to hold its words takes more. The shares are those of the 2001 book, except for the spelling table in “Greetings”: it had 0.78, which would no longer leave the text beside it enough room to stay on one page. A table with `"wide": true` runs over the margin too, and one with no lines is only as wide as its words. A long table can have a `continued` title, which goes over the part that runs on to the next page. The web ignores all of this.
 
 A table with `"roomy": true` has more space inside its cells in the PDFs than the others do. The web ignores it.

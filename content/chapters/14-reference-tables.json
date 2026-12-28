@@ -14,11 +14,11 @@
         },
         {
           "type": "p",
-          "text": "This table may seem complicated, but it’s a lot simpler than, say, the book <i>501 French Verbs</i>. The verbal system in Pular has no irregular verbs and no conjugation; so these endings are the only ones you ever need to learn. And most of what you need to know is in the top half of the table (“standard endings”)."
+          "text": "This table may seem complicated, but it’s a lot simpler than, say, the book <i>501 French Verbs</i>. The verbal system in Pular follows remarkably regular patterns; these are nearly all the endings you’ll need. And most of what you need to know is in the top half of the table (“standard endings”)."
         },
         {
           "type": "p",
-          "text": "If this table seems a little abstract, compare it to the next few pages, where we give examples in Pular and English of every usage of every verb form here."
+          "text": "If this table seems a little abstract, compare it to the next few pages, where we give examples in Pular and English of the most common forms."
         },
         {
           "type": "table",
@@ -131,16 +131,21 @@
               {
                 "text": "<i>focus; narrative</i>",
                 "kind": "thin",
-                "colspan": 3,
+                "colspan": 2,
                 "shade": "dark"
               },
               {
-                "text": "<i>contextual</i>",
+                "text": "<i>negative</i>",
                 "kind": "thin",
                 "shade": "dark"
               },
               {
-                "text": "<i>present;<br/>subjunctive</i>",
+                "text": "<i>after</i> <b><i>ado</i></b><br/><i>or</i> <b><i>ɗoo e</i></b>",
+                "kind": "thin",
+                "shade": "dark"
+              },
+              {
+                "text": "<i>sequential;<br/>subjunctive</i>",
                 "kind": "thin",
                 "shade": "dark"
               },
@@ -193,7 +198,7 @@
                 "kind": "thin"
               },
               {
-                "text": "<i>habitual</i>",
+                "text": "<i>habitual;<br/>present</i>",
                 "kind": "thin"
               },
               {
@@ -245,7 +250,7 @@
                 "shade": "dark"
               },
               {
-                "text": "-a",
+                "text": "-a<fn id=\"3\"/>",
                 "kind": "text",
                 "shade": "dark"
               },
@@ -418,7 +423,7 @@
                 "shade": "dark"
               },
               {
-                "text": "-unoo",
+                "text": "-uno<fn id=\"4\"/><br/>-unoo",
                 "kind": "text",
                 "shade": "dark"
               },
@@ -439,7 +444,7 @@
                 "rowspan": 3
               },
               {
-                "text": "-ayno",
+                "text": "-ayno<fn id=\"5\"/>",
                 "kind": "text",
                 "colspan": 2,
                 "shade": "dark"
@@ -483,7 +488,7 @@
                 "shade": true
               },
               {
-                "text": "-inoo",
+                "text": "-ino<br/>-inoo",
                 "kind": "text",
                 "shade": true
               },
@@ -533,7 +538,7 @@
                 "kind": "text"
               },
               {
-                "text": "-anoo",
+                "text": "-ano<br/>-anoo",
                 "kind": "text"
               },
               {
@@ -586,7 +591,7 @@
             "rows": {
               "double": [2],
               "heavy": [3, 8],
-              "dashed": [5, 6, 9, 11, 12, 14, 15, 19]
+              "dashed": [5, 6, 9, 10, 12, 13, 15, 16, 20]
             }
           },
           "rows": [
@@ -785,13 +790,13 @@
               {
                 "text": "Imperfective",
                 "kind": "vert",
-                "rowspan": 12
+                "rowspan": 13
               },
               {
                 "text": "Infinitive",
                 "kind": "head",
                 "shade": true,
-                "rowspan": 2
+                "rowspan": 3
               },
               {
                 "text": "progressive",
@@ -816,7 +821,29 @@
             ],
             [
               {
-                "text": "contextual",
+                "text": "progressive (negative)",
+                "kind": "thin",
+                "shade": true
+              },
+              {
+                "text": "<b>o alaa</b> yah<b>ude</b><br/><i>she isn’t going</i>",
+                "kind": "example",
+                "shade": true
+              },
+              {
+                "text": "<b>o alaa</b> loot<b>aade</b><br/><i>she isn’t washing herself</i>",
+                "kind": "example",
+                "shade": true
+              },
+              {
+                "text": "<b>o alaa</b> piy<b>eede</b><br/><i>he isn’t being beaten</i>",
+                "kind": "example",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "after <b>ado</b> or <b>ɗoo e</b>",
                 "kind": "thin",
                 "shade": true
               },
@@ -1035,7 +1062,7 @@
                 "kind": "example"
               },
               {
-                "text": "yurm<b>e</b> lan!<br/><i>take pity on me!</i>",
+                "text": "yurm<b>e</b> lan!<br/><i>take pity on me!</i><br/><i>(only a few verbs)</i>",
                 "kind": "example"
               }
             ],
@@ -1081,8 +1108,8 @@
             },
             "rows": {
               "double": [2],
-              "heavy": [3, 7],
-              "dashed": [5, 8, 9]
+              "heavy": [3, 8],
+              "dashed": [5, 6, 9, 10]
             }
           },
           "rows": [
@@ -1159,7 +1186,7 @@
               {
                 "text": "Perfective",
                 "kind": "vert",
-                "rowspan": 4
+                "rowspan": 5
               },
               {
                 "text": "Asserted",
@@ -1187,8 +1214,30 @@
                 "text": "Simple",
                 "kind": "head",
                 "shade": true,
-                "rowspan": 2
+                "rowspan": 3
               },
+              {
+                "text": "plain statement",
+                "kind": "thin",
+                "shade": true
+              },
+              {
+                "text": "hande <b>o</b> yah<b>uno</b><br/><i>today she went</i>",
+                "kind": "example",
+                "shade": true
+              },
+              {
+                "text": "hande <b>o</b> loot<b>ino</b><br/><i>today she washed herself</i>",
+                "kind": "example",
+                "shade": true
+              },
+              {
+                "text": "hande <b>o</b> piy<b>ano</b><br/><i>today he was beaten</i>",
+                "kind": "example",
+                "shade": true
+              }
+            ],
+            [
               {
                 "text": "stative",
                 "kind": "thin",
@@ -1294,17 +1343,17 @@
                 "shade": true
               },
               {
-                "text": "<b>o</b> yah<b>ayno</b> woni<br/><i>she was going</i>",
+                "text": "<b>o</b> yah<b>ayno</b> woni<br/>hari <b>himo</b> yah<b>ude</b><br/><i>she was going</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "<b>o</b> loot<b>otono</b> woni<br/><i>she was washing herself</i>",
+                "text": "<b>o</b> loot<b>otono</b> woni<br/>hari <b>himo</b> loot<b>aade</b><br/><i>she was washing herself</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "<b>o</b> piy<b>eteno</b> woni<br/><i>he was being beaten</i>",
+                "text": "<b>o</b> piy<b>eteno</b> woni<br/>hari <b>himo</b> piy<b>eede</b><br/><i>he was being beaten</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -1316,17 +1365,17 @@
                 "shade": true
               },
               {
-                "text": "ñande woo <b>o</b> yah<b>ayno</b><br/>ñande woo <b>himo</b> yah<b>ayno</b><br/><i>every day she used to go</i>",
+                "text": "ñande woo <b>o</b> yah<b>ayno</b><br/>ñande woo <b>himo</b> yah<b>aynoo</b><br/><i>every day she used to go</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "ñande woo <b>o</b> loot<b>otono</b><br/>ñande woo <b>himo</b> loot<b>otono</b><br/><i>every day she used to wash herself</i>",
+                "text": "ñande woo <b>o</b> loot<b>otono</b><br/>ñande woo <b>himo</b> loot<b>otonoo</b><br/><i>every day she used to wash herself</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "ñande woo <b>o</b> piy<b>eteno</b><br/>ñande woo <b>himo</b> piy<b>eteno</b><br/><i>every day he used to be beaten</i>",
+                "text": "ñande woo <b>o</b> piy<b>eteno</b><br/>ñande woo <b>himo</b> piy<b>etenoo</b><br/><i>every day he used to be beaten</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -1524,7 +1573,7 @@
                 "shade": true
               },
               {
-                "text": "himo ɗaan<b>ii</b><br/><i>she is asleep</i>",
+                "text": "himo ɗaan<b>ii</b><br/><i>she is asleep</i><br/><i>she is sleeping</i>",
                 "kind": "example",
                 "shade": true
               },
@@ -1624,7 +1673,7 @@
                 "kind": "example"
               },
               {
-                "text": "himo ɗaan<b>aade</b><br/><i>she is sleeping</i><br/><i>she is falling asleep</i>",
+                "text": "himo ɗaan<b>aade</b><br/><i>she is falling asleep</i>",
                 "kind": "example"
               },
               {
@@ -1994,7 +2043,7 @@
                 "shade": "dark"
               },
               {
-                "text": "miɗo<fn id=\"3\"/>",
+                "text": "miɗo<fn id=\"6\"/>",
                 "kind": "text",
                 "shade": "dark"
               },
@@ -2103,7 +2152,7 @@
                 "shade": "dark"
               },
               {
-                "text": "meɗen<fn id=\"4\"/>",
+                "text": "meɗen<fn id=\"7\"/>",
                 "kind": "text",
                 "shade": "dark"
               },
@@ -2155,7 +2204,7 @@
                 "shade": "dark"
               },
               {
-                "text": "men",
+                "text": "men<br/>me’en",
                 "kind": "text",
                 "shade": "dark"
               }
@@ -2192,7 +2241,7 @@
                 "shade": true
               },
               {
-                "text": "mon",
+                "text": "mon<br/>mo’on",
                 "kind": "text",
                 "shade": true
               }
@@ -2249,7 +2298,7 @@
           "rows": [
             [
               {
-                "text": "Pronoun",
+                "text": "Definite article",
                 "kind": "head"
               },
               {
@@ -2261,7 +2310,7 @@
                 "kind": "head"
               },
               {
-                "text": "Endings",
+                "text": "Common endings",
                 "kind": "head"
               }
             ],
@@ -2285,8 +2334,7 @@
               {
                 "text": "<b>-o</b>",
                 "kind": "text",
-                "shade": true,
-                "rowspan": 3
+                "shade": true
               }
             ],
             [
@@ -2299,6 +2347,12 @@
                 "text": "borrowed terms",
                 "kind": "thin",
                 "shade": true
+              },
+              {
+                "kind": "text",
+                "shade": true,
+                "text": "various",
+                "rowspan": 2
               }
             ],
             [
@@ -2389,7 +2443,7 @@
                 "shade": true
               },
               {
-                "text": "<b>-e</b>",
+                "text": "<b>-re, -nde, -de</b>",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 6
@@ -2433,7 +2487,7 @@
             ],
             [
               {
-                "text": "bonnere, fenaande, hiwre, hoolaare",
+                "text": "bonnere, fenaande, niwre, hoolaare",
                 "kind": "text",
                 "shade": true
               },
@@ -2473,7 +2527,7 @@
                 "shade": true
               },
               {
-                "text": "<b>-i</b>",
+                "text": "<b>-ri, -ndi, -di</b>",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 5
@@ -2545,7 +2599,7 @@
                 "shade": true
               },
               {
-                "text": "<b>-u</b>",
+                "text": "<b>-ru, -ndu, -du</b>",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 4
@@ -2637,7 +2691,7 @@
             ],
             [
               {
-                "text": "ombaalo, beɗo, waado",
+                "text": "ombaalo <i>(lid)</i>, beɗo <i>(food cover)</i>, waado <i>(umbrella)</i>",
                 "kind": "text"
               },
               {
@@ -2661,7 +2715,7 @@
                 "kind": "form"
               },
               {
-                "text": "coggu, puccu, teewu, ñappu, mokobaaku",
+                "text": "coggu, puccu, teewu, ñawu, mokobaaku",
                 "kind": "text"
               },
               {
@@ -2723,7 +2777,7 @@
             ],
             [
               {
-                "text": "desal, nafiqiyaagal, malal, gandal",
+                "text": "desal, naafiqiyaagal, malal, gandal",
                 "kind": "text",
                 "shade": true
               },
@@ -2735,7 +2789,7 @@
             ],
             [
               {
-                "text": "taabal, gatal, ɗatal, muusiɗal",
+                "text": "taabal, gatal, ɗatal, musidal",
                 "kind": "text",
                 "shade": true
               },
@@ -2911,7 +2965,7 @@
                 "rowspan": 4
               },
               {
-                "text": "mangohi, bohehi, piyahi",
+                "text": "mangohi, ɓohehi, piyahi",
                 "kind": "text",
                 "shade": true
               },
@@ -2941,7 +2995,7 @@
             ],
             [
               {
-                "text": "laɓarki, laɓi, keri",
+                "text": "laɓarki <i>(razor)</i>, laɓi <i>(knife)</i>, keri <i>(hoe)</i>",
                 "kind": "text",
                 "shade": true
               },
@@ -2971,7 +3025,7 @@
                 "rowspan": 3
               },
               {
-                "text": "foññe, huɗo, makko, maaro",
+                "text": "foññe, huɗo, haako, maaro",
                 "kind": "text",
                 "shade": true
               },
@@ -2981,7 +3035,7 @@
                 "shade": true
               },
               {
-                "text": "<b>-o</b>",
+                "text": "<b>-o, -e</b>",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 3
@@ -3017,11 +3071,11 @@
                 "kind": "form"
               },
               {
-                "text": "nebbal, di’al, lankal",
+                "text": "dihal, lankal, foññehal",
                 "kind": "text"
               },
               {
-                "text": "diminutive of <b>ɗan</b> class",
+                "text": "a small amount of something",
                 "kind": "thin"
               },
               {
@@ -3113,7 +3167,7 @@
             ],
             [
               {
-                "text": "lanɗan, nguurndan",
+                "text": "lanɗan, ngurndan",
                 "kind": "text"
               },
               {
@@ -3139,7 +3193,8 @@
                 "kind": "text"
               }
             ]
-          ]
+          ],
+          "continued": "Class system summary (continued)"
         },
         {
           "type": "heading",
@@ -3190,7 +3245,7 @@
                 "kind": "head"
               },
               {
-                "text": "Aliative",
+                "text": "Aliative<br/>(the other one)",
                 "kind": "head"
               }
             ],
@@ -3206,7 +3261,7 @@
                 "shade": true
               },
               {
-                "text": "o<br/>mo<fn id=\"5\"/>",
+                "text": "o<br/>mo<fn id=\"8\"/>",
                 "kind": "text",
                 "shade": true
               },
@@ -3576,17 +3631,17 @@
             ],
             [
               {
-                "text": "<b>ngal</b><fn id=\"6\"/>",
+                "text": "<b>ngal</b><fn id=\"9\"/>",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngal",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngal",
                 "kind": "text",
                 "shade": true
               },
@@ -3623,12 +3678,12 @@
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngel",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngel",
                 "kind": "text",
                 "shade": true
               },
@@ -3707,12 +3762,12 @@
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngol",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "ngol",
                 "kind": "text",
                 "shade": true
               },
@@ -3908,11 +3963,11 @@
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "kal",
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "kal",
                 "kind": "text"
               },
               {
@@ -3942,11 +3997,11 @@
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "kol",
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "kol",
                 "kind": "text"
               },
               {
@@ -3977,12 +4032,12 @@
                 "shade": true
               },
               {
-                "text": "",
+                "text": "kun",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "kun",
                 "kind": "text",
                 "shade": true
               },
@@ -4019,12 +4074,12 @@
                 "shade": true
               },
               {
-                "text": "",
+                "text": "koy",
                 "kind": "text",
                 "shade": true
               },
               {
-                "text": "",
+                "text": "koy",
                 "kind": "text",
                 "shade": true
               },
@@ -4060,11 +4115,11 @@
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "ɗan",
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "ɗan",
                 "kind": "text"
               },
               {
@@ -4094,15 +4149,15 @@
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "ɗun",
                 "kind": "text"
               },
               {
-                "text": "",
+                "text": "ɗun",
                 "kind": "text"
               },
               {
-                "text": "✖ <fn id=\"7\"/>",
+                "text": "✖ <fn id=\"10\"/>",
                 "kind": "text"
               },
               {
@@ -4110,7 +4165,7 @@
                 "kind": "text"
               },
               {
-                "text": "mun",
+                "text": "mun<fn id=\"11\"/>",
                 "kind": "text"
               },
               {
@@ -4132,11 +4187,11 @@
         },
         {
           "type": "p",
-          "text": "See “The true adjectives,” page <page to=\"ceremonies/the-true-adjectives\"/>. Irregular adjectives such as these are one of the hardest aspects of Pular to learn; as with plurals, not only the ending changes, but the initial consonant alternates unpredictably. As with the previous table, no one expects you to master these; just learn the more frequently used ones (for the <b>on</b> and <b>ɓen</b> classes), and learn to recognize the others when you hear them."
+          "text": "See “The true adjectives,” page <page to=\"ceremonies/the-true-adjectives\"/>. Irregular adjectives such as these are one of the hardest aspects of Pular to learn; as with plurals, both the ending and the first consonant can change. Compare the columns for “new” and “one”: wherever “new” starts with <b>k</b>, “one” starts with <b>g</b>; wherever “new” starts with <b>h</b>, “one” starts with <b>w</b>. As with the previous table, no one expects you to master these; just learn the more frequently used ones (for the <b>on</b> and <b>ɓen</b> classes), and learn to recognize the others when you hear them."
         },
         {
           "type": "p",
-          "text": "Other irregular adjectives include <b>kiɗɗo</b> (old), <b>bajjo</b> (unique), <b>baaso</b> (poor), <b>daɓɓo</b> (short), <b>boɗeejo</b> (red), <b>ɓaleejo</b> (black), <b>daneejo</b> (white), <b>nayeejo</b> (old), <b>arano</b> (first), and <b>tosooko</b> (small)."
+          "text": "Other irregular adjectives include <b>kiɗɗo</b> (old, not new), <b>bajjo</b> (unique), <b>baaso</b> (poor), <b>daɓɓo</b> (short), <b>boɗeejo</b> (red), <b>ɓaleejo</b> (black), <b>daneejo</b> (white), <b>arano</b> (first), and <b>tosooko</b> (small). For an old person, use the noun <b>nayeejo</b>."
         },
         {
           "type": "table",
@@ -4167,11 +4222,11 @@
                 "kind": "english"
               },
               {
-                "text": "one",
+                "text": "one/<br/>the same",
                 "kind": "english"
               },
               {
-                "text": "someone/<br/>another one <fn id=\"8\"/>",
+                "text": "someone/<br/>another one <fn id=\"12\"/>",
                 "kind": "english"
               }
             ],
@@ -4891,11 +4946,15 @@
   "footnotes": [
     "Inverted and imperative forms are given for the pronouns “you” singular (<b>a</b>), “we” inclusive (<b>en</b>), and “you” plural (<b>on</b>), in that order.",
     "Verbs ending in <b>-ugol</b> have separate negative forms for the stative (<b>-aa</b> as in <b>o moƴƴaa</b>) and for the active perfective (<b>-aali</b> as in <b>o yahaali</b>). For <b>-agol</b> and <b>-egol</b> verbs there is no difference between the stative and active negative forms.",
-    "An alternate form for <b>miɗo</b> is <b>hilan</b>.",
+    "After another verb, or after words like <b>haa</b>, the simple imperfective also joins with <b>a</b>, <b>en</b> and <b>on</b>: <b>-aa</b>, <b>-en</b>, <b>-on</b>; <b>-oɗaa</b>, <b>-oɗen</b>, <b>-oɗon</b>; <b>-eɗaa</b>, <b>-eɗen</b>, <b>-eɗon</b>. For example, “Yahu, art<b>aa</b> kiikiiɗe” (Go and come back this evening).",
+    "The short form is for plain statements, as in “Hande mi yah<b>uno</b> ka saare”. The long form is for the stative and focus.",
+    "After a long pronoun (<b>miɗo</b>, <b>himo</b>, etc.) these endings are long too: <b>himo yahaynoo</b>.",
+    "An alternate form for <b>miɗo</b> is <b>hilan</b>, which is too casual to use with older people.",
     "An alternate form for <b>meɗen</b> is <b>himen</b>. (These alternate forms are rather less common.)",
     "In the <b>on</b> class, the active subject pronoun is <b>o</b> (as in “<b>o</b> yi’i lan”); the object pronoun is <b>mo</b> (as in “mi yi’i <b>mo</b>”). For all other classes, the active subject and object pronouns have the same form (“<b>ɓe</b> yi’i lan”, “mi yi’i <b>ɓe</b>”). See “Object pronouns,” page <page to=\"body/object-pronouns\"/>.",
     "In some classes (<b>ngal</b>, <b>ngel</b>, etc.) the definite article, the demonstrative, and the active subject/object pronoun all have the same form. For example, we say “gertogal <b>ngal</b>”, “<b>ngal</b> gertogal”, and “mi hirsay <b>ngal</b>”, whereas we would say “gorko <b>on</b>”, “<b>oo</b> gorko”, and “mi hirsay <b>mo</b>”. See “Demonstratives,” page <page to=\"shopping/demonstratives\"/>.",
     "There is no stative pronoun for the <b>ɗun</b> class; one must say “<b>ɗun no</b> moƴƴi”, whereas in other classes we would say “<b>himo</b> moƴƴi”, “<b>hingal</b> moƴƴi”, etc.",
+    "<b>Mun</b> also means “his, her or its own” when the owner is named by a noun: “Aadama ɓornii dolokke <b>mun</b>” (Adam put on his own shirt).",
     "This is not technically an adjective but a pronoun; we include it here to contrast with the forms of the word “one”, with which it could be easily confused. See pages <page to=\"ceremonies/gooto\"/> and <page to=\"ceremonies/goddo-goo\"/>."
   ]
 }

@@ -117,6 +117,8 @@ export type Block =
       width?: number
       /** Runs over the margin in the PDFs, as in the 2001 book. */
       wide?: true
+      /** The title over the rest of it, if the PDFs carry it over to another page. */
+      continued?: string
       /** Set in the margin. */
       margin?: true
       /** Give its cells more space than other tables' in the PDFs. */

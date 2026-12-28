@@ -48,8 +48,8 @@
   } else { condensed(..args, body) }
   let small-voice = if voice == "sans" { "sans" } else { "condensed" }
   for node in nodes {
-    // a line doesn't end between a hyphen and the marked-up ending it belongs to, as in -<term>ugol</term>
-    if type(node) == str { node.replace(regex("(^|[\\s(])-$"), it => it.text + sym.wj); continue }
+    // a line doesn't end between a hyphen and the ending it belongs to, as in -eɗaa or -<term>ugol</term>
+    if type(node) == str { node.replace(regex("(^|[\\s(])-"), it => it.text + sym.wj); continue }
     let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {

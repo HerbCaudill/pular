@@ -23,6 +23,9 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
 - **ñawlagol** and **luɓagol**, “borrow”, against **ñawlugol** and **luɓugol**, “lend”. The ñ words are for money, and the l words for things.
+- **sahinɗinɗo** and **sahinɗingol**, “give new life to”, with the hook, as in Oumar Bah's dictionary
+- **ngurndan**, “life”; **musidal**, “kinship”; **naafiqiyaagal**, “hypocrisy”; and **ɓohehi**, “baobab”
+- In Table 4, **ñawu**, **niwre** and **haako** stand as examples for ngun, nden and kon, in place of ñappu, hiwre and makko
 
 ## Verb endings
 
@@ -35,6 +38,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - The negative imperfective is **-otaako** and **-etaake**, and its preterite **-otanooko** and **-etanooke**.
 - The asserted preterite is **-iino**, **-inoke** and **-anooma**.
 - The stative and focus preterite is **-unoo**, **-inoo** and **-anoo**. A plain statement has the short **-uno**: “Hande mi yahuno ka saare.”
+- After a long pronoun, the imperfective preterite is long too: **himo yahaynoo**, but **o yahayno**. So are **-otonoo** and **-etenoo**.
 - In the focus form, “you” as an object is **maa**, and the verb’s ending changes: “Ko hombo jonnu maa ɗun?”, “Ko honɗun muusay maa?” Everywhere else the ending is -i or -ata: “Ko jonte nangi lan.” It is two words, **nangu maa**.
 - **Ko honɗun wonɗaa e ñaamude?**, not “wonuɗaa”. Barrie's dictionary and the New Testament have wonɗaa.
 - After a helper verb, the object pronoun goes before the second verb: “Hiɗa waawi lan ñawndude?”

@@ -18,8 +18,8 @@ test("sets sans words in serif text and in small sans cells smaller only once", 
 }) => {
   await page.goto("/reference-tables")
   const table = page.getByRole("table").filter({ hasText: "diminutive (pejorative)" })
-  const word = table.locator("b").filter({ hasText: /^ɗan$/ })
-  const around = table.getByText("diminutive of")
+  const word = table.locator("b").filter({ hasText: /^kun$/ }).last()
+  const around = table.getByText("plural of diminutive")
   expect(await fontSize(word)).toBeCloseTo(await fontSize(around), 1)
 })
 

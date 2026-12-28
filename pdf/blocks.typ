@@ -351,6 +351,22 @@
 /// A reference table, as wide as the text, or as the text and the margin together if it is `wide`.
 #let reference-table(item) = {
   let body = layout(size => data-table(item, small: true, width: table-width(item, size.width)))
+  // On the pages after its first, a long table has its title again. The header is there on the first
+  // page too, but empty.
+  let body = if "continued" in item {
+    [#metadata(none)<long-table>]
+    grid(
+      columns: 1fr,
+      grid.header(repeat: true, context {
+        let start = query(selector(<long-table>).before(here())).last(default: none)
+        if start != none and start.location().page() < here().page() {
+          heading(level: 3, outlined: false, bookmarked: false, inline(item.continued))
+          v(10pt)
+        }
+      }),
+      body,
+    )
+  } else { body }
   // white, to cover the dotted line beside the margin
   if item.at("wide", default: false) { marginalia.wideblock(block(fill: white, body)) } else { body }
 }
