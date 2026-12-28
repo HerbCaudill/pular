@@ -26,11 +26,20 @@ export const routeStore = {
   },
   /** Change the address to match what the reader has scrolled to, without taking them anywhere. */
   follow: (
-    /** Such as `/food`. */
-    path: string,
+    /** Such as `/food#the-stative`. */
+    href: string,
   ) => {
-    history.replaceState(history.state, "", path)
+    history.replaceState(history.state, "", href)
     refresh({ arrived: false })
+  },
+  /** Say which section is being read, when the address names something within it. */
+  mark: (
+    /** As in the chapter's outline, such as `the-stative`. */
+    section: string,
+  ) => {
+    if (section === current.section) return
+    current = { ...current, section }
+    notify()
   },
   /** Go back to where the reader was, or to the contents if they arrived here directly. */
   leave: () => {
@@ -44,10 +53,12 @@ function readRoute(
   /** See `Route`. */
   arrival: number,
 ): Route {
+  const hash = location.hash.slice(1)
   return {
     path: location.pathname.replace(/(.)\/+$/, "$1"),
     query: new URLSearchParams(location.search).get("q") ?? "",
-    hash: location.hash.slice(1),
+    hash,
+    section: hash,
     visit: history.state?.visit ?? "first",
     arrival,
   }
@@ -59,6 +70,11 @@ function refresh(
   { arrived = true }: { arrived?: boolean } = {},
 ) {
   current = readRoute(current.arrival + (arrived ? 1 : 0))
+  notify()
+}
+
+/** Tell whoever is listening. */
+function notify() {
   for (const listener of listeners) listener()
 }
 

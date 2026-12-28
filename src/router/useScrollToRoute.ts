@@ -1,6 +1,8 @@
 import { useLayoutEffect, useRef, type RefObject } from "react"
+import { findSection } from "./findSection"
 import { holdPlace } from "./holdPlace"
 import { offsetIn } from "./offsetIn"
+import { readingLine } from "./readingLine"
 import { routeStore } from "./routeStore"
 import { scrollMemory } from "./scrollMemory"
 import type { Route } from "./types"
@@ -8,7 +10,7 @@ import { useRoute } from "./useRoute"
 
 /**
  * Start each page or part of the book at its top or at the element its address names, and go back to
- * where it was left. As the reader scrolls into another part, the address follows.
+ * where it was left. As the reader scrolls into another part or section, the address follows.
  */
 export function useScrollToRoute(
   /** The element that scrolls. */
@@ -37,10 +39,20 @@ export function useScrollToRoute(
     if (arriving && !target.matches("h1, h2, h3, h4, h5, h6")) target.dataset.arrived = ""
     const unmark = () => delete target?.dataset.arrived
     const timer = setTimeout(unmark, 2500)
+    if (part && target) routeStore.mark(findSection(element, part, { arrivedAt: target }))
 
+    let looking: ReturnType<typeof setTimeout> | undefined
+    const look = () => {
+      looking = undefined
+      followReading(element)
+    }
     const place = holdPlace(element, arriving ? target : part, () => {
+      // Another part is followed at once, since the reader's place is remembered within it. Sections
+      // can wait: finding them is more work, and Safari refuses more than 100 changes of address in
+      // 10 seconds.
       const reading = partInView(element)?.dataset.address
-      if (reading && reading !== route.path) routeStore.follow(reading)
+      if (reading && reading !== route.path) look()
+      else looking ??= setTimeout(look, LOOK_AFTER)
     })
     // the distance that was remembered only leads to the same text once its fonts have arrived
     let leaving = false
@@ -61,12 +73,27 @@ export function useScrollToRoute(
     return () => {
       leaving = true
       clearTimeout(timer)
+      clearTimeout(looking)
       unmark()
       place.release()
       unsubscribe()
       window.removeEventListener("pagehide", remember)
     }
   }, [scroller, arrival])
+}
+
+/** Change the address and the marked section to match what the reader has scrolled to. */
+const followReading = (
+  /** The element that scrolls. */
+  scroller: HTMLElement,
+) => {
+  const part = partInView(scroller)
+  const path = part?.dataset.address
+  if (!part || !path) return
+  const route = routeStore.get()
+  const section = findSection(scroller, part, { marked: route.section })
+  const href = section ? `${path}#${section}` : path
+  if (href !== (route.hash ? `${route.path}#${route.hash}` : route.path)) routeStore.follow(href)
 }
 
 /** What a visit's place is remembered under. */
@@ -100,11 +127,14 @@ const startOf = (
   return part ? offsetIn(scroller, part) : 0
 }
 
-/** The part being read: the last one to have started in the top quarter of the view. */
+/** The part being read: the last one to have started above the reading line. */
 const partInView = (
   /** The element that scrolls. */
   scroller: HTMLElement,
 ) => {
-  const line = scroller.scrollTop + scroller.clientHeight / 4
+  const line = readingLine(scroller)
   return bookParts(scroller).findLast(part => offsetIn(scroller, part) <= line)
 }
+
+/** How long after the reader scrolls to look for the section they are in, in milliseconds. */
+const LOOK_AFTER = 150

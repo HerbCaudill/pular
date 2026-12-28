@@ -105,7 +105,7 @@ test("adds the chapters before the one opened without moving the text", async ({
     const main = element.closest("main")!
     main.scrollTop += element.getBoundingClientRect().top - main.clientHeight
   })
-  await expect(page).toHaveURL("/places-things")
+  await expect(page).toHaveURL("/places-things#youre-the-patron")
 })
 
 test("keeps the reader's place when the text is set to another width", async ({ page }) => {

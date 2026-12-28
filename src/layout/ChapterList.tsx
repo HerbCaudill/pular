@@ -7,12 +7,12 @@ import { cn } from "@/lib/utils"
 import { Link } from "@/router/Link"
 import { useRoute } from "@/router/useRoute"
 
-/** Every chapter, with the one being read opened up to its headings. */
+/** Every chapter, with the one being read opened up to its headings and its section marked. */
 export function ChapterList(
   /** What to show. */
   { onFollow }: Props,
 ) {
-  const { path } = useRoute()
+  const { path, section } = useRoute()
   const list = useRef<HTMLElement>(null)
 
   // reading on can lead to a chapter that is out of sight here
@@ -21,6 +21,10 @@ export function ChapterList(
     link?.closest("li")?.scrollIntoView({ block: "nearest" })
     link?.scrollIntoView({ block: "nearest" })
   }, [path])
+  // nor its section; this moves the list only as far as it takes to show it
+  useEffect(() => {
+    list.current?.querySelector("[aria-current=location]")?.scrollIntoView({ block: "nearest" })
+  }, [path, section])
 
   return (
     <nav ref={list} aria-label="Chapters" className="px-3 py-4 text-base">
@@ -55,6 +59,7 @@ export function ChapterList(
                     {current && (
                       <ChapterOutline
                         chapter={chapter}
+                        current={section}
                         onFollow={onFollow}
                         className="border-line mt-2 mb-4 ml-5 border-l-2 border-dotted pl-4 text-base lg:text-sm"
                       />

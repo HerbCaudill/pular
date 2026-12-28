@@ -86,7 +86,8 @@ test("shows a footnote beside its marker, without moving the page", async ({ pag
   await expect(note).toBeInViewport({ ratio: 0.99 })
   await expect(note).toContainText("because American learners")
   expect(Math.abs((await top()) - before)).toBeLessThanOrEqual(1)
-  await expect(page).toHaveURL("/greetings")
+  // still where the reader was, not at the note's address
+  await expect(page).toHaveURL("/greetings#spelling-and-pronunciation")
   await page.keyboard.press("Escape")
   await expect(note).toBeHidden()
 
