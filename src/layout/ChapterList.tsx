@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react"
 import { ChapterOutline } from "@/book/ChapterOutline"
 import { InlineText } from "@/book/InlineText"
 import { chapters } from "@/content/chapters"
@@ -12,8 +13,17 @@ export function ChapterList(
   { onFollow }: Props,
 ) {
   const { path } = useRoute()
+  const list = useRef<HTMLElement>(null)
+
+  // reading on can lead to a chapter that is out of sight here
+  useEffect(() => {
+    const link = list.current?.querySelector("[aria-current=page]")
+    link?.closest("li")?.scrollIntoView({ block: "nearest" })
+    link?.scrollIntoView({ block: "nearest" })
+  }, [path])
+
   return (
-    <nav aria-label="Chapters" className="px-3 py-4 text-base">
+    <nav ref={list} aria-label="Chapters" className="px-3 py-4 text-base">
       {partTitles.map(([kind, title]) => (
         <section key={kind} className="mb-3">
           {title && (

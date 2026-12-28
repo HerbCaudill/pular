@@ -3,12 +3,14 @@ import { blockAnchor } from "@/content/blockAnchor"
 import { Drawing } from "./Drawing"
 import { Icon } from "./Icon"
 import { InlineText } from "./InlineText"
+import { useAddress } from "./useAddress"
 
 /** A note beside the text, or boxed within it where there is no room for a margin. */
 export function MarginNote(
   /** What to show. */
   { note, path }: Props,
 ) {
+  const address = useAddress()
   const { icon, label } = kinds[note.icon]
   return (
     <aside className="book-margin">
@@ -22,11 +24,11 @@ export function MarginNote(
         <span className="max-w-[9em]">{label}</span>
       </p>
       {note.blocks.map((block, index) => {
-        const id = blockAnchor(`${path}-${index}`)
+        const id = address(blockAnchor(`${path}-${index}`))
         switch (block.type) {
           case "heading":
             return (
-              <h4 key={index} id={block.id} className="book-ruled mt-4 mb-2 text-sm">
+              <h4 key={index} id={address(block.id)} className="book-ruled mt-4 mb-2 text-sm">
                 <InlineText source={block.text} />
               </h4>
             )
@@ -62,7 +64,7 @@ export function MarginNote(
             return (
               <ul key={index} className="book-list my-2">
                 {block.items.map((item, row) => (
-                  <li key={row} id={blockAnchor(`${path}-${index}`, row)}>
+                  <li key={row} id={address(blockAnchor(`${path}-${index}`, row))}>
                     <InlineText source={item} />
                   </li>
                 ))}

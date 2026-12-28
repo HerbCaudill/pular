@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import drawings from "../../content/drawings.json"
 import { cn } from "@/lib/utils"
 
@@ -9,17 +9,31 @@ export function Drawing(
 ) {
   const [drawing, setDrawing] = useState(() => ({ name, svg: loaded.get(name) }))
 
+  const box = useRef<HTMLDivElement>(null)
+
   useEffect(() => {
     let wanted = true
-    void loadDrawing(name).then(svg => wanted && setDrawing({ name, svg }))
+    const load = () => loadDrawing(name).then(svg => wanted && setDrawing({ name, svg }))
+    // the whole book is on one page, so wait until the reader is within two screens of it
+    const observer = new IntersectionObserver(
+      ([{ isIntersecting }]) => {
+        if (!isIntersecting) return
+        observer.disconnect()
+        void load()
+      },
+      { root: box.current!.closest("main"), rootMargin: "200%" },
+    )
+    observer.observe(box.current!)
     return () => {
       wanted = false
+      observer.disconnect()
     }
   }, [name])
 
   const { width, height } = drawings[name as keyof typeof drawings]
   return (
     <div
+      ref={box}
       data-drawing={name}
       className={cn("font-sans [&>svg]:block [&>svg]:size-full", className)}
       style={{ aspectRatio: `${width} / ${height}` }}

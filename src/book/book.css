@@ -249,7 +249,7 @@
     scroll-margin-top: 1.25rem;
   }
   /* A row found by the search keeps a little of what comes before it in view. */
-  [id^="at-"] {
+  [id*="/at-"] {
     scroll-margin-top: 6rem;
   }
 

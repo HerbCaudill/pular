@@ -2,19 +2,21 @@ import { blockAnchor } from "@/content/blockAnchor"
 import type { BlockOf, Language, Markup } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { InlineText } from "./InlineText"
+import { useAddress } from "./useAddress"
 
 /** A list of words and their meanings. */
 export function Vocabulary(
   /** What to show. */
   { block, path }: Props,
 ) {
+  const address = useAddress()
   if (block.columns.length === 3) return <Forms block={block} path={path} />
   return (
     <dl className={cn("my-4 book-words", block.rows.length > 7 && "columns-[17rem] gap-x-8")}>
       {readingOrder(block).map(({ id, cells: [word, meaning] }) => (
         <div
           key={id}
-          id={blockAnchor(path, id)}
+          id={address(blockAnchor(path, id))}
           className="grid break-inside-avoid grid-cols-[45%_1fr] gap-x-3 py-0.5"
         >
           <dt lang="ff" className="font-bold">
@@ -31,6 +33,7 @@ export function Vocabulary(
 
 /** Words with a second form, such as a plural, between the word and its meaning. */
 function Forms({ block, path }: Props) {
+  const address = useAddress()
   return (
     <table className="book-words my-4 w-full max-w-2xl">
       {block.head && (
@@ -46,7 +49,7 @@ function Forms({ block, path }: Props) {
       )}
       <tbody>
         {block.rows.map((row, index) => (
-          <tr key={index} id={blockAnchor(path, index)}>
+          <tr key={index} id={address(blockAnchor(path, index))}>
             {row.map((cell, column) => (
               <td
                 key={column}

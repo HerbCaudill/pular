@@ -8,7 +8,7 @@ import { SearchField } from "@/layout/SearchField"
 import { ShortcutsDialog } from "@/layout/ShortcutsDialog"
 import { useShortcuts } from "@/layout/useShortcuts"
 import { markupText } from "@/markup/markupText"
-import { ChapterPage } from "@/pages/ChapterPage"
+import { BookPage } from "@/pages/BookPage"
 import { HomePage } from "@/pages/HomePage"
 import { NotFoundPage } from "@/pages/NotFoundPage"
 import { SearchPage } from "@/pages/SearchPage"
@@ -82,7 +82,7 @@ export function App(
         </div>
         <main ref={scroller} className="app-content">
           {chapter ? (
-            <ChapterPage key={chapter.id} chapter={chapter} />
+            <BookPage chapter={chapter} />
           ) : path === "/" ? (
             <HomePage />
           ) : path === "/search" ? (

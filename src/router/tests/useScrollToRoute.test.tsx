@@ -33,8 +33,8 @@ function Page(
   useScrollToRoute(scroller)
   return (
     <div ref={scroller}>
-      <h3 id="the-stative">A heading</h3>
-      <p id="at-0-1">A row</p>
+      <h3 id="food/the-stative">A heading</h3>
+      <p id="food/at-0-1">A row</p>
     </div>
   )
 }

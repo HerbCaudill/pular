@@ -1,19 +1,14 @@
 import { expect, test } from "@playwright/test"
 
-test("opens a chapter from the contents and moves on to the next one", async ({ page }) => {
+test("opens a chapter from the contents", async ({ page }) => {
   await page.goto("/")
   await page
     .getByRole("navigation", { name: "Contents" })
     .getByRole("link", { name: /Food/ })
     .click()
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ɓeydu seeɗa!")
+  await expect(page.getByRole("heading", { level: 1, name: "Ɓeydu seeɗa!" })).toBeInViewport()
+  await expect(page).toHaveURL("/food")
   await expect(page).toHaveTitle("Food – Miɗo waawi Pular!")
-  await page
-    .getByRole("navigation", { name: "Chapters before and after" })
-    .getByRole("link", { name: "Body" })
-    .click()
-  await expect(page).toHaveURL("/body")
-  await expect(page.getByRole("heading", { level: 1 })).toBeInViewport()
 })
 
 test("finds hooked letters from plain ones and leads to the word in its chapter", async ({
@@ -39,15 +34,16 @@ test("finds Pular from English", async ({ page }) => {
 test("goes back to the place the reader left", async ({ page }) => {
   await page.goto("/food#the-stative")
   await expect(page.getByRole("heading", { name: "The stative", exact: true })).toBeInViewport()
-  await page
+  const link = page
+    .getByRole("article", { name: "Food" })
     .getByRole("link", { name: /^Table 1/ })
     .first()
-    .click()
+  await link.click()
   await expect(page).toHaveURL(/reference-tables/)
   await expect(page.getByRole("heading", { name: /^Table 1/ })).toBeInViewport()
   await page.goBack()
   await expect(page).toHaveURL("/food#the-stative")
-  await expect(page.getByRole("link", { name: /^Table 1/ }).first()).toBeInViewport()
+  await expect(link).toBeInViewport()
 })
 
 test("keeps the reader's place through a reload", async ({ page }) => {
@@ -59,20 +55,23 @@ test("keeps the reader's place through a reload", async ({ page }) => {
 
 test("shows a footnote beside its marker, without moving the page", async ({ page }) => {
   await page.goto("/greetings")
-  const marker = page.getByRole("button", { name: "Footnote 5" })
+  const marker = page
+    .getByRole("article", { name: "Greetings" })
+    .getByRole("button", { name: "Footnote 5" })
   const note = page.getByRole("dialog", { name: "Footnote 5" })
-  await marker.waitFor()
   // The text moves as its fonts arrive, and the page scrolls to keep its place.
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
+  // Playwright scrolls things about itself if the page is still growing when it clicks
+  await expect(page.getByRole("article")).toHaveCount(15)
   await marker.evaluate(element => element.scrollIntoView({ block: "center" }))
-  /** How far down the page is. */
-  const scrolled = () => page.getByRole("main").evaluate(element => element.scrollTop)
-  const before = await scrolled()
+  /** Where the marker is on the screen. */
+  const top = async () => Math.round((await marker.boundingBox())!.y)
+  const before = await top()
 
   await marker.click()
   await expect(note).toBeInViewport({ ratio: 0.99 })
   await expect(note).toContainText("because American learners")
-  expect(await scrolled()).toBe(before)
+  expect(Math.abs((await top()) - before)).toBeLessThanOrEqual(1)
   await expect(page).toHaveURL("/greetings")
   await page.keyboard.press("Escape")
   await expect(note).toBeHidden()
@@ -81,7 +80,7 @@ test("shows a footnote beside its marker, without moving the page", async ({ pag
   await expect(note).toBeVisible()
   await page.getByRole("banner").click({ position: { x: 2, y: 2 } })
   await expect(note).toBeHidden()
-  expect(await scrolled()).toBe(before)
+  expect(Math.abs((await top()) - before)).toBeLessThanOrEqual(1)
 })
 
 test("offers a way out of an address that leads nowhere", async ({ page }) => {
@@ -94,7 +93,7 @@ test("keeps the header still, and the page no wider than the screen", async ({ p
   await page.goto("/travel-directions")
   const header = page.getByRole("banner")
   const content = page.getByRole("main")
-  await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+  await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible()
   const before = await header.boundingBox()
   await content.evaluate(element => (element.scrollTop = 1000))
   expect(await content.evaluate(element => element.scrollTop)).toBeGreaterThan(0)
@@ -128,7 +127,7 @@ test.describe("from the keyboard", () => {
 
   test("searches, opens a result and comes back", async ({ page }) => {
     await page.goto("/greetings")
-    await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+    await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible()
     await page.keyboard.press("/")
     await page.keyboard.type("goat")
     await expect(page.getByRole("link", { name: /mbeewa/ }).first()).toBeVisible()
@@ -143,7 +142,7 @@ test.describe("from the keyboard", () => {
 
   test("moves between chapters and shows the shortcuts", async ({ page }) => {
     await page.goto("/greetings")
-    await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+    await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible()
     await page.keyboard.press("ArrowRight")
     await expect(page).toHaveURL("/introductions")
     await page.keyboard.press("?")

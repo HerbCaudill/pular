@@ -14,12 +14,12 @@ describe.each(chapters)("the page for $id", chapter => {
     expect(ids.filter((id, index) => ids.indexOf(id) !== index)).toEqual([])
 
     const found = searchIndex().filter(entry => entry.chapterId === chapter.id)
-    expect(found.filter(entry => !ids.includes(entry.anchor))).toEqual([])
+    expect(found.filter(entry => !ids.includes(`${chapter.id}/${entry.anchor}`))).toEqual([])
 
     const links = [...container.querySelectorAll("a")]
       .map(link => link.getAttribute("href")!.split("#"))
-      .filter(([path, hash]) => hash && (path === "" || path === `/${chapter.id}`))
-    expect(links.filter(([, hash]) => !ids.includes(hash))).toEqual([])
+      .filter(([path, hash]) => hash && path === `/${chapter.id}`)
+    expect(links.filter(([, hash]) => !ids.includes(`${chapter.id}/${hash}`))).toEqual([])
     expect(errors).not.toHaveBeenCalled()
   })
 })

@@ -18,24 +18,26 @@ import { MarginNote } from "./MarginNote"
 import { Matching } from "./Matching"
 import { Phrases } from "./Phrases"
 import { Vocabulary } from "./Vocabulary"
+import { useAddress } from "./useAddress"
 
 /** One block of a chapter. */
 export function BlockView(
   /** What to show. */
   { block, path, letter = "" }: Props,
 ) {
-  const id = blockAnchor(path)
+  const address = useAddress()
+  const id = address(blockAnchor(path))
   switch (block.type) {
     case "heading": {
       if (block.only === "print") return null
       if (block.level === 4)
         return (
-          <h4 id={block.id} className="mt-7 mb-2 text-xl">
+          <h4 id={address(block.id)} className="mt-7 mb-2 text-xl">
             <InlineText source={block.text} />
           </h4>
         )
       return (
-        <h3 id={block.id} className="book-ruled mt-10 mb-4 text-lg">
+        <h3 id={address(block.id)} className="book-ruled mt-10 mb-4 text-lg">
           <InlineText source={block.text} />
         </h3>
       )
@@ -60,7 +62,7 @@ export function BlockView(
       return (
         <ul className="book-list my-4">
           {block.items.map((item, index) => (
-            <li key={index} id={blockAnchor(path, index)}>
+            <li key={index} id={address(blockAnchor(path, index))}>
               <InlineText source={item} />
             </li>
           ))}

@@ -13,7 +13,8 @@ This is a learner's guide to Pular, published as a web app and as two PDFs (lett
 - `art/*.svg` are the drawings. Their lettering is live text in the book's fonts. A gap for the reader to fill in is a `<line class="blank">`, not underscores, so that it matches the answer lines elsewhere. After changing one, run `pnpm art:measure`, which updates `content/drawings.json`, and `pnpm art:check`, which finds lettering that overlaps or is cut off.
 - After changing content, art or `pdf/`, run `pnpm pdf:build` and commit `public/pdf`. It needs the `typst` command, or its path in `TYPST`.
 - `fonts/yamberen-hand` has the handwriting font, a version of Caveat with the Pular letters added.
-- The search index gives every row an element id through `blockAnchor`, so a renderer in `src/book` must put that id on the row. `ChapterPage.test.tsx` checks that every one exists.
+- The search index gives every row an anchor through `blockAnchor`, so a renderer in `src/book` must put `address(blockAnchor(…))` on the row as its id, with `address` from `useAddress`. That adds the chapter, as in `food/at-0-1`, because the whole book is on one page. `ChapterPage.test.tsx` checks that every one exists.
+- `BookPage` shows the open chapter first and then adds the others around it. `holdPlace` keeps the reader's place while anything above it changes size, so don't set the scroll position of `main` elsewhere.
 
 The site is https://pular.herbcaudill.com, which Vercel deploys from `main`.
 

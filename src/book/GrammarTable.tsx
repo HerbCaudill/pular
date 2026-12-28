@@ -2,12 +2,14 @@ import { blockAnchor } from "@/content/blockAnchor"
 import type { BlockOf, TableCell } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { InlineText } from "./InlineText"
+import { useAddress } from "./useAddress"
 
 /** A table of forms or endings. */
 export function GrammarTable(
   /** What to show. */
   { block, path }: Props,
 ) {
+  const address = useAddress()
   // forms joined by braces are a list, not a grid, so they take no lines
   const braced =
     !block.rows.some(row => row.some(isHeading)) && block.rows.some(row => row.some(isBrace))
@@ -26,7 +28,7 @@ export function GrammarTable(
         )}
         <tbody>
           {block.rows.map((row, index) => (
-            <tr key={index} id={blockAnchor(path, index)}>
+            <tr key={index} id={address(blockAnchor(path, index))}>
               {row.map((cell, column) => (
                 <Cell
                   key={column}

@@ -42,6 +42,8 @@ body {
   min-width: 0;
   overflow: auto;
   overscroll-behavior: none;
+  /* `holdPlace` does this in every browser; Safari has no scroll anchoring of its own. */
+  overflow-anchor: none;
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 

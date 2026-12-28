@@ -1,20 +1,20 @@
-import type { Markup } from "@/content/types"
+import type { Chapter } from "@/content/types"
 import { Link } from "@/router/Link"
 import { InlineText } from "./InlineText"
 
 /** A chapter's footnotes, each with a way back to where it was mentioned. */
 export function Footnotes(
   /** What to show. */
-  { notes }: Props,
+  { chapter: { id, footnotes = [] } }: Props,
 ) {
   return (
     <section aria-label="Footnotes" className="border-line mt-14 border-t pt-4">
       <ol className="book-numbered font-condensed text-base leading-snug">
-        {notes.map((note, index) => (
-          <li key={index} id={`fn-${index + 1}`} className="mb-2">
+        {footnotes.map((note, index) => (
+          <li key={index} id={`${id}/fn-${index + 1}`} className="mb-2">
             <InlineText source={note} />{" "}
             <Link
-              href={`#fnref-${index + 1}`}
+              href={`/${id}#fnref-${index + 1}`}
               aria-label={`Back to footnote ${index + 1} in the text`}
               className="book-link"
             >
@@ -28,6 +28,6 @@ export function Footnotes(
 }
 
 type Props = {
-  /** The footnotes, in order. */
-  notes: Markup[]
+  /** The chapter. */
+  chapter: Chapter
 }

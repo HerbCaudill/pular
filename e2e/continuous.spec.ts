@@ -1,0 +1,154 @@
+import { expect, test, type Page } from "@playwright/test"
+
+test("reads on from one chapter into the next, through the whole book", async ({ page }) => {
+  await page.goto("/introduction")
+  await expect(chapter(page, "Reference Tables")).toBeAttached()
+  const visited: string[] = []
+  for (const name of names) {
+    // a screen at a time from the heading, as a reader's scrolling would arrive there
+    await chapter(page, name).evaluate(element => {
+      const main = element.closest("main")!
+      main.scrollTop += element.getBoundingClientRect().top - main.getBoundingClientRect().top + 50
+    })
+    await expect(page).toHaveTitle(`${name} – Miɗo waawi Pular!`)
+    visited.push(new URL(page.url()).pathname)
+  }
+  expect(new Set(visited).size).toBe(names.length)
+  expect(visited.slice(0, 3)).toEqual(["/introduction", "/greetings", "/introductions"])
+  await page.goBack()
+  await expect(page).toHaveURL("about:blank")
+})
+
+test("adds the chapters before the one opened without moving the text", async ({ page }) => {
+  await page.addInitScript(() => {
+    const tops: number[] = []
+    Object.assign(window, { tops })
+    // resizing something every frame gets this called after the app's own observer, just before each paint
+    const ruler = document.createElement("div")
+    const measure = () => {
+      const heading = document.getElementById("food/the-stative")!
+      tops.push(heading.getBoundingClientRect().top)
+    }
+    const watch = () => {
+      if (!ruler.isConnected && document.getElementById("food/the-stative")) {
+        document.body.append(ruler)
+        new ResizeObserver(measure).observe(ruler)
+      }
+      ruler.style.width = `${(tops.length % 2) + 1}px`
+      requestAnimationFrame(watch)
+    }
+    requestAnimationFrame(watch)
+  })
+  await page.goto("/food#the-stative")
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await expect(page).toHaveURL("/food#the-stative")
+  const heading = page.getByRole("heading", { name: "The stative", exact: true })
+  await expect(heading).toBeInViewport()
+  const tops = await page.evaluate(() => (window as unknown as { tops: number[] }).tops)
+  expect(tops.length).toBeGreaterThan(5)
+  expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(ROUNDING)
+
+  await chapter(page, "Food").evaluate(element => {
+    const main = element.closest("main")!
+    main.scrollTop += element.getBoundingClientRect().top - main.clientHeight
+  })
+  await expect(page).toHaveURL("/places-things")
+})
+
+test("keeps the reader's place when the text is set to another width", async ({ page }) => {
+  await page.goto("/ceremonies#gooto")
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
+  const { width, height } = page.viewportSize()!
+  await page.setViewportSize({ width: Math.round(width * 0.8), height })
+  await expect(
+    page.locator('[id="ceremonies/gooto"]').locator("xpath=following::*[1]"),
+  ).toBeInViewport()
+  await expect(page).toHaveURL(/\/ceremonies/)
+})
+
+test("tells apart the notes of different chapters", async ({ page }) => {
+  await page.goto("/family#fn-1")
+  await expect(page.getByText("The word “one” has many different forms")).toBeInViewport()
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.getByRole("link", { name: "Back to footnote 1 in the text" }).nth(2).click()
+  await expect(page).toHaveURL("/family#fnref-1")
+  const marker = chapter(page, "Family").getByRole("button", { name: "Footnote 1" })
+  await expect(marker).toBeInViewport()
+  await marker.click()
+  await expect(page.getByRole("dialog", { name: "Footnote 1" })).toContainText("counting form")
+})
+
+test("comes back to the chapter being read, not the one first opened", async ({ page }) => {
+  await page.goto("/greetings")
+  await expect(chapter(page, "Reference Tables")).toBeAttached()
+  await chapter(page, "Family").evaluate(element => {
+    const main = element.closest("main")!
+    main.scrollTop += element.getBoundingClientRect().top - main.getBoundingClientRect().top + 900
+  })
+  await expect(page).toHaveURL("/family")
+  /** Where the chapter is on the screen. */
+  const top = async () => (await chapter(page, "Family").boundingBox())!.y
+  const read = await top()
+
+  await page.reload()
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  const reloaded = await top()
+  expect(Math.abs(reloaded - read)).toBeLessThan(ROUNDING)
+
+  await page.getByRole("searchbox").fill("goat")
+  await expect(page).toHaveURL(/search/)
+  await page.goBack()
+  await expect(page).toHaveURL("/family")
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  expect(Math.abs((await top()) - reloaded)).toBeLessThan(ROUNDING)
+})
+
+test.describe("beside the chapter list", () => {
+  test.skip(({ isMobile }) => isMobile)
+
+  test("marks the chapter being read, and goes to the one picked", async ({ page }) => {
+    await page.goto("/food")
+    const list = page.getByRole("navigation", { name: "Chapters" })
+    const current = list.locator("[aria-current=page]")
+    await expect(current).toHaveText(/Food/)
+    await page.getByRole("main").hover()
+    await expect(async () => {
+      await page.mouse.wheel(0, 3000)
+      await expect(current).toHaveText(/Body/, { timeout: 100 })
+    }).toPass()
+    await list.getByRole("link", { name: /Oral History/ }).click()
+    await expect(chapter(page, "Oral History").getByRole("heading", { level: 1 })).toBeInViewport()
+    await expect(current).toHaveText(/Oral History/)
+    await expect(current).toBeInViewport()
+  })
+})
+
+/** A chapter, by its topic. */
+const chapter = (
+  /** The page. */
+  page: Page,
+  /** The topic. */
+  name: string,
+) => page.getByRole("article", { name, exact: true })
+
+/** Scroll positions are whole pixels but text positions are not, so a place can be off by a rounding or two. */
+const ROUNDING = 1.5
+
+const names = [
+  "Introduction",
+  "Greetings",
+  "Introductions",
+  "Family",
+  "Places & Things",
+  "Food",
+  "Body",
+  "Shopping",
+  "Travel & Directions",
+  "Daily Activities",
+  "Ceremonies",
+  "Fable",
+  "Useful Advice",
+  "Oral History",
+  "Reference Tables",
+]

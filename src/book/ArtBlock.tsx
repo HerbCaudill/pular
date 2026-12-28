@@ -4,12 +4,14 @@ import { InlineText } from "./InlineText"
 import { Drawing } from "./Drawing"
 import { drawingWidth } from "./drawingWidth"
 import { SidewaysScroller } from "./SidewaysScroller"
+import { useAddress } from "./useAddress"
 
 /** A drawing with its caption, and the lines under each of its panels if it has them. */
 export function ArtBlock(
   /** What to show. */
   { block, panels, panelsPath = "" }: Props,
 ) {
+  const address = useAddress()
   const width = drawingWidth(block.art)
   const figure = (
     <figure>
@@ -23,7 +25,7 @@ export function ArtBlock(
       )}
       {panels && (
         <div
-          id={blockAnchor(panelsPath)}
+          id={address(blockAnchor(panelsPath))}
           lang="ff"
           className="font-condensed mt-3 grid gap-3 text-base leading-snug"
           style={{

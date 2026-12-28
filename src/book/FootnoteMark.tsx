@@ -2,19 +2,21 @@ import { use, useRef, useState } from "react"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { ChapterContext } from "./ChapterContext"
 import { InlineText } from "./InlineText"
+import { useAddress } from "./useAddress"
 
 /** A footnote's number in the text, which opens the note beside it. */
 export function FootnoteMark(
   /** What to show. */
   { number }: Props,
 ) {
+  const address = useAddress()
   const [open, setOpen] = useState(false)
   const popup = useRef<HTMLDivElement>(null)
   const note = use(ChapterContext)?.footnotes?.[number - 1]
   if (!note) throw new Error(`No footnote ${number}`)
   const name = `Footnote ${number}`
   return (
-    <sup id={`fnref-${number}`}>
+    <sup id={address(`fnref-${number}`)}>
       <Popover open={open} onOpenChange={setOpen}>
         {/* sup has no line height, so padding gives the number its box; the invisible edge makes it big enough to tap */}
         <PopoverTrigger
