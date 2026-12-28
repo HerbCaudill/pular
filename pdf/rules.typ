@@ -24,8 +24,9 @@
 /// A table with the printed book's lines. Each cell is a dictionary with a `body` and whatever
 /// `table.cell` takes, plus `heading: true` for a column's heading and `ruled-right: true` for a cell
 /// that keeps the line to its right where the rules leave it out. The first `header` rows are
-/// repeated on every page the table runs on to.
-#let ruled-table(rules: (:), columns: (), header: 0, rows, ..args) = {
+/// repeated on every page the table runs on to. With a `width`, the columns share out whatever room is
+/// left over, each in proportion to what it holds, or wrap if there is none; that needs `context`.
+#let ruled-table(rules: (:), columns: (), header: 0, width: none, rows, ..args) = {
   let ruled = rules != "none"
   let (across, down) = if ruled { (rules.at("rows", default: (:)), rules.at("columns", default: (:))) } else { ((:), (:)) }
   let stroke(lines, line) = if ruled { rule-strokes.at(rule-at(lines, line)) }
@@ -34,6 +35,9 @@
   // how many rows down each column is taken, by cells that started above
   let filled = (0,) * columns.len()
   let cells = ()
+  // how wide each column's own cells are, and the cells that span several columns
+  let natural = (0pt,) * columns.len()
+  let spanning = ()
   // how many of the cells are in the header
   let heading-cells = 0
   for (row, entries) in rows.enumerate() {
@@ -46,6 +50,12 @@
       while column < start + options.at("colspan", default: 1) {
         filled.at(column) = below
         column += 1
+      }
+      if width != none {
+        let need = measure(pad(..options.at("inset", default: 0pt), body)).width
+        if column == start + 1 { natural.at(start) = calc.max(natural.at(start), need) } else {
+          spanning.push((start: start, end: column, need: need))
+        }
       }
       let right = stroke(down, column)
       cells.push(table.cell(
@@ -62,9 +72,19 @@
     }
     if row < header { heading-cells = cells.len() }
   }
+  let column-gaps = gaps(down, columns.len())
+  let columns = if width == none { columns } else {
+    // a cell over several columns may need more than they do
+    for (start, end, need) in spanning {
+      let held = natural.slice(start, end).sum()
+      if need > held { for column in range(start, end) { natural.at(column) += (need - held) / (end - start) } }
+    }
+    let share = (width - column-gaps.sum(default: 0pt)) / natural.sum()
+    if share < 1 { columns } else { natural.map(column => column * share) }
+  }
   table(
     columns: columns,
-    column-gutter: gaps(down, columns.len()),
+    column-gutter: column-gaps,
     row-gutter: gaps(across, rows.len()),
     stroke: none,
     ..args,

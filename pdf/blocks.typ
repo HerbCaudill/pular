@@ -239,7 +239,8 @@
   },
 )))
 
-#let data-table(item, small: false) = {
+/// A table. `small` is for the reference tables; with a `width`, it fills that, and needs `context`.
+#let data-table(item, small: false, width: none) = {
   let scale = if small { .84 } else { 1 }
   let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
   let in-margin = item.at("margin", default: false)
@@ -273,8 +274,9 @@
     }
   }
   let ruled = item.rules != "none"
-  let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else if small { (5.5pt, 4.4pt) } else {
-    (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else { 7.5pt }, if ruled { 4.4pt } else { 1.6pt })
+  let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else {
+    // a table with many columns needs the room for its words
+    (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else if small { 5pt } else { 7.5pt }, if ruled { 4.4pt } else { 1.6pt })
   }
   let rows = item
     .rows
@@ -299,10 +301,20 @@
         } else if cell.at("shade", default: false) == true { luma(93%) },
       ))
     })
-  let body = ruled-table(rules: item.rules, columns: (auto,) * count, header: count-heading-rows(item.rows), rows)
+  let body = ruled-table(rules: item.rules, columns: (auto,) * count, header: count-heading-rows(item.rows), width: width, rows)
   if "title" in item { table-caption(item.title, body) }
   body
 }
+
+/// Is this a reference table too long to fit on a page?
+#let is-longer-than-a-page(item) = item.type == "table" and item.rows.len() > 40
+
+/// A reference table, as wide as the text, or as the text and the margin together if it needs more.
+#let reference-table(item) = layout(size => {
+  if measure(data-table(item, small: true)).width <= size.width { return data-table(item, small: true, width: size.width) }
+  // white, to cover the dotted line beside the margin
+  marginalia.wideblock(block(fill: white, layout(size => data-table(item, small: true, width: size.width))))
+})
 
 // VOCABULARY
 
@@ -658,8 +670,7 @@
     examples(item)
   } else if kind == "table" {
     if chapter.kind == "reference" {
-      // only a table too long for a page breaks across pages
-      block(above: 8pt, below: 16pt, breakable: item.rows.len() > 40, data-table(item, small: true))
+      block(above: 8pt, below: 16pt, breakable: is-longer-than-a-page(item), reference-table(item))
     } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
   } else if kind == "cartoon-title" {
     // a story starts on a page with room for a good part of it
@@ -762,8 +773,7 @@
       if wide { marginalia.wideblock(pair) } else { pair }
       notes = ()
     } else if item.type == "heading" {
-      // notes wait for the text under the heading, and a reference table starts with its introduction
-      if chapter.kind == "reference" and item.level == 3 { need-room(420pt) }
+      // notes wait for the text under the heading
       render(item, chapter)
     } else if item.type == "story" and "dropCap" in item {
       story-text(block(above: 1.1em, below: 1.1em, drop-cap(item.text, notes: notes)))
@@ -787,6 +797,16 @@
         examples(item, joins-previous: joins-previous, joins-next: next == "examples")
       } else if item.type not in ("note", "gloss") and not item.at("margin", default: false) { render(item, chapter) }
     }
+  }
+}
+
+/// The reference tables, each on one page with its heading and introduction, unless it is longer than
+/// a page.
+#let reference-tables(blocks, chapter) = {
+  let starts = blocks.enumerate().filter(((_, item)) => item.type == "heading" and item.level == 3).map(((index, _)) => index)
+  for (start, end) in starts.zip(starts.slice(1) + (blocks.len(),)) {
+    let group = blocks.slice(start, end)
+    block(above: 23pt, breakable: group.any(is-longer-than-a-page), render-all(group, chapter))
   }
 }
 
@@ -825,7 +845,7 @@
         index += 1
       } else { render(item, chapter) }
     }
-  } else { render-all(section.blocks, chapter) }
+  } else if chapter.kind == "reference" { reference-tables(section.blocks, chapter) } else { render-all(section.blocks, chapter) }
 }
 
 /// "In this chapter", in the margin of a chapter's first page.

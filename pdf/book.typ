@@ -84,21 +84,11 @@
   pagebreak(weak: true, to: "odd")
   set page(
     footer: running-foot(label, numbering: if plain { "i" } else { "1" }),
-    background: if chapter.kind != "reference" { margin-rule },
+    background: margin-rule,
     footer-descent: 22pt,
   )
   if plain or chapter.at("number", default: 0) == 1 and chapter.kind == "competence" { counter(page).update(1) }
   counter(footnote).update(0)
-  // the reference tables run the full width of the page
-  let whole = chapter.kind == "reference"
-  set page(
-    margin: (inside: size.inner, outside: size.inner, top: 42pt, bottom: 62pt),
-    footer: context {
-      let number = text(font: sans, weight: 700, size: 7.6pt, counter(page).display("1"))
-      if calc.odd(here().page()) { grid(columns: (1fr, auto), label, number) } else { grid(columns: (1fr, auto), number, label) }
-    },
-  ) if whole
-  show par: it => if whole { block(width: 78%, it) } else { it }
   if plain {
     in-two-columns(chapter, size.gap + size.note)
     overview(book, size, running-foot)
