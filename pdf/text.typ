@@ -88,7 +88,13 @@
 
 /// The spaced capitals that label a column, a group of rows or a kind of note. The content itself is
 /// in sentence case.
-#let label-capitals(..args, body) = text(tracking: .04em, ..args, upper(body))
+#let label-capitals(..args, body) = {
+  // an ordinal's ending stays in small letters, as in "1st", and rises only level with the numeral
+  set super(baseline: -.2em)
+  show super: lower
+  show footnote: set super(baseline: -.42em)
+  text(tracking: .04em, ..args, upper(body))
+}
 
 /// The words of some parsed markup, with no styling.
 #let plain-text(nodes) = nodes.map(node => if type(node) == str { node } else { plain-text(node.children) }).join("")

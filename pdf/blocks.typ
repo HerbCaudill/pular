@@ -288,7 +288,7 @@
       plain: if is-heading(cell) { 300 } else { 400 },
     )
     // a heading's lines are set tightly, as in the printed book; the web's line height matches
-    set par(leading: if is-heading(cell) { .36em } else if entries { table-entry-leading } else { .54em })
+    set par(leading: if is-heading(cell) { .21em } else if entries { table-entry-leading } else { .54em })
     set text(weight: 400)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
       condensed(size: heading-size * scale, weight: weights.label, label-capitals(body))
