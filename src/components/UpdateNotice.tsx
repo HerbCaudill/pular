@@ -216,7 +216,7 @@ export function UpdateNotice(
   return offered ? (
     <aside
       aria-label="App update"
-      className="bg-background fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-4 z-40 max-w-[calc(100vw-2rem)] rounded-lg border p-3 text-sm shadow-lg"
+      className="bg-background fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-4 z-40 max-w-[calc(100vw-2rem)] rounded-lg border p-3 text-sm shadow-lg lg:bottom-16"
     >
       <div className="flex items-center gap-3">
         <p role="status">An update is ready.</p>
