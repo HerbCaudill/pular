@@ -5,7 +5,7 @@ import { InlineText } from "./InlineText"
 
 /**
  * The cover: its picture, and the words under it. The words grow with the picture, in the proportions
- * of the 2001 cover, but stay large enough to read on a phone. pdf/front.typ has the same proportions.
+ * of the 2001 cover, but stay large enough to read on a phone. pdf/front.typ sets them as one box instead.
  */
 export function Cover(
   /** No external configuration. */

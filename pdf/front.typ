@@ -22,42 +22,69 @@
   body
 }
 
-/// What the book holds: one centered run of text with a little drawing before each thing. The
-/// drawings share one scale; src/book/CoverIncludes.tsx has the same. Bold is the headings' sans, not
-/// the condensed one of running text.
-#let cover-includes(book) = {
-  let words(nodes) = for node in nodes {
+/// The three lines that the 2001 cover sets what the book holds in, each given as the drawings that
+/// part its items. The web edition runs the same items together with a drawing before each.
+#let cover-lines = (("chicken", "speech"), ("hut", "book", "pencil", "cow"), ("key", "lightbulb"))
+
+/// What the book holds: three centered lines, with a little drawing between neighboring things. The
+/// longest line is `width` wide, and the others are opened up toward it without being justified. The
+/// drawings share one scale. Bold is the headings' sans, not the condensed one of running text.
+#let cover-includes(book, width) = context {
+  let words(item) = for node in item.text {
     if type(node) != str and node.tag == "b" {
       text(font: sans, weight: 800, size: beside-serif, inline(node.children, voice: "sans"))
     } else { inline((node,)) }
   }
-  set par(leading: .4em)
-  let items = book.cover.includes.map(item => box({
-    if "icon" in item {
-      let name = "icon-" + item.icon
-      let height = book.drawings.at(name).height * .034em
-      box(height: height, baseline: height / 2 - .3em, image(art-path(name), height: height))
-      h(.35em)
+  let parting(name, gap) = {
+    let name = "icon-" + name
+    let height = book.drawings.at(name).height * .034em
+    h(gap)
+    box(height: height, baseline: height / 2 - .3em, image(art-path(name), height: height))
+    h(gap)
+  }
+  let lines = {
+    let rest = book.cover.includes
+    for drawings in cover-lines {
+      ((items: rest.slice(0, drawings.len() + 1), drawings: drawings),)
+      rest = rest.slice(drawings.len() + 1)
     }
-    words(item.text)
-  }))
-  items.join([ #h(.5em) ])
+    assert(rest.len() == 0, message: "The cover's lines don't hold everything in content/cover.json")
+  }
+  let line(spec, gap: .3em, space: 0pt) = box(text(spacing: 100% + space, spec
+    .items
+    .enumerate()
+    .map(((index, item)) => if index > 0 { parting(spec.drawings.at(index - 1), gap) } + words(item))
+    .join()))
+  set text(size: text.size * (width / calc.max(..lines.map(spec => measure(line(spec)).width))))
+  set par(leading: .4em)
+  context lines
+    .map(spec => {
+      // a short line takes a little more room around its drawings first, then between its words
+      let extra = calc.max(width * .95 - measure(line(spec)).width, 0pt)
+      let sides = 2 * spec.drawings.len()
+      let opened = calc.min(extra / sides, .25em.to-absolute())
+      let spaces = spec.items.map(item => plain-text(item.text).split(" ").len() - 1).sum()
+      let space = calc.min((extra - opened * sides) / spaces, .35em.to-absolute())
+      line(spec, gap: .3em + opened, space: space)
+    })
+    .join(linebreak())
 }
 
 #let front-matter(book, size, running-foot, margin-rule) = {
-  // the words keep the proportions to the picture that they have in the 2001 cover, as in src/book/Cover.tsx
   let picture-width = size.width * .94
+  // the title and the lines under it make one box, as wide beside the picture as on the 2001 cover
+  let words-width = picture-width * .87
   page(margin: 0pt, footer: none, {
     set align(center)
     v(size.height * .035)
     image(art-path("cover"), width: picture-width)
     v(1fr)
-    text(font: sans, weight: 800, size: picture-width * .037, tracking: .025em, upper(inline(book.cover.subtitle)))
-    v(12pt, weak: true)
-    block(width: 72%, {
-      set text(size: picture-width * .027)
-      cover-includes(book)
-    })
+    context {
+      let title(size) = text(font: sans, weight: 800, size: size, tracking: .025em, upper(inline(book.cover.subtitle)))
+      title(20pt * (words-width / measure(title(20pt)).width))
+    }
+    v(14pt, weak: true)
+    cover-includes(book, words-width)
     v(size.height * .06)
   })
   page(footer: none, align(bottom, {
