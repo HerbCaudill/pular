@@ -11,7 +11,7 @@ async function main() {
     `url(data:font/ttf;base64,${readFileSync(resolve(root, "fonts", file)).toString("base64")})`
   const faces = [
     ["Fira Sans Condensed", 400, "normal", "FiraSansCondensed-Regular.ttf"],
-    ["Fira Sans Condensed", 700, "normal", "FiraSansCondensed-Bold.ttf"],
+    ["Fira Sans Condensed", 600, "normal", "FiraSansCondensed-SemiBold.ttf"],
     ["Fira Sans Condensed", 400, "italic", "FiraSansCondensed-Italic.ttf"],
     ["Fira Sans", 400, "normal", "FiraSans-Regular.ttf"],
     ["Fira Sans", 700, "normal", "FiraSans-Bold.ttf"],

@@ -20,7 +20,7 @@ export function MarginNote(
         </p>
       )}
       {/* the label's last line stands level with the foot of its drawing */}
-      <p className="mb-3 flex items-baseline-last gap-2.5 font-sans text-xs leading-tight font-extrabold tracking-wider uppercase">
+      <p className="weight-subheading mb-3 flex items-baseline-last gap-2.5 font-sans text-xs leading-tight tracking-wider uppercase">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
         <span className="whitespace-pre">{label}</span>
       </p>
@@ -53,7 +53,7 @@ export function MarginNote(
           case "phrase":
             return (
               <div key={index} id={id} className="my-2">
-                <p lang="ff" className="font-bold">
+                <p lang="ff" className="weight-strong">
                   <InlineText source={block.pular} />
                 </p>
                 <p className="font-light italic">
@@ -75,7 +75,7 @@ export function MarginNote(
             return (
               <p
                 key={index}
-                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-extrabold uppercase"
+                className="bg-foreground text-background weight-subheading mt-3 mb-2 px-2 py-0.5 font-sans text-xs uppercase"
               >
                 <InlineText source={block.text} />
               </p>

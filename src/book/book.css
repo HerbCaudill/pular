@@ -1,15 +1,22 @@
 /*
   The look of the book's text. Tailwind utilities on an element win over these.
 
-  Each weight has one job, as in the printed book. index.css loads a font file for each.
-    900 (font-black)      chapter numbers
-    800 (font-extrabold)  headings, the first words of black captions and “Includes” on the cover, in the
-                          normal-width sans
-    700 (font-bold)       Pular words and phrases, and small labels
-    500                   the headings in tables (font-label), and bold words within light text (font-stress)
-    400                   text to read at length
-    300 (font-light)      translations and hints beside Pular, and the text of margin notes, in the
-                          condensed sans
+  Each weight has one job. index.css names the bold ones and loads a font file for each.
+    900 (weight-number)      chapter numbers over a chapter
+    800 (weight-heading)     headings over a dotted line, and the words on the cover
+    700 (weight-subheading)  small headings: a chapter's kind and topic, margin notes' names, black
+                             captions, topics in the overview, and the title of a dialog
+    600 (weight-strong)      what stands out from the text around it: Pular words and phrases, bold
+                             words, the numbers and letters of a list, who is speaking, lettering in
+                             drawings, topics found by the search, and in the sidebar the open
+                             chapter and the names of groups
+    500 (weight-label)       the headings in tables, whose capitals set them apart already, and the
+                             captions of drawings
+    500 (weight-stress)      bold words within light text
+    400                      text to read at length, and footnote numbers
+    300 (font-light)         translations and hints beside Pular, and the text of margin notes, in the
+                             condensed sans
+  The PDFs keep the heavier weights of the printed book, except for bold words within light text.
 */
 @layer components {
   .book {
@@ -70,14 +77,11 @@
   }
 
   /*
-    A bold word within light text is only medium, because anything heavier is too great a jump. Text
-    that is bold throughout keeps its weight. The PDFs' `bold-weight` in pdf/text.typ is the same.
+    A bold word within light text is only medium, because anything heavier is too great a jump. The
+    PDFs' `bold-weight` in pdf/text.typ is the same.
   */
   .book :is(.font-light, .book-hint, .book-margin) {
-    --bold: var(--font-weight-stress);
-  }
-  .book :is(.font-bold, .font-extrabold, .book-ruled) {
-    --bold: 700;
+    --bold: var(--weight-stress);
   }
 
   /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
@@ -126,7 +130,7 @@
   .book-label {
     font-family: var(--font-condensed);
     font-size: 0.75rem;
-    font-weight: var(--font-weight-label);
+    font-weight: var(--weight-label);
     line-height: 1.05; /* a heading's lines are set tightly, as in the printed book */
     letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
     text-transform: uppercase;
@@ -225,10 +229,6 @@
     font-size: 0.7em;
     letter-spacing: 0.04em;
   }
-  /* Much of the drawings' lettering asks for 600, which is for bold within light text here. */
-  [data-drawing] [font-weight="600"] {
-    font-weight: 700;
-  }
   /* The drawings' own attributes are for print. Here the dots keep their size at any scale. */
   [data-drawing] .blank {
     stroke: var(--line);
@@ -257,7 +257,7 @@
     border-radius: 50%;
     background: var(--foreground);
     color: var(--background);
-    font: 700 0.7em / 1 var(--font-sans);
+    font: var(--weight-strong) 0.7em / 1 var(--font-sans);
     vertical-align: 0.1em;
   }
 
@@ -273,7 +273,7 @@
     color: var(--link);
     font-family: var(--font-condensed);
     font-size: var(--beside-serif);
-    font-weight: var(--bold, 700);
+    font-weight: var(--bold, var(--weight-strong));
   }
   .book-reference:hover {
     text-decoration: underline;
@@ -300,7 +300,8 @@
     padding-bottom: 0.35em;
     border-bottom: 2px dotted var(--foreground);
     font-family: var(--font-sans);
-    font-weight: 800;
+    --bold: var(--weight-heading);
+    font-weight: var(--weight-heading);
     line-height: 1.3;
   }
 
@@ -332,7 +333,7 @@
     display: inline-block;
     width: 1.75rem;
     margin-left: -1.75rem;
-    font: 700 0.75rem / 1 var(--font-sans);
+    font: var(--weight-strong) 0.75rem / 1 var(--font-sans);
   }
 
   /* Its own formatting context, or a note still waiting for room in the margin holds the capital down. */

@@ -118,7 +118,7 @@ function Cell(
         className,
         // in a heading, what isn't bold is light
         heading && "book-label [&_.font-normal]:font-light",
-        /^(form|strong|word)$/.test(cell.kind) && "font-bold",
+        /^(form|strong|word)$/.test(cell.kind) && "weight-strong",
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
         (isSerifKind(cell) || besideSerif) && "font-serif",
         cell.shade === true && "bg-muted",

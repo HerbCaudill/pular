@@ -28,7 +28,7 @@ export function AnswerGrid(
           {block.rows.map((row, index) => (
             <tr key={index}>
               {!drill && (
-                <td className="w-7 align-baseline font-sans text-xs font-bold">{index + 1}</td>
+                <td className="weight-strong w-7 align-baseline font-sans text-xs">{index + 1}</td>
               )}
               {row.map((cell, column) => (
                 // Printed text shares a baseline with the number; answer lines hang from the top.

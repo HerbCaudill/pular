@@ -14,7 +14,7 @@ export function Phrases(
     <dl className={cn("my-4 book-words", block.rows.length > 7 && "columns-[17rem] gap-x-8")}>
       {block.rows.map(([pular, english], index) => (
         <div key={index} id={address(blockAnchor(path, index))} className="break-inside-avoid pb-2">
-          <dt lang="ff" className="font-bold">
+          <dt lang="ff" className="weight-strong">
             <InlineText source={pular} />
           </dt>
           <dd className="font-light italic">

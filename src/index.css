@@ -11,10 +11,23 @@
   font-display: swap;
 }
 
-/* What each weight of the sans is for. The list at the top of book/book.css says more. */
+/* What each bold weight of the sans is for. The list at the top of book/book.css says more. */
 @theme {
-  --font-weight-label: 500;
-  --font-weight-stress: 500;
+  --weight-number: 900;
+  --weight-heading: 800;
+  --weight-subheading: 700;
+  --weight-strong: 600;
+  --weight-label: 500;
+  --weight-stress: 500;
+}
+
+/*
+  Such as `weight-strong`. Bold words inside keep the weight of the text around them. It isn't called
+  `font-strong` because `cn` would take that for a typeface, and drop `font-condensed` beside it.
+*/
+@utility weight-* {
+  --bold: --value(--weight-*);
+  font-weight: --value(--weight-*);
 }
 
 @theme inline {
@@ -86,7 +99,7 @@
   /* Tailwind's "bolder" would set a word at 400 within light text, and at 900 within bold. */
   b,
   strong {
-    font-weight: var(--bold, 700);
+    font-weight: var(--bold, var(--weight-strong));
   }
   button {
     cursor: pointer;

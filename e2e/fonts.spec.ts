@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test"
 /** Letters that should be drawn closer together than their own widths would put them. */
 const pairs = [
   { pair: "LƁ", font: "800 100px 'Fira Sans'" },
-  { pair: "LƁ", font: "700 100px 'Fira Sans Condensed'" },
+  { pair: "LƁ", font: "600 100px 'Fira Sans Condensed'" },
   { pair: "ɗo", font: "100px 'Caveat-Yamberen'" },
 ]
 

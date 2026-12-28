@@ -125,19 +125,3 @@
   font-display: swap;
   src: url("./FiraSansCondensed-SemiBoldItalic.woff2") format("woff2");
 }
-
-@font-face {
-  font-family: "Fira Sans Condensed";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("./FiraSansCondensed-Bold.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Fira Sans Condensed";
-  font-style: italic;
-  font-weight: 700;
-  font-display: swap;
-  src: url("./FiraSansCondensed-BoldItalic.woff2") format("woff2");
-}

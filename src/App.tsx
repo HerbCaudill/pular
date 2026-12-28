@@ -54,7 +54,7 @@ export function App(
             className="flex shrink-0 items-center gap-3 lg:self-start"
           >
             <img src="/icon.svg" alt="" className="size-9 rounded-md" />
-            <span lang="ff" className="hidden font-bold sm:inline">
+            <span lang="ff" className="weight-strong hidden sm:inline">
               {NAME}
             </span>
           </Link>

@@ -94,7 +94,7 @@ function Row(
         data-bottom={below}
         className={cn(
           BLOCK_CELL,
-          "col-span-2 pt-2.5 pr-3 text-left font-sans text-sm font-extrabold uppercase @4xl:px-2 @4xl:py-2 @4xl:text-center @4xl:text-xs",
+          "col-span-2 pt-2.5 pr-3 text-left font-sans text-sm weight-subheading uppercase @4xl:px-2 @4xl:py-2 @4xl:text-center @4xl:text-xs",
         )}
       >
         <Link href={`/${id}`} className={LINK}>
@@ -146,7 +146,7 @@ function Row(
             <ul
               className={cn(
                 "[&>li]:my-1.5 @4xl:[&>li]:my-0.5",
-                name === "keyWords" ? "font-bold @4xl:whitespace-nowrap" : "book-list",
+                name === "keyWords" ? "weight-strong @4xl:whitespace-nowrap" : "book-list",
               )}
             >
               {entriesOf(row, name).map(({ text, to }) => (

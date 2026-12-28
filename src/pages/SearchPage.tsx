@@ -70,7 +70,7 @@ function Result(
         )}
       >
         {entry.pular && (
-          <span lang="ff" className={cn("block", pair && "font-bold")}>
+          <span lang="ff" className={cn("block", pair && "weight-strong")}>
             <Highlighted text={snippet(entry.pular, query)} query={query} />
           </span>
         )}
@@ -79,7 +79,7 @@ function Result(
             className={cn(
               "block",
               pair && "font-light italic",
-              entry.kind === "topic" && "font-sans font-bold",
+              entry.kind === "topic" && "font-sans weight-strong",
             )}
           >
             <Highlighted text={snippet(entry.english, query)} query={query} />

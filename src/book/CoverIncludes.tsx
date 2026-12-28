@@ -19,7 +19,7 @@ export function CoverIncludes(
               style={{ height: `${drawings[`icon-${icon}`].height * ICON_SCALE}em` }}
             />
           )}
-          <span className="[&_b]:font-sans [&_b]:font-extrabold">
+          <span className="[&_b]:weight-heading [&_b]:font-sans">
             <InlineText source={text} />
           </span>
         </li>

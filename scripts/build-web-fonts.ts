@@ -64,8 +64,6 @@ const faces: Face[] = [
       ["MediumItalic", 500, "italic"],
       ["SemiBold", 600, "normal"],
       ["SemiBoldItalic", 600, "italic"],
-      ["Bold", 700, "normal"],
-      ["BoldItalic", 700, "italic"],
     ] as const
   ).map(([name, weight, style]) => ({
     family: "Fira Sans Condensed",

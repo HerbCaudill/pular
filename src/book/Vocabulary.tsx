@@ -32,7 +32,7 @@ export function Vocabulary(
             id={address(blockAnchor(path, id))}
             className="col-span-full grid break-inside-avoid grid-cols-subgrid py-0.5"
           >
-            <dt lang="ff" className={cn("pr-4 font-bold", inTwo ? "@xl:pr-6" : "@xl:pr-12")}>
+            <dt lang="ff" className={cn("weight-strong pr-4", inTwo ? "@xl:pr-6" : "@xl:pr-12")}>
               <InlineText source={word} />
             </dt>
             <dd className="font-light italic">

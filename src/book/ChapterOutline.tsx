@@ -14,7 +14,7 @@ export function ChapterOutline(
       {chapterOutline(chapter).map(({ head, items }, index) => (
         <div key={index} className="break-inside-avoid">
           {head && (
-            <p className="mb-1 font-sans text-xs font-bold">
+            <p className="weight-strong mb-1 font-sans text-xs">
               <InlineText source={head} />
             </p>
           )}

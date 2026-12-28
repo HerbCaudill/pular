@@ -29,7 +29,7 @@ test("uses a lighter bold within light text only", async ({ page }) => {
   await page.goto("/reference-tables")
   const table = page.getByRole("table").filter({ hasText: "diminutive (pejorative)" })
   await expect(table.locator("b").filter({ hasText: /^kun$/ })).toHaveCSS("font-weight", "500")
-  await expect(table.getByText("ngel", { exact: true })).toHaveCSS("font-weight", "700")
+  await expect(table.getByText("ngel", { exact: true })).toHaveCSS("font-weight", "600")
   const note = page.getByRole("complementary").filter({ hasText: "The little word" }).first()
   await expect(note.locator("p b").filter({ hasText: /^woo$/ }).first()).toHaveCSS(
     "font-weight",

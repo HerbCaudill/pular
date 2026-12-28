@@ -17,7 +17,7 @@ export function ArtBlock(
       <figure className="book-into-margin">
         <Drawing name={block.art} />
         {block.caption && (
-          <figcaption className="font-condensed text-base leading-snug font-bold">
+          <figcaption className="font-condensed weight-label text-base leading-snug">
             <InlineText source={block.caption} />
           </figcaption>
         )}
@@ -30,7 +30,7 @@ export function ArtBlock(
         <Drawing name={block.art} />
       </div>
       {block.caption && (
-        <figcaption className="font-condensed mt-2 text-base font-bold">
+        <figcaption className="font-condensed weight-label mt-2 text-base">
           <InlineText source={block.caption} />
         </figcaption>
       )}

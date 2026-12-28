@@ -23,7 +23,7 @@ export function Matching(
                   ) : (
                     cell && (
                       <span className="flex items-baseline gap-2 pt-2">
-                        <span className="shrink-0 font-sans text-xs font-bold">{mark}</span>
+                        <span className="weight-strong shrink-0 font-sans text-xs">{mark}</span>
                         {/* the outer span keeps both lists on the same baseline, whatever their fonts */}
                         <span>
                           <span className={cn(kind === "match" && "book-beside-serif")}>

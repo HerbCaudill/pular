@@ -15,7 +15,7 @@ export function ShortcutsDialog(
     >
       <div className="p-6">
         <div className="mb-4 flex items-center justify-between">
-          <h2 id="shortcuts-title" className="text-lg font-bold">
+          <h2 id="shortcuts-title" className="weight-subheading text-lg">
             Keyboard shortcuts
           </h2>
           <button
@@ -29,7 +29,7 @@ export function ShortcutsDialog(
         </div>
         {groups.map(({ title, shortcuts }) => (
           <section key={title} className="mt-4">
-            <h3 className="text-muted-foreground mb-1 text-sm font-bold">{title}</h3>
+            <h3 className="text-muted-foreground weight-strong mb-1 text-sm">{title}</h3>
             <dl>
               {shortcuts.map(([keys, action]) => (
                 <div key={action} className="flex items-center justify-between py-1.5">

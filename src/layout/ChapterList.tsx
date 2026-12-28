@@ -27,7 +27,7 @@ export function ChapterList(
       {partTitles.map(([kind, title]) => (
         <section key={kind} className={cn("mb-3", !title && "not-first:mt-6")}>
           {title && (
-            <h2 className="text-muted-foreground px-3 pt-2 pb-1 text-xs font-bold">{title}</h2>
+            <h2 className="text-muted-foreground weight-strong px-3 pt-2 pb-1 text-xs">{title}</h2>
           )}
           <ul>
             {chapters
@@ -42,10 +42,12 @@ export function ChapterList(
                       aria-current={current ? "page" : undefined}
                       className={cn(
                         "flex gap-2 rounded-md px-3 py-2 hover:bg-hover lg:py-1.5",
-                        current && "bg-selected font-bold",
+                        current && "bg-selected weight-strong",
                       )}
                     >
-                      {chapter.number && <span className="w-3 font-black">{chapter.number}</span>}
+                      {chapter.number && (
+                        <span className="weight-strong w-3">{chapter.number}</span>
+                      )}
                       <span>
                         <InlineText source={chapter.topic} />
                       </span>

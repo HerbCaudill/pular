@@ -1,6 +1,6 @@
 // Typefaces, colors, and the inline markup.
 //
-// Each weight has one job, the same as in the web edition; see src/book/book.css.
+// Each weight has one job, as in the printed book. The web edition uses lighter ones; see src/book/book.css.
 
 #let sans = "Fira Sans"
 #let serif = "Gentium Plus"

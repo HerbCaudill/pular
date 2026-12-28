@@ -96,7 +96,7 @@ export function BlockView(
       return <Gloss block={block} path={path} />
     case "caption":
       return (
-        <p className="font-condensed my-3 text-base font-bold">
+        <p className="font-condensed weight-label my-3 text-base">
           <InlineText source={block.text} />
         </p>
       )
