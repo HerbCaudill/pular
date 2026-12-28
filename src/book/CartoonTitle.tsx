@@ -13,13 +13,15 @@ export function CartoonTitle(
           key={index}
           className="bg-foreground font-condensed text-background flex-1 px-2.5 py-1 text-base"
         >
-          <b lang="ff" className="font-sans text-base">
+          <b lang="ff" className="font-sans text-base font-extrabold">
             <InlineText source={part.pular} />
           </b>
           {part.english && (
             <>
-              {" ("}
-              <InlineText source={part.english} />)
+              {" "}
+              <span className="font-light">
+                (<InlineText source={part.english} />)
+              </span>
             </>
           )}
         </p>

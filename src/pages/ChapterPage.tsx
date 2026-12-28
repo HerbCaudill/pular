@@ -24,7 +24,7 @@ export const ChapterPage = memo(function ChapterPage(
       <article className={cn("book book-page", !reference && "book-with-margin")}>
         <header className="mb-8">
           {chapter.number && (
-            <p className="flex items-baseline gap-2 font-sans text-sm font-bold">
+            <p className="flex items-baseline gap-2 font-sans text-sm font-extrabold">
               {chapterLabel(chapter).replace(/ \d+$/, "")}
               <span className="text-3xl font-black">{chapter.number}</span>
               <span className="uppercase">

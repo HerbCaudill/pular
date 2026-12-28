@@ -24,9 +24,9 @@ export function Examples(
                     lang={pular && !brace ? "ff" : undefined}
                     className={cn(
                       "py-1 pr-5 align-top",
-                      !pular && "italic",
+                      !pular && "font-light italic",
                       !wide && column === 0 && row.length > 1 && "w-[45%] @xl:w-auto @xl:min-w-52",
-                      brace && "pr-2 align-middle font-serif text-4xl font-light",
+                      brace && "pr-2 align-middle font-serif text-4xl font-normal",
                     )}
                   >
                     <InlineText source={cell} />

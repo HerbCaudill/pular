@@ -78,7 +78,7 @@ function Result(
           <span
             className={cn(
               "block",
-              pair && "italic",
+              pair && "font-light italic",
               entry.kind === "topic" && "font-sans font-bold",
             )}
           >

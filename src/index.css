@@ -3,7 +3,11 @@
 @import "@fontsource/fira-sans/400-italic.css";
 @import "@fontsource/fira-sans/700.css";
 @import "@fontsource/fira-sans/700-italic.css";
+@import "@fontsource/fira-sans/800.css";
+@import "@fontsource/fira-sans/800-italic.css";
 @import "@fontsource/fira-sans/900.css";
+@import "@fontsource/fira-sans-condensed/300.css";
+@import "@fontsource/fira-sans-condensed/300-italic.css";
 @import "@fontsource/fira-sans-condensed/400.css";
 @import "@fontsource/fira-sans-condensed/400-italic.css";
 @import "@fontsource/fira-sans-condensed/700.css";
@@ -78,6 +82,11 @@
   }
   :focus-visible {
     @apply outline-ring outline-2 outline-offset-2;
+  }
+  /* Tailwind's "bolder" would set a word at 400 within light text, and at 900 within bold. */
+  b,
+  strong {
+    font-weight: 700;
   }
   button {
     cursor: pointer;

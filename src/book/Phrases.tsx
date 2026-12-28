@@ -15,7 +15,7 @@ export function Phrases(
           <dt lang="ff" className="font-bold">
             <InlineText source={pular} />
           </dt>
-          <dd className="italic">
+          <dd className="font-light italic">
             <InlineText source={english} />
           </dd>
         </div>

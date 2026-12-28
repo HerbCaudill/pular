@@ -44,13 +44,13 @@ function Cell(
       rowSpan={cell.rowspan}
       className={cn(
         "border border-border px-1.5 py-1.5 text-left align-middle",
-        heading && "text-sm font-semibold",
+        heading && "text-sm font-bold",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
-        /^(thin|english)$/.test(cell.kind) && "italic",
+        /^(thin|english)$/.test(cell.kind) && "font-light italic",
         /^(text|example)$/.test(cell.kind) && "font-serif",
         cell.shade === true && "bg-muted",
         cell.shade === "hatch" && "book-hatched",
-        brace && "text-3xl font-light",
+        brace && "text-3xl",
         cell.text.split("<br/>").every(isShort) && "whitespace-nowrap",
       )}
     >

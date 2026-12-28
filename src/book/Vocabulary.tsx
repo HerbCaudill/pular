@@ -20,7 +20,7 @@ export function Vocabulary(
           <dt lang="ff" className="font-bold">
             <InlineText source={word} />
           </dt>
-          <dd className="italic">
+          <dd className="font-light italic">
             <InlineText source={meaning} />
           </dd>
         </div>
@@ -53,7 +53,7 @@ function Forms({ block, path }: Props) {
                 {...languageProps[block.columns[column]]}
                 className={cn(
                   "w-1/3 py-0.5 pr-3 align-top",
-                  block.columns[column] === "pular" ? "font-bold" : "italic",
+                  block.columns[column] === "pular" ? "font-bold" : "font-light italic",
                 )}
               >
                 <InlineText source={cell} />

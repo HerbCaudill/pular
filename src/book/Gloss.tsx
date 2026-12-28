@@ -9,7 +9,7 @@ export function Gloss(
 ) {
   return (
     <aside className="book-margin">
-      <ul className="columns-[13rem] gap-x-6 italic">
+      <ul className="columns-[13rem] gap-x-6 font-light italic">
         {block.entries.map((entry, index) => (
           <li
             key={index}

@@ -53,7 +53,7 @@ export function MarginNote(
                 <p lang="ff" className="font-bold">
                   <InlineText source={block.pular} />
                 </p>
-                <p className="italic">
+                <p className="font-light italic">
                   <InlineText source={block.english} />
                 </p>
               </div>
@@ -72,7 +72,7 @@ export function MarginNote(
             return (
               <p
                 key={index}
-                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-bold uppercase"
+                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-extrabold uppercase"
               >
                 <InlineText source={block.text} />
               </p>

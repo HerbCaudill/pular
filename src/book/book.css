@@ -1,4 +1,14 @@
-/* The look of the book's text. Tailwind utilities on an element win over these. */
+/*
+  The look of the book's text. Tailwind utilities on an element win over these.
+
+  Each weight has one job, as in the printed book. index.css loads a font file for each.
+    900 (font-black)      chapter numbers
+    800 (font-extrabold)  headings and the first words of black captions, in the normal-width sans
+    700 (font-bold)       Pular words and phrases, and small labels
+    400                   text to read at length
+    300 (font-light)      translations and hints beside Pular, in the condensed sans
+  Lettering in the drawings that asks for 600 is drawn with the 700 file.
+*/
 @layer components {
   .book {
     font-family: var(--font-serif);
@@ -33,7 +43,7 @@
   .book-hint {
     font-family: var(--font-condensed);
     font-size: 0.88em;
-    font-weight: 400;
+    font-weight: 300;
   }
 
   .book-caps {
@@ -80,7 +90,7 @@
     padding-bottom: 0.35em;
     border-bottom: 2px dotted var(--foreground);
     font-family: var(--font-sans);
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1.3;
   }
 
