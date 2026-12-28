@@ -17,6 +17,14 @@
 @font-face {
   font-family: "Fira Sans";
   font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./FiraSans-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url("./FiraSans-Bold.woff2") format("woff2");
@@ -84,6 +92,22 @@
   font-weight: 400;
   font-display: swap;
   src: url("./FiraSansCondensed-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./FiraSansCondensed-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Sans Condensed";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./FiraSansCondensed-MediumItalic.woff2") format("woff2");
 }
 
 @font-face {

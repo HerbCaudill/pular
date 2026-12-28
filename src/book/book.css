@@ -7,6 +7,7 @@
                           normal-width sans
     700 (font-bold)       Pular words and phrases, and small labels
     600                   bold words within light text
+    500 (font-label)      the headings in tables
     400                   text to read at length
     300 (font-light)      translations and hints beside Pular, and the text of margin notes, in the
                           condensed sans
@@ -126,7 +127,7 @@
   .book-label {
     font-family: var(--font-condensed);
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: var(--font-weight-label);
     line-height: 1.05; /* a heading's lines are set tightly, as in the printed book */
     letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
     text-transform: uppercase;

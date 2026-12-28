@@ -11,6 +11,11 @@
   font-display: swap;
 }
 
+/* What each weight of the sans is for. The list at the top of book/book.css says more. */
+@theme {
+  --font-weight-label: 500;
+}
+
 @theme inline {
   --font-sans: "Fira Sans", system-ui, sans-serif;
   --font-condensed: "Fira Sans Condensed", "Fira Sans", system-ui, sans-serif;

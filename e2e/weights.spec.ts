@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test"
+import { expect, test, type Page } from "@playwright/test"
 
 test("sets every footnote number in one style", async ({ page }) => {
   await page.goto("/greetings")
@@ -14,3 +14,24 @@ test("sets every footnote number in one style", async ({ page }) => {
   expect([...new Set(styles)]).toHaveLength(1)
   expect(styles[0]).toMatch(/Fira Sans.* normal 400 /)
 })
+
+test("sets table headings between regular and bold, in a font of their own", async ({ page }) => {
+  await page.goto("/family")
+  for (const name of ["Things, animals", "People"])
+    await expect(page.getByRole("columnheader", { name, exact: true }).first()).toHaveCSS(
+      "font-weight",
+      "500",
+    )
+  await expect.poll(() => loadedFaces(page)).toContain("Fira Sans Condensed 500 normal")
+})
+
+/** The fonts the page has loaded so far. */
+const loadedFaces = (
+  /** The page. */
+  page: Page,
+) =>
+  page.evaluate(() =>
+    [...document.fonts]
+      .filter(face => face.status === "loaded")
+      .map(face => `${face.family.replaceAll('"', "")} ${face.weight} ${face.style}`),
+  )

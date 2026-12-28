@@ -48,6 +48,7 @@ const LATIN_AND_SYMBOLS = "U+20-36F,U+1E00-1EFF,U+2000-2BFF"
 const faces: Face[] = [
   { family: "Fira Sans", file: "FiraSans-Regular", weight: 400, style: "normal" },
   { family: "Fira Sans", file: "FiraSans-Italic", weight: 400, style: "italic" },
+  { family: "Fira Sans", file: "FiraSans-SemiBold", weight: 600, style: "normal" },
   { family: "Fira Sans", file: "FiraSans-Bold", weight: 700, style: "normal" },
   { family: "Fira Sans", file: "FiraSans-BoldItalic", weight: 700, style: "italic" },
   { family: "Fira Sans", file: "FiraSans-ExtraBold", weight: 800, style: "normal" },
@@ -59,6 +60,8 @@ const faces: Face[] = [
       ["LightItalic", 300, "italic"],
       ["Regular", 400, "normal"],
       ["Italic", 400, "italic"],
+      ["Medium", 500, "normal"],
+      ["MediumItalic", 500, "italic"],
       ["SemiBold", 600, "normal"],
       ["SemiBoldItalic", 600, "italic"],
       ["Bold", 700, "normal"],
