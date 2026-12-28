@@ -28,10 +28,17 @@ export function AnswerGrid(
           {block.rows.map((row, index) => (
             <tr key={index}>
               {!drill && (
-                <td className="w-7 pt-2.5 align-top font-sans text-xs font-bold">{index + 1}</td>
+                <td className="w-7 align-baseline font-sans text-xs font-bold">{index + 1}</td>
               )}
               {row.map((cell, column) => (
-                <td key={column} className="pr-4 pb-1 align-top">
+                // Printed text shares a baseline with the number; answer lines hang from the top.
+                <td
+                  key={column}
+                  className={cn(
+                    "pr-4 pb-1",
+                    block.columns[column] === "answer" ? "align-top" : "align-baseline",
+                  )}
+                >
                   {toLines(cell).map((line, index) =>
                     block.columns[column] === "answer" ? (
                       <Written key={index} source={line} />

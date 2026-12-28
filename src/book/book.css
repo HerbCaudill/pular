@@ -178,15 +178,15 @@
   }
 
   .book-numbered > li {
-    position: relative;
     padding-left: 1.75rem;
   }
+  /* The number hangs in the indent as part of the first line, so it shares that line's baseline. */
   .book-numbered > li::before {
     content: counter(list-item);
-    position: absolute;
-    top: 0.35em;
-    left: 0;
-    font: 700 0.75rem / 1.5 var(--font-sans);
+    display: inline-block;
+    width: 1.75rem;
+    margin-left: -1.75rem;
+    font: 700 0.75rem / 1 var(--font-sans);
   }
 
   /* Its own formatting context, or a note still waiting for room in the margin holds the capital down. */
