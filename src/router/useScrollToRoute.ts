@@ -30,7 +30,9 @@ export function useScrollToRoute(
     let placed: number | undefined = element.scrollTop
     void document.fonts?.ready.then(() => element.scrollTop === placed && place())
 
-    if (target && left === undefined) target.dataset.arrived = ""
+    // a heading needs no mark: it lands at the top, where the reader is already looking
+    if (target && left === undefined && !target.matches("h1, h2, h3, h4, h5, h6"))
+      target.dataset.arrived = ""
     const settle = () => delete target?.dataset.arrived
     const timer = setTimeout(settle, 2500)
 
