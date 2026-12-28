@@ -752,13 +752,14 @@
       index += item.beside
       for partner in partners { if partner.type == "note" { notes.push(note(partner, chapter)) } }
       let text-column = for partner in partners { if partner.type != "note" { render(partner, chapter) } }
-      let (body, wide) = (data-table(item), item.at("wide", default: false))
+      let wide = item.at("wide", default: false)
+      // white, to cover the dotted line beside the margin, but only as far down as the table goes
+      let body = block(fill: if wide { white }, data-table(item))
       let pair = block(above: 10pt, below: 12pt, breakable: false, {
         for item in notes { item }
         grid(columns: (1fr, auto), column-gutter: 18pt, text-column, body)
       })
-      // white, to cover the dotted line beside the margin
-      if wide { marginalia.wideblock(block(fill: white, pair)) } else { pair }
+      if wide { marginalia.wideblock(pair) } else { pair }
       notes = ()
     } else if item.type == "heading" {
       // notes wait for the text under the heading, and a reference table starts with its introduction
