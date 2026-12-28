@@ -46,16 +46,16 @@
   {
     // the lines of a heading that wraps are set tightly, so that they read as one
     set par(justify: false, leading: .4em)
-    text(font: sans, stretch: 100%, weight: 800, size: size, hyphenate: false, body)
+    text(font: sans, stretch: 100%, weight: weights.heading, size: size, hyphenate: false, body)
   },
 )
 
 /// "Competence 5 [ FOOD ]"
 #let running-label(chapter, scale: 1) = {
-  set text(font: sans, stretch: 100%, weight: 800, size: 7.6pt * scale)
+  set text(font: sans, stretch: 100%, weight: weights.subheading, size: 7.6pt * scale)
   if chapter.kind == "text" [Text] else [Competence]
   h(.35em)
-  text(size: 2em, weight: 900, str(chapter.number))
+  text(size: 2em, weight: weights.number, str(chapter.number))
   h(.5em)
   [\[ ]
   upper(inline(chapter.topic))
@@ -112,7 +112,7 @@
   } else if kind == "phrase" {
     block(breakable: false, above: 6pt, below: 6pt, {
       set par(leading: .45em)
-      text(weight: 700, inline(item.pular, voice: "condensed"))
+      text(weight: weights.strong, inline(item.pular, voice: "condensed"))
       linebreak()
       text(weight: 300, style: "italic", inline(item.english, voice: "condensed"))
     })
@@ -127,7 +127,7 @@
       stretch: 100%,
       fill: white,
       size: 6.6pt,
-      weight: 800,
+      weight: weights.subheading,
       upper(inline(item.text)),
     ))
   } else if kind == "art" { image(art-path(item.art), width: 100%) } else { panic("No margin style for " + kind) }
@@ -146,7 +146,7 @@
     // the label's last line stands level with the foot of its drawing
     align: bottom,
     image(art-path(icon), height: if item.icon == "key" { 11pt } else { 20pt }),
-    text(font: sans, stretch: 100%, weight: 800, size: 6.8pt, {
+    text(font: sans, stretch: 100%, weight: weights.subheading, size: 6.8pt, {
       set par(leading: .45em)
       label-capitals(tracking: .05em, label)
     }),
@@ -283,10 +283,10 @@
     set par(leading: if is-heading(cell) { .36em } else if entries { table-entry-leading } else { .54em })
     set text(weight: 400)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
-      condensed(size: heading-size * scale, weight: 700, label-capitals(body))
+      condensed(size: heading-size * scale, weight: weights.label, label-capitals(body))
     } else if kind == "vert" {
-      rotate(-90deg, reflow: true, condensed(size: heading-size * scale, weight: 700, label-capitals(body)))
-    } else if kind in ("form", "strong", "word") { condensed(size: sans-size(9.2pt), weight: 700, body) } else if (
+      rotate(-90deg, reflow: true, condensed(size: heading-size * scale, weight: weights.label, label-capitals(body)))
+    } else if kind in ("form", "strong", "word") { condensed(size: sans-size(9.2pt), weight: weights.strong, body) } else if (
       kind in ("thin", "english")
     ) { condensed(size: sans-size(9pt), weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: sans-size(9.2pt), body) } else if (
       kind == "list"
@@ -444,25 +444,42 @@
   item.rows.map(row => row.slice(0, 2)) + item.rows.map(row => row.slice(2)).filter(row => row.any(cell => cell.len() > 0))
 } else { item.rows }
 
+/// The space between a list's columns, and how much more its longest word is given where there is room.
+#let word-gutter = 7pt
+#let word-room = 6pt
+
+/// The rows of a word list, each its own unit. As on the web, the words' column is only as wide as the
+/// longest of them needs, so that a meaning is close to its word; a very long one wraps instead.
 #let vocabulary-units(item, chapter) = {
-  let columns = if item.columns.len() == 3 { (1fr, 1fr, .9fr) } else { (44%, 1fr) }
-  let cells(row, head: false) = grid(
-    columns: columns,
-    column-gutter: 7pt,
-    ..row
-      .enumerate()
-      .map(((index, cell)) => {
-        set par(leading: entry-leading)
-        if head { condensed(size: 7.6pt, weight: 700, label-capitals(inline(cell, voice: "condensed"))) } else if (
-          item.columns.at(index) == "pular"
-        ) { condensed(size: 9pt, weight: 700, inline(cell, voice: "condensed")) } else {
-          condensed(size: 9pt, weight: 300, style: "italic", inline(cell, voice: "condensed"))
-        }
-      }),
-  )
+  let count = item.columns.len()
+  // the widest each column but the last may be; examples keep to it, so that lists of them line up
+  let limits = if count == 3 { (32%, 32%) } else { (44%,) }
+  let styled(cell, index, head: false) = {
+    set par(leading: entry-leading)
+    if head { condensed(size: 7.6pt, weight: weights.label, label-capitals(inline(cell, voice: "condensed"))) } else if (
+      item.columns.at(index) == "pular"
+    ) { condensed(size: 9pt, weight: weights.strong, inline(cell, voice: "condensed")) } else {
+      condensed(size: 9pt, weight: 300, style: "italic", inline(cell, voice: "condensed"))
+    }
+  }
+  let rows = vocabulary-rows(item)
+  let cells(row, head: false) = layout(size => {
+    let widest(index) = calc.max(
+      ..rows.map(row => measure(styled(row.at(index), index)).width),
+      if "head" in item { measure(styled(item.head.at(index), index, head: true)).width } else { 0pt },
+    )
+    let widths = limits.enumerate().map(((index, limit)) => {
+      let most = limit * size.width
+      if item.type == "vocab" { calc.min(widest(index) + word-room, most) } else { most }
+    })
+    grid(
+      columns: (..widths, 1fr),
+      column-gutter: word-gutter,
+      ..row.enumerate().map(((index, cell)) => styled(cell, index, head: head)),
+    )
+  })
   let units = ()
   if "head" in item { units.push(unit(cells(item.head, head: true), sticky: true)) }
-  let rows = vocabulary-rows(item)
   units + rows.enumerate().map(((index, row)) => entry-unit(cells(row), last: index == rows.len() - 1))
 }
 
@@ -472,7 +489,7 @@
   .enumerate()
   .map(((index, (pular, english))) => entry-unit(last: index == item.rows.len() - 1, {
     set par(leading: entry-leading)
-    condensed(size: 9pt, weight: 700, inline(pular, voice: "condensed"))
+    condensed(size: 9pt, weight: weights.strong, inline(pular, voice: "condensed"))
     linebreak()
     condensed(size: 9pt, weight: 300, style: "italic", inline(english, voice: "condensed"))
   }))
@@ -547,7 +564,7 @@
   columns: if label == none { (1fr,) } else { (auto, 1fr) },
   column-gutter: 4pt,
   align: bottom,
-  ..if label != none { (text(font: sans, stretch: 100%, weight: 700, size: 7.6pt, inline(label)),) } else { () },
+  ..if label != none { (text(font: sans, stretch: 100%, weight: weights.strong, size: 7.6pt, inline(label)),) } else { () },
   layout(size => {
     set par(leading: .16em)
     let written = text(font: hand, size: 14.5pt, inline(nodes, voice: "hand"))
@@ -560,7 +577,7 @@
   answer-line(answer)
 }
 
-#let number-mark(index) = text(font: sans, stretch: 100%, weight: 700, size: 7pt, str(index + 1))
+#let number-mark(index) = text(font: sans, stretch: 100%, weight: weights.strong, size: 7pt, str(index + 1))
 
 /// The number hangs in the indent as part of the first line, so it shares that line's baseline.
 #let numbered(index, body, leading: .62em) = par(leading: leading, hanging-indent: 14pt, box(width: 14pt, number-mark(index)) + body)
@@ -592,7 +609,7 @@
   } else if name == "answer" { answer-line(value) } else if name == "prompt" {
     numbered(index, inline(value))
   } else {
-    grid(columns: (11pt, 1fr), if value.len() > 0 { text(font: sans, stretch: 100%, weight: 700, size: 7pt, letter(index)) }, condensed(size: beside-serif, inline(
+    grid(columns: (11pt, 1fr), if value.len() > 0 { text(font: sans, stretch: 100%, weight: weights.strong, size: 7pt, letter(index)) }, condensed(size: beside-serif, inline(
       value,
       voice: "condensed",
     )))
@@ -642,7 +659,7 @@
   let head = if "head" in item {
     item.head.enumerate().map(((column, cell)) => pad(
       left: if numbered-rows and column == 0 { 14pt } else { 0pt },
-      condensed(size: 7.6pt, weight: 700, label-capitals(inline(cell, voice: "condensed"))),
+      condensed(size: 7.6pt, weight: weights.label, label-capitals(inline(cell, voice: "condensed"))),
     ))
   } else { () }
   block(above: 4pt, below: 8pt, inset: (left: if drills { 14pt } else { 0pt }), grid(
@@ -658,7 +675,7 @@
 #let writing-lines(count) = stack(..range(count).map(_ => answer-line(())))
 
 #let conversation(item) = for line in item.lines {
-  block(spacing: 6pt, grid(columns: (16pt, 1fr), align: horizon, text(font: sans, stretch: 100%, weight: 700, size: 7.6pt, {
+  block(spacing: 6pt, grid(columns: (16pt, 1fr), align: horizon, text(font: sans, stretch: 100%, weight: weights.strong, size: 7.6pt, {
     inline(line.speaker)
     [:]
   }), inline(line.text)))
@@ -676,7 +693,7 @@
   columns: (1fr,) * item.parts.len(),
   column-gutter: 10pt,
   ..item.parts.map(part => block(width: 100%, fill: ink, inset: (x: 6pt, y: 4.4pt), condensed(size: 9pt, weight: 300, fill: white, {
-    text(stretch: 100%, weight: 800, inline(part.pular, voice: "condensed"))
+    text(stretch: 100%, weight: weights.subheading, inline(part.pular, voice: "condensed"))
     if "english" in part {
       [ (]
       inline(part.english, voice: "condensed")
@@ -758,7 +775,7 @@
   } else if kind == "art" {
     block(above: 7pt, below: 12pt, breakable: false, {
       art(item.art)
-      if "caption" in item { condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed")) }
+      if "caption" in item { condensed(size: 8.2pt, weight: weights.label, inline(item.caption, voice: "condensed")) }
     })
   } else if kind == "dialogue" { dialogue(item) } else if kind == "panels" {
     block(above: 8pt, below: 2pt, sticky: true, grid(
@@ -774,7 +791,7 @@
   } else if kind == "story" {
     story-text(par(inline(item.text)))
   } else if kind == "caption" {
-    block(condensed(size: 8.6pt, weight: 700, inline(item.text, voice: "condensed")))
+    block(condensed(size: 8.6pt, weight: weights.label, inline(item.text, voice: "condensed")))
   } else if kind == "instructions" { instructions(item.text) } else if kind == "items" { items(item) } else if (
     kind == "matching"
   ) { matching(item) } else if kind == "grid" { answer-grid(item) } else if kind == "lines" {
@@ -973,7 +990,7 @@
     place(top + left, block(width: width, fill: white, image(art-path(item.art), width: width)))
     in-margin({
       v(height + 6pt)
-      condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed"))
+      condensed(size: 8.2pt, weight: weights.label, inline(item.caption, voice: "condensed"))
     })
   })
 }))

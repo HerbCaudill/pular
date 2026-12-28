@@ -18,7 +18,7 @@
 })
 
 #let contents-group(title, body) = {
-  block(above: 19pt, below: 10pt, text(font: sans, weight: 800, size: 11.5pt, tracking: -.015em, title))
+  block(above: 19pt, below: 10pt, text(font: sans, weight: weights.heading, size: 11.5pt, tracking: -.015em, title))
   body
 }
 
@@ -32,7 +32,7 @@
 #let cover-includes(book, width) = context {
   let words(item) = for node in item.text {
     if type(node) != str and node.tag == "b" {
-      text(font: sans, weight: 800, size: beside-serif, inline(node.children, voice: "sans"))
+      text(font: sans, weight: weights.heading, size: beside-serif, inline(node.children, voice: "sans"))
     } else { inline((node,)) }
   }
   let parting(name, gap) = {
@@ -76,7 +76,7 @@
     image(art-path("cover"), width: picture-width)
     v(1fr)
     context {
-      let title(size) = text(font: sans, weight: 800, size: size, tracking: .025em, upper(inline(book.cover.subtitle)))
+      let title(size) = text(font: sans, weight: weights.heading, size: size, tracking: .025em, upper(inline(book.cover.subtitle)))
       title(20pt * (words-width / measure(title(20pt)).width))
     }
     v(14pt, weak: true)
@@ -120,7 +120,7 @@
 
 /// Two tables that show the whole book at a glance.
 #let overview(book, size, running-foot) = {
-  let foot = running-foot(text(font: sans, weight: 800, size: 7.6pt)[OVERVIEW], numbering: "i")
+  let foot = running-foot(text(font: sans, weight: weights.subheading, size: 7.6pt)[OVERVIEW], numbering: "i")
   set page(background: none, footer: foot)
   pagebreak(weak: true)
   let chapters = book.chapters.filter(chapter => "number" in chapter)
@@ -143,7 +143,7 @@
     for (kind, name) in (competence: [Competences], text: [Texts]) {
       let group = chapters.filter(chapter => chapter.kind == kind)
       for (index, chapter) in group.enumerate() {
-        let number = text(font: sans, weight: 900, size: 9pt, str(chapter.number))
+        let number = text(font: sans, weight: weights.number, size: 9pt, str(chapter.number))
         result.push((
           ..if index == 0 { (side(name, group.len()),) },
           (align: center + horizon, body: number),
@@ -156,7 +156,7 @@
   let head(name, ..args) = (
     ..args.named(),
     heading: true,
-    body: text(font: sans, stretch: 75%, weight: 700, size: 7.4pt, label-capitals(name)),
+    body: text(font: sans, stretch: 75%, weight: weights.label, size: 7.4pt, label-capitals(name)),
   )
   // the line that parts the competences from the texts
   let parting = 1 + chapters.filter(chapter => chapter.kind == "competence").len()
@@ -184,7 +184,7 @@
       (
         (head(""), head(""), head("Theme"), head("Title", colspan: 2), head("Page")),
         ..rows(chapter => (
-          text(font: sans, weight: 700, size: beside-serif, inline(chapter.topic)),
+          text(font: sans, weight: weights.subheading, size: beside-serif, inline(chapter.topic)),
           inline(chapter.title),
           text(style: "italic", size: 9.4pt, inline(chapter.english)),
           page-of(chapter.id),

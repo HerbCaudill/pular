@@ -23,8 +23,8 @@
 // Gentium's own superscripts are too small to read at this size
 #set super(typographic: false, size: .66em, baseline: -.42em)
 #set footnote(numbering: "1")
-// the number stands upright, even beside an italic translation
-#show footnote: set text(style: "normal")
+// a footnote's number looks the same whatever text it follows, as on the web
+#show footnote: set text(font: sans, stretch: 75%, style: "normal", weight: 400, size: 9pt, tracking: 0pt)
 #set footnote.entry(separator: line(length: 34%, stroke: .5pt + ink), gap: .5em, indent: 0pt)
 #show footnote.entry: set text(font: sans, stretch: 75%, size: 7.8pt)
 #show regex("[❶❷❸❹❺❻❼❽❾]"): it => circled(it.text)
@@ -42,7 +42,7 @@
   clearance: 18pt,
 )
 
-#show heading: set text(font: sans, stretch: 100%, weight: 800, fill: ink)
+#show heading: set text(font: sans, stretch: 100%, weight: weights.heading, fill: ink)
 #show heading.where(level: 1): set text(font: serif, weight: 400, size: 32pt)
 #show heading.where(level: 2): it => section-title(it.body)
 #show heading.where(level: 3): it => ruled-title(it.body, size: 11.5pt, above: 23pt, below: 10pt)
@@ -51,7 +51,7 @@
 
 /// The page number and running title at the foot of the page.
 #let running-foot(label, numbering: "1") = context {
-  let number = text(font: sans, weight: 700, size: 7.6pt, counter(page).display(numbering))
+  let number = text(font: sans, weight: weights.strong, size: 7.6pt, counter(page).display(numbering))
   let odd = calc.odd(here().page())
   let reach = size.note + size.gap
   if odd {
@@ -78,7 +78,7 @@
   let label = if "number" in chapter {
     running-label(chapter)
   } else {
-    text(font: sans, weight: 800, size: 7.6pt, upper(inline(chapter.topic)))
+    text(font: sans, weight: weights.subheading, size: 7.6pt, upper(inline(chapter.topic)))
   }
   pagebreak(weak: true, to: "odd")
   set page(

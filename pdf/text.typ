@@ -1,12 +1,16 @@
 // Typefaces, colors, and the inline markup.
 //
-// Each weight has one job, as in the printed book. The web edition uses lighter ones; see src/book/book.css.
+// The PDFs and the web edition set each kind of text alike, so change the two together.
 
 #let sans = "Fira Sans"
 #let serif = "Gentium Plus"
 #let hand = "Caveat-Yamberen"
 #let ink = luma(8%)
 #let dotted(thickness: 1.1pt, paint: ink) = (paint: paint, thickness: thickness, dash: (0pt, thickness * 1.75), cap: "round")
+
+/// What each bold weight of the sans is for. The web edition's `--weight-…` in src/index.css are the
+/// same, and the list at the top of src/book/book.css says more.
+#let weights = (number: 900, heading: 800, subheading: 700, strong: 600, label: 500, stress: 500)
 
 /// Fira Sans Condensed, which Typst files under Fira Sans at 75% width.
 #let condensed(..args, body) = text(font: sans, stretch: 75%, ..args, body)
@@ -17,7 +21,7 @@
   // the box is as tall as a capital, so that the disk doesn't push its line away from the one above
   box(height: .64em, width: .94em, place(center + horizon, circle(radius: .47em, fill: ink, inset: 0pt, align(
     center + horizon,
-    text(font: sans, stretch: 100%, style: "normal", weight: 700, size: .68em, fill: white, str(digit)),
+    text(font: sans, stretch: 100%, style: "normal", weight: weights.strong, size: .68em, fill: white, str(digit)),
   ))))
 }
 
@@ -28,9 +32,12 @@
 /// The web edition's `--sans-beside-serif` in src/book/book.css is the same.
 #let beside-serif = .86em
 
-/// How heavy a bold word is. Within light text it is only medium, because anything heavier is too great a jump.
-/// The web edition's `--bold` in src/book/book.css is the same. Needs `context`.
-#let bold-weight() = if text.weight in (300, "light") { 500 } else { 700 }
+/// How heavy a bold word is. Within light text it is only medium, because anything heavier is too great
+/// a jump, and text that is bold throughout keeps its weight. The web edition's `--bold` in
+/// src/book/book.css is the same. Needs `context`.
+#let bold-weight() = if text.weight in (300, "light") { weights.stress } else if text.weight in (400, "regular") {
+  weights.strong
+} else { text.weight }
 
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
 /// `plain` is the weight of words marked as not bold.

@@ -16,7 +16,7 @@
     400                      text to read at length, and footnote numbers
     300 (font-light)         translations and hints beside Pular, and the text of margin notes, in the
                              condensed sans
-  The PDFs keep the heavier weights of the printed book, except for bold words within light text.
+  The PDFs use the same weights, from `weights` in pdf/text.typ.
 */
 @layer components {
   .book {
