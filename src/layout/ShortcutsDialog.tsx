@@ -1,4 +1,5 @@
 import { IconX } from "@tabler/icons-react"
+import { hookedLetters } from "@/answers/hookedLetters"
 import { useDialog } from "./useDialog"
 
 /** The keyboard shortcuts, grouped by where they work. */
@@ -58,6 +59,14 @@ const groups: { title: string; shortcuts: [keys: string[], action: string][] }[]
     ],
   },
   { title: "In a chapter", shortcuts: [[["←", "→"], "Previous or next chapter"]] },
+  {
+    title: "In an exercise",
+    shortcuts: [
+      [["Enter"], "Check, then next"],
+      ...hookedLetters.map(({ letter, pair }): [string[], string] => [[...pair], letter]),
+      [["Alt", "A"], "Show the answer"],
+    ],
+  },
   {
     title: "In search",
     shortcuts: [

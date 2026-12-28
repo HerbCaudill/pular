@@ -54,10 +54,10 @@ body {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-/* A computed font size below 16px triggers iPhone zoom on focus. */
+/* A computed font size below 16px triggers iPhone zoom on focus. Answers are written larger than that. */
 @media (max-width: 767px), (pointer: coarse) {
-  input,
-  textarea,
+  input:not([data-answer]),
+  textarea:not([data-answer]),
   select,
   [contenteditable="true"] {
     font-size: 16px;

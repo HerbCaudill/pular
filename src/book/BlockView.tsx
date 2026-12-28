@@ -1,3 +1,4 @@
+import { slotAt } from "@/answers/slotAt"
 import { blockAnchor } from "@/content/blockAnchor"
 import type { Block } from "@/content/types"
 import { cn } from "@/lib/utils"
@@ -84,7 +85,7 @@ export function BlockView(
         </div>
       )
     case "art":
-      return <ArtBlock block={block} />
+      return <ArtBlock block={block} path={path} />
     case "dialogue":
       return (
         <div id={id}>
@@ -104,11 +105,11 @@ export function BlockView(
     case "exercise":
       return <ExerciseView exercise={block} path={path} letter={letter} />
     case "items":
-      return <ExerciseItems block={block} />
+      return <ExerciseItems block={block} path={path} />
     case "grid":
-      return <AnswerGrid block={block} />
+      return <AnswerGrid block={block} path={path} />
     case "matching":
-      return <Matching block={block} />
+      return <Matching block={block} path={path} />
     case "instructions":
       return <Instructions source={block.text} />
     case "word-bank":
@@ -130,7 +131,7 @@ export function BlockView(
                 <InlineText source={line.speaker} />:
               </b>
               <span className="min-w-0">
-                <InlineText source={line.text} />
+                <InlineText source={line.text} at={slotAt(path, index)} />
               </span>
             </p>
           ))}
@@ -153,7 +154,7 @@ export function BlockView(
             <Drawing name={block.art} />
           </div>
           <div className="flex-1 basis-60">
-            <WritingLines count={block.lines} />
+            <WritingLines at={slotAt(path)} count={block.lines} />
           </div>
         </div>
       )
@@ -163,7 +164,7 @@ export function BlockView(
           {block.columns.map((column, index) => (
             <li key={index}>
               <InlineText source={column.prompt} />
-              <WritingLines count={column.lines} />
+              <WritingLines at={slotAt(path, index)} count={column.lines} />
             </li>
           ))}
         </ol>
@@ -185,7 +186,7 @@ export function BlockView(
     case "lines":
       return (
         <div className="my-4">
-          <WritingLines count={block.count} />
+          <WritingLines at={slotAt(path)} count={block.count} />
         </div>
       )
     case "draw-box":

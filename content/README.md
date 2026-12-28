@@ -22,6 +22,18 @@ The text of the book: `cover.json` for the cover and one JSON file per chapter. 
 
 Write `&amp;`, `&lt;` and `&gt;` for those characters.
 
+## The answer key
+
+`answers/` has the answers to the exercises, in a file with the same name as each chapter's. Only the web app reads them, where they let readers write in the exercises and see how they did.
+
+Each exercise is listed by its id. Its `answers` are in reading order, one for each place to write: every empty answer line, `<blank/>` and gap in a drawing. A test checks that the numbers agree, so adding or removing a question means doing the same here. An answer is `null` where we don't have one.
+
+- `accept` lists the wordings to take as right, in plain text. The reader is shown the first. Capitals, punctuation, English contractions and a “Hii-hi” or “O’o” at the start make no difference, and a missing hook or apostrophe is right but pointed out.
+- `english` is what it means, for exercises that ask for a translation too.
+- `modes` says how to judge the exercise's answers: `exact` if there is only one right answer, `compare` if there could be others, so that the reader sees ours beside theirs, or `example` if everyone's is different. Two or more take turns, as when each question has a line for Pular and one for English. An answer can have a `mode` of its own.
+- `paragraphs` makes all the empty lines of a cell or question one answer.
+- `solution` is the answer to an exercise with nowhere to write.
+
 ## Lines in tables
 
 Lines in a table are hairlines unless its `rules` say otherwise. They follow the 2001 book, table by table. A line is numbered by how many columns or rows come before it, so `"rows": { "double": [1] }` draws a double line under the first row. A line can be `dashed`, `heavy`, `double` or `none`; where `none` parts two columns, their headings still have a hairline between them. A table with no lines at all has `"rules": "none"`. No line is drawn through a cell that covers several columns or rows. A cell with `"ruledRight": true` has a hairline to its right even where `none` would leave it out.

@@ -1,4 +1,4 @@
-/* Records the size of every drawing in content/drawings.json, keeping the shares set by hand there. */
+/* Records the size and blanks of every drawing in content/drawings.json, keeping the shares set by hand. */
 
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs"
 import { resolve } from "node:path"
@@ -20,7 +20,19 @@ const sizes = Object.fromEntries(
       if (!width) throw new Error(`${name} has no viewBox`)
       const key = name.replace(".svg", "")
       const share = before[key]?.share
-      return [key, { width: Number(width), height: Number(height), ...(share && { share }) }]
+      const blanks = [...svg.matchAll(/<line class="blank"[^>]*>/g)].map(([line]) => {
+        const [x, end, y] = ["x1", "x2", "y1"].map(name =>
+          Number(new RegExp(`\\b${name}="([\\d.]+)"`).exec(line)?.[1]),
+        )
+        return { x, y, width: Number((end - x).toFixed(1)) }
+      })
+      const size: DrawingSize = {
+        width: Number(width),
+        height: Number(height),
+        ...(share && { share }),
+        ...(blanks.length && { blanks }),
+      }
+      return [key, size]
     }),
 )
 writeFileSync(file, `${JSON.stringify(sizes, null, 2)}\n`)

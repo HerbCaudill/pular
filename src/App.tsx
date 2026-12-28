@@ -1,6 +1,7 @@
 import { IconMenu2, IconSearch } from "@tabler/icons-react"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { findChapter } from "@/content/findChapter"
+import { AnswerToolbar } from "@/book/AnswerToolbar"
 import { BookLinks } from "@/layout/BookLinks"
 import { ChapterDrawer } from "@/layout/ChapterDrawer"
 import { ChapterList } from "@/layout/ChapterList"
@@ -86,6 +87,7 @@ export function App(
           <NotFoundPage />
         )}
       </main>
+      <AnswerToolbar />
       <ChapterDrawer open={open === "chapters"} onClose={close} />
       <ShortcutsDialog open={open === "shortcuts"} onClose={close} />
     </div>

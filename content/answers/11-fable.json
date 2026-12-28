@@ -1,0 +1,147 @@
+{
+  "i-think-i-can": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["A sikki miɗo komiɗi?"] },
+      { "accept": ["Mi sikkaa si ɓe yahay.", "Mi sikkaa si ɓe yaha."] },
+      {
+        "accept": [
+          "Accee hakkee, hari mi sikki ko a Faranseejo.",
+          "Accee hakkee, mi sikkuno ko a Faranseejo."
+        ]
+      },
+      { "accept": ["O sikki himo ƴoƴi.", "O sikki ko o jon hakkil.", "O sikki himo mari hakkil."] },
+      { "accept": ["A sikkay ko ɗoo o jibinaa.", "A sikkay ko gaa o jibinaa."] },
+      { "accept": ["Hari mi sikki o jombaaka.", "Mi sikkuno o jombaaka."] },
+      { "accept": ["Mi sikki hiɗa gollude?"] },
+      { "accept": ["Woo o yoɓay lan jango, kono miɗo sikki."] },
+      { "accept": ["A sikkay himo ka makko.", "A sikkay ko ka makko o woni."] }
+    ]
+  },
+  "the-other-one": {
+    "modes": ["exact", "example"],
+    "answers": [
+      { "accept": ["nguya"] },
+      { "accept": ["Nguya teew welaa."], "english": "The other meat doesn’t taste good." },
+      { "accept": ["ndeya"] },
+      { "accept": ["Ndeya fayande no heewi."], "english": "The other pot is full." },
+      { "accept": ["ngala"] },
+      { "accept": ["Ngala baafal no ombii."], "english": "The other door is closed." },
+      { "accept": ["ɓeya"] },
+      { "accept": ["Ɓeya jiwɓe no yimude."], "english": "The other girls are singing." },
+      { "accept": ["oya"] },
+      { "accept": ["Oya maakiti no woɗɗi."], "english": "The other market is far away." },
+      { "accept": ["ndeya"] },
+      { "accept": ["Ndeya leemunneere no weli."], "english": "The other orange tastes good." },
+      { "accept": ["ngala"] },
+      { "accept": ["Ngala otowal no yaawi."], "english": "The other car is fast." },
+      { "accept": ["mbaya"] },
+      { "accept": ["Mbaya ngesa no njanɗi."], "english": "The other field is big." },
+      { "accept": ["ngala"] },
+      { "accept": ["Ngala koyngal no muusude lan."], "english": "My other leg hurts." },
+      { "accept": ["oya"] },
+      { "accept": ["Oya debbo araali."], "english": "The other woman didn’t come." },
+      { "accept": ["kuma"] },
+      { "accept": ["Kuma cofun maayii."], "english": "The other chick died." },
+      { "accept": ["ɗama"] },
+      { "accept": ["Ɗama ndiyan no ɓuuɓi."], "english": "The other water is cold." },
+      { "accept": ["ngala"] },
+      { "accept": ["Ngala saabiwal majjii."], "english": "The other key is lost." },
+      { "accept": ["ɓeya"] },
+      { "accept": ["Ɓeya gollooɓe hootii."], "english": "The other workers went home." },
+      { "accept": ["ndeya"] },
+      { "accept": ["Ndeya juulirde no foti."], "english": "The other mosque is pretty." },
+      { "accept": ["koya"] },
+      { "accept": ["Koya paykoy no fijude."], "english": "The other children are playing." },
+      { "accept": ["oya"] },
+      { "accept": ["Oya karamoko no ƴoƴi."], "english": "The other marabout is clever." },
+      { "accept": ["ɗeya"] },
+      { "accept": ["Ɗeya galle no woɗɗi."], "english": "The other compound is far away." },
+      { "accept": ["ngola"] },
+      { "accept": ["Ngola taalol no juuti."], "english": "The other story is long." }
+    ]
+  },
+  "class-pronouns-2": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ngal yahataa Siligeme."] },
+      { "accept": ["Himo seytini."] },
+      { "accept": ["Ko kangal ɓe neldi lan."] },
+      { "accept": ["Ko honto ndu yahi?"] },
+      { "accept": ["Hiɗan wojji cos."] }
+    ]
+  },
+  "past-sentences": {
+    "modes": ["compare", "exact", "compare"],
+    "answers": [
+      { "accept": ["He is very lucky.", "She is very lucky.", "He has a lot of luck."] },
+      { "accept": ["Hari himo ɗuuɗi arsike.", "Himo ɗuuɗunoo arsike."] },
+      { "accept": ["He was very lucky.", "She was very lucky.", "He had a lot of luck."] },
+      { "accept": ["I can’t speak Pular.", "I don’t speak Pular."] },
+      { "accept": ["Mi waawataano Pular.", "Hari mi waawataa Pular."] },
+      { "accept": ["I couldn’t speak Pular.", "I didn’t speak Pular."] },
+      { "accept": ["I think you’re French.", "I think you are French."] },
+      { "accept": ["Mi sikkuno ko a Faranseejo.", "Hari mi sikki ko a Faranseejo."] },
+      { "accept": ["I thought you were French."] },
+      {
+        "accept": [
+          "Did you do that thing?",
+          "Did the thing get done?",
+          "Did the whatchamacallit happen?"
+        ]
+      },
+      { "accept": ["Ɗuma ɗumaninoke?", "Hari ɗuma ɗumanike?"] },
+      {
+        "accept": [
+          "Had you done that thing?",
+          "Had the thing gotten done?",
+          "Had the whatchamacallit happened?"
+        ]
+      },
+      { "accept": ["Where did you go?"] },
+      { "accept": ["Ko honto yahunoɗaa?", "Hari ko honto yahuɗaa?"] },
+      { "accept": ["Where had you gone?", "Where were you?"] },
+      {
+        "accept": [
+          "They have a lot of livestock.",
+          "They have a lot of animals.",
+          "They have a lot of cattle."
+        ]
+      },
+      { "accept": ["Hari hiɓe mari jawle buy.", "Hiɓe marunoo jawle buy."] },
+      {
+        "accept": [
+          "They had a lot of livestock.",
+          "They had a lot of animals.",
+          "They used to have a lot of livestock."
+        ]
+      },
+      { "accept": ["He’s not there.", "He is not there.", "She’s not there."] },
+      { "accept": ["Hari o alaa ton."] },
+      { "accept": ["He wasn’t there.", "He was not there.", "She wasn’t there."] },
+      { "accept": ["I’m the one who has the key.", "I have the key.", "It’s me who has the key."] },
+      { "accept": ["Hari ko min jogii saabiwal ngal.", "Ko min joginoo saabiwal ngal."] },
+      {
+        "accept": ["I was the one who had the key.", "I had the key.", "It was me who had the key."]
+      },
+      { "accept": ["I wash every day.", "I bathe every day."] },
+      {
+        "accept": [
+          "Hari miɗo lootoo ñande woo ñande.",
+          "Mi loototono ñande woo ñande.",
+          "Miɗo loototono ñande woo ñande."
+        ]
+      },
+      { "accept": ["I used to wash every day.", "I used to bathe every day."] },
+      { "accept": ["He will buy sugar.", "She will buy sugar."] },
+      { "accept": ["O soodayno sukkar.", "Hari o sooday sukkar."] },
+      {
+        "accept": [
+          "He was going to buy sugar.",
+          "He would have bought sugar.",
+          "She was going to buy sugar."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "matching-part-1": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["D"] },
+      { "accept": ["D"] },
+      { "accept": ["P"] },
+      { "accept": ["D"] },
+      { "accept": ["F"] },
+      { "accept": ["F"] },
+      { "accept": ["F"] },
+      { "accept": ["F"] },
+      { "accept": ["P"] },
+      { "accept": ["D"] },
+      { "accept": ["F"] },
+      { "accept": ["F"] },
+      { "accept": ["D"] },
+      { "accept": ["D"] }
+    ]
+  },
+  "participles-and-adjectives": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["debbo sembuɗo"] },
+      { "accept": ["bareeru kaanundu"] },
+      { "accept": ["portooɓe juutuɓe"] },
+      { "accept": ["otowal keldungal", "oto kelduɗo"] },
+      { "accept": ["sofer moƴƴo"] },
+      { "accept": ["bareeru ɓaleeru"] },
+      { "accept": ["jannoowo keso"] },
+      { "accept": ["buusii njano"] },
+      { "accept": ["debbo daɓɓo", "debbo raɓɓiɗuɗo"] },
+      { "accept": ["ñaarihun danehun"] },
+      { "accept": ["pootihun tosokun"] },
+      { "accept": ["jiwo weelaaɗo"] },
+      { "accept": ["conci kiɗɗi"] },
+      { "accept": ["paykun sewukun"] }
+    ]
+  },
+  "matching-part-2": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["g"] },
+      { "accept": ["n"] },
+      { "accept": ["f"] },
+      { "accept": ["l"] },
+      { "accept": ["e"] },
+      { "accept": ["d"] },
+      { "accept": ["m"] },
+      { "accept": ["k"] },
+      { "accept": ["j"] },
+      { "accept": ["a"] },
+      { "accept": ["b"] },
+      { "accept": ["h"] },
+      { "accept": ["i"] }
+    ]
+  },
+  "translation-drill-part-1": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["jannoowo arayɗo hikka aroore on"] },
+      { "accept": ["ɗatal yahangal Somba ngal"] },
+      {
+        "accept": [
+          "paykoy fijaykoy ka ley leggal koy",
+          "fayɓe fijayɓe ka ley leggal ɓen",
+          "fayɓe fijooɓe ka ley leggal ɓen"
+        ]
+      },
+      { "accept": ["nebban wonnɗan ka biiniiri ɗan", "nebban wonnɗan ka nder biiniiri ɗan"] },
+      { "accept": ["maafe wonnko ka kuri kon", "maafe wonko ka kuri kon"] },
+      { "accept": ["worɓe jooɗiiɓe ka yaasi ɓen"] }
+    ]
+  },
+  "matching-part-3": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["q"] },
+      { "accept": ["r"] },
+      { "accept": ["f"] },
+      { "accept": ["g"] },
+      { "accept": ["b"] },
+      { "accept": ["p"] },
+      { "accept": ["i"] },
+      { "accept": ["k"] },
+      { "accept": ["l"] },
+      { "accept": ["n"] },
+      { "accept": ["o"] },
+      { "accept": ["d"] },
+      { "accept": ["h"] },
+      { "accept": ["e"] },
+      { "accept": ["a"] },
+      { "accept": ["j"] },
+      { "accept": ["c"] },
+      { "accept": ["m"] }
+    ]
+  },
+  "substitution-drill": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["dolokke mo mi jonnuma on"] },
+      { "accept": ["kaalisi mo mi jonnuma on"] },
+      { "accept": ["barehun kun mi jonnuma kun"] },
+      { "accept": ["mangoore nde mi jonnuma nden"] },
+      { "accept": ["lekki ki mi jonnuma kin"] },
+      { "accept": ["nebban ɗan mi jonnuma ɗan"] },
+      { "accept": ["karambol ngol mi jonnuma ngol"] },
+      { "accept": ["tiga mo mi jonnuma on"] },
+      { "accept": ["jiwo mo okkuɗammi on"] },
+      { "accept": ["ñaariiru ndu okkuɗammi ndun"] },
+      { "accept": ["ñiiri ndi okkuɗammi ndin"] },
+      { "accept": ["bagi mo okkuɗammi on"] },
+      { "accept": ["paɗe ɗe okkuɗammi ɗen"] },
+      { "accept": ["basalle mo okkuɗammi on"] },
+      { "accept": ["nagge nge okkuɗammi ngen"] },
+      { "accept": ["maaro ko okkuɗammi kon"] }
+    ]
+  },
+  "my-one-and-only": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["wootu"] },
+      { "accept": ["one price"] },
+      { "accept": ["wootere"] },
+      { "accept": ["the same day"] },
+      { "accept": ["wootere"] },
+      { "accept": ["one egg"] },
+      { "accept": ["gootal"] },
+      { "accept": ["one chicken"] },
+      { "accept": ["woote"] },
+      { "accept": ["the same children"] },
+      { "accept": ["gooto"] },
+      { "accept": ["the same law"] },
+      { "accept": ["gootun"] },
+      { "accept": ["one child", "one kid"] },
+      { "accept": ["goote"] },
+      { "accept": ["the same work", "the same job"] },
+      { "accept": ["gootal"] },
+      { "accept": ["one loaf of bread", "one loaf"] },
+      { "accept": ["wootere"] },
+      { "accept": ["one book"] },
+      { "accept": ["gooto"] },
+      { "accept": ["the same mother"] },
+      { "accept": ["gootol"] },
+      { "accept": ["the same school"] },
+      { "accept": ["gooto"] },
+      { "accept": ["one girl"] },
+      { "accept": ["gootan"] },
+      { "accept": ["the same oil"] },
+      { "accept": ["wootere"] },
+      { "accept": ["one week"] },
+      { "accept": ["wooti"] },
+      { "accept": ["one knife"] },
+      { "accept": ["woote"] },
+      { "accept": ["one cow"] },
+      { "accept": ["woote"] },
+      { "accept": ["the same women"] },
+      { "accept": ["gootoy"] },
+      { "accept": ["the same puppies", "the same little dogs"] },
+      { "accept": ["gootol"] },
+      { "accept": ["one river", "one stream"] },
+      { "accept": ["wooturu"] },
+      { "accept": ["one cat"] },
+      { "accept": ["wooto"] },
+      { "accept": ["one hill", "one mountain"] },
+      { "accept": ["gooto"] },
+      { "accept": ["one wife"] },
+      { "accept": ["gootun"] },
+      { "accept": ["the same little house", "the same small house", "the same little hut"] },
+      { "accept": ["wootere"] },
+      { "accept": ["one chair"] },
+      { "accept": ["gooto"] },
+      { "accept": ["one crazy person"] },
+      { "accept": ["wooturu"] },
+      { "accept": ["one house", "one room", "one hut"] },
+      { "accept": ["woote"] },
+      { "accept": ["the same sun"] }
+    ]
+  },
+  "translation-drill-part-2": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ɓe haalataa haala woota.", "Wonaa haala woota ɓe haalata."] },
+      {
+        "accept": [
+          "Ko bareeji gooti wari ɗii be’i ɗiɗi.",
+          "Ko bareeji gooti wari ɗii be’i ɗiɗi fow."
+        ]
+      },
+      { "accept": ["Mi nangii dontonal gootal."] },
+      { "accept": ["Hay caangol gootol alaa hakkunde Maali e Larewel."] },
+      { "accept": ["Ko e hoɗo wooto ɓe iwi.", "Ko hoɗo wooto ɓe iwi."] },
+      { "accept": ["Ko hunduko wooto tun mi mari.", "Miɗo mari hunduko wooto tun."] },
+      {
+        "accept": ["Ko ndiyan gootan men yaridata e mo’on.", "Ko ndiyan gootan men yaridata e maa."]
+      },
+      { "accept": ["Ko e danki wooti ɓe waalii.", "Ko e danki wooti ɓe ɗaanii."] },
+      {
+        "accept": [
+          "Ko koyɗol gootol men hoyɗi hanki jemma.",
+          "Ko koyɗol gootol hoyɗuɗen hanki jemma."
+        ]
+      },
+      { "accept": ["Ko e suudu wooturu men fow men hoɗi.", "Ko e suudu wooturu en fow hoɗuɗen."] }
+    ]
+  }
+}

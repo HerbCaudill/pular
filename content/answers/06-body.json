@@ -1,0 +1,160 @@
+{
+  "where-there-is-no-doctor": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Ko lekki jonte mi ƴetti."] },
+      { "accept": ["Hii-hi, ko jonte nangu lan."] },
+      { "accept": ["Hii-hi, ko hoore nden muusata lan."] },
+      { "accept": ["Ko durma nangu lan."] },
+      { "accept": ["Hii-hi, no ɓutti seeɗa."] },
+      { "accept": ["Aamiina."] },
+      { "accept": ["Hii-hi, ɓandu an ndun no wuli."] },
+      { "accept": ["No gasa ko ɗun."] },
+      { "accept": ["O’o, mi wondaa e jalbi."] }
+    ]
+  },
+  "oh-dear-what-could-the-matter-be": {
+    "modes": ["example"],
+    "paragraphs": true,
+    "answers": [
+      { "accept": ["Mboddi ŋatii mo. Koyngal makko ngal no muusude mo."] },
+      { "accept": ["Himo ɗojjude buy. Wonno ko durma nangu mo."] },
+      { "accept": ["Himo wondi e dogu reedu. Himo dogude ka hurgo."] },
+      { "accept": ["Himo selli. Himo weltii buy."] },
+      { "accept": ["Himo tuutude. Reedu makko ndun no muusude mo."] },
+      { "accept": ["Hoore makko nden no muusude mo buy."] },
+      { "accept": ["Himo durmaa."] },
+      { "accept": ["O helii jungo makko. Jungo makko ngon no muusude mo."] },
+      { "accept": ["Himo nawyi. Ɓaawo makko ngon no muusude mo."] }
+    ]
+  },
+  "matching": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["l"] },
+      { "accept": ["buttock"] },
+      { "accept": ["i"] },
+      { "accept": ["knee"] },
+      { "accept": ["k"] },
+      { "accept": ["arm", "hand"] },
+      { "accept": ["j"] },
+      { "accept": ["leg"] },
+      { "accept": ["g"] },
+      { "accept": ["palm", "palm of hand", "palm of the hand"] },
+      { "accept": ["e"] },
+      { "accept": ["ear"] },
+      { "accept": ["f"] },
+      { "accept": ["tooth"] },
+      { "accept": ["d"] },
+      { "accept": ["sole", "sole of foot", "sole of the foot"] },
+      { "accept": ["c"] },
+      { "accept": ["lip"] },
+      { "accept": ["m"] },
+      { "accept": ["shoulder"] },
+      { "accept": ["b"] },
+      { "accept": ["bone"] },
+      { "accept": ["a"] },
+      { "accept": ["eye"] }
+    ]
+  },
+  "boring-grammar-drill-part-one": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Reedu makko no muusude mo."] },
+      { "accept": ["Miɗo haylaade ka buruure."] },
+      { "accept": ["Miɗo ñaamude maafe haako."] },
+      { "accept": ["Koto makko no piyeede."] },
+      { "accept": ["Miɗo gollude ka labutaani."] }
+    ]
+  },
+  "questions-questions": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Ko ka maakiti ɓe yahata."] },
+      { "accept": ["Ko jango yaheten."] },
+      { "accept": ["Ko ɓeyngu an addata ñiiri ndin."] },
+      { "accept": ["Ko Binta woni e yimude."] },
+      { "accept": ["Ko oto on habbotoɗen."] },
+      { "accept": ["Ko min o jalata."] },
+      { "accept": ["Ko jannoowo on windata leter on."] },
+      { "accept": ["Ko takko an jooɗotoɗaa."] },
+      { "accept": ["Ko reedu ndun woni e muusude lan."] },
+      { "accept": ["Ko Mamadu woni e arude too."] },
+      { "accept": ["Ko Umar woni yoɓaali."] },
+      { "accept": ["Ko Labe ɓe woni e yahude."] },
+      { "accept": ["Ko Susan woni yiɗaa maafe tiga."] },
+      { "accept": ["Ko jaaja an defata hiraande nden."] },
+      { "accept": ["Ko kosan ɓe yarata."] },
+      { "accept": ["Ko ka caangol mi loototoo."] },
+      { "accept": ["Ko almaamiijo on o woni e hiwraade."] }
+    ]
+  },
+  "boring-grammar-drill-part-two": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ko Bubakar woni andaa Porto."] },
+      { "accept": ["Ko lekkol ɓe woni e darnude ton."] },
+      { "accept": ["Ko baaba an woni yiɗaa maafe haako."] },
+      { "accept": ["Ko ngal baafal woni ombaaki taho."] },
+      { "accept": ["Ko lacciri e kosan mi woni e ñaamude."] }
+    ]
+  },
+  "object-pronouns-2": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko honɗun o inni ma?"] },
+      { "accept": ["Naɓor men ka saare.", "Naɓoree men ka saare."] },
+      { "accept": ["Yo Alla dandu en.", "Yo Alla dandu men."] },
+      {
+        "accept": [
+          "Holan kaalisi on.",
+          "Hollan kaalisi on.",
+          "Holan mbuuɗi ndin.",
+          "Hollan mbuuɗi ndin."
+        ]
+      },
+      { "accept": ["Himo faalaa yo ɓe accitu men.", "Himo faalaa yo ɓe accitu en."] },
+      { "accept": ["Howru makko ndun no muusude mo.", "Howru makko no muusude mo."] },
+      { "accept": ["Wata a ƴakkinan."] },
+      { "accept": ["Okkoran maaro kon.", "Okkoran ñiiri ndin."] },
+      { "accept": ["Jonnu ɓe defte maɓɓe ɗen.", "Jonnu ɓe defte maɓɓe."] },
+      { "accept": ["Hiɗa waawi ñawndude lan?", "Hiɗa waawi ñawndugol lan?"] }
+    ]
+  },
+  "boring-grammar-drill-part-three": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ko honɗun wi’ataa?"], "english": "What will you say?" },
+      { "accept": ["Ko ka hakkunde ɓe wonata."], "english": "They will be in the middle." },
+      { "accept": ["Ko ndiyan tun o faaletee."], "english": "He will only want water." },
+      { "accept": ["Ko takko an o jooɗotoo."], "english": "He will sit next to me." },
+      {
+        "accept": ["Ko kanko tun heɓata Bacc on."],
+        "english": "Only he will get the baccalaureate."
+      },
+      { "accept": ["Ko honde tuma artataa?"], "english": "When will you come back?" },
+      { "accept": ["Ko honto yahoton?"], "english": "Where are you going?" }
+    ]
+  },
+  "it-takes-all-kinds": {
+    "modes": ["example"],
+    "paragraphs": true,
+    "answers": [
+      { "accept": ["Himo sembi. Himo weltii. Himo moƴƴi."] },
+      { "accept": ["Himo nawyi. Himo monii. Himo juuti."] },
+      { "accept": ["Himo labaa. Himo juuti, himo sewi."] },
+      { "accept": ["Himo njanɗi hoore. Himo komiɗi. O maraa hakkil few."] },
+      { "accept": ["Himo fanɗi. Himo dolni. Himo waawi dogugol."] }
+    ]
+  },
+  "opposites": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["fanɗi"] },
+      { "accept": ["no lo’i", "dolnaa"] },
+      { "accept": ["no sewi", "sembaa"] },
+      { "accept": ["no monii", "weltaaki"] },
+      { "accept": ["no boni", "moƴƴaa"] }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "fun-with-numbers-part-1": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["sappo e ɗiɗi"] },
+      { "accept": ["cappande nay e tati", "cappande nayi e tati"] },
+      { "accept": ["nogay e jeenay"] },
+      { "accept": ["ɗiɗi"] },
+      { "accept": ["sappo e jowi"] },
+      { "accept": ["cappande tati e nay", "cappande tati e nayi"] },
+      { "accept": ["cappande jeeɗiɗi"] },
+      { "accept": ["cappande jeetati e jowi"] },
+      { "accept": ["nogay"] },
+      { "accept": ["cappande jowi e jeenay"] },
+      { "accept": ["sappo"] },
+      { "accept": ["sappo e tati"] },
+      { "accept": ["cappande jeego e jowi"] },
+      { "accept": ["jeeɗiɗi"] },
+      { "accept": ["nogay e ɗiɗi"] }
+    ]
+  },
+  "hows-the-wife-and-kids": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": ["Honno mawɓe maa waɗi?", "Honno mawɓe maa ɓen waɗi?"],
+        "english": "How are your parents doing?"
+      },
+      { "accept": ["Hiɓe e jam."], "english": "They are well." },
+      {
+        "accept": ["Honno miñan maa waɗi?"],
+        "english": "How is your younger brother (or sister) doing?"
+      },
+      { "accept": ["Himo e jam."], "english": "He (or she) is well." },
+      { "accept": ["Honno Ayssatu waɗi?"], "english": "How is Ayssatou doing?" },
+      { "accept": ["Himo e jam."], "english": "She is well." },
+      { "accept": ["Honno neene Sulayman waɗi?"], "english": "How is Souleymane’s mother doing?" },
+      { "accept": ["Hiɓe e jam."], "english": "She is well." },
+      {
+        "accept": ["Honno ɓeynguure maa waɗi?", "Honno ɓeynguure maa nden waɗi?"],
+        "english": "How is your family doing?"
+      },
+      { "accept": ["Hiɓe e jam."], "english": "They are well." },
+      {
+        "accept": ["Honno kotiraaɓe an waɗi?", "Honno kotiraaɓe an ɓen waɗi?"],
+        "english": "How are my older brothers doing?"
+      },
+      { "accept": ["Hiɓe e jam."], "english": "They are well." },
+      {
+        "accept": ["Honno fayɓe maa waɗi?", "Honno fayɓe maa ɓen waɗi?"],
+        "english": "How are your children doing?"
+      },
+      { "accept": ["Hiɓe e jam."], "english": "They are well." },
+      { "accept": ["Honno moodi maa waɗi?"], "english": "How is your husband doing?" },
+      { "accept": ["Hiɓe e jam.", "Himo e jam."], "english": "He is well." },
+      { "accept": ["Honno baaba men waɗi?"], "english": "How is our father doing?" },
+      { "accept": ["Hiɓe e jam."], "english": "He is well." }
+    ]
+  },
+  "family-ties": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["ɓiɗɗo"] },
+      { "accept": ["baabagotooɓe"] },
+      { "accept": ["neene", "neeniraawo"] },
+      { "accept": ["esiraaɓe"] },
+      { "accept": ["neene", "neeniraawo"] },
+      { "accept": ["ɓiɗɗo"] },
+      { "accept": ["ben mawɗo", "bappa"] },
+      { "accept": ["ɓeyngu"] },
+      { "accept": ["soro"] },
+      { "accept": ["taanira"] },
+      { "accept": ["baaba", "ben"] },
+      { "accept": ["moodi"] },
+      { "accept": ["neenegotooɓe"] },
+      { "accept": ["kaawu"] },
+      { "accept": ["jaaja"] },
+      { "accept": ["miñan"] },
+      { "accept": ["neene"] },
+      { "accept": ["keynan"] },
+      { "accept": ["pati"] },
+      { "accept": ["denɗiraaɓe", "denɗan"] }
+    ]
+  },
+  "questions-answers": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ko rewɓe ɗiɗo o mari."] },
+      { "accept": ["Ko ɓiɓɓe tato o mari."] },
+      { "accept": ["Ko ɓiɓɓe jowo o mari."] },
+      { "accept": ["Ko debbo gooto o mari."] },
+      { "accept": ["Ko miññiraawo gooto o mari."] },
+      { "accept": ["Ko baabagotooɓe ɗiɗo o mari."] }
+    ]
+  },
+  "fun-with-numbers-part-2": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["1"] },
+      { "accept": ["38"] },
+      { "accept": ["28"] },
+      { "accept": ["10"] },
+      { "accept": ["83"] },
+      { "accept": ["20"] },
+      { "accept": ["99"] },
+      { "accept": ["3"] },
+      { "accept": ["19"] },
+      { "accept": ["7"] },
+      { "accept": ["70"] },
+      { "accept": ["81"] },
+      { "accept": ["42"] },
+      { "accept": ["9"] },
+      { "accept": ["50"] }
+    ]
+  },
+  "how-many-of-them-are-there": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ko ɓe tato."], "english": "There are three of them." },
+      { "accept": ["Ko ɓe sappo."], "english": "There are ten of them." },
+      { "accept": ["Ko o gooto.", "Ko ɓe gooto."], "english": "There is one of them." },
+      { "accept": ["Ko ɓe jeeɗiɗo."], "english": "There are seven of them." },
+      { "accept": ["Ko ɓe jeenayo."], "english": "There are nine of them." },
+      { "accept": ["Ko ɓe nogayo.", "Ko ɓe nogay."], "english": "There are twenty of them." },
+      { "accept": ["Ko ɓe cappande jowo."], "english": "There are fifty of them." },
+      { "accept": ["Ko ɓe cappande tato e jowo."], "english": "There are thirty-five of them." },
+      { "accept": ["Ko ɓe sappo e nayo."], "english": "There are fourteen of them." }
+    ]
+  },
+  "fill-in-the-blanks": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["honno"] },
+      { "accept": ["ko Umar innetee"], "mode": "example" },
+      { "accept": ["maa"] },
+      { "accept": ["an ko Hawa innetee"], "mode": "example" },
+      { "accept": ["Ko"] },
+      { "accept": ["njelo"] },
+      { "accept": ["Ko kotiraawo"] },
+      { "accept": ["Ko honɗun"] },
+      { "accept": ["Ko mi", "Min, ko mi"] }
+    ]
+  },
+  "put-the-family-back-together": {
+    "modes": ["example"],
+    "solution": "Mamudu and Assiatu have three sons: Sajo, Saliu and Samba, in that order.\nAliu and Harissatu have three children: Jan, Kajatu and Bataa, in that order.\nSajo has two wives, Añaa and Bataa. His son with Añaa is Idrissa; with Bataa he has Alfa and Sellu.\nSamba and his wife Habi have a child, Sori."
+  },
+  "translation-drill": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko duuɓi jelu maruɗaa?"] },
+      {
+        "accept": [
+          "Ko jaajiraaɓe tato mi mari.",
+          "Ko jaajaaɓe tato mi mari.",
+          "Miɗo mari jaajiraaɓe tato.",
+          "Miɗo mari jaajaaɓe tato."
+        ]
+      },
+      { "accept": ["Ko duuɓi cappande jowi e tati o mari."] },
+      { "accept": ["Ko miñan makko nii.", "Ko miññiraawo makko nii."] },
+      { "accept": ["Ko duuɓi jelu baaba maɓɓe mari?"] },
+      { "accept": ["Ko hombo nii?"] },
+      { "accept": ["Neene Karim ko defoowo.", "Yumma Karim ko defoowo."] },
+      { "accept": ["Pati makko ko Sosoojo."] },
+      { "accept": ["Baaba an no mari rewɓe nayo.", "Ko rewɓe nayo baaba an mari."] },
+      { "accept": ["Ko duuɓi nogay e jeetati mi mari."] },
+      { "accept": ["Saliu ko koto Ablaye.", "Saliu ko kotiraawo Ablaye."] },
+      { "accept": ["Ko honno jaaja makko innetee?"] },
+      { "accept": ["Kaawu an ko meniisiyeejo."] },
+      { "accept": ["Soro an ko Cerno Aliu innetee.", "Ko Cerno Aliu soro an innetee."] }
+    ]
+  },
+  "describe-this-family": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Ko Ibrahima nii. Ko o jannoowo.\nKo Mariama nii. Ko o ɓeyngu Ibrahima. Ko o yeeyoowo.\nKo ɓiɓɓe jowo ɓe mari.\nKo Aysatu nii. Ko o lekkoljo.\nKo Sori nii. Ko o miñan Aysatu.\nKo pati Hawa nii. Ko o neene Ibrahima."
+        ]
+      }
+    ]
+  }
+}

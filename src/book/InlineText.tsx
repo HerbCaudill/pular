@@ -1,37 +1,49 @@
-import { Fragment, type ReactNode } from "react"
+import { Fragment, use, type ReactNode } from "react"
+import type { AnswerSlot } from "@/answers/types"
 import { targetTitles } from "@/content/targetTitles"
 import type { Markup } from "@/content/types"
+import { emptyBlanks } from "@/markup/emptyBlanks"
 import { parseMarkup } from "@/markup/parseMarkup"
 import type { Element, Inline } from "@/markup/types"
 import { webReferences } from "@/markup/webReferences"
 import { Link } from "@/router/Link"
+import { AnswerBlank } from "./AnswerBlank"
+import { ExerciseContext } from "./ExerciseContext"
 import { FootnoteMark } from "./FootnoteMark"
 
 /** A string of the book's markup as the web edition shows it. */
 export function InlineText(
   /** What to show. */
-  { source }: Props,
+  { source, at }: Props,
 ) {
-  return renderNodes(webReferences(parseMarkup(source), targetTitles))
+  const slots = use(ExerciseContext)
+  const nodes = webReferences(parseMarkup(source), targetTitles)
+  const blanks = slots && at ? emptyBlanks(nodes) : []
+  return renderNodes(nodes, blank => slots?.get(`${at}/blank-${blanks.indexOf(blank)}`))
 }
 
 /** Render strings and tagged runs in order. */
 const renderNodes = (
   /** Parsed markup. */
   nodes: Inline[],
+  /** Finds what the answer key says about a gap to fill in. */
+  slotFor: SlotFor,
 ): ReactNode =>
   nodes.map((node, index) => (
     <Fragment key={index}>
-      {typeof node === "string" ? renderSymbols(node) : renderElement(node)}
+      {typeof node === "string" ? renderSymbols(node) : renderElement(node, slotFor)}
     </Fragment>
   ))
 
 /** Render one tagged run. */
 const renderElement = (
   /** The run. */
-  { tag, attributes, children }: Element,
+  element: Element,
+  /** Finds what the answer key says about a gap to fill in. */
+  slotFor: SlotFor,
 ): ReactNode => {
-  const inside = renderNodes(children)
+  const { tag, attributes, children } = element
+  const inside = renderNodes(children, slotFor)
   switch (tag) {
     case "br":
       return <br />
@@ -61,15 +73,16 @@ const renderElement = (
       return <span className="book-hand">{inside}</span>
     case "caps":
       return <span className="book-caps">{inside}</span>
-    case "blank":
+    case "blank": {
+      const width = `${Math.max(Number(attributes?.w) * 0.42, 3)}em`
+      const slot = slotFor(element)
+      if (slot) return <AnswerBlank slot={slot} width={width} />
       return (
-        <span
-          className="book-answer-line book-blank"
-          style={{ width: `${Math.max(Number(attributes?.w) * 0.42, 3)}em` }}
-        >
+        <span className="book-answer-line book-blank" style={{ width }}>
           <span className="book-hand">{inside}</span>
         </span>
       )
+    }
     case "fn":
       return <FootnoteMark number={Number(attributes?.id)} />
     case "page":
@@ -106,7 +119,12 @@ const renderSymbols = (
     )
   })
 
+/** Finds the place to write that a gap in the text stands for, if it is part of an exercise. */
+type SlotFor = (blank: Element) => AnswerSlot | undefined
+
 type Props = {
   /** Text in the book's inline markup. */
   source: Markup
+  /** Where it is, as `slotAt` puts it, if it can have gaps for the reader to fill in. */
+  at?: string
 }

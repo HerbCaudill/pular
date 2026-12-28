@@ -1,0 +1,169 @@
+{
+  "questions-answers": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": ["Ko ñiiri e maafe tiga mi faalaa ñaamugol.", "Ko ñiiri e maafe tiga mi faalaa."]
+      },
+      { "accept": ["Ko Dakar men faalaa yahugol."] },
+      { "accept": ["Ko kanko mari deftere maa nden."] },
+      { "accept": ["Ko fii jannugol mi ari Laginee.", "Ko fii jannugol mi ari."] },
+      { "accept": ["Ko ka takko lekkol mi hoɗi.", "Ko takko lekkol mi hoɗi."] },
+      { "accept": ["Ko miñan Amadu woni ɓeyngu makko.", "Ko miññiraawo Amadu woni ɓeyngu makko."] },
+      { "accept": ["Ko Senegal ɓe iwi."] },
+      { "accept": ["Ko ka Alfa ɓe yahi."] },
+      { "accept": ["Ko Bill Clinton woni lanɗo Amerik."] },
+      { "accept": ["Ko ɓeyngu Ablaye addi ñiiri ndin."] },
+      { "accept": ["Ko Fuuta Jallon mi faalaa hoɗugol.", "Ko ka Fuuta Jallon mi faalaa hoɗugol."] },
+      { "accept": ["Ko karambol e laɓi mi jogii ka jiifa.", "Ko karambol e laɓi mi jogii."] },
+      { "accept": ["Ko danki tun woni ka nder suudu an."] },
+      { "accept": ["Ko jannoowo maa jey ndee deftere."] },
+      {
+        "accept": [
+          "Ko portojo debbo on jogii saabiwal ngal.",
+          "Ko debbo portojo on jogii saabiwal ngal."
+        ]
+      }
+    ]
+  },
+  "more-practice-giving-orders": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["waalo!"] },
+      { "accept": ["wata a waalo!"] },
+      { "accept": ["waalee!"] },
+      { "accept": ["wata on waalo!"] },
+      { "accept": ["yahu!"] },
+      { "accept": ["wata a yahu!"] },
+      { "accept": ["yahee!"] },
+      { "accept": ["wata on yahu!"] },
+      { "accept": ["jooɗo!"] },
+      { "accept": ["wata a jooɗo!"] },
+      { "accept": ["jooɗee!"] },
+      { "accept": ["wata on jooɗo!"] },
+      { "accept": ["naatu!"] },
+      { "accept": ["wata a naatu!"] },
+      { "accept": ["naatee!"] },
+      { "accept": ["wata on naatu!"] },
+      { "accept": ["cippo!"] },
+      { "accept": ["wata a cippo!"] },
+      { "accept": ["cippee!"] },
+      { "accept": ["wata on cippo!"] },
+      { "accept": ["looto!"] },
+      { "accept": ["wata a looto!"] },
+      { "accept": ["lootee!"] },
+      { "accept": ["wata on looto!"] },
+      { "accept": ["wallan!"] },
+      { "accept": ["wata a wallan!"] },
+      { "accept": ["wallee lan!"] },
+      { "accept": ["wata on wallan!"] },
+      { "accept": ["wonu ton!"] },
+      { "accept": ["wata a wonu ton!"] },
+      { "accept": ["wonee ton!"] },
+      { "accept": ["wata on wonu ton!"] },
+      { "accept": ["ɗowtu mo!"] },
+      { "accept": ["wata a ɗowtu mo!"] },
+      { "accept": ["ɗowtee mo!"] },
+      { "accept": ["wata on ɗowtu mo!"] }
+    ]
+  },
+  "answers-questions": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko honde tuma aruɗaa?"] },
+      { "accept": ["Ko hombo woni jannoowo Anglee?"] },
+      { "accept": ["Ko honto o hoɗi?"] },
+      { "accept": ["Ko duuɓi jelu o mari?"] },
+      { "accept": ["Ko hombo faalaa yarugol?", "Ko homɓe faalaa yarugol?"] },
+      { "accept": ["Ko hombo tuti ngal leggal?"] },
+      { "accept": ["Ko honto yahuɗon?"] },
+      { "accept": ["Ko honɗun faalaɗaa yarugol?", "Ko honɗun faalaɗaa?"] },
+      { "accept": ["Ko fii honɗun aruɗaa?"] },
+      { "accept": ["Ko hombo jogii deftere makko?"] },
+      { "accept": ["Ko hombo piki boobo on?"] },
+      { "accept": ["Ko honɗun defuɗaa?"] },
+      { "accept": ["Ko honto hirtiɗon?"] },
+      { "accept": ["Ko honɗun waɗuɗaa ka taabal?"] },
+      { "accept": ["Ko fii honɗun ɓe yahi ka makko?"] },
+      { "accept": ["Ko hombo jey suudu ndun?"] },
+      { "accept": ["Ko hombo woni moodi makko?"] },
+      { "accept": ["Ko honto ɓe woni?"] },
+      { "accept": ["Ko miññiraaɓe njelo o mari?"] }
+    ]
+  },
+  "no-its-not": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Faatu yiɗaa amugol."] },
+      { "accept": ["Mi faalaaka yahugol ton."] },
+      { "accept": ["O maraa kaalisi buy."] },
+      { "accept": ["Baafal ngal ombaaki."] },
+      { "accept": ["Ɓe ɗonɗaaka."] },
+      { "accept": ["Portooɓe ɓen faalaaka ñaamugol."] },
+      { "accept": ["Maafe suppu welaa."] },
+      { "accept": ["Hiɗon andi laawol ngol."] },
+      { "accept": ["Feneeter on no udditii."] },
+      { "accept": ["Aliu faalaaka yarugol leemunne."] },
+      { "accept": ["Bareeru maa ndun no faalaa yarugol."] },
+      { "accept": ["O yiɗaa baabagotooɓe makko."] },
+      { "accept": ["Moƴƴaa."] },
+      { "accept": ["Meɗen faalaa jangugol hande."] },
+      { "accept": ["Jannoowo an andaa matematik."] },
+      { "accept": ["Hiɗen mari nebban buy."] },
+      { "accept": ["Miñan maa maraa conci buy."] },
+      { "accept": ["Leemunneere nden no weli."] }
+    ]
+  },
+  "baby-please-dont-go": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["Wata on yahu fijugol ka yaasi."] },
+      {
+        "accept": [
+          "Don’t go play outside.",
+          "Don’t go and play outside.",
+          "Don’t go outside to play."
+        ]
+      },
+      { "accept": ["Udditee defte ɗen."] },
+      { "accept": ["Open the books.", "Open your books."] },
+      { "accept": ["Yahen amugol."] },
+      { "accept": ["Let’s go dance.", "Let’s go dancing."] },
+      { "accept": ["Wata a jooɗo takko an ɗoo."] },
+      {
+        "accept": [
+          "Don’t sit here next to me.",
+          "Don’t sit next to me here.",
+          "Don’t sit next to me."
+        ]
+      },
+      { "accept": ["Wata en habbo Saliu."] },
+      { "accept": ["Let’s not wait for Saliou.", "Let’s not wait for Saliu."] },
+      { "accept": ["Wata a cippo ka maadi."] },
+      { "accept": ["Don’t get down from the wall.", "Don’t come down from the wall."] },
+      { "accept": ["Jooɗoɗen Labe."] },
+      { "accept": ["Let’s stay in Labe.", "Let’s sit in Labe.", "Let’s live in Labe."] },
+      { "accept": ["Wata on fittu suudu ndun."] },
+      { "accept": ["Don’t sweep the house.", "Don’t sweep the room."] },
+      { "accept": ["Udditee baafal ngal."] },
+      { "accept": ["Open the door."] }
+    ]
+  },
+  "where-the-heck": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Himo ka Binta."] },
+      { "accept": ["O alaa ka Binta."] },
+      { "accept": ["Himo ka lekkol."] },
+      { "accept": ["O alaa ka lekkol."] },
+      { "accept": ["Himo too."] },
+      { "accept": ["O alaa too."] },
+      { "accept": ["Himo ka suudu.", "Hiɓe ka suudu.", "Himo ka makko.", "Hiɓe ka maɓɓe."] },
+      {
+        "accept": ["O alaa ka suudu.", "Ɓe alaa ka suudu.", "O alaa ka makko.", "Ɓe alaa ka maɓɓe."]
+      },
+      { "accept": ["Hiɓe ɗoo.", "Hiɓe gaa.", "Himo ɗoo.", "Himo gaa."] },
+      { "accept": ["Ɓe alaa ɗoo.", "Ɓe alaa gaa.", "O alaa ɗoo.", "O alaa gaa."] }
+    ]
+  }
+}

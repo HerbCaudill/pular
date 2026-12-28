@@ -1,0 +1,61 @@
+{
+  "matching": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["g"] },
+      { "accept": ["i"] },
+      { "accept": ["f"] },
+      { "accept": ["a"] },
+      { "accept": ["c"] },
+      { "accept": ["b"] },
+      { "accept": ["j"] },
+      { "accept": ["e"] },
+      { "accept": ["h"] }
+    ]
+  },
+  "translation-drill": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["En ontuma."] },
+      { "accept": ["Golle ɗen?", "Golle ɗen no marsude?", "Golle ɗen no e jam?"] },
+      { "accept": ["Ko ƴettude Alla.", "Alhamdullilahi."] },
+      { "accept": ["No marsude?", "No wa’i?"] },
+      { "accept": ["En jemma."] },
+      { "accept": ["A jaraama.", "On jaraama.", "Albarka."] },
+      { "accept": ["Boobo on no selli?", "Boobo on no e jam?"] },
+      { "accept": ["Fayɓe ɓen no e jam?", "Paykoy koy?", "Paykoy koy no e jam?", "Fayɓe ɓen?"] },
+      { "accept": ["Oo-o!"] }
+    ]
+  },
+  "fill-in-the-blanks": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["A jaraama", "On jaraama"] },
+      { "accept": ["alaa"] },
+      { "accept": ["Jam tun"] },
+      { "accept": ["tun"] },
+      { "accept": ["no e jam"] },
+      { "accept": ["Jam"] },
+      { "accept": ["marsude", "e jam"] },
+      { "accept": ["seeɗa", "fota"] },
+      { "accept": ["Awa", "Oo-o"] },
+      { "accept": ["en ñalorma", "en ontuma"] },
+      { "accept": ["Alla jaɓi"] }
+    ]
+  },
+  "write-your-own": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Binnta: On jaraama, Moodi Aliu.\nAliu: A jaraama, Binnta. Tanaa alaa?\nBinnta: Jam tun. On belike e jam?\nAliu: Jam tun. Boobo on no selli?\nBinnta: Ko ƴettude Alla. Ɓeynguure nden no e jam?\nAliu: Jam tun.\nBinnta: Awa, en ontuma, si Alla jaɓi."
+        ]
+      },
+      {
+        "accept": [
+          "Bobo: A jaraama, Susan. No wa’i?\nSusan: A jaraama, Bobo. No marsude. An le?\nBobo: No marsude seeɗa. Golle ɗen?\nSusan: Jam tun. Ɓeynguure nden no e jam?\nBobo: Hiɓe e jam. Awa, en jango!\nSusan: En jango, si Alla jaɓi."
+        ]
+      }
+    ]
+  }
+}

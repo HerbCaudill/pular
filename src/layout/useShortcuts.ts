@@ -17,6 +17,8 @@ export function useShortcuts(
     ) => {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return
       if (document.querySelector("dialog[open]")) return
+      // an answer to an exercise can have any of these in it
+      if ((event.target as Element).closest?.("[data-answer]")) return
       const { path } = routeStore.get()
       const inBox = event.target === input.current
       // an open footnote has its own use for Escape

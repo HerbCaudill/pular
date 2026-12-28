@@ -1,0 +1,198 @@
+{
+  "where-the-heck": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Baaba men no ka maakiti."] },
+      { "accept": ["Deftere an nden no ka hoore taabal."] },
+      { "accept": ["Suudu amen ndun no takko lekkol."] },
+      { "accept": ["Moodi maa no ka lekkol."] },
+      { "accept": ["Fayɓe makko ɓen no ka yaasi."] }
+    ]
+  },
+  "where-the-heck-part-two": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko honto goreejo maa woni?"] },
+      { "accept": ["Ko honto karambol an woni?"] },
+      { "accept": ["Ko honto ɓeyngu an woni?"] },
+      { "accept": ["Ko honto lakre on woni?"] },
+      { "accept": ["Ko honto bareeru amen woni?", "Ko honto bareeru men woni?"] }
+    ]
+  },
+  "fun-with-nouns": {
+    "modes": ["compare", "example"],
+    "answers": [
+      { "accept": ["village"] },
+      { "accept": ["Hoɗo ngon no takko caangol."] },
+      { "accept": ["bed"] },
+      { "accept": ["Danki kin no ka nder suudu."] },
+      { "accept": ["bush", "the bush", "wilderness", "countryside"] },
+      { "accept": ["Na’i ɗin no ka buruure."] },
+      { "accept": ["latrine", "bathroom", "toilet"] },
+      { "accept": ["Hurgo ngon no ka ɓaawo suudu."] },
+      { "accept": ["glasses", "eyeglasses"] },
+      { "accept": ["Linetiiji an ɗin no ka taabal."] },
+      { "accept": ["river", "stream"] },
+      { "accept": ["Caangol ngol no ka ɓaawo fello."] },
+      { "accept": ["lover", "mistress", "girlfriend", "boyfriend"] },
+      { "accept": ["Keliraawo makko no Konakiri."] },
+      { "accept": ["field"] },
+      { "accept": ["Ngesa mban no takko laawol."] },
+      { "accept": ["market"] },
+      { "accept": ["Maakiti on no ka saare."] },
+      { "accept": ["clothes", "clothing"] },
+      { "accept": ["Conci ɗin no ka nder siyon."] },
+      { "accept": ["small animals", "insects", "bugs"] },
+      { "accept": ["Kulloy koy no ka ley leggal."] },
+      null,
+      null,
+      { "accept": ["mosque", "place of prayer"] },
+      { "accept": ["Juulirde nden no takko maakiti."] },
+      { "accept": ["sauce"] },
+      { "accept": ["Maafe kon no ka nder fayande."] },
+      { "accept": ["sun"] },
+      { "accept": ["Naange ngen no ka dow fello."] }
+    ]
+  },
+  "one-goat-many-goats": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["Be’i ɗin no ka ngesa."] },
+      { "accept": ["The goats are in the field."] },
+      { "accept": ["Lekkolɓe ɓen no ka nder suudu."] },
+      {
+        "accept": [
+          "The students are in the house.",
+          "The students are in the room.",
+          "The students are inside the house."
+        ]
+      },
+      { "accept": ["Miññiraaɓe an no Konakiri.", "Miññiraaɓe an ɓen no Konakiri."] },
+      {
+        "accept": [
+          "My younger brothers are in Conakry.",
+          "My younger siblings are in Conakry.",
+          "My little brothers are in Conakry.",
+          "My younger brothers and sisters are in Conakry."
+        ]
+      },
+      { "accept": ["Ñariiji ɗin no ka dow maadi."] },
+      { "accept": ["The cats are on the wall.", "The cats are on top of the wall."] },
+      { "accept": ["Laɗɗe ɗen no ka hoore taabal."] },
+      { "accept": ["The knives are on the table.", "The knives are on top of the table."] },
+      { "accept": ["Hoɓɓe an ko Faranseeɓe."] },
+      { "accept": ["My guests are French."] },
+      { "accept": ["Siyonje ɗen no ka yaasi."] },
+      { "accept": ["The buckets are outside."] },
+      { "accept": ["Paykoy koy no ka hoore leggal."] },
+      {
+        "accept": [
+          "The children are in the tree.",
+          "The kids are in the tree.",
+          "The children are up in the tree."
+        ]
+      },
+      { "accept": ["Danɗe ɗen no ka takko maadi ndin."] },
+      {
+        "accept": [
+          "The beds are next to the wall.",
+          "The beds are beside the wall.",
+          "The beds are by the wall."
+        ]
+      }
+    ]
+  },
+  "hes-not-here": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["Ɓeyngu maa alaa ka an."] },
+      { "accept": ["Your wife is not at my place.", "Your wife is not at my house."] },
+      { "accept": ["Bareeru ndun no ka ley taabal."] },
+      { "accept": ["The dog is under the table."] },
+      { "accept": ["O alaa ka makko."] },
+      {
+        "accept": [
+          "He is not at his place.",
+          "He is not at home.",
+          "She is not at home.",
+          "He is not at his house."
+        ]
+      },
+      { "accept": ["Na’i maa ɗin no ka buruure."] },
+      { "accept": ["Your cows are in the bush."] },
+      { "accept": ["Ɓe alaa Pita."] },
+      { "accept": ["They are not in Pita."] },
+      { "accept": ["Paykoy koy no ka an."] },
+      {
+        "accept": [
+          "The children are at my place.",
+          "The kids are at my place.",
+          "The children are at my house."
+        ]
+      },
+      { "accept": ["Hiɓe ka suudu."] },
+      { "accept": ["They are at home.", "They are in the house.", "They are in the room."] },
+      { "accept": ["Cerno alaa Maamu."] },
+      { "accept": ["Cerno is not in Mamou.", "Thierno is not in Mamou."] },
+      { "accept": ["Fatumata no Labe."] },
+      { "accept": ["Fatumata is in Labe.", "Fatoumata is in Labe."] }
+    ]
+  },
+  "give-me-a-break": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Mi waawataa Pular buy."] },
+      { "accept": ["Haliree doy.", "Doy."] },
+      { "accept": ["Mi faamaali."] },
+      { "accept": ["Ko honno ɗun innetee e Pular?"] },
+      { "accept": ["Ko honɗun woni “silɓaɗere”?"] },
+      { "accept": ["Fillitee."] },
+      { "accept": ["Ko honno “go away” innetee e Pular?"] },
+      { "accept": ["Pular an lannii!"] },
+      { "accept": ["Miɗo ekitaade."] },
+      { "accept": ["Miɗo waawi Pular seeɗa tun."] }
+    ]
+  },
+  "fun-with-prepositions": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Leemunneere nden no ka ley deftere.\nDeftere nden no ka hoore leemunneere."] },
+      { "accept": ["Leemunneere nden no ka takko deftere."] },
+      {
+        "accept": [
+          "Leemunneere nden no ka ɓaawo deftere.\nCaabiije ɗen no ka yeeso deftere.\nDeftere nden no hakkunde leemunneere nden e caabiije ɗen."
+        ]
+      },
+      { "accept": ["Caabiije ɗen no ka hoore deftere.\nDeftere nden no ka ley caabiije."] }
+    ]
+  },
+  "youre-the-patron": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Addu laɓi kin."] },
+      { "accept": ["Addee laɓi kin."] },
+      { "accept": ["Udditu deftere nden."] },
+      { "accept": ["Udditee deftere nden."] },
+      { "accept": ["Jooɗo ka hoore taabal.", "Jooɗo ka taabal.", "Jooɗo ka hoore taabal ngal."] },
+      {
+        "accept": ["Jooɗee ka hoore taabal.", "Jooɗee ka taabal.", "Jooɗee ka hoore taabal ngal."]
+      },
+      { "accept": ["Ndaaru tablo on."] },
+      { "accept": ["Ndaaree tablo on."] },
+      { "accept": ["Ƴawu ka hoore taabal.", "Ƴawu ka hoore taabal ngal.", "Ƴawu ka dow taabal."] },
+      {
+        "accept": ["Ƴawee ka hoore taabal.", "Ƴawee ka hoore taabal ngal.", "Ƴawee ka dow taabal."]
+      },
+      { "accept": ["Yaltu ka suudu.", "Yaltu suudu ndun."] },
+      { "accept": ["Yaltee ka suudu.", "Yaltee suudu ndun."] },
+      { "accept": ["Windu ka tablo."] },
+      { "accept": ["Windee ka tablo."] },
+      { "accept": ["Cippo ka maadi."] },
+      { "accept": ["Cippee ka maadi."] },
+      { "accept": ["Habbo."] },
+      { "accept": ["Habbee."] },
+      { "accept": ["Naatu."] },
+      { "accept": ["Naatee."] }
+    ]
+  }
+}

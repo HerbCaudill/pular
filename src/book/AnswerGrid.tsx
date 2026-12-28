@@ -1,12 +1,13 @@
+import { slotAt } from "@/answers/slotAt"
 import type { BlockOf, GridCell } from "@/content/types"
 import { cn } from "@/lib/utils"
+import { AnswerLine } from "./AnswerLine"
 import { InlineText } from "./InlineText"
-import { Written } from "./Written"
 
 /** An exercise laid out in columns, some of them for the reader to fill in. */
 export function AnswerGrid(
   /** What to show. */
-  { block }: Props,
+  { block, path }: Props,
 ) {
   const drill = block.columns.every(column => column === "answer")
   return (
@@ -46,13 +47,17 @@ export function AnswerGrid(
                       block.columns[column] === "answer" ? "align-top" : "align-baseline",
                     )}
                   >
-                    {toLines(cell).map((line, index) =>
+                    {toLines(cell).map((line, place) =>
                       // under a question, any further line is one to answer on
-                      block.columns[column] === "answer" || index > 0 ? (
-                        <Written key={index} source={line} />
+                      block.columns[column] === "answer" || place > 0 ? (
+                        <AnswerLine
+                          key={place}
+                          at={slotAt(path, index, column, place)}
+                          source={line}
+                        />
                       ) : (
                         <span
-                          key={index}
+                          key={place}
                           className={cn(
                             "block pt-1.5 leading-snug",
                             // a question with no line of its own is spread to stand level with one
@@ -83,4 +88,6 @@ const toLines = (
 type Props = {
   /** The grid. */
   block: BlockOf<"grid">
+  /** Where it sits in the chapter. */
+  path: string
 }

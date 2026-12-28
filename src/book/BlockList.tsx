@@ -18,6 +18,7 @@ export function BlockList(
         <ArtBlock
           key={index}
           block={block}
+          path={`${path}-${index}`}
           panels={after?.type === "panels" ? after : undefined}
           panelsPath={`${path}-${index + 1}`}
         />

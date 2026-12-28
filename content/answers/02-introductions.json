@@ -1,0 +1,112 @@
+{
+  "getting-to-know-you": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Ko Susan mi innetee"] },
+      { "accept": ["An le"] },
+      { "accept": ["ko mi"] },
+      { "accept": ["Amerikenjo"] },
+      { "accept": ["wonaa mi"] },
+      { "accept": ["jannoowo. Ko mi"] },
+      { "accept": ["wolonteerjo"] },
+      { "accept": ["An le,"] },
+      { "accept": ["ko a jannoowo"] },
+      { "accept": ["mi jombaaka"] },
+      { "accept": ["mi"] },
+      { "accept": ["jombii"] }
+    ]
+  },
+  "who-are-you": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["Hii-hi, ko o jannoowo Anglee."] },
+      {
+        "accept": ["O’o, wonaa o jannoowo Anglee. Ko o dofturjo.", "O’o, wonaa o jannoowo Anglee."]
+      },
+      { "accept": ["Hii-hi, ko mi Pullo-Fuuta."] },
+      { "accept": ["O’o, wonaa mi Pullo-Fuuta. Ko mi Amerikenjo.", "O’o, wonaa mi Pullo-Fuuta."] },
+      { "accept": ["Hii-hi, ko ɓe Senegaleeɓe."] },
+      { "accept": ["O’o, wonaa ɓe Senegaleeɓe. Ko ɓe Gine’enɓe.", "O’o, wonaa ɓe Senegaleeɓe."] },
+      { "accept": ["Hii-hi, ko men Amerikenɓe."] },
+      { "accept": ["O’o, wonaa men Amerikenɓe. Ko men Faranseeɓe.", "O’o, wonaa men Amerikenɓe."] },
+      { "accept": ["Hii-hi, ko on Fulɓe."] },
+      { "accept": ["O’o, wonaa on Fulɓe. Ko on Maninkaaɓe.", "O’o, wonaa on Fulɓe."] },
+      { "accept": ["Hii-hi, ko mi lanɗo."] },
+      { "accept": ["O’o, wonaa mi lanɗo. Ko mi jannoowo.", "O’o, wonaa mi lanɗo."] },
+      { "accept": ["Hii-hi, ko o almaamiijo."] },
+      { "accept": ["O’o, wonaa o almaamiijo. Ko o yeeyoowo.", "O’o, wonaa o almaamiijo."] },
+      { "accept": ["Hii-hi, ko ɓe yeeyooɓe."] },
+      { "accept": ["O’o, wonaa ɓe yeeyooɓe. Ko ɓe remooɓe.", "O’o, wonaa ɓe yeeyooɓe."] },
+      { "accept": ["Hii-hi, ko mi mawɗo."] },
+      { "accept": ["O’o, wonaa mi mawɗo. Ko mi suka.", "O’o, wonaa mi mawɗo."] },
+      { "accept": ["Hii-hi, ko a jiwo."] },
+      { "accept": ["O’o, wonaa a jiwo. Ko a debbo.", "O’o, wonaa a jiwo."] },
+      { "accept": ["Hii-hi, ko ɓe rewɓe."] },
+      { "accept": ["O’o, wonaa ɓe rewɓe. Ko ɓe worɓe.", "O’o, wonaa ɓe rewɓe."] },
+      { "accept": ["Hii-hi, ko mi debbo."] },
+      { "accept": ["O’o, wonaa mi debbo. Ko mi gorko.", "O’o, wonaa mi debbo."] },
+      { "accept": ["Hii-hi, ko men sukaaɓe."] },
+      { "accept": ["O’o, wonaa men sukaaɓe. Ko men mawɓe.", "O’o, wonaa men sukaaɓe."] },
+      { "accept": ["Hii-hi, ko mi lekkoljo."] },
+      { "accept": ["O’o, wonaa mi lekkoljo. Ko mi jannoowo.", "O’o, wonaa mi lekkoljo."] }
+    ]
+  },
+  "name-that-profession": {
+    "modes": ["example"],
+    "solution": "1. yeeyoowo, jon bitiki\n2. dofturjo\n3. jannoowo (with lekkolɓe)\n4. defoowo\n5. remoowo\n6. sofer (with a polisiijo)\n7. ño’oowo\n8. yimoowo\n9. yeeyoowo\n10. mekanisiyen"
+  },
+  "me-me-me": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Ko Susan mi innetee. Ko mi Amerikenjo, ko mo mi New York. Ko mi jannoowo matematik. Ko Maamu mi hoɗi. Mi jombaaka."
+        ]
+      }
+    ]
+  },
+  "matching": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["j"] },
+      { "accept": ["b"] },
+      { "accept": ["d"] },
+      { "accept": ["c"] },
+      { "accept": ["h"] },
+      { "accept": ["a"] },
+      { "accept": ["i"] },
+      { "accept": ["e"] },
+      { "accept": ["f"] }
+    ]
+  },
+  "translation-drill": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko on fayɓe.", "Ko on paykoy.", "Ko on sukaaɓe."] },
+      { "accept": ["Ablaye no hoɗi Maamu.", "Ko Maamu Ablaye hoɗi."] },
+      { "accept": ["Wonaa mi dofturjo.", "Wonaa mi ñawndoowo."] },
+      { "accept": ["Ko o Amerikenjo."] },
+      { "accept": ["Ko Amerik men iwi.", "Ko men Amerikenɓe."] },
+      { "accept": ["Ko ɓe jannooɓe."] },
+      { "accept": ["O jombaaka.", "O jombaali."] },
+      {
+        "accept": [
+          "Min, ko New York mi iwi.",
+          "Min, ko mo mi New York.",
+          "Min, mi iwi ko New York."
+        ]
+      },
+      { "accept": ["Ko en mawɓe.", "Enen, ko en mawɓe."] }
+    ]
+  },
+  "write-your-own": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "M. Thiam: On jaraama, M. Barry. Tanaa alaa?\nM. Barry: Jam tun. On ñalli e jam?\nM. Thiam: Jam tun. Hino Susan. Ko o jannoowo matematik.\nM. Barry: A jaraama, Susan. Ko honto iwuɗaa?\nSusan: Ko Amerik mi iwi. An le, ko a jannoowo?\nM. Barry: Hii-hi, ko mi jannoowo."
+        ]
+      }
+    ]
+  }
+}

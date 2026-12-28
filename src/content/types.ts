@@ -195,4 +195,45 @@ export type DrawingSize = {
   height: number
   /** The share of the column it takes, when that isn't all of it or its natural size. */
   share?: number
+  /** The gaps in its lettering for the reader to fill in, in the order they are read. */
+  blanks?: DrawingBlank[]
+}
+
+/** A gap to fill in within a drawing, in the drawing's own units. */
+export type DrawingBlank = {
+  /** Where its line starts. */
+  x: number
+  /** How high its line is. */
+  y: number
+  /** How long its line is. */
+  width: number
+}
+
+/**
+ * How an answer is judged. Only one wording is right in an `exact` exercise. In a `compare` one there
+ * are others besides those listed, so the reader compares theirs with ours. In an `example` one every
+ * reader's answer is different, and ours only shows what one could be.
+ */
+export type AnswerMode = "exact" | "compare" | "example"
+
+/** What the answer key says about one place to write. */
+export type KeyAnswer = {
+  /** The wordings to accept, in plain text; the reader is shown the first. */
+  accept: string[]
+  /** What it means, in exercises that ask for that too. */
+  english?: string
+  /** How it is judged, if not as the rest of the exercise is. */
+  mode?: AnswerMode
+}
+
+/** The answers to one exercise. */
+export type ExerciseKey = {
+  /** How its answers are judged; more than one take turns, as when each row has Pular then English. */
+  modes: AnswerMode[]
+  /** Treats all the empty lines of a cell or question as one answer. */
+  paragraphs?: true
+  /** One for each place to write, in reading order, or null where we have no answer to give. */
+  answers?: (KeyAnswer | null)[]
+  /** The answer to an exercise that has nowhere to write. */
+  solution?: string
 }

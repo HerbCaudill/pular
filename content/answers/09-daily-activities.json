@@ -1,0 +1,194 @@
+{
+  "name-that-prayertime": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["alansara"] },
+      { "accept": ["subaka"] },
+      { "accept": ["fanaa"] },
+      { "accept": ["geeƴe"] }
+    ]
+  },
+  "pular-english-translation": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": [
+          "He will see her when he goes there.",
+          "He will see him when he goes there.",
+          "She will see him when she goes there."
+        ]
+      },
+      {
+        "accept": ["Wait until I come back.", "Wait until I get back.", "Wait for me to come back."]
+      },
+      {
+        "accept": [
+          "Be patient and wait until tomorrow before we go.",
+          "Be patient until tomorrow, then we’ll go.",
+          "Wait until tomorrow before we go."
+        ]
+      },
+      {
+        "accept": [
+          "I’ll study before I go to bed.",
+          "I will study before going to bed.",
+          "I’ll study before I lie down."
+        ]
+      },
+      {
+        "accept": [
+          "Whenever he goes there, he stops by her place.",
+          "Whenever he goes there, he stops by his place.",
+          "Every time he goes there, he stops by her place."
+        ]
+      },
+      {
+        "accept": [
+          "We’ll be back before sunset.",
+          "We’ll come back before the sunset prayer.",
+          "We’ll be back before dusk."
+        ]
+      },
+      { "accept": ["Let’s eat here before we go in.", "Let’s eat here before going in."] },
+      {
+        "accept": [
+          "When my wife comes, I’ll eat.",
+          "If my wife comes, I’ll eat.",
+          "I’ll eat when my wife comes."
+        ]
+      },
+      {
+        "accept": [
+          "I’ll be back by Jombente.",
+          "I’ll come back between now and Jombente.",
+          "I’ll come back before Jombente."
+        ]
+      },
+      { "accept": ["He goes to school every day.", "She goes to school every day."] },
+      {
+        "accept": ["When you want.", "Whenever you want.", "When you like.", "Whenever you like."]
+      },
+      {
+        "accept": ["He’ll come, beat them, and go home.", "He will come and beat them and go home."]
+      },
+      { "accept": ["They go to America every year."] },
+      { "accept": ["Let me see him.", "Let me see her."] },
+      {
+        "accept": [
+          "Take them bread every day.",
+          "Bring them bread every day.",
+          "Take bread to them every day."
+        ]
+      }
+    ]
+  },
+  "they-call-it-stormy-monday": {
+    "modes": ["example"],
+    "paragraphs": true,
+    "answers": [
+      { "accept": ["Tenen miɗo golla ka lekkol."] },
+      { "accept": ["Talata miɗo yaha ka maakiti."] },
+      { "accept": ["Alarba miɗo janga Pular."] },
+      { "accept": ["Alkamisa miɗo hiwroo goreeɓe an."] },
+      { "accept": ["Juma miɗo fowtoo ka suudu."] },
+      { "accept": ["Asewe miɗo wuppa conci an, mi fitta suudu ndun."] }
+    ]
+  },
+  "but-tuesdays-just-as-bad": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Talata"] },
+      { "accept": ["Alkamisa"] },
+      { "accept": ["Tenen"] },
+      { "accept": ["Asewe"] },
+      { "accept": ["Alkamisa"] },
+      { "accept": ["Alat"] },
+      { "accept": ["Tenen"] },
+      { "accept": ["Tenen"] },
+      { "accept": ["Alat"] },
+      { "accept": ["Asewe"] },
+      { "accept": ["Alarba"] }
+    ]
+  },
+  "english-pular-translation": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Himo naana Sosoore.", "Himo naana Soso."] },
+      { "accept": ["Salminanan ɓeyngu maa."] },
+      { "accept": ["O jaɓataa mi yaha Labe.", "O accataa mi yaha Labe."] },
+      {
+        "accept": [
+          "Himo doga kiikiiɗe kala.",
+          "Himo doga kiikiiɗe woo.",
+          "O dogay kiikiiɗe kala.",
+          "O dogay kiikiiɗe woo."
+        ]
+      },
+      { "accept": ["Habboɗen haa Bubakar ara.", "Habboɗen haa Bubakar hewta."] },
+      { "accept": ["Accu mi rewa."] },
+      { "accept": ["Addanan ñiiri mi ñaama.", "Addanan maaro mi ñaama."] },
+      { "accept": ["Himo yeeya bagi ka saare.", "Himo yeeya leppi ka saare."] },
+      { "accept": ["Accu mi haala.", "Accu mi yewta."] },
+      {
+        "accept": [
+          "Lannen ado en hootude.",
+          "Gaynen ado en hootude.",
+          "Lannen si hooten.",
+          "Gaynen si hooten."
+        ]
+      },
+      { "accept": ["Himo faalaa yo a ñaamu."] },
+      { "accept": ["Habbo haa mi gayna ñaamude.", "Habbo haa mi lanna ñaamude."] },
+      { "accept": ["Mi waaloto nde o yahi.", "Mi waaloto nde o yalti.", "Mi ɗaanoto nde o yahi."] },
+      { "accept": ["Tuma o ari woo, o ɗaɓɓay goɗɗun.", "Tuma o ari woo, o landoto goɗɗun."] },
+      {
+        "accept": [
+          "Tuma faalaɗaa yaade Labe woo, andinan.",
+          "Tuma faalaɗaa yahude Labe woo, andinan."
+        ]
+      }
+    ]
+  },
+  "togetherness": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": ["Ɓe jangidii ka lycée.", "Men jangidii ka lycée.", "En jangidii ka lycée."],
+        "english": "They studied together at the lycée."
+      },
+      {
+        "accept": [
+          "Meɗen gollida ka labutaani.",
+          "Hiɗen gollida ka labutaani.",
+          "Hiɓe gollida ka labutaani."
+        ],
+        "english": "We work together at the hospital."
+      },
+      {
+        "accept": ["Ko menen aridi Maamu.", "Ko enen aridi Maamu.", "Ko kamɓe aridi Maamu."],
+        "english": "We came to Mamou together."
+      },
+      {
+        "accept": ["Ko kamɓe hoddi ka takko lekkol.", "Ko menen hoddi ka takko lekkol."],
+        "english": "They live together next to the school."
+      }
+    ]
+  },
+  "translation-drill": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["O jaɓataa o yaha.", "O accataa o yaha."] },
+      { "accept": ["Accu o ñaama."] },
+      { "accept": ["Ɓe jaɓaali ɓe lumba keerol ngol.", "Ɓe accaali ɓe lumba keerol ngol."] },
+      { "accept": ["O jaɓataa ɓe jooɗoo.", "O accataa ɓe jooɗoo."] },
+      {
+        "accept": [
+          "O jaɓay men waaloo ka makko.",
+          "O jaɓay en waaloo ka makko.",
+          "O accay men waaloo ka makko.",
+          "O accay en waaloo ka makko."
+        ]
+      }
+    ]
+  }
+}

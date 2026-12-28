@@ -1,0 +1,310 @@
+{
+  "numbers-over-100-2": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["teemeɗɗe ɗiɗi e nogay"] },
+      { "accept": ["teemeɗɗe jeeɗiɗi e cappande jowi"] },
+      { "accept": ["wuluure e teemeɗɗe ɗiɗi"] },
+      { "accept": ["guluuji jeeɗiɗi"] },
+      { "accept": ["teemeɗɗe jowi"] },
+      { "accept": ["wuluure e teemeɗɗe tati e cappande jowi"] },
+      { "accept": ["guluuji sappo e jowi"] },
+      { "accept": ["nogay e jowi"] },
+      { "accept": ["guluuji nay e teemeɗɗe tati", "guluuji nayi e teemeɗɗe tati"] },
+      { "accept": ["guluuji jeego e teemedere e cappande jowi"] }
+    ]
+  },
+  "plural-demonstratives": {
+    "modes": ["exact", "compare"],
+    "answers": [
+      { "accept": ["ɓee"] },
+      { "accept": ["these old people", "these elders", "these parents"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these hills", "these mountains"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these towns"] },
+      { "accept": ["koy"] },
+      { "accept": ["these little jars", "these small jars"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these shoes"] },
+      { "accept": ["ɗii"] },
+      { "accept": ["these sauces"] },
+      { "accept": ["ɗii"] },
+      { "accept": ["these cloths", "these fabrics", "these pieces of cloth"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these chickens"] },
+      { "accept": ["ɓee"] },
+      { "accept": ["these people"] },
+      { "accept": ["ɗii"] },
+      { "accept": ["these houses", "these rooms", "these huts"] },
+      { "accept": ["koy"] },
+      { "accept": ["these children", "these kids", "these small children"] },
+      { "accept": ["ɓee"] },
+      { "accept": ["these students"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these snakes"] },
+      { "accept": ["ɗee"] },
+      { "accept": ["these oranges"] }
+    ]
+  },
+  "complete-the-dialogue": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["ko jelu"] },
+      { "accept": ["Ɗuytanan"] },
+      { "accept": ["seeɗa"] },
+      { "accept": ["Awa, ko"] },
+      { "accept": ["jelu"] },
+      { "accept": ["yoɓay"] },
+      { "accept": ["Addu", "Jonnu"] },
+      { "accept": ["mi yoɓay", "hino"] }
+    ]
+  },
+  "ownership": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko o jon goɗɗun."] },
+      { "accept": ["Ko honto jon bitiki on woni?"] },
+      { "accept": ["Ko min jey oo oto.", "Ko min jey ngal otowal."] },
+      { "accept": ["Ko Amadu jey ɗee gese.", "Ko Aamadu jey ɗee gese."] },
+      { "accept": ["Ko hombo jey ngal gertogal?", "Ko hombo jey oo gerto?"] },
+      { "accept": ["Saliu ko jon hakkil."] },
+      {
+        "accept": [
+          "Ko hombo jey oo bagi ɗoo?",
+          "Ko hombo jey oo bagi ɗaa?",
+          "Ko hombo jey oo bagi too?"
+        ]
+      },
+      { "accept": ["Moodi Bubakar jey suudu an ndun.", "Ko Moodi Bubakar jey suudu an ndun."] }
+    ]
+  },
+  "possession": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko teemeɗɗe jowi tun mi jogii.", "Miɗo jogii teemeɗɗe jowi tun."] },
+      { "accept": ["Hiɗa mari ɓiɓɓe worɓe?"] },
+      { "accept": ["Mi jogaaki karambol.", "Mi alaa karambol."] },
+      { "accept": ["A heɓii ndiyan?", "On heɓii ndiyan?"] },
+      { "accept": ["O maraa hakkil.", "O alaa hakkil.", "O maraa hakkil few."] },
+      { "accept": ["Mi jogaaki cewɗi.", "Mi maraa cewɗi.", "Mi alaa cewɗi."] },
+      { "accept": ["Ko honto mi heɓotoo tamaati?", "Ko honto mi heɓata tamaati?"] },
+      { "accept": ["Hiɗa jogii saabiwal ngal?", "Hiɗa jogii saabi on?"] },
+      { "accept": ["O heɓii boobo debbo.", "O heɓii boobo jiwo."] }
+    ]
+  },
+  "assert-yourself": {
+    "modes": ["exact"],
+    "answers": [
+      {
+        "accept": ["Mi yeeyay mban mbeewa jango.", "Jango mi yeeyay mban mbeewa."],
+        "english": "I will sell this goat tomorrow."
+      },
+      { "accept": ["Ɓe jooɗoto e ɗee julle."], "english": "They will sit in these chairs." },
+      {
+        "accept": ["Mi sooday basalle ka luumo."],
+        "english": "I will buy onions at the weekly market."
+      },
+      {
+        "accept": ["Aamadu ñawloto lan kaalisi seeɗa."],
+        "english": "Amadou will lend me a little money."
+      },
+      { "accept": ["Mi suɓike oo dolokke."], "english": "I chose this shirt." },
+      {
+        "accept": ["Ɓee ɗoo sensii mbuuɗi wuluure an."],
+        "english": "These people changed my thousand francs."
+      },
+      { "accept": ["Aamadu yahay Labe jango."], "english": "Amadou will go to Labe tomorrow." },
+      { "accept": ["Mi yoɓii guluuji jowi."], "english": "I paid five thousand." }
+    ]
+  },
+  "make-up-your-mind": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ko ngal gertogal ɗoo faalaɗaa, kaa ko ngal ɗaa?"] },
+      { "accept": ["Ko nduu suudu ɗoo faalaɗaa, kaa ko nduu ɗaa?"] },
+      { "accept": ["Ko ndee leemunneere ɗoo faalaɗaa, kaa ko ndee ɗaa?"] },
+      { "accept": ["Ko kii laɓi ɗoo faalaɗaa, kaa ko kii ɗaa?"] },
+      { "accept": ["Ko oo gorko ɗoo faalaɗaa, kaa ko oo ɗaa?"] },
+      { "accept": ["Ko kun pootihun ɗoo faalaɗaa, kaa ko kun ɗaa?"] },
+      {
+        "accept": [
+          "Ko ndii buudi ɗoo faalaɗaa, kaa ko ndii ɗaa?",
+          "Ko oo buudi ɗoo faalaɗaa, kaa ko oo ɗaa?"
+        ]
+      },
+      { "accept": ["Ko koo maaro ɗoo faalaɗaa, kaa ko koo ɗaa?"] },
+      {
+        "accept": [
+          "Ko mban mbeewa ɗoo faalaɗaa, kaa ko mban ɗaa?",
+          "Ko mbaa mbeewa ɗoo faalaɗaa, kaa ko mbaa ɗaa?"
+        ]
+      },
+      { "accept": ["Ko ɗee paɗe ɗoo faalaɗaa, kaa ko ɗee ɗaa?"] },
+      { "accept": ["Ko oo oto ɗoo faalaɗaa, kaa ko oo ɗaa?"] },
+      { "accept": ["Ko ndee jullere ɗoo faalaɗaa, kaa ko ndee ɗaa?"] },
+      { "accept": ["Ko ngal bireediwal ɗoo faalaɗaa, kaa ko ngal ɗaa?"] },
+      { "accept": ["Ko koy ñaarihoy ɗoo faalaɗaa, kaa ko koy ɗaa?"] }
+    ]
+  },
+  "blast-from-the-past": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Mi yarii ɓiraaɗan."], "english": "I drank milk." },
+      {
+        "accept": ["Ɓe yahii ka esiraaɓe maɓɓe."],
+        "english": "They went to their in-laws’ place."
+      },
+      { "accept": ["O ñawlike lan kaalisi."], "english": "He lent me money." },
+      { "accept": ["Ɓe naɓaali ñiiri."], "english": "They didn’t take any rice." },
+      { "accept": ["Mi suɓike jiwo."], "english": "I chose a girl." }
+    ]
+  },
+  "back-to-the-future": {
+    "modes": ["exact"],
+    "answers": [
+      {
+        "accept": ["On yi’ay Portooɓe ka maakiti."],
+        "english": "You will see white people at the market."
+      },
+      { "accept": ["Mi yahay Mamou."], "english": "I will go to Mamou." },
+      {
+        "accept": ["Mi ittay kooƴe ka gaar watiir."],
+        "english": "I will eat breakfast at the taxi park."
+      },
+      { "accept": ["Men hiwrotaako ɓe."], "english": "We won’t greet them." },
+      { "accept": ["Mi piyete ka laawol."], "english": "I will be beaten on the road." },
+      { "accept": ["Ɓe faamay leson on."], "english": "They will understand the lesson." },
+      { "accept": ["Mi heɓataa basalle."], "english": "I won’t get any onions." },
+      { "accept": ["Mi yoɓay guluuji sappo."], "english": "I will pay ten thousand." },
+      { "accept": ["En haarataa."], "english": "We won’t get full." }
+    ]
+  },
+  "mixed-demonstratives": {
+    "modes": ["exact", "example"],
+    "answers": [
+      { "accept": ["ndee"] },
+      { "accept": ["no weli"] },
+      { "accept": ["ɓee"] },
+      { "accept": ["no labaa"] },
+      { "accept": ["kun"] },
+      { "accept": ["no ƴoƴi"] },
+      { "accept": ["ɗan"] },
+      { "accept": ["welaa"] },
+      { "accept": ["oo"] },
+      { "accept": ["no satti"] },
+      { "accept": ["oo"] },
+      { "accept": ["no moƴƴi"] },
+      { "accept": ["ndee"] },
+      { "accept": ["no foti"] },
+      { "accept": ["oo"] },
+      { "accept": ["no fanɗi"] },
+      { "accept": ["ngal"] },
+      { "accept": ["no sembi"] },
+      { "accept": ["ɗii"] },
+      { "accept": ["no foti"] },
+      { "accept": ["ngal"] },
+      { "accept": ["no tuuni"] }
+    ]
+  },
+  "no-you-didnt": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Mi yahaali hanki jemma."], "english": "I didn’t go last night." },
+      { "accept": ["O lootaaki ka caangol."], "english": "He didn’t bathe in the river." },
+      { "accept": ["En habbaaka hanki."], "english": "Nobody waited for us yesterday." },
+      { "accept": ["On luɓaaki mo laɓi kin."], "english": "You didn’t borrow the knife from him." },
+      { "accept": ["Mi faalaaka tamaati."], "english": "I don’t want tomatoes." },
+      { "accept": ["Mi haaraali."], "english": "I’m not full." },
+      { "accept": ["Kun paykun lootetaake."], "english": "That child won’t be washed." },
+      {
+        "accept": ["Buubakar waawataa Anglee.", "Buubakar waawaa Anglee."],
+        "english": "Boubacar can’t speak English."
+      },
+      { "accept": ["Ɓe waynaaki."], "english": "They didn’t say goodbye." },
+      {
+        "accept": ["Mi soodataa leppi ka luumo."],
+        "english": "I won’t buy cloth at the weekly market."
+      },
+      { "accept": ["Paɗe maa fotaa."], "english": "Your shoes aren’t pretty." },
+      { "accept": ["Ɓe jooɗotaako ka suudu."], "english": "They won’t stay in the house." },
+      { "accept": ["Ɗee leemunneeje welaa."], "english": "These oranges don’t taste good." },
+      { "accept": ["Mi hirtotaako ka makko."], "english": "I won’t eat dinner at his place." },
+      {
+        "accept": ["Mi yarataa ndiyan ka fulawa."],
+        "english": "I won’t drink the water in the countryside."
+      },
+      { "accept": ["Ndiyan soodetaake ka saare."], "english": "Water isn’t bought in town." }
+    ]
+  },
+  "yes-you-did": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Miɗo faalaa yahugol ka maakiti."], "english": "I want to go to the market." },
+      { "accept": ["Ɗun no moƴƴi."], "english": "That’s good." },
+      { "accept": ["Mi ñaamay teew."], "english": "I will eat meat." },
+      { "accept": ["O ñawlike lan mbuuɗi."], "english": "He lent me money." },
+      { "accept": ["Men yahii."], "english": "We went." },
+      { "accept": ["Miɗo yiɗi kobokobo."], "english": "I like eggplant." },
+      { "accept": ["Coggu maa ngun no satti."], "english": "Your price is high." },
+      { "accept": ["Ɓe cippoto ka oto."], "english": "They will get out of the car." },
+      { "accept": ["Mi yeeyay mban ngesa."], "english": "I will sell this field." },
+      { "accept": ["Mi faamii."], "english": "I understood." },
+      { "accept": ["Mi sooday ɗii liƴƴi."], "english": "I will buy these fish." },
+      {
+        "accept": ["Mi jooɗike takko makko.", "Miɗo jooɗii takko makko."],
+        "english": "I sat next to him."
+      },
+      { "accept": ["Miɗo waawi defude."], "english": "I can cook." },
+      { "accept": ["Mi yoɓay wuluure."], "english": "I will pay a thousand." }
+    ]
+  },
+  "alternate-progressive-form": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ɓe fijay woni."], "english": "They are playing." },
+      {
+        "accept": ["Mi ndaaray woni tun.", "Mi ndaaray tun woni."],
+        "english": "I am just looking."
+      },
+      { "accept": ["Ɓe yahay woni Kankalabe."], "english": "They are going to Kankalabe." },
+      { "accept": ["Mi landoto woni maa.", "Mi landoto woni ma."], "english": "I am asking you." },
+      { "accept": ["Men jannay woni ka lekkol."], "english": "We are teaching at the school." },
+      { "accept": ["O piyete woni."], "english": "He is being beaten." },
+      {
+        "accept": ["Mi hayloto woni tun.", "Mi hayloto tun woni."],
+        "english": "I am just strolling around."
+      },
+      {
+        "accept": ["Ɓe yeeyay woni mbeewa maɓɓe mban."],
+        "english": "They are selling their goat."
+      },
+      { "accept": ["Ɓe cippoto woni ka oto."], "english": "They are getting out of the car." },
+      { "accept": ["Mi suɓoto woni bagi."], "english": "I am choosing cloth." }
+    ]
+  },
+  "passive-sentences": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["O piyaama ka saare."], "english": "He was beaten in town." },
+      { "accept": ["Conci ɗin wuppete."], "english": "The clothes will be washed." },
+      { "accept": ["Ngee nagge yeeyete."], "english": "This cow will be sold." },
+      { "accept": ["Deftere maa wujjaaka."], "english": "Your book wasn’t stolen." },
+      { "accept": ["Boobo makko lootete."], "english": "Her baby will be washed." },
+      { "accept": ["Gujjo on nangaama."], "english": "The thief was caught." },
+      { "accept": ["Ndiyan ɗan ƴoogaaka taho."], "english": "The water hasn’t been drawn yet." },
+      { "accept": ["Ñiiri ndin defetaake."], "english": "The rice won’t be cooked." },
+      { "accept": ["Bagi on taƴete."], "english": "The cloth will be cut." }
+    ]
+  },
+  "write-your-own": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Susan: On jaraama. Tamaati on ko jelu?\nYeeyoowo: Sadaare nden ko teemeɗɗe jowi.\nSusan: Ee! No satti. Ɗuytanan seeɗa.\nYeeyoowo: Awa, ko jelu yoɓataa?\nSusan: Mi yoɓay teemeɗɗe tati.\nYeeyoowo: Ɗun ɗoo no fanɗi. Addu teemeɗɗe nayi.\nSusan: Awa. Hiɗon jogii cewɗi wuluure?\nYeeyoowo: Hii-hi, miɗo jogii. A jaraama, naani!"
+        ]
+      }
+    ]
+  }
+}

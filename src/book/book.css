@@ -337,6 +337,68 @@
     line-height: 1.1;
   }
 
+  /*
+    A field takes its size from a hidden copy of what is in it, which it covers. One with lines of its
+    own has them as a background, so that there is one under each line of writing.
+  */
+  .book-field,
+  .book-blank-field,
+  .book-drawing-field {
+    position: relative;
+    display: block;
+  }
+  .book-field {
+    --field-line: 2.25rem;
+    flex: 1;
+    min-width: 0;
+    padding: 0 0.25rem;
+    line-height: var(--field-line);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    background: conic-gradient(
+        at 2px calc(100% - 2px),
+        transparent 180deg,
+        var(--line) 180deg 270deg,
+        transparent 270deg
+      )
+      0 0 / 4px var(--field-line);
+  }
+  .book-blank-field,
+  .book-drawing-field {
+    min-width: 100%;
+    white-space: pre;
+  }
+  .book-drawing-field {
+    flex: none; /* longer answers run on past the line */
+    padding: 0 0.1em;
+    line-height: 1.15;
+  }
+  /* a gap can be no wider than its line, and past that the text scrolls */
+  .book-blank-field > span {
+    display: block;
+    overflow: hidden;
+  }
+  :is(.book-field, .book-blank-field, .book-drawing-field) > :is(input, textarea) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: inherit;
+    overflow: hidden;
+    resize: none;
+    border-radius: 0.25rem 0.25rem 0 0;
+    background: none;
+    outline: none;
+    font: inherit;
+    text-align: inherit;
+    overflow-wrap: inherit;
+    white-space: inherit;
+  }
+  /* A tint shows the place without a box around it, which the lines would run into. */
+  :is(.book-field, .book-blank-field, .book-drawing-field) > :is(input, textarea):focus {
+    background: color-mix(in srgb, var(--found) 35%, transparent);
+  }
+
   .book-disk {
     display: inline-flex;
     align-items: center;

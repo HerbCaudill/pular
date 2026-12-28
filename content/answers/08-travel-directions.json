@@ -1,0 +1,245 @@
+{
+  "comparisons-part-1": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": ["Kankan no ɓuri Kissidougou woɗɗude.", "Kissidougou no ɓuri Kankan woɗɗude."],
+        "english": "Kankan is farther than Kissidougou."
+      },
+      {
+        "accept": ["Umar no ɓuri Ali jangude.", "Ali no ɓuri Umar jangude."],
+        "english": "Oumar studies more than Ali."
+      },
+      {
+        "accept": ["Dalaba no ɓuri Mamou ɓuuɓude.", "Mamou no ɓuri Dalaba ɓuuɓude."],
+        "english": "Dalaba is colder than Mamou."
+      },
+      {
+        "accept": ["Banaana no ɓuri buudi welude.", "Buudi no ɓuri banaana welude."],
+        "english": "Bananas taste better than papayas."
+      },
+      {
+        "accept": ["Bob no ɓuri John waawude Pular.", "John no ɓuri Bob waawude Pular."],
+        "english": "Bob speaks Pular better than John."
+      },
+      {
+        "accept": ["Moto no ɓuri welo uuyude.", "Welo no ɓuri moto uuyude."],
+        "english": "A motorcycle goes faster than a bicycle."
+      },
+      {
+        "accept": ["Conakry no ɓuri Dakar wulude.", "Dakar no ɓuri Conakry wulude."],
+        "english": "Conakry is hotter than Dakar."
+      },
+      {
+        "accept": ["Kafe no ɓuri attaya haaɗude.", "Attaya no ɓuri kafe haaɗude."],
+        "english": "Coffee is more bitter than tea."
+      },
+      {
+        "accept": ["Leppi no ɓuri mbasan fotude.", "Mbasan no ɓuri leppi fotude."],
+        "english": "Hand-woven cloth is prettier than white cotton."
+      },
+      {
+        "accept": ["Pullo no ɓuri Sosoojo yeeyude.", "Sosoojo no ɓuri Pullo yeeyude."],
+        "english": "A Pullo sells more than a Soussou."
+      },
+      {
+        "accept": ["Alfa no ɓuri Bubakar gollude.", "Bubakar no ɓuri Alfa gollude."],
+        "english": "Alpha works more than Boubacar."
+      },
+      {
+        "accept": [
+          "Faransi no ɓuri Pular sattude ekitaade.",
+          "Pular no ɓuri Faransi sattude ekitaade."
+        ],
+        "english": "French is harder to learn than Pular."
+      },
+      {
+        "accept": ["Hiɗa ɓuri miñan maa waawude Anglee.", "Miñan maa no ɓuri ma waawude Anglee."],
+        "english": "You speak English better than your younger brother."
+      }
+    ]
+  },
+  "comparisons-part-2": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Miɗo ɓuri ma juutude."] },
+      {
+        "accept": [
+          "Ko hombo ɓuri sewude, Umar kaa Makan?",
+          "Ko hombo ɓuri sewude, Umar kaa ko Makan?",
+          "Ko hombo ɓuri sewude, ko Umar kaa ko Makan?"
+        ]
+      },
+      { "accept": ["Michael Jackson no ɓuri James Brown yimude?"] },
+      { "accept": ["Mike Tyson no ɓuri lan dolnude."] },
+      { "accept": ["Faatu no ɓuri jaaja maa labeede.", "Faatu no ɓuri miñan maa labeede."] },
+      { "accept": ["Ñaari no ɓuri bare yaawude.", "Ñaariiru no ɓuri bareeru yaawude."] },
+      {
+        "accept": [
+          "Oo oto ɗoo no ɓuri oo ɗaa yaawude.",
+          "Ngal otowal ɗoo no ɓuri ngal ɗaa yaawude."
+        ]
+      },
+      { "accept": ["Ko kanko ɓuri lekkolɓe an ɓen fow waawude Anglee."] }
+    ]
+  },
+  "taxi-park-essentials": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Ko oto hombo woni e yahude Kundaara?"] },
+      { "accept": ["Ko Pita mi yahata."] },
+      { "accept": ["Paasi Maali on ko jelu?", "Paasi on ko jelu haa Maali?"] },
+      { "accept": ["On siwaa yahude?", "En siwaa yahude?"] },
+      { "accept": ["Oto on heewi?", "Oto on heewii?"] },
+      { "accept": ["Mi yoɓay pilaasi tati; mahen.", "Mi yoɓay pilaasi tati; yahen."] }
+    ]
+  },
+  "fear-loathing-in-the-fuuta": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Mi suusataa ngol laawol."] },
+      { "accept": ["Wata ɓe hulu, bolle alaa ɗoo."] },
+      { "accept": ["Oo boobo no huli portooɓe.", "Oo boobo suusataa portooɓe."] },
+      { "accept": ["Himo huli wata hoore makko nden taƴe.", "Himo huli wata hoore makko taƴe."] },
+      { "accept": ["Paykun maa kun no huli reedu.", "Ɓiɗɗo maa no huli reedu."] },
+      { "accept": ["Mi suusataa taku."] },
+      { "accept": ["Miɗo huli ɓeyngu maa.", "Mi suusataa ɓeyngu maa."] },
+      { "accept": ["Wata a hulu, en heɓataa kasaara.", "Wata a hulu, men heɓataa kasaara."] },
+      { "accept": ["Miɗo huli wata o wujju kaalisi an.", "Miɗo huli wata o wujju kaalisi an on."] }
+    ]
+  },
+  "taxi-park-small-talk": {
+    "modes": ["example"],
+    "answers": [
+      { "accept": ["Mi neeɓataa. Mi artay Labe jango."] },
+      { "accept": ["O’o, mi andaa Pita."] },
+      { "accept": ["Hii-hi, mi yahay ton jango, si Alla jaɓi."] },
+      { "accept": ["Miɗo waawi Pular seeɗa tun."] },
+      { "accept": ["Hii-hi, mi gollii Amerik."] },
+      { "accept": ["O’o, pilaasi alaa!"] },
+      { "accept": ["O’o, mi maraa ɓeyngu."] }
+    ]
+  },
+  "giving-directions-part-1": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Jokku laawol Bindossi ngol. Si a hewtii Bindossi, jokku traawo on, yahu telen Dongol Tensira. Ado a hewtude ton, selir ka nano. Fello Luura no ton."
+        ]
+      },
+      {
+        "accept": [
+          "Rewu Dongol Danki, yahu haa Boowe. Ka Boowe, selir ka nano, yahu haa Maali. Ka Maali, selir ka ñaamo, jokku laawol Bindossi ngol. Ka Bindossi, selir ka nano, jokku ɗatal ngal. A reway Galan, a hewta Siligeme."
+        ]
+      }
+    ]
+  },
+  "incremental-infix": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["to assist"] },
+      { "accept": ["to quench one’s thirst"] },
+      { "accept": ["to finish off something already started"] },
+      { "accept": ["to think something over", "to reflect"] },
+      { "accept": ["to cut across"] },
+      null,
+      { "accept": ["to become"] }
+    ]
+  },
+  "fun-with-pronouns": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Hiɗa waawi Pular."] },
+      { "accept": ["A waawataa Pular."] },
+      { "accept": ["Meɗen waawi Pular."] },
+      { "accept": ["Men waawataa Pular."] },
+      { "accept": ["Hiɓe waawi Pular."] },
+      { "accept": ["Ɓe waawataa Pular."] },
+      { "accept": ["Hiɗen waawi Pular."] },
+      { "accept": ["En waawataa Pular."] },
+      { "accept": ["Hiɗon waawi Pular."] },
+      { "accept": ["On waawataa Pular."] },
+      { "accept": ["Himo waawi Pular."] },
+      { "accept": ["O waawataa Pular."] },
+      { "accept": ["Hiɗa faalaa yahude."] },
+      { "accept": ["A faalaaka yahude."] },
+      { "accept": ["Miɗo faalaa yahude."] },
+      { "accept": ["Mi faalaaka yahude."] },
+      { "accept": ["Meɗen faalaa yahude."] },
+      { "accept": ["Men faalaaka yahude."] },
+      { "accept": ["Hiɓe faalaa yahude."] },
+      { "accept": ["Ɓe faalaaka yahude."] },
+      { "accept": ["Hiɗen faalaa yahude."] },
+      { "accept": ["En faalaaka yahude."] },
+      { "accept": ["Hiɗon faalaa yahude."] },
+      { "accept": ["On faalaaka yahude."] }
+    ]
+  },
+  "translation-drill-duudugol": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Hiɗa ɗuuɗi golle.", "Golle maa ɗen no ɗuuɗi.", "Golle maa no ɗuuɗi."] },
+      { "accept": ["A ɗuuɗaa yahude ka lekkol.", "A ɗuuɗaa yaade ka lekkol."] },
+      { "accept": ["O ɗuuɗaa hakkil."] },
+      { "accept": ["Portooɓe no ɗuuɗi Conakry.", "Portooɓe no ɗuuɗi Konakiri."] }
+    ]
+  },
+  "giving-directions-part-2": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "Iwu ka galle Amerikenɓe, rewu takko pompi on, jokku ɗatal ngal. Lumbu caangol ngol. Si a hewtii ka laawol, selir ka ñaamo, yahu seeɗa, selir ka nano. Bicigui no ton."
+        ]
+      },
+      null
+    ]
+  },
+  "using-instruments": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": ["Mi yaaray Labe ngal otowal.", "Mi yaaray Labe otowal."],
+        "english": "I will go to Labe in this car."
+      },
+      {
+        "accept": ["Mi soodiray maafeeji ndii mbuuɗi.", "Mi soodiray maafeeji mbuuɗi."],
+        "english": "I will buy vegetables with this money."
+      },
+      {
+        "accept": ["O hootiri oo welo.", "O hootiri welo."],
+        "english": "He went home on this bicycle."
+      }
+    ]
+  },
+  "review-of-imperatives": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Wata a yahu ka maakiti."], "english": "Don’t go to the market." },
+      { "accept": ["Wata ɓe aru."], "english": "They shouldn’t come." },
+      {
+        "accept": ["Wata en yahu ka makko jango."],
+        "english": "Let’s not go to his place tomorrow."
+      },
+      { "accept": ["Cippee ka oto."], "english": "Get out of the car." },
+      { "accept": ["Wata a jonnu mo kaalisi on."], "english": "Don’t give him the money." },
+      { "accept": ["Yo ɓe okkor mo ndiyan."], "english": "They should give him water." },
+      { "accept": ["Wata on naɓoran Labe."], "english": "Don’t take me along to Labe." },
+      { "accept": ["Hawjen."], "english": "Let’s hurry." },
+      { "accept": ["Wata a fowto."], "english": "Don’t rest." }
+    ]
+  },
+  "another-way-to-give-instructions": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["A artiray e oto an on."], "english": "You will come back in my car." },
+      {
+        "accept": ["A adday mbuuɗi makko jango."],
+        "english": "You will bring his money tomorrow."
+      },
+      { "accept": ["A jooɗoto takko jiwo an on."], "english": "You will sit next to my girl." },
+      { "accept": ["A lootay suudu ndun fow."], "english": "You will wash the whole house." }
+    ]
+  }
+}

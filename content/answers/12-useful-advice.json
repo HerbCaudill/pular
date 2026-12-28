@@ -1,0 +1,142 @@
+{
+  "dont-get-short-with-me": {
+    "modes": ["exact"],
+    "answers": [
+      { "accept": ["Ka Usmani woni?"], "english": "Where is Ousmane?" },
+      { "accept": ["Ko wi’unoɗaa?"], "english": "What did you say?" },
+      { "accept": ["Ko wonuɗaa e ñaamude?"], "english": "What are you eating?" },
+      {
+        "accept": [
+          "Ko haɗunoɗaa halande lan?",
+          "Ko haɗi a halanaali lan?",
+          "Ko haɗunoɗaa halanude lan?"
+        ],
+        "english": "Why didn’t you tell me?"
+      },
+      { "accept": ["Ka iwruɗaa?"], "english": "Where are you coming from?" }
+    ]
+  },
+  "review-strange-plurals": {
+    "modes": ["compare", "exact"],
+    "answers": [
+      { "accept": ["wife"] },
+      { "accept": ["ɓeynguuli"] },
+      { "accept": ["river", "stream"] },
+      { "accept": ["canɗi"] },
+      { "accept": ["chick"] },
+      { "accept": ["cofoy"] },
+      { "accept": ["path", "trail"] },
+      { "accept": ["ɗate"] },
+      { "accept": ["cooking pot", "pot"] },
+      { "accept": ["payane"] },
+      { "accept": ["hill", "mountain"] },
+      { "accept": ["pelle"] },
+      { "accept": ["rock"] },
+      { "accept": ["pete"] },
+      { "accept": ["family compound", "compound"] },
+      { "accept": ["galleeji"] },
+      { "accept": ["friend"] },
+      { "accept": ["yiɓɓe"] },
+      { "accept": ["thief"] },
+      { "accept": ["wuyɓe"] },
+      { "accept": ["leaf", "leaves"] },
+      { "accept": ["kaaki"] },
+      { "accept": ["village"] },
+      { "accept": ["koɗooli"] },
+      { "accept": ["sword", "saber"] },
+      { "accept": ["kaafaaje"] },
+      { "accept": ["guest", "stranger"] },
+      { "accept": ["hoɓɓe"] },
+      { "accept": ["road", "path", "way"] },
+      { "accept": ["laawi"] },
+      { "accept": ["chief"] },
+      { "accept": ["lamɓe"] },
+      { "accept": ["month", "moon"] },
+      { "accept": ["lebbi"] },
+      { "accept": ["goat"] },
+      { "accept": ["be’i"] },
+      { "accept": ["snake"] },
+      { "accept": ["bolle"] },
+      { "accept": ["field"] },
+      { "accept": ["gese"] },
+      { "accept": ["ear"] },
+      { "accept": ["noppi"] },
+      { "accept": ["town"] },
+      { "accept": ["ca’e"] },
+      { "accept": ["house", "room", "hut"] },
+      { "accept": ["cuuɗi"] },
+      { "accept": ["hole"] },
+      { "accept": ["budde"] },
+      { "accept": ["week"] },
+      { "accept": ["jonte"] }
+    ]
+  },
+  "obligations": {
+    "modes": ["compare"],
+    "answers": [
+      {
+        "accept": [
+          "A haanaano wi’ude ɗun.",
+          "A haanaano haalude ɗun.",
+          "A fotaano wi’ude ɗun.",
+          "A haanaano innude ɗun."
+        ]
+      },
+      {
+        "accept": [
+          "Woo hiɗen haani aawude kaaba jooni.",
+          "Woo hiɗen haani tutude kaaba jooni.",
+          "Woo meɗen haani aawude kaaba jooni."
+        ]
+      },
+      {
+        "accept": [
+          "Hiɗa haanunoo haalande lan.",
+          "Hiɗa fotunoo haalande lan.",
+          "Hiɗa haanunoo yewtidude e an."
+        ]
+      },
+      { "accept": ["Mi faalaama ñaamude.", "Bee mi ñaama.", "Maa mi ñaama."] },
+      {
+        "accept": [
+          "Himo haanunoo yaade Conakry.",
+          "Himo haanunoo yahude Conakry.",
+          "Himo fotunoo yaade Conakry."
+        ]
+      },
+      { "accept": ["Hiɗa foti yoɓude mo.", "Hiɗa haani yoɓude mo."] },
+      {
+        "accept": [
+          "Gorko haanaa piyude ɓeyngu mun.",
+          "Gorko haanaa piyude ɓeyngu makko.",
+          "Gorko fotaa piyude ɓeyngu mun."
+        ]
+      }
+    ]
+  },
+  "translation-drill": {
+    "modes": ["compare"],
+    "answers": [
+      { "accept": ["Haray ko hendu.", "Haray ko hendu ndun."] },
+      { "accept": ["Si a artii, haray mi yahii.", "Tuma artuɗaa, haray mi yahii."] },
+      {
+        "accept": [
+          "Mi yahii Labe, hara mi rewaali Yamberen.",
+          "Mi yahi Labe hara mi rewaali Yamberen."
+        ]
+      },
+      { "accept": ["Si a yahaano, harayno himo monii.", "Si a yahaano, o monotono."] },
+      { "accept": ["O rewii, hara o hiwraaki lan.", "O rewi hara o hiwraaki lan."] },
+      { "accept": ["Haray a waawataa."] },
+      { "accept": ["Haray himo ka lekkol."] },
+      { "accept": ["O soodii ɗun, hara o haaldaali e an.", "O soodi ɗun hara o haaldaali e an."] },
+      {
+        "accept": [
+          "O yahii Fougou, hara himo rondii haɓɓere.",
+          "O yahi Fougou hara himo rondii haɓɓere."
+        ]
+      },
+      { "accept": ["A yahii, hara a waynaaki.", "A yahi hara a waynaaki."] }
+    ]
+  }
+}
