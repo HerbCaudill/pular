@@ -13,7 +13,7 @@ export function MarginNote(
   return (
     <aside className="book-margin">
       {note.title && (
-        <p className="mb-4 font-serif text-xl">
+        <p className="book-serif-title mb-4 font-serif text-xl">
           <InlineText source={note.title} />
         </p>
       )}

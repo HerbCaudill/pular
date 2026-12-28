@@ -17,6 +17,11 @@
     overflow-wrap: break-word;
   }
 
+  /* Headings in the serif are set a little tight. */
+  .book :is(h1, h4:not(.book-ruled), .book-serif-title) {
+    letter-spacing: -0.015em;
+  }
+
   /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
   .book :is(p, li, td, dd, figcaption, h4) > b,
   .book :is(i, span) > b {
