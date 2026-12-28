@@ -8,9 +8,17 @@ export function GrammarTable(
   /** What to show. */
   { block, path }: Props,
 ) {
+  // forms joined by braces are a list, not a grid, so they take no lines
+  const braced =
+    !block.rows.some(row => row.some(isHeading)) && block.rows.some(row => row.some(isBrace))
   return (
     <div data-sideways className="my-6 overflow-x-auto">
-      <table className="border-foreground font-condensed border-y-2 text-base leading-snug">
+      <table
+        className={cn(
+          "font-condensed text-base leading-snug",
+          !braced && "border-foreground border-y-2",
+        )}
+      >
         {block.title && (
           <caption className="pb-2 text-left font-sans text-sm font-bold">
             <InlineText source={block.title} />
@@ -25,7 +33,9 @@ export function GrammarTable(
                   cell={cell}
                   className={cn(
                     isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
-                    "border-border border py-1.5",
+                    braced ? "py-0.5" : "border-border border py-1.5",
+                    // a row with a brace of its own starts a new group
+                    braced && index > 0 && row.some(isBrace) && "pt-4",
                   )}
                 />
               ))}

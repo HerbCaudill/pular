@@ -21,6 +21,15 @@ for (const { path, heading, neighbor } of [
     )
   })
 
+test("draws no lines around forms joined by braces", async ({ page }) => {
+  await page.goto("/family")
+  const table = page.getByRole("table").filter({ hasText: "our father" })
+  const borders = await table.evaluate(node =>
+    [node, ...node.querySelectorAll("td")].map(element => getComputedStyle(element).borderWidth),
+  )
+  expect(new Set(borders)).toEqual(new Set(["0px"]))
+})
+
 /** Where the last line of a cell's text ends. */
 const textBottom = (
   /** A table cell. */
