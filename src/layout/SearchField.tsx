@@ -20,7 +20,7 @@ export function SearchField(
     })
 
   return (
-    <search className="relative min-w-0 flex-1 md:max-w-md">
+    <search className="relative ml-auto min-w-0 flex-1 md:max-w-md">
       <IconSearch className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2" />
       <input
         ref={inputRef}

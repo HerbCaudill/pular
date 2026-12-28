@@ -54,7 +54,7 @@ export function App(
           </span>
         </Link>
         <SearchField inputRef={input} />
-        <div className="ml-auto hidden items-center gap-1 md:flex">
+        <div className="hidden items-center gap-1 md:flex">
           {pdfs.map(({ paper, href }) => (
             <a
               key={paper}
