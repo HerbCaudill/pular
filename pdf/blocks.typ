@@ -168,6 +168,10 @@
 #let is-brace(nodes) = nodes.len() == 1 and nodes.at(0) in ("{", "}")
 #let brace(nodes) = text(font: serif, size: 22pt, baseline: -1pt, nodes.at(0))
 
+/// The lines of one entry in a word or phrase list sit closer together than two entries do.
+#let entry-leading = .4em
+#let entry-gap = 8pt
+
 /// The space between two rows of examples.
 #let examples-gap = 6.4pt
 
@@ -385,7 +389,7 @@
   }
 })
 
-#let unit(body, sticky: false, notes: (), gap: 6.2pt) = (
+#let unit(body, sticky: false, notes: (), gap: entry-gap) = (
   body: block(width: 100%, inset: (bottom: gap), body),
   sticky: sticky,
   notes: notes,
@@ -404,7 +408,7 @@
     ..row
       .enumerate()
       .map(((index, cell)) => {
-        set par(leading: .5em)
+        set par(leading: entry-leading)
         if head { condensed(size: 7.6pt, weight: 700, label-capitals(inline(cell, voice: "condensed"))) } else if (
           item.columns.at(index) == "pular"
         ) { condensed(size: 9pt, weight: 700, inline(cell, voice: "condensed")) } else {
@@ -415,15 +419,15 @@
   let units = ()
   if "head" in item { units.push(unit(cells(item.head, head: true), sticky: true)) }
   let rows = vocabulary-rows(item)
-  units + rows.enumerate().map(((index, row)) => unit(cells(row), gap: if index == rows.len() - 1 { 16pt } else { 6.2pt }))
+  units + rows.enumerate().map(((index, row)) => unit(cells(row), gap: if index == rows.len() - 1 { 16pt } else { entry-gap }))
 }
 
 #let phrase-units(item) = {
   item
   .rows
   .enumerate()
-  .map(((index, (pular, english))) => unit(gap: if index == item.rows.len() - 1 { 16pt } else { 7pt }, {
-    set par(leading: .5em)
+  .map(((index, (pular, english))) => unit(gap: if index == item.rows.len() - 1 { 16pt } else { entry-gap }, {
+    set par(leading: entry-leading)
     condensed(size: 9pt, weight: 700, inline(pular, voice: "condensed"))
     linebreak()
     condensed(size: 9pt, weight: 300, style: "italic", inline(english, voice: "condensed"))
