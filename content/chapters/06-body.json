@@ -763,7 +763,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -775,7 +775,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -911,7 +911,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text",
                 "rowspan": 2
               },
@@ -921,7 +921,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text",
                 "rowspan": 2
               },
@@ -1054,7 +1054,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -1066,7 +1066,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -1202,7 +1202,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text",
                 "rowspan": 2
               },
@@ -1212,7 +1212,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text",
                 "rowspan": 2
               },
@@ -1258,11 +1258,11 @@
               "What hurts you?<br/>My stomach hurts me."
             ],
             [
-              "Ko honto hirt<b>otoɗaa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>oto</b>.",
+              "Ko honto hirt<b>otoɗaa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>otoo</b>.",
               "Where will you eat supper?<br/>I’ll eat supper at Cerno Aliu’s."
             ],
             [
-              "Ko honno inn<b>eteɗaa</b>?<br/>Ko Mamadu Aliu mi inn<b>ete</b>.",
+              "Ko honno inn<b>eteɗaa</b>?<br/>Ko Mamadu Aliu mi inn<b>etee</b>.",
               "What are you called?<br/>I am called Mamadu Aliu."
             ]
           ]
@@ -1328,7 +1328,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Wonaa Aliu mi innete.",
+              "pular": "Wonaa Aliu mi innetee.",
               "english": "My name isn’t Aliu."
             },
             {
@@ -1458,11 +1458,11 @@
                 "shade": true
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text"
               },
               {
-                "text": "-o<br/>-oɗen<br/>-oɗee",
+                "text": "-o<br/>-oɗen<br/>-ee",
                 "kind": "text"
               }
             ],
@@ -1485,7 +1485,7 @@
                 "shade": true
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text"
               },
               {
@@ -1758,7 +1758,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ka buruure mi hayloto.",
+                  "prompt": "Ko ka buruure mi haylotoo.",
                   "answers": [""]
                 },
                 {
@@ -1766,7 +1766,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko koto makko piyete.",
+                  "prompt": "Ko koto makko piyetee.",
                   "answers": [""]
                 },
                 {
@@ -1819,7 +1819,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honto mi jooɗoto?",
+                  "prompt": "Ko honto mi jooɗotoo?",
                   "answers": [""]
                 },
                 {

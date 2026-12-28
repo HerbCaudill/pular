@@ -371,7 +371,7 @@
                 "shade": true
               },
               {
-                "text": "-o<br/>-oɗen<br/>-oɗee",
+                "text": "-o<br/>-oɗen<br/>-ee",
                 "kind": "text"
               }
             ],
@@ -1757,7 +1757,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ɓeyngu an woni jannoowo anglee.",
+                  "prompt": "Ko ɓeyngu an woni jannoowo Anglee.",
                   "answers": [""]
                 },
                 {

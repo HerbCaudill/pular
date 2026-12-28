@@ -218,7 +218,7 @@
             ["Hiɗon mari pompiteeri?", "Do you have potatoes?"],
             ["Mi maraa pompiteeri.", "I don’t have potatoes."],
             ["Miɗo mari pompiteeri.", "I do have potatoes."],
-            ["Ko honto mi heɓoto farin?", "Where could I get flour?"]
+            ["Ko honto mi heɓotoo farin?", "Where could I get flour?"]
           ]
         }
       ]
@@ -393,11 +393,11 @@
                 "shade": true
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text"
               },
               {
-                "text": "-o<br/>-oɗen<br/>-oɗee",
+                "text": "-o<br/>-oɗen<br/>-ee",
                 "kind": "text"
               }
             ],
@@ -434,7 +434,7 @@
                 "shade": true
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text"
               },
               {
@@ -1079,7 +1079,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko kamɓe jooɗoto e ɗee julle.",
+                  "prompt": "Ko kamɓe jooɗotoo e ɗee julle.",
                   "answers": [""]
                 },
                 {
@@ -1087,7 +1087,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko Aamadu ñawloto lan kaalisi seeɗa.",
+                  "prompt": "Ko Aamadu ñawlotoo lan kaalisi seeɗa.",
                   "answers": [""]
                 },
                 {
@@ -1249,7 +1249,7 @@
                 ["", "bagi", ""],
                 ["", "yeeyoowo", ""],
                 ["", "wudere", ""],
-                ["", "siyooru", ""],
+                ["", "siyon", ""],
                 ["", "gertogal", ""],
                 ["", "leppi", ""],
                 ["", "gatal", ""]
@@ -1299,7 +1299,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Buubakar no waawi Angele.",
+                  "prompt": "Buubakar no waawi Anglee.",
                   "answers": [""]
                 },
                 {

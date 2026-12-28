@@ -1289,31 +1289,31 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Cerno, ko kotiraaɓe njelo mari?",
+                  "prompt": "Cerno, ko kotiraaɓe njelo o mari?",
                   "answers": ["Ko kotiraawo gooto o mari."]
                 },
                 {
-                  "prompt": "Mamadu, ko rewɓe njelo mari?",
+                  "prompt": "Mamadu, ko rewɓe njelo o mari?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Aysata, ko ɓiɓɓe njelo mari?",
+                  "prompt": "Aysata, ko ɓiɓɓe njelo o mari?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mamadu, ko ɓiɓɓe njelo mari?",
+                  "prompt": "Mamadu, ko ɓiɓɓe njelo o mari?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Issa, ko rewɓe njelo mari?",
+                  "prompt": "Issa, ko rewɓe njelo o mari?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Hawa, ko miññiraaɓe njelo mari?",
+                  "prompt": "Hawa, ko miññiraaɓe njelo o mari?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Cerno, ko baabagotooɓe njelo mari?",
+                  "prompt": "Cerno, ko baabagotooɓe njelo o mari?",
                   "answers": [""]
                 }
               ]

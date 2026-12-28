@@ -320,7 +320,7 @@
                 "shade": true
               },
               {
-                "text": "-oto",
+                "text": "-otoo",
                 "kind": "text",
                 "shade": true
               },
@@ -330,7 +330,7 @@
                 "shade": true
               },
               {
-                "text": "-ataako",
+                "text": "-otaako",
                 "kind": "text",
                 "shade": true
               },
@@ -378,7 +378,7 @@
                 "kind": "text"
               },
               {
-                "text": "-ete",
+                "text": "-etee",
                 "kind": "text"
               },
               {
@@ -386,7 +386,7 @@
                 "kind": "text"
               },
               {
-                "text": "-ataake",
+                "text": "-etaake",
                 "kind": "text"
               },
               {
@@ -476,7 +476,7 @@
                 "shade": true
               },
               {
-                "text": "-inooke",
+                "text": "-inoke",
                 "kind": "text",
                 "shade": true
               },
@@ -512,7 +512,7 @@
                 "shade": true
               },
               {
-                "text": "-atanooko",
+                "text": "-otanooko",
                 "kind": "text",
                 "shade": true
               }
@@ -556,7 +556,7 @@
                 "kind": "text"
               },
               {
-                "text": "-atanooke",
+                "text": "-etanooke",
                 "kind": "text"
               }
             ]
@@ -1003,7 +1003,7 @@
                 "shade": true
               },
               {
-                "text": "<b>o</b> loot<b>ataako</b><br/><i>she won’t wash herself</i>",
+                "text": "<b>o</b> loot<b>otaako</b><br/><i>she won’t wash herself</i>",
                 "kind": "example",
                 "shade": true
               },
@@ -1170,7 +1170,7 @@
                 "kind": "example"
               },
               {
-                "text": "<b>o</b> loot<b>inooke</b><br/><i>she had washed herself</i>",
+                "text": "<b>o</b> loot<b>inoke</b><br/><i>she had washed herself</i>",
                 "kind": "example"
               },
               {
@@ -1366,7 +1366,7 @@
                 "shade": true
               },
               {
-                "text": "<b>o</b> loot<b>atanooko</b><br/><i>she wasn’t washing herself</i><br/><i>she wasn’t going to wash herself</i><br/><i>she used not to wash herself</i><br/><i>she wouldn’t have washed herself</i>",
+                "text": "<b>o</b> loot<b>otanooko</b><br/><i>she wasn’t washing herself</i><br/><i>she wasn’t going to wash herself</i><br/><i>she used not to wash herself</i><br/><i>she wouldn’t have washed herself</i>",
                 "kind": "example",
                 "shade": true
               },
@@ -1644,12 +1644,12 @@
                 "shade": true
               },
               {
-                "text": "o ɗaan<b>ataako</b><br/><i>she won’t sleep</i><br/><i>she is not falling asleep</i>",
+                "text": "o ɗaan<b>otaako</b><br/><i>she won’t sleep</i><br/><i>she is not falling asleep</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "o weel<b>ataake</b><br/><i>he won’t be hungry</i><br/><i>he won’t become hungry</i>",
+                "text": "o weel<b>etaake</b><br/><i>he won’t be hungry</i><br/><i>he won’t become hungry</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -1759,15 +1759,15 @@
                 "kind": "thin"
               },
               {
-                "text": "o semb<b>uno</b><br/><i>he had become fat</i>",
+                "text": "o semb<b>iino</b><br/><i>he had become fat</i>",
                 "kind": "example"
               },
               {
-                "text": "o ɗaan<b>ino</b><br/><i>she had slept</i>",
+                "text": "o ɗaan<b>inoke</b><br/><i>she had slept</i>",
                 "kind": "example"
               },
               {
-                "text": "o weel<b>ano</b><br/><i>he had become hungry</i>",
+                "text": "o weel<b>anooma</b><br/><i>he had become hungry</i>",
                 "kind": "example"
               }
             ],
@@ -1865,12 +1865,12 @@
                 "shade": true
               },
               {
-                "text": "o ɗaan<b>otonoo</b><br/><i>she was going to sleep</i><br/><i>she would have fallen asleep</i>",
+                "text": "o ɗaan<b>otono</b><br/><i>she was going to sleep</i><br/><i>she would have fallen asleep</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "o weel<b>etenoo</b><br/><i>he was going to get hungry</i><br/><i>he would have gotten hungry</i>",
+                "text": "o weel<b>eteno</b><br/><i>he was going to get hungry</i><br/><i>he would have gotten hungry</i>",
                 "kind": "example",
                 "shade": true
               }

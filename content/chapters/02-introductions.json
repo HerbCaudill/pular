@@ -551,7 +551,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Awa, mi salataako.",
+                  "pular": "Awa, mi salotaako.",
                   "english": "OK, that’s fine."
                 },
                 {
@@ -654,7 +654,7 @@
                   ]
                 },
                 {
-                  "prompt": "Kanko, ko o jannoowo Angle?",
+                  "prompt": "Kanko, ko o jannoowo Anglee?",
                   "answers": [
                     {
                       "label": "yes:",
@@ -896,13 +896,13 @@
               "type": "matching",
               "columns": ["mark", "prompt", "match"],
               "rows": [
-                ["g", "Ko Lynne mi innete. Ko honno inneteɗaa?", "Ko Diallo mi yettete."],
+                ["g", "Ko Lynne mi innetee. Ko honno inneteɗaa?", "Ko Diallo mi yettetee."],
                 ["", "Tanaa alaa?", "O’o, ko mi tutoowo leɗɗe."],
                 ["", "An ko a jannoowo?", "O’o, ko mi Maninkaajo."],
                 ["", "A jombaama?", "O’o, mi jombaaka taho."],
                 ["", "Ko a Pullo?", "Ko mo mi Labe."],
                 ["", "Ko Faransi iwuɗaa?", "Hii-hi, mi jombii."],
-                ["", "Ko honno yetteteɗaa?", "Ko Saliu mi innete."],
+                ["", "Ko honno yetteteɗaa?", "Ko Saliu mi innetee."],
                 ["", "No marsude?", "Hii-hi, ko Faransi mi iwi."],
                 ["", "Ko mo a honto?", "Seeɗa."],
                 ["", "A jombii?", "Jam tun."]

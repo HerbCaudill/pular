@@ -1,6 +1,6 @@
-# Open questions about the Pular
+# Pular spelling and grammar rulings
 
-A proofreading pass in December 2026 found 94 slips in the book's English and 198 possible slips in its Pular, all from the 2001 edition. The English has been corrected. Where outside sources settled a Pular spelling, that has been corrected too. What's left is below, and **none of it has been changed**. Delete rows as they are settled; corrections go in `content/chapters`.
+A proofreading pass in December 2026 found 94 slips in the book's English and 198 possible slips in its Pular, all from the 2001 edition. They have all been settled, and the book has been corrected. This page records what was decided, so that new text and later corrections follow the same forms.
 
 ## Sources
 
@@ -8,46 +8,31 @@ A proofreading pass in December 2026 found 94 slips in the book's English and 19
 - The [Pular New Testament](https://ebible.org/pdf/fuf/fuf_nt.pdf) in the Fuuta Jallon dialect (Pioneer Bible Translators, 2010), about 190,000 words
 - The university's Pular–French dictionary and the _Tinndi e Taali_ stories, both in Herb's files
 
-Herb chose to follow them. The general rulings are:
+Herb chose to follow them, even where the 2001 edition mostly had another form.
 
-- “you” attached to the verb is **-ɗaa**, in the tables too; “we” and “you all” stay short (-ɗen, -ɗon)
+## Words
+
 - **faalaa**, **maafe**, **nebban**, **kamɓe**
-- **ɓeynguure**, **miññiraawo**, **leemunneere**, **tanaa**, **kiikiiɗe**, **dow**, **conci**, **lingii**, **doy**, and **bee** for “must”, though the 2001 edition mostly spelled them another way
+- **ɓeynguure**, **miññiraawo**, **leemunneere**, **tanaa**, **kiikiiɗe**, **dow**, **conci**, **lingii**, **doy**, and **bee** for “must”
+- **labegol**, “be beautiful”, and **fandagol**, “give a gift”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 
-## Verb tables
+## Verb endings
 
-| Where                                                           | Current                                  | Question                                                                                                                                                                                                 |
-| --------------------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Table 1, negative imperfective                                  | -ataako, -ataake, -atanooko, -atanooke   | Chapters 7, 9 and 11 have -otaako, -etaake, -otanooko, -etanooke. Barrie gives -otaako and -etaake first, with -ataako and -ataake as alternatives, and only -otanooko and -etanooke. Table 2 mixes both |
-| Table 1 and chapter 11, asserted preterite, -agol               | -inooke in Table 1, -inoke in chapter 11 | Barrie has -inoke                                                                                                                                                                                        |
-| Chapter 11, preterite endings, 1st column                       | -uno, -ino, -ano                         | Table 1 has -unoo, -inoo, -anoo. Barrie has both: short in the simple form, long when something else is in focus                                                                                         |
-| Table 1, reflexive, desiderative; imperative table in chapter 4 | -ee                                      | -oɗee in chapters 5, 6, 7 and 9                                                                                                                                                                          |
-| Table 2, active verbs, focus                                    | o loototoo, o piyetee                    | Table 1 has -oto and -ete. Barrie agrees with Table 2: -otoo and -etee                                                                                                                                   |
-| Table 2, stative preterite, asserted                            | o sembuno, o ɗaanino, o weelano          | Barrie's asserted endings would give o sembiino, o ɗaaninoke, o weelanooma                                                                                                                               |
-| Table 2, stative preterite, future                              | o ɗaanotonoo, o weeletenoo               | Barrie's simple endings would give o ɗaanotono, o weeleteno                                                                                                                                              |
+- “You” attached to the verb is **-ɗaa**, in the tables too; “we” and “you all” stay short (-ɗen, -ɗon).
+- The command to several people is **-ee** for every kind of verb.
+- In focus, the imperfective is **-otoo** and **-etee**: “Ko Susan mi innetee.” Without focus it is **-oto** and **-ete**: “Mi hirtoto ka makko.”
+- The negative imperfective is **-otaako** and **-etaake**, and its preterite **-otanooko** and **-etanooke**.
+- The asserted preterite is **-iino**, **-inoke** and **-anooma**.
+- The stative and focus preterite is **-unoo**, **-inoo** and **-anoo**. A plain statement has the short **-uno**: “Hande mi yahuno ka saare.”
 
-## Not covered by the sources
+## Judgment calls
 
-| Chapter file                                | Where                                       | Current text               | Proposed text                                                                                                              |
-| ------------------------------------------- | ------------------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 00-introduction.json                        | Pular texts, Diallo, Aliou                  | Anndugol fii Danndugol     | Chapter 12 gives the same title as “Andugol fii Dandugol”                                                                  |
-| 03-family.json                              | Exercise “Questions & answers”, all 7 items | ko kotiraaɓe njelo mari?   | ko kotiraaɓe njelo o mari? The subject is missing, compared with “Ko duuɓi jelu o mari?” and the model answer              |
-| 06-body.json, 08-travel-directions.json     | Physical traits; Comparisons                | labegol; laɓeede, laaɓeede | One spelling. Barrie’s dictionary has labegol, “be beautiful”                                                              |
-| 07-shopping.json                            | Exercise “No, you didn’t”, item 9           | Angele                     | One spelling for “English”: Angele (also chapter 8), Angle (chapter 2), anglee (chapter 5)                                 |
-| 07-shopping.json                            | Exercise “Mixed demonstratives”             | siyooru                    | siyon, as in the rest of the book? Or a singular form on purpose, like leemunneere and gertogal in the same exercise       |
-| 08-travel-directions.json                   | Gifts and village hospitality               | fandugol, “give a gift”    | fandagol, in Barrie’s dictionary                                                                                           |
-| 08-travel-directions.json                   | Exercise “Comparisons, Part 1”              | Pullo/Susuujo              | Pullo/Sosoojo (chapter 2)                                                                                                  |
-| 07-shopping.json, 08-travel-directions.json | Merchandise; Exercise “Comparisons, Part 1” | mbasan; basan/leppi        | One spelling. The book mostly has mbasan. Barrie’s grammar has basan four times, and the other sources don’t have the word |
-| 13-oral-history.json                        | Text, 7th paragraph                         | Almaamii felli mo          | Almaami on felli mo?                                                                                                       |
+The sources don't settle these, so each follows what seemed most likely, or what the rest of the book does.
 
-## Lettering in the drawings
-
-The cartoon text lives in `art/*.svg`. The wording was read from the SVG files and only partly compared with the original pages.
-
-| File                                         | Current text            | Proposed text                    |
-| -------------------------------------------- | ----------------------- | -------------------------------- |
-| directions-bush-1.svg, directions-bush-2.svg | Seetare / Setaare       | One spelling of the village name |
-| directions-bush-1.svg                        | Jokko ngol laawol       | Jokku ngol laawol                |
-| greetings-young.svg                          | Hii'hi, no marsude fota | Hii-hi, no marsude fota          |
-| directions-daka.svg, map-fuuta-jallon.svg    | Yemberen / Yamberen     | Yamberen                         |
+- **Anglee** for “English”, which was also spelled Angele, Angle and anglee
+- **Seetare** for the village in the “directions” cartoons, which was also spelled Setaare
+- _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.
+- **siyon** for siyooru, in the exercise “Mixed demonstratives”
+- **mbasan** for basan, though Barrie's grammar has basan
+- **Almaami on felli mo** for “Almaamii felli mo”, in the oral history

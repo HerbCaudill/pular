@@ -237,8 +237,8 @@
         {
           "type": "phrases",
           "rows": [
-            ["Ko honno ɗun innete e Pular?", "What’s this called in Pular?"],
-            ["Ko honno “livre” innete e Pular?", "How do you say “book” in Pular?"],
+            ["Ko honno ɗun innetee e Pular?", "What’s this called in Pular?"],
+            ["Ko honno “livre” innetee e Pular?", "How do you say “book” in Pular?"],
             ["Ko honɗun woni “fijugol”?", "What does “fijugol” mean?"],
             ["Haliree doy.", "Speak slowly."],
             ["Fillitee.", "Please repeat."]

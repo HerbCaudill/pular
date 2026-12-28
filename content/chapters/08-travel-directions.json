@@ -634,7 +634,7 @@
               "A taxi is <b>more expensive</b> than a bus."
             ],
             [
-              "Lagine no <b>ɓuri</b> Senegal <b>laaɓeede</b>.",
+              "Lagine no <b>ɓuri</b> Senegal <b>labeede</b>.",
               "Guinea is <b>more beautiful</b> than Senegal."
             ],
             ["Sellu no <b>ɓuri</b> Aliu <b>kaanude</b>.", "Cellou is <b>uglier</b> than Aliou."]
@@ -668,7 +668,7 @@
           "columns": ["pular", "english"],
           "rows": [
             [
-              "Ko an <b>ɓuri</b> stajeerɓe ɓen <b>fow laɓeede</b>.",
+              "Ko an <b>ɓuri</b> stajeerɓe ɓen <b>fow labeede</b>.",
               "You are the <b>prettiest</b> trainee.<br/>(literally, “You are prettier than all the trainees.”)"
             ]
           ]
@@ -762,11 +762,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "basan/leppi; fotugol",
+                  "prompt": "mbasan/leppi; fotugol",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Pullo/Susuujo; yeeyugol",
+                  "prompt": "Pullo/Sosoojo; yeeyugol",
                   "answers": [""]
                 },
                 {
@@ -778,7 +778,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "an/miñan maa; waawugol Angele",
+                  "prompt": "an/miñan maa; waawugol Anglee",
                   "answers": [""]
                 }
               ]
@@ -1196,7 +1196,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandugol</b>; the gift is <b>fandaare nden</b>)."
+                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandagol</b>; the gift is <b>fandaare nden</b>)."
                 },
                 {
                   "type": "phrase",
