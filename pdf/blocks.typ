@@ -1,6 +1,7 @@
 // How each kind of block in a chapter is laid out.
 
 #import "text.typ": *
+#import "rules.typ": *
 #import "marginalia/lib.typ" as marginalia
 
 #let book = json("/pdf/.build/book.json")
@@ -78,14 +79,14 @@
   shift: true,
   keep-order: true,
   alignment: "top",
-  text-style: (font: sans, stretch: 75%, size: 8.6pt, fill: ink),
-  par-style: (leading: .58em, spacing: .85em),
+  text-style: (font: sans, stretch: 75%, weight: 300, size: 7.8pt, fill: ink),
+  par-style: (leading: .66em, spacing: .95em),
   body,
 )
 
-/// A margin note's own title.
+/// A margin note's own title, in capitals one size up from its label.
 #let note-heading(nodes, target: none) = {
-  ruled-title(inline(nodes, voice: "condensed"), size: 8pt, above: 10pt, below: 7pt)
+  ruled-title(label-capitals(tracking: .025em, inline(nodes, voice: "condensed")), size: 8.4pt, above: 10pt, below: 7pt)
   if target != none { place(top, [#metadata("note")#label(target)]) }
 }
 
@@ -94,11 +95,11 @@
   if kind == "heading" { note-heading(item.text, target: chapter.id + "/" + item.id) } else if kind == "p" {
     par(inline(item.text, voice: "condensed"))
   } else if kind == "proverb" {
-    block(above: 8pt, below: 9pt, text(font: hand, stretch: 100%, size: 21.5pt, {
+    block(above: 8pt, below: 9pt, text(font: hand, stretch: 100%, weight: 400, size: 21.5pt, {
       set par(leading: .28em)
       inline(item.pular, voice: "hand")
     }))
-    block(text(weight: 700, size: 9pt, inline(item.english, voice: "condensed")))
+    block(text(weight: 700, inline(item.english, voice: "condensed")))
   } else if kind == "phrase" {
     block(breakable: false, above: 6pt, below: 6pt, {
       set par(leading: .45em)
@@ -192,12 +193,20 @@
     or (index == 0 and is-heading(rows.at(0).at(0)) and not rows.slice(1, calc.min(2, rows.len())).any(row => is-heading(row.at(0))))
 )
 
+/// A table's name, in spaced serif capitals like the printed book's, no wider than the table.
+#let table-caption(nodes, body) = block(below: 6pt, sticky: true, layout(size => block(
+  width: calc.min(measure(body).width, size.width),
+  {
+    set par(leading: .5em)
+    text(font: serif, stretch: 100%, weight: 400, size: 8.6pt, label-capitals(tracking: .18em, inline(nodes)))
+  },
+)))
+
 #let data-table(item, small: false) = {
   let scale = if small { .84 } else { 1 }
   let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
   let in-margin = item.at("margin", default: false)
-  // capitals are wide, so where columns are narrow the headings are set tighter
-  let (heading-size, heading-tracking) = if in-margin { (6pt, 0em) } else if count > 8 { (7.7pt, .02em) } else { (7.9pt, .1em) }
+  let heading-size = if in-margin { 6pt } else { 7.4pt }
   let styled(cell) = {
     let kind = cell.kind
     // in a heading, what isn't bold is light
@@ -207,10 +216,11 @@
       plain: if is-heading(cell) { 300 } else { 400 },
     )
     set par(leading: .54em)
+    set text(weight: 400)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
-      condensed(size: heading-size * scale, weight: 700, label-capitals(tracking: heading-tracking, body))
+      condensed(size: heading-size * scale, weight: 700, label-capitals(body))
     } else if kind == "vert" {
-      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, weight: 700, label-capitals(body)))
+      rotate(-90deg, reflow: true, condensed(size: heading-size * scale, weight: 700, label-capitals(body)))
     } else if kind in ("form", "strong", "word") { condensed(size: 9.2pt * scale, weight: 700, body) } else if (
       kind in ("thin", "english")
     ) { condensed(size: 9pt * scale, weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (
@@ -219,45 +229,32 @@
       text(size: 9.6pt, body)
     }
   }
-  // forms joined by braces are a list, not a grid, so they take no lines
-  let has(test) = item.rows.any(row => row.any(test))
-  let braced = has(cell => is-brace(cell.text)) and not has(is-heading)
-  let rule = if braced { none } else { 1.1pt + ink }
-  let grid-lines = if braced { none } else if small { .4pt + luma(150) } else { (x: none, y: .5pt + luma(150)) }
+  let ruled = item.rules != "none"
   let (x, y) = if small { (4pt, 3.2pt) } else {
-    (if in-margin { 2pt } else if count > 8 { 3.6pt } else { 6pt }, if braced { 1.6pt } else { 3.4pt })
+    (if in-margin { 2pt } else if count > 8 { 3.6pt } else { 6pt }, if ruled { 3.4pt } else { 1.6pt })
   }
-  let body = table(
-    columns: count,
-    inset: (x: x, y: y),
-    stroke: grid-lines,
-    table.hline(stroke: rule),
-    ..item
-      .rows
-      .enumerate()
-      .map(((index, row)) => {
-        // column headings sit at the foot of their row, so long ones and short ones share a line
-        let vertical = if is-column-headings(item.rows, index) { bottom } else { horizon }
-        // a row with a brace of its own starts a new group
-        let above = if braced and index > 0 and row.any(cell => is-brace(cell.text)) { 9pt } else { y }
-        row.map(cell => (vertical: vertical, above: above, ..cell))
-      })
-      .flatten()
-      .map(cell => table.cell(
+  let rows = item
+    .rows
+    .enumerate()
+    .map(((index, row)) => {
+      // column headings sit at the foot of their row, so long ones and short ones share a line
+      let vertical = if is-column-headings(item.rows, index) { bottom } else { horizon }
+      // a row with a brace of its own starts a new group
+      let above = if not ruled and index > 0 and row.any(cell => is-brace(cell.text)) { 9pt } else { y }
+      row.map(cell => (
+        body: styled(cell),
+        heading: cell.kind in ("head", "head2"),
         colspan: cell.at("colspan", default: 1),
         rowspan: cell.at("rowspan", default: 1),
-        align: (if small { center } else { left }) + cell.vertical,
-        inset: (x: x, top: cell.above, bottom: y),
+        align: (if small { center } else { left }) + vertical,
+        inset: (x: x, top: above, bottom: y),
         fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == true {
           luma(93%)
         },
-        styled(cell),
-      )),
-    table.hline(stroke: rule),
-  )
-  if "title" in item {
-    block(below: 5pt, sticky: true, text(font: sans, stretch: 100%, weight: 700, size: 9pt, inline(item.title)))
-  }
+      ))
+    })
+  let body = ruled-table(rules: item.rules, columns: (auto,) * count, rows)
+  if "title" in item { table-caption(item.title, body) }
   body
 }
 
@@ -533,14 +530,11 @@
   }), inline(line.text)))
 }
 
-#let instructions(nodes, notes: ()) = block(above: 6pt, below: 9pt, sticky: true, grid(
-  columns: (11pt, 1fr),
-  {
-    v(1.6pt)
-    square(size: 4.4pt, fill: ink)
-  },
-  text(font: sans, stretch: 100%, size: 8.5pt, { set par(leading: .5em); for item in notes { item }; inline(nodes, voice: "condensed") }),
-))
+#let instructions(nodes, notes: ()) = block(above: 6pt, below: 9pt, sticky: true, {
+  set par(leading: .5em)
+  for item in notes { item }
+  text(style: "italic", size: 9pt, inline(nodes))
+})
 
 // EVERYTHING
 
@@ -590,7 +584,7 @@
 /// The larger, looser type of the stories.
 #let story-text(body) = {
   set text(size: 11.4pt)
-  set par(leading: .82em, spacing: 1.1em)
+  set par(leading: .78em, spacing: 1em)
   body
 }
 
@@ -609,7 +603,7 @@
   } else if kind == "table" {
     if chapter.kind == "reference" {
       block(above: 8pt, below: 16pt, breakable: false, data-table(item, small: true))
-    } else { block(above: 10pt, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
+    } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
   } else if kind == "cartoon-title" {
     // a story starts on a page with room for a good part of it
     if chapter.kind == "text" { need-room(340pt) }
@@ -657,7 +651,7 @@
       top,
     ), image(art-path(item.art), width: calc.min(book.drawings.at(item.art).width * .1288pt, 165pt)), writing-lines(item.lines)))
   } else if kind == "columns" {
-    block(above: 8pt, below: 12pt, grid(columns: (1fr,) * item.columns.len(), column-gutter: 18pt, ..item.columns.map(column => {
+    block(breakable: false, above: 8pt, below: 12pt, grid(columns: (1fr,) * item.columns.len(), column-gutter: 18pt, ..item.columns.map(column => {
       block(below: 2pt, inline(column.prompt))
       writing-lines(column.lines)
     })))
@@ -686,7 +680,8 @@
     let item = blocks.at(index)
     index += 1
     let next = if index < blocks.len() { blocks.at(index).type }
-    if item.type == "art" and next == "panels" {
+    // a drawing stays with its captions, or with the lines to write about it on
+    if item.type == "art" and next in ("panels", "grid") {
       block(breakable: false, above: 7pt, below: 10pt, {
         render(item, chapter)
         render(blocks.at(index), chapter)

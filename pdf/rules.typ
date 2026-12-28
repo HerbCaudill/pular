@@ -1,0 +1,67 @@
+// The lines in a table, which follow the 2001 book. content/README.md describes a table's `rules`,
+// and src/book/cellEdges.ts does the same for the web edition.
+
+#import "text.typ": *
+
+/// How each kind of line is drawn. A double line is two of these, on either side of a gap.
+#let rule-strokes = (
+  hairline: .5pt + luma(42%),
+  dashed: (paint: luma(42%), thickness: .5pt, dash: (1.8pt, 1.5pt)),
+  heavy: 1.2pt + ink,
+  double: .5pt + ink,
+  "none": none,
+)
+
+/// The distance between the two lines of a double line.
+#let double-gap = 1.7pt
+
+/// How a line is drawn, going by how many columns or rows come before it.
+#let rule-at(lines, line) = {
+  for (rule, places) in lines { if line in places { return rule } }
+  "hairline"
+}
+
+/// A table with the printed book's lines. Each cell is a dictionary with a `body` and whatever
+/// `table.cell` takes, plus `heading: true` for a column's heading.
+#let ruled-table(rules: (:), columns: (), rows, ..args) = {
+  let ruled = rules != "none"
+  let (across, down) = if ruled { (rules.at("rows", default: (:)), rules.at("columns", default: (:))) } else { ((:), (:)) }
+  let stroke(lines, line) = if ruled { rule-strokes.at(rule-at(lines, line)) }
+  // a double line is a narrow gap with a line on each side, so a cell that spans it closes it up
+  let gaps(lines, count) = range(1, count).map(line => if ruled and rule-at(lines, line) == "double" { double-gap } else { 0pt })
+  // how many rows down each column is taken, by cells that started above
+  let filled = (0,) * columns.len()
+  let cells = ()
+  for (row, entries) in rows.enumerate() {
+    let column = 0
+    for (body, ..options) in entries {
+      let heading = options.remove("heading", default: false)
+      while filled.at(column) > row { column += 1 }
+      let (start, below) = (column, row + options.at("rowspan", default: 1))
+      while column < start + options.at("colspan", default: 1) {
+        filled.at(column) = below
+        column += 1
+      }
+      let right = stroke(down, column)
+      cells.push(table.cell(
+        ..options,
+        stroke: (
+          left: stroke(down, start),
+          // columns without a line between them still have separate headings
+          right: if ruled and heading and right == none { rule-strokes.hairline } else { right },
+          top: stroke(across, row),
+          bottom: stroke(across, below),
+        ),
+        body,
+      ))
+    }
+  }
+  table(
+    columns: columns,
+    column-gutter: gaps(down, columns.len()),
+    row-gutter: gaps(across, rows.len()),
+    stroke: none,
+    ..args,
+    ..cells,
+  )
+}

@@ -1,6 +1,7 @@
 // The cover, copyright page, contents and overview.
 
 #import "text.typ": *
+#import "rules.typ": *
 #import "blocks.typ": *
 #import "marginalia/lib.typ" as marginalia
 
@@ -97,7 +98,7 @@
       inline(entry.text, voice: "condensed"),
     )))
   }
-  let side(body, count) = table.cell(rowspan: count, align: center + horizon, rotate(-90deg, reflow: true, text(
+  let side(body, count) = (rowspan: count, align: center + horizon, body: rotate(-90deg, reflow: true, text(
     size: 8pt,
     tracking: .5em,
     upper(body),
@@ -107,45 +108,53 @@
     for (kind, name) in (competence: [Competences], text: [Texts]) {
       let group = chapters.filter(chapter => chapter.kind == kind)
       for (index, chapter) in group.enumerate() {
-        if index == 0 { result.push(side(name, group.len())) }
-        result.push(table.cell(align: center + horizon, text(font: sans, weight: 900, size: 9pt, str(chapter.number))))
-        result += cells(chapter)
+        let number = text(font: sans, weight: 900, size: 9pt, str(chapter.number))
+        result.push((
+          ..if index == 0 { (side(name, group.len()),) },
+          (align: center + horizon, body: number),
+          ..cells(chapter).map(body => (body: body)),
+        ))
       }
     }
     result
   }
-  let head(..names) = names.pos().map(name => text(font: sans, stretch: 75%, weight: 700, size: 7.4pt, label-capitals(name)))
-  let grid-lines = (x: .4pt + luma(170), y: .4pt + luma(170))
+  let head(name, ..args) = (
+    ..args.named(),
+    heading: true,
+    body: text(font: sans, stretch: 75%, weight: 700, size: 7.4pt, label-capitals(name)),
+  )
+  // the line that parts the competences from the texts
+  let parting = 1 + chapters.filter(chapter => chapter.kind == "competence").len()
   marginalia.wideblock({
     [#block(below: 9pt, heading(level: 1)[Overview])#label("overview")]
     set text(font: sans, stretch: 75%, size: 7.1pt)
-    table(
+    ruled-table(
+      rules: (columns: (heavy: (1,), dashed: (3, 4)), rows: (double: (1, parting))),
       columns: (auto, auto, 1.25fr, 1.1fr, 1fr, .75fr),
       inset: (x: 4.5pt, y: 3.6pt),
-      stroke: grid-lines,
-      table.hline(stroke: 1pt + ink),
-      ..head("", "", "Vocabulary", "Grammar", "Cultural notes", "Key words"),
-      ..rows(chapter => ("vocabulary", "grammar", "cultural notes", "key words").map(name => list-of(chapter, name))),
-      table.hline(stroke: 1pt + ink),
+      (
+        ("", "", "Vocabulary", "Grammar", "Cultural notes", "Key words").map(name => head(name)),
+        ..rows(chapter => ("vocabulary", "grammar", "cultural notes", "key words").map(name => list-of(chapter, name))),
+      ),
     )
   })
   pagebreak()
   marginalia.wideblock({
     set text(size: 10.5pt)
-    table(
+    ruled-table(
+      rules: (columns: (heavy: (1,), dashed: (4,)), rows: (heavy: (1, parting))),
       columns: (auto, auto, auto, 1.2fr, 1fr, auto),
       inset: (x: 8pt, y: 12pt),
-      stroke: grid-lines,
       align: horizon,
-      table.hline(stroke: 1pt + ink),
-      ..head("", "", "Theme", "Title", "", "Page"),
-      ..rows(chapter => (
-        text(font: sans, weight: 700, size: 8.4pt, inline(chapter.topic)),
-        inline(chapter.title),
-        text(style: "italic", size: 9.4pt, inline(chapter.english)),
-        page-of(chapter.id),
-      )),
-      table.hline(stroke: 1pt + ink),
+      (
+        (head(""), head(""), head("Theme"), head("Title", colspan: 2), head("Page")),
+        ..rows(chapter => (
+          text(font: sans, weight: 700, size: 8.4pt, inline(chapter.topic)),
+          inline(chapter.title),
+          text(style: "italic", size: 9.4pt, inline(chapter.english)),
+          page-of(chapter.id),
+        )),
+      ),
     )
   })
 }

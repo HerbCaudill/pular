@@ -89,6 +89,17 @@ function parseText(
 }
 
 /** Properties that hold names rather than text. A grid's `columns` are names too. */
-const IDENTIFIERS = new Set(["type", "kind", "id", "to", "art", "icon", "only", "shade", "columns"])
+const IDENTIFIERS = new Set([
+  "type",
+  "kind",
+  "id",
+  "to",
+  "art",
+  "icon",
+  "only",
+  "shade",
+  "columns",
+  "rules",
+])
 
 main()
