@@ -38,11 +38,13 @@ export function useScrollToRoute(
     const unmark = () => delete target?.dataset.arrived
     const timer = setTimeout(unmark, 2500)
 
-    const held = arriving ? target : left === undefined ? chapter : undefined
-    const place = holdPlace(element, held, () => {
+    const place = holdPlace(element, arriving ? target : chapter, () => {
       const reading = chapterInView(element)
       if (reading && `/${reading.id}` !== route.path) routeStore.follow(`/${reading.id}`)
     })
+    // the distance that was remembered only leads to the same text once its fonts have arrived
+    let leaving = false
+    if (left !== undefined) void document.fonts?.ready.then(() => leaving || place.holdView())
 
     // called as the route changes or the page unloads, while what is being left is still in place
     const remember = () => {
@@ -57,6 +59,7 @@ export function useScrollToRoute(
     window.addEventListener("pagehide", remember)
 
     return () => {
+      leaving = true
       clearTimeout(timer)
       unmark()
       place.release()

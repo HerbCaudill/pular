@@ -47,6 +47,13 @@ export function holdPlace(
   return {
     /** Catch up with any change that the observers haven't reported yet. */
     settle,
+    /** Hold what is in view from now on, rather than what the reader was brought to. */
+    holdView: () => {
+      settle()
+      const rounding = offsetIn(scroller, held.element) - held.offset
+      const { element, offset } = hold(scroller, firstInView(scroller))
+      held = { element, offset: offset - rounding }
+    },
     /** Stop. */
     release: () => {
       resizes.disconnect()

@@ -68,6 +68,22 @@ test("keeps the reader's place when the text is set to another width", async ({ 
   await expect(page).toHaveURL(/\/ceremonies/)
 })
 
+test("keeps the reader's place when the text changes width just after a reload", async ({
+  page,
+}) => {
+  await page.goto("/ceremonies#gooto")
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
+  await page.reload()
+  await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
+  const { width, height } = page.viewportSize()!
+  await page.setViewportSize({ width: Math.round(width * 0.8), height })
+  await expect(
+    page.locator('[id="ceremonies/gooto"]').locator("xpath=following::*[1]"),
+  ).toBeInViewport()
+})
+
 test("tells apart the notes of different chapters", async ({ page }) => {
   await page.goto("/family#fn-1")
   await expect(chapter(page, "Introduction")).toBeAttached()
@@ -89,8 +105,14 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
   const top = async () => (await chapter(page, "Family").boundingBox())!.y
   const read = await top()
 
+  // the place is put back before the fonts arrive and change the length of every paragraph
+  await page.route("**/*.woff2", async route => {
+    await new Promise(resolve => setTimeout(resolve, 500))
+    await route.continue()
+  })
   await page.reload()
   await expect(chapter(page, "Introduction")).toBeAttached()
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
   const reloaded = await top()
   expect(Math.abs(reloaded - read)).toBeLessThan(ROUNDING)
 
