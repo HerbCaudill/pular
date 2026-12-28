@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test"
+import { waitForWholeBook } from "./waitForWholeBook"
 
 test("writes a translation in the same hand as its answer, in smaller capitals", async ({
   page,
@@ -54,6 +55,7 @@ test("writes English answers in the same small capitals as the book's", async ({
 
 test("marks an answer and gives ours without taking another line", async ({ page, isMobile }) => {
   await page.goto("/places-things#one-goat-many-goats")
+  await waitForWholeBook(page)
   const goats = exercise(page, "places-things/one-goat-many-goats")
   const field = goats.getByRole("textbox").nth(0)
   const before = (await field.boundingBox())!
@@ -93,6 +95,7 @@ test("fills in a matching list by pressing the answers", async ({ page }) => {
 
 test("keeps answers in a drawing on its dotted lines", async ({ page }) => {
   await page.goto("/greetings#fill-in-the-blanks")
+  await waitForWholeBook(page)
   const drawing = exercise(page, "greetings/fill-in-the-blanks")
   const lines = drawing.locator("line.blank")
   await expect(lines).toHaveCount(11)
