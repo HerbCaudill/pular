@@ -48,7 +48,7 @@
             },
             {
               "type": "p",
-              "text": "If you want to establish the exact genealogical relationship, you need to ask specific questions: Do you have the same mother? Is he your mother’s older brother?"
+              "text": "If you want to establish the exact genealogical relationship, you need to ask specific questions: Do you have the same mother? (<b>Ko on neene gooto?</b>) Is he your mother’s older brother?"
             }
           ]
         },
@@ -97,7 +97,7 @@
             ["yumma", "mother (respectful)"],
             ["ben mawɗo", "father’s older brother"],
             ["miñan", "younger brother or sister"],
-            ["koto", "older brother"],
+            ["kotoo", "older brother"],
             ["jaaja", "older sister"],
             ["kaawu", "mother’s brother"],
             ["bappa", "father’s younger brother"],
@@ -106,11 +106,13 @@
             ["pati", "grandmother"],
             ["ɓeyngu", "wife"],
             ["moodi", "husband"],
-            ["keynan", "older sister’s husband OR wife’s younger brother"],
+            ["keynan", "older sister’s husband OR wife’s younger brother or sister"],
+            ["ƴeekan", "older brother’s wife"],
             ["esiraawo", "in-law"],
-            ["neenegooto", "full sibling<br/>(same mother, same father)"],
-            ["baabagooto", "half sibling<br/>(same father, different mothers)"],
-            ["siinaa", "co-wife"],
+            ["neenegooto", "brother or sister with the same mother"],
+            ["baabagooto", "brother or sister with the same father but a different mother"],
+            ["siina", "co-wife"],
+            ["denɗan", "cousin"],
             ["taanira", "grandchild"],
             ["mawɓe", "parents, older relatives<br/>(literally, old ones)"],
             ["ɓiɗɗo", "child (son, daughter, nephew, etc.)"],
@@ -138,7 +140,7 @@
           "rows": [
             ["Ko hombo nii?", "Who is that?"],
             ["Ko Saliu nii.", "That is Saliou."],
-            ["Ko koto an nii.", "That is my older brother."],
+            ["Ko kotoo an nii.", "That is my older brother."],
             ["Ko miññiraaɓe njelo maruɗaa?", "How many younger siblings do you have?"],
             ["Ko miññiraaɓe tato mi mari.", "I have three younger siblings."],
             ["Ko duuɓi jelu maruɗaa?", "How old are you?"],
@@ -157,24 +159,14 @@
         },
         {
           "type": "p",
-          "text": "When counting people instead of things or animals, the numbers are slightly different."
+          "text": "When counting people instead of things or animals, the numbers and the words for “how many” are slightly different. In 35 people, both the 30 and the 5 change: <term>cappanɗe tato e njowo</term>."
         },
         {
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
             ["<n>Amerikenɓe</n> tato", "<b>three</b> Americans"],
-            ["<n>duuɓi</n> tati", "<b>three</b> years"]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Similarly, the words for “how many” are different."
-        },
-        {
-          "type": "vocab",
-          "columns": ["pular", "english"],
-          "rows": [
+            ["<n>duuɓi</n> tati", "<b>three</b> years"],
             ["<n>Amerikenɓe</n> njelo", "<b>how many</b> Americans"],
             ["<n>duuɓi</n> jelu", "<b>how many</b> years"]
           ]
@@ -283,7 +275,7 @@
                 "kind": "word"
               },
               {
-                "text": "jowo",
+                "text": "njowo",
                 "kind": "word"
               },
               {
@@ -297,11 +289,11 @@
                 "kind": "word"
               },
               {
-                "text": "jeego",
+                "text": "jeegoo",
                 "kind": "word"
               },
               {
-                "text": "jeego",
+                "text": "njeegoo",
                 "kind": "word"
               },
               {
@@ -319,7 +311,7 @@
                 "kind": "word"
               },
               {
-                "text": "jeeɗiɗo",
+                "text": "njeeɗiɗo",
                 "kind": "word"
               },
               {
@@ -337,7 +329,7 @@
                 "kind": "word"
               },
               {
-                "text": "jeetato",
+                "text": "njeetato",
                 "kind": "word"
               },
               {
@@ -355,7 +347,7 @@
                 "kind": "word"
               },
               {
-                "text": "jeenayo",
+                "text": "njeenayo",
                 "kind": "word"
               },
               {
@@ -445,7 +437,7 @@
                 "kind": "word"
               },
               {
-                "text": "sappo e jeenayo",
+                "text": "sappo e njeenayo",
                 "kind": "word"
               },
               {
@@ -481,7 +473,7 @@
                 "kind": "word"
               },
               {
-                "text": "noogayo e go’o",
+                "text": "noogay e go’o",
                 "kind": "word"
               },
               {
@@ -603,12 +595,9 @@
                 "kind": "word"
               },
               {
-                "text": "cappanɗe jeego",
-                "kind": "word"
-              },
-              {
-                "text": "",
-                "kind": "word"
+                "text": "cappanɗe jeegoo",
+                "kind": "word",
+                "colspan": 2
               },
               {
                 "text": "sixty",
@@ -837,7 +826,7 @@
                 "kind": "text"
               },
               {
-                "text": "mo’on",
+                "text": "mon",
                 "kind": "text",
                 "shade": true
               }
@@ -870,11 +859,11 @@
         },
         {
           "type": "p",
-          "text": "The pronouns <term>an</term>, <term>maa</term>, <term>men</term>, and <term>amen</term> are particularly hard to keep straight because they sound like other pronouns."
+          "text": "After a noun, <term>an</term> means “my”; on its own, it means “you”. After a noun, <term>men</term> means “our” and includes the listener; before a verb, it means “we” and doesn’t."
         },
         {
           "type": "p",
-          "text": "Two of these pronouns, <term>men</term> and <term>mon</term>, have lengthened forms as well, which are perhaps more insistent: <term>me’en</term> and <term>mo’on</term>, respectively."
+          "text": "<term>Men</term> and <term>mon</term> also have longer forms, which are perhaps more insistent: <term>me’en</term> and <term>mo’on</term>."
         },
         {
           "type": "table",
@@ -1007,7 +996,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Many men have two, three or four wives. This complicates family relationships from a westerner’s point of view—co-wives, half-brothers, etc. are new concepts."
+                  "text": "Some men have more than one wife. Their wives are <b>siinaaɓe</b>, co-wives. Children of the same mother are <b>neenegootooɓe</b>; those who share only a father are <b>baabagootooɓe</b>. Look for both in Sellu’s family tree."
                 }
               ]
             },
@@ -1147,7 +1136,7 @@
               ]
             }
           ],
-          "instructions": "Write out greetings based on the following model, then translate into English. Be sure to use the appropriate pronoun (<term>himo</term> or <term>hiɓe</term>) based on the level of respect."
+          "instructions": "Write out greetings based on the following model, then translate into English. Use <term>himo</term> for one person. Use <term>hiɓe</term> for several people, or to show respect to one."
         },
         {
           "type": "exercise",
@@ -1179,10 +1168,14 @@
               "art": "family-tree-exercise"
             },
             {
+              "type": "p",
+              "text": "To talk about more than one person, use <term>kotiraaɓe</term> (older brothers), <term>jaajiraaɓe</term> (older sisters), <term>miññiraaɓe</term> (younger brothers and sisters), <term>ɓiɓɓe</term> (children), <term>denɗiraaɓe</term> (cousins), <term>esiraaɓe</term> (in-laws), and <term>siinaaɓe</term> (co-wives). <term>Debbo</term> and <term>rewɓe</term> can also mean “wife” and “wives”."
+            },
+            {
               "type": "items",
               "items": [
                 {
-                  "prompt": "Aliu ko <blank w=\"14\">koto</blank> Binta.",
+                  "prompt": "Aliu ko <blank w=\"14\">kotoo</blank> Binta.",
                   "answers": []
                 },
                 {
@@ -1194,7 +1187,7 @@
                   "answers": []
                 },
                 {
-                  "prompt": "Fatumata ko <blank w=\"17\"/> Jariatu.",
+                  "prompt": "Fatumata ko <blank w=\"17\"/> Kajatu.",
                   "answers": []
                 },
                 {
@@ -1202,7 +1195,7 @@
                   "answers": []
                 },
                 {
-                  "prompt": "Hawa ko <blank w=\"17\"/> Usman.",
+                  "prompt": "Halimatu ko <blank w=\"17\"/> Usman.",
                   "answers": []
                 },
                 {
@@ -1218,11 +1211,11 @@
                   "answers": []
                 },
                 {
-                  "prompt": "Issa ko <blank w=\"17\"/> Aliu.",
+                  "prompt": "Issa ko <blank w=\"17\"/> Usman.",
                   "answers": []
                 },
                 {
-                  "prompt": "Aliu ko <blank w=\"17\"/> Aysata.",
+                  "prompt": "Cerno ko <blank w=\"17\"/> Aysata.",
                   "answers": []
                 },
                 {
@@ -1279,7 +1272,7 @@
               ]
             }
           ],
-          "instructions": "Use the vocabulary on page <page to=\"family/family-members\"/> to fill in the blanks."
+          "instructions": "Use the vocabulary on page <page to=\"family/family-members\"/> to fill in the blanks. Brothers and sisters are shown from oldest to youngest, left to right. Count only the people who are named."
         },
         {
           "type": "exercise",
@@ -1290,7 +1283,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Cerno, ko kotiraaɓe njelo o mari?",
+                  "prompt": "Mamadu, ko kotiraaɓe njelo o mari?",
                   "answers": ["Ko kotiraawo gooto o mari."]
                 },
                 {
@@ -1314,13 +1307,13 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Cerno, ko baabagotooɓe njelo o mari?",
+                  "prompt": "Cerno, ko baabagootooɓe njelo o mari?",
                   "answers": [""]
                 }
               ]
             }
           ],
-          "instructions": "Answer the following questions in complete sentences, based on the family tree above."
+          "instructions": "Answer the following questions in complete sentences, based on the family tree in exercise D."
         },
         {
           "type": "exercise",
@@ -1338,13 +1331,13 @@
                 ["sappo", ""],
                 ["cappanɗe jeetati e tati", ""],
                 ["noogay", ""],
-                ["cappanɗe jeenay e jeenayo", ""],
+                ["cappanɗe njeenayo e njeenayo", ""],
                 ["tati", ""],
                 ["sappo e jeenay", ""],
                 ["jeeɗiɗi", ""],
                 ["cappanɗe jeeɗiɗi", ""],
                 ["cappanɗe jeetati e go’o", ""],
-                ["cappanɗe nay e ɗiɗo", ""],
+                ["cappanɗe nayo e ɗiɗo", ""],
                 ["jeenay", ""],
                 ["cappanɗe jowi", ""]
               ]
@@ -1360,12 +1353,12 @@
                 },
                 {
                   "type": "p",
-                  "text": "Traditionally, the Fulɓe don’t make a big deal out of birthdates, and it is not unusual for someone not to be sure exactly how old they are."
+                  "text": "Traditionally, the Fulɓe don’t make a big deal out of birthdates, and it is not unusual for someone not to be sure exactly how old they are. If someone gives you an estimate, take it as an answer."
                 }
               ]
             }
           ],
-          "instructions": "Write the following numbers in ciphers."
+          "instructions": "Write the following numbers in figures."
         },
         {
           "type": "exercise",
@@ -1379,7 +1372,7 @@
                 ["four", "Ko ɓe nayo. <caps>(there are four of them)</caps>"],
                 ["three", ""],
                 ["ten", ""],
-                ["one", ""],
+                ["two", ""],
                 ["seven", ""],
                 ["nine", ""],
                 ["twenty", ""],
@@ -1448,9 +1441,9 @@
                 "Mamudu ko soro Alfa e Sellu.",
                 "Kajatu e Bataa ko miññiraaɓe Jan.",
                 "Samba ko baaba Sori.",
-                "Alfa e Idrissa ko baabagotooɓe.",
+                "Alfa e Idrissa ko baabagootooɓe.",
                 "Idrissa ko taanira Assiatu.",
-                "Sori ko denɗan Sellu.",
+                "Idrissa ko ɓiɗɗo Añaa.",
                 "Añaa e Bataa ko siinaaɓe.",
                 "Sellu e Alfa ko ɓiɓɓe Bataa.",
                 "Jan ko kaawu Sellu.",
@@ -1460,11 +1453,11 @@
                 "Saliu ko bappa Idrissa.",
                 "Miñan Kajatu ko ɓeyngu Saajo.",
                 "Moodi Habi ko miñan Saliu.",
-                "Moodi Añaa ko koto Samba."
+                "Moodi Añaa ko kotoo Samba."
               ]
             }
           ],
-          "instructions": "Reconstruct a family tree based on the following information:"
+          "instructions": "Reconstruct a family tree based on the following information. Assume that brothers and sisters have the same parents unless a clue says otherwise."
         },
         {
           "type": "exercise",

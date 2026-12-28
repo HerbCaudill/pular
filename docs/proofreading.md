@@ -26,6 +26,9 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **Ko honno** in questions, as in “Ko honno ɓeyngu maa waɗi?”, never Honno alone
 - **dey**, as in “Wonaa mi Faranseejo, dey!”, not ɗey
 - **waañoowo**, “hunter”; **ngaynaakooɓe**, “herdsmen”; **poliisiijo**, “policeman”; and **sagataa**, “young man”
+- **kotoo**, “older brother”, not koto, and **siina**, “co-wife”, not siinaa
+- **neenegootooɓe** have the same mother, and **baabagootooɓe** have the same father but different mothers.
+- **jeegoo**, “six”. Counting people, five to nine are **njowo, njeegoo, njeeɗiɗo, njeetato** and **njeenayo**, and the tens change too: **cappanɗe tato e njowo**. **Noogayo** is for exactly twenty people; otherwise it is **noogay e njowo**.
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -62,7 +65,7 @@ The answers in `content/answers` were written in December 2026, and no native sp
 
 These answers are the least certain:
 
-- **hitaande aroore**, “next year”; **heɓugol kasaara**, “have an accident”; **Sosoore**, the Susu language
+- **hitaande aroore**, “next year”; **heɓugol kasaara**, “have an accident”; and **Susu**, the language, which is what Herb remembers hearing
 - **neene** for a mother’s sister or a father’s other wife, and **soro** for the father of one
 - “This field” is **mban ngesa** in the New Testament but **mbaa ngesa** by the book’s rule
 - **ɓeyditugol** has no answer, because no source has it

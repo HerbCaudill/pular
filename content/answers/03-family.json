@@ -14,7 +14,7 @@
       { "accept": ["cappanɗe jowi e jeenay"] },
       { "accept": ["sappo"] },
       { "accept": ["sappo e tati"] },
-      { "accept": ["cappanɗe jeego e jowi"] },
+      { "accept": ["cappanɗe jeegoo e jowi"] },
       { "accept": ["jeeɗiɗi"] },
       { "accept": ["noogay e ɗiɗi"] }
     ]
@@ -64,10 +64,10 @@
     "modes": ["exact"],
     "answers": [
       { "accept": ["ɓiɗɗo"] },
-      { "accept": ["baabagotooɓe"] },
-      { "accept": ["neene", "neeniraawo"] },
+      { "accept": ["baabagootooɓe"] },
+      { "accept": ["siina"] },
       { "accept": ["esiraaɓe"] },
-      { "accept": ["neene", "neeniraawo"] },
+      { "accept": ["yaaye"] },
       { "accept": ["ɓiɗɗo"] },
       { "accept": ["ben mawɗo", "bappa"] },
       { "accept": ["ɓeyngu"] },
@@ -75,7 +75,7 @@
       { "accept": ["taanira"] },
       { "accept": ["baaba", "ben"] },
       { "accept": ["moodi"] },
-      { "accept": ["neenegotooɓe"] },
+      { "accept": ["neenegootooɓe"] },
       { "accept": ["kaawu"] },
       { "accept": ["jaaja"] },
       { "accept": ["miñan"] },
@@ -90,10 +90,10 @@
     "answers": [
       { "accept": ["Ko rewɓe ɗiɗo o mari."] },
       { "accept": ["Ko ɓiɓɓe tato o mari."] },
-      { "accept": ["Ko ɓiɓɓe jowo o mari."] },
+      { "accept": ["Ko ɓiɓɓe njowo o mari."] },
       { "accept": ["Ko debbo gooto o mari."] },
       { "accept": ["Ko miññiraawo gooto o mari."] },
-      { "accept": ["Ko baabagotooɓe ɗiɗo o mari."] }
+      { "accept": ["Ko baabagootooɓe ɗiɗo o mari."] }
     ]
   },
   "fun-with-numbers-part-2": {
@@ -121,12 +121,12 @@
     "answers": [
       { "accept": ["Ko ɓe tato."], "english": "There are three of them." },
       { "accept": ["Ko ɓe sappo."], "english": "There are ten of them." },
-      { "accept": ["Ko o gooto.", "Ko ɓe gooto."], "english": "There is one of them." },
-      { "accept": ["Ko ɓe jeeɗiɗo."], "english": "There are seven of them." },
-      { "accept": ["Ko ɓe jeenayo."], "english": "There are nine of them." },
-      { "accept": ["Ko ɓe noogayo.", "Ko ɓe noogay."], "english": "There are twenty of them." },
-      { "accept": ["Ko ɓe cappanɗe jowo."], "english": "There are fifty of them." },
-      { "accept": ["Ko ɓe cappanɗe tato e jowo."], "english": "There are thirty-five of them." },
+      { "accept": ["Ko ɓe ɗiɗo."], "english": "There are two of them." },
+      { "accept": ["Ko ɓe njeeɗiɗo."], "english": "There are seven of them." },
+      { "accept": ["Ko ɓe njeenayo."], "english": "There are nine of them." },
+      { "accept": ["Ko ɓe noogayo."], "english": "There are twenty of them." },
+      { "accept": ["Ko ɓe cappanɗe njowo."], "english": "There are fifty of them." },
+      { "accept": ["Ko ɓe cappanɗe tato e njowo."], "english": "There are thirty-five of them." },
       { "accept": ["Ko ɓe sappo e nayo."], "english": "There are fourteen of them." }
     ]
   },
@@ -168,7 +168,7 @@
       { "accept": ["Pati makko ko Sosoojo."] },
       { "accept": ["Baaba an no mari rewɓe nayo.", "Ko rewɓe nayo baaba an mari."] },
       { "accept": ["Ko duuɓi noogay e jeetati mi mari."] },
-      { "accept": ["Saliu ko koto Ablaye.", "Saliu ko kotiraawo Ablaye."] },
+      { "accept": ["Saliu ko kotoo Ablaye.", "Saliu ko kotiraawo Ablaye."] },
       { "accept": ["Ko honno jaaja makko innetee?"] },
       { "accept": ["Kaawu an ko meniisiyeejo."] },
       { "accept": ["Soro an ko Cerno Aliu innetee.", "Ko Cerno Aliu soro an innetee."] }
@@ -179,7 +179,7 @@
     "answers": [
       {
         "accept": [
-          "Ko Ibrahima nii. Ko o jannoowo.\nKo Mariama nii. Ko o ɓeyngu Ibrahima. Ko o yeeyoowo.\nKo ɓiɓɓe jowo ɓe mari.\nKo Aysatu nii. Ko o lekkoljo.\nKo Sori nii. Ko o miñan Aysatu.\nKo pati Hawa nii. Ko o neene Ibrahima."
+          "Ko Ibrahima nii. Ko o jannoowo.\nKo Mariama nii. Ko o ɓeyngu Ibrahima. Ko o yeeyoowo.\nKo ɓiɓɓe njowo ɓe mari.\nKo Aysatu nii. Ko o lekkoljo.\nKo Sori nii. Ko o miñan Aysatu.\nKo pati Hawa nii. Ko o neene Ibrahima."
         ]
       }
     ]

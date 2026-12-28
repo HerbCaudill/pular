@@ -642,6 +642,7 @@
   let short = item.items.all(entry => entry.answers.len() == 0 and plain-text(entry.prompt).len() < 75)
   if short and entries.len() > 12 {
     need-room(150pt)
+    v(9pt, weak: true)
     balanced(entries, n: 2)
   } else {
     for entry in entries { block(breakable: false, spacing: 0pt, set-unit(entry)) }

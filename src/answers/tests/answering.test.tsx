@@ -70,11 +70,11 @@ describe("answering an exercise", () => {
   })
 
   it("corrects the spelling of the wording the reader chose, not of the first one we list", () => {
-    const fields = show("family", "how-many-of-them-are-there")
-    type(fields[2], "Ko be gooto")
-    fireEvent.blur(fields[2])
-    expect(screen.getByText("Ko ɓe gooto.")).toBeInTheDocument()
-    expect(screen.queryByText("Ko o gooto.")).not.toBeInTheDocument()
+    const fields = show("places-things", "youre-the-patron")
+    type(fields[4], "Joodo ka taabal")
+    fireEvent.blur(fields[4])
+    expect(screen.getByText("Jooɗo ka taabal.")).toBeInTheDocument()
+    expect(screen.queryByText("Jooɗo ka hoore taabal.")).not.toBeInTheDocument()
   })
 
   it("sets ours beside an answer that could be right in other words", () => {

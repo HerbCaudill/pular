@@ -1612,7 +1612,7 @@
               "items": [
                 {
                   "prompt": "Ko hombo yahi ka saare? <en>(my big brother)</en>",
-                  "answers": ["Ko koto an yahi ka saare."]
+                  "answers": ["Ko kotoo an yahi ka saare."]
                 },
                 {
                   "prompt": "Ko honɗun faalaɗaa ñaamugol? <en>(rice and peanut sauce)</en>",
@@ -1916,7 +1916,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Himo yiɗi baabagotooɓe makko.",
+                  "prompt": "Himo yiɗi baabagootooɓe makko.",
                   "answers": [""]
                 },
                 {

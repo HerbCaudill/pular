@@ -1832,7 +1832,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko koto makko piyetee.",
+                  "prompt": "Ko kotoo makko piyetee.",
                   "answers": [""]
                 },
                 {
@@ -2142,7 +2142,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Njaatigi an no njanɗi; koto makko no <blank w=\"16\"/>.",
+                  "prompt": "Njaatigi an no njanɗi; kotoo makko no <blank w=\"16\"/>.",
                   "answers": []
                 },
                 {
