@@ -1694,7 +1694,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Accee hakke.",
+                  "pular": "Accee hakkee.",
                   "english": "Sorry about that."
                 }
               ]
@@ -1849,7 +1849,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Portoɓe ɓen no faalaa ñaamugol.",
+                  "prompt": "Portooɓe ɓen no faalaa ñaamugol.",
                   "answers": [""]
                 },
                 {
@@ -1885,7 +1885,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Jannoowo an no andi matematiik.",
+                  "prompt": "Jannoowo an no andi matematik.",
                   "answers": [""]
                 },
                 {

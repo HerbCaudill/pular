@@ -149,7 +149,7 @@
             ["portojo", "portooɓe", "White"],
             ["ɓaleejo", "ɓaleeɓe", "Black"],
             ["gine’enjo", "gine’enɓe", "Guinean"],
-            ["amerikeenjo", "amerikeenɓe", "American"],
+            ["amerikenjo", "amerikenɓe", "American"],
             ["faranseejo", "faranseeɓe", "French"],
             ["senegaleejo", "senegaleeɓe", "Senegalese"]
           ]
@@ -635,7 +635,7 @@
                   "answers": [
                     {
                       "label": "yes:",
-                      "text": "Hi’I, ko mi Gine’enjo."
+                      "text": "Hii-hi, ko mi Gine’enjo."
                     },
                     {
                       "label": "no:",

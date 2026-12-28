@@ -123,7 +123,7 @@
         },
         {
           "type": "story",
-          "text": "Si jombajo on naatii ka suudu moodi makko, ɓe <def>fella loowande</def>. Bimbi, si ko o <def>jiwo</def>, futuuɓe ɓen ama ɓe weltoo. Ɓe inna, “O <def>hersinaali</def> mawɓe ɓen.”"
+          "text": "Si jombaajo on naatii ka suudu moodi makko, ɓe <def>fella loowande</def>. Bimbi, si ko o <def>jiwo</def>, futuuɓe ɓen ama ɓe weltoo. Ɓe inna, “O <def>hersinaali</def> mawɓe ɓen.”"
         },
         {
           "type": "story",
@@ -184,9 +184,9 @@
               "Yo Alla wurnu boobo on barkina.<fn id=\"1\"/>",
               "May the baby live long and be blessed."
             ],
-            ["Yo Alla waɗumo mawɗo.", "May (s)he grow to be old."],
-            ["Yo Alla waɗumo nafoowo.", "May (s)he be useful."],
-            ["Yo Alla fewnumo.", "May (s)he be upright."],
+            ["Yo Alla waɗu mo mawɗo.", "May (s)he grow to be old."],
+            ["Yo Alla waɗu mo nafoowo.", "May (s)he be useful."],
+            ["Yo Alla fewnu mo.", "May (s)he be upright."],
             ["Kori a hettike e jam?", "Did you deliver without difficulty?"],
             ["Kori a tampaali fota?", "I hope you didn’t suffer much?"],
             ["Kori boobo on no e jam?", "I hope the baby is well?"],
@@ -206,7 +206,7 @@
               "Yo Alla tawu ko jom balɗe torii jom balɗe.",
               "May God make us witness for years to come."
             ],
-            ["Yo Alla joɗɗinirɓe jiidi e jawdi.", "May God provide children and wealth."]
+            ["Yo Alla joɗɗinir ɓe jiidi e jawdi.", "May God provide children and wealth."]
           ]
         },
         {
@@ -970,14 +970,14 @@
                 ["Yo Alla hinno mo yaafoo.", "F"],
                 ["Kori boobo on no e jam?", ""],
                 ["Kori neene boobo on no e jam?", ""],
-                ["Yo Alla joɗɗinirɓe jiidi e jawdi.", ""],
+                ["Yo Alla joɗɗinir ɓe jiidi e jawdi.", ""],
                 ["Kori a tampaali fota?", ""],
                 ["Yo Alla okku mo aljanna.", ""],
                 ["Kori on muññike?", ""],
                 ["Yo on ɓooyu mo sakkanaade.", ""],
                 ["Men torike on muññagol.", ""],
                 ["Yo Alla tawu ko jom balɗe torii jom balɗe.", ""],
-                ["Yo Alla waɗumo nafoowo.", ""],
+                ["Yo Alla waɗu mo nafoowo.", ""],
                 ["No yurmi!", ""],
                 ["Yo Alla dandu en wano mun.", ""],
                 ["Yo Alla wurnu boobo on barkina.", ""],

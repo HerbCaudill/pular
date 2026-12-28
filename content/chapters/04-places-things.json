@@ -55,7 +55,7 @@
                 "text": "Ko honto Susan woni?"
               },
               {
-                "text": "Fatu no hakkunde Sajo e Fatu.",
+                "text": "Susan no hakkunde Sajo e Fatu.",
                 "reply": true
               }
             ],
@@ -1179,7 +1179,7 @@
                 },
                 {
                   "prompt": "Ko honto deftere nden woni?",
-                  "answers": ["Deftere nden no ka nder saku an."]
+                  "answers": ["Deftere nden no ka nder saaku an."]
                 },
                 {
                   "prompt": "Ko honto baaba men woni?",
@@ -1360,7 +1360,7 @@
                   "answers": ["", ""]
                 },
                 {
-                  "prompt": "Siyo on no ka yaasi.",
+                  "prompt": "Siyon on no ka yaasi.",
                   "answers": ["", ""]
                 },
                 {

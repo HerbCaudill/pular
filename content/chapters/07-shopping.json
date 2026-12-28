@@ -28,7 +28,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Soodugol siyo",
+              "pular": "Soodugol siyon",
               "english": "Buying a bucket"
             }
           ]
@@ -851,7 +851,7 @@
                 },
                 {
                   "prompt": "Whose keys are these?",
-                  "answers": ["Ko hombo jey ɗee saabiije?"]
+                  "answers": ["Ko hombo jey ɗee caabiije?"]
                 },
                 {
                   "prompt": "He’s a rich man.",
@@ -1405,7 +1405,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi yiɗaa kobo-kobo.",
+                  "prompt": "Mi yiɗaa kobokobo.",
                   "answers": [""]
                 },
                 {
@@ -1549,8 +1549,8 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Ɓe wujjii siyo men.",
-                  "answers": ["Siyo men wujjaama. <caps>(our bucket was stolen.)</caps>"]
+                  "prompt": "Ɓe wujjii siyon men.",
+                  "answers": ["Siyon men wujjaama. <caps>(our bucket was stolen.)</caps>"]
                 },
                 {
                   "prompt": "Goɗɗo piyiimo ka saare.",
