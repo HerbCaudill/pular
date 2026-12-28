@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process"
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"
 import { join, resolve } from "node:path"
 import { parseMarkup } from "../src/markup/parseMarkup"
+import { setPageLayout } from "./setPageLayout"
 
 /* Build the letter and A4 editions of the book from the same content files the web app reads. The
    text is parsed here, so the Typst template only has to lay it out. */
@@ -36,6 +37,8 @@ function main() {
       ],
       { stdio: "inherit" },
     )
+    // two pages side by side, scrolling, with the cover alone on the right as in a bound book
+    writeFileSync(output, setPageLayout(readFileSync(output), "TwoColumnRight"))
     console.log(`${output} (${((performance.now() - started) / 1000).toFixed(1)} s)`)
   }
 }
