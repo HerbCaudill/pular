@@ -50,22 +50,18 @@
     }
     assert(rest.len() == 0, message: "The cover's lines don't hold everything in content/cover.json")
   }
-  let line(spec, gap: .3em, space: 0pt) = box(text(spacing: 100% + space, spec
+  let line(spec, gap: .3em) = box(spec
     .items
     .enumerate()
     .map(((index, item)) => if index > 0 { parting(spec.drawings.at(index - 1), gap) } + words(item))
-    .join()))
+    .join())
   set text(size: text.size * (width / calc.max(..lines.map(spec => measure(line(spec)).width))))
   set par(leading: .4em)
   context lines
     .map(spec => {
-      // a short line takes a little more room around its drawings first, then between its words
+      // a short line takes a little more room around its drawings, but never between its words
       let extra = calc.max(width * .95 - measure(line(spec)).width, 0pt)
-      let sides = 2 * spec.drawings.len()
-      let opened = calc.min(extra / sides, .25em.to-absolute())
-      let spaces = spec.items.map(item => plain-text(item.text).split(" ").len() - 1).sum()
-      let space = calc.min((extra - opened * sides) / spaces, .35em.to-absolute())
-      line(spec, gap: .3em + opened, space: space)
+      line(spec, gap: .3em + calc.min(extra / (2 * spec.drawings.len()), .4em.to-absolute()))
     })
     .join(linebreak())
 }

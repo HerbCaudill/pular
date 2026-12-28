@@ -891,12 +891,12 @@
   }
 }
 
-/// Keep something on one page if it is short enough for that to be reasonable.
+/// Keep something on one page if it is short enough for that to be reasonable: about half a page.
 #let keep-together(body) = {
   v(18pt, weak: true)
   layout(size => {
     let height = measure(width: size.width, body).height
-    block(breakable: height > page.height * .5, spacing: 0pt, body)
+    block(breakable: height > 420pt, spacing: 0pt, body)
   })
 }
 
