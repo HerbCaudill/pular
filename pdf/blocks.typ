@@ -40,7 +40,7 @@
   text(font: sans, stretch: 100%, weight: 700, size: size, body),
 )
 
-/// "Competence 5 [ Food ]"
+/// "Competence 5 [ FOOD ]"
 #let running-label(chapter, scale: 1) = {
   set text(font: sans, stretch: 100%, weight: 700, size: 7.6pt * scale)
   if chapter.kind == "text" [Text] else [Competence]
@@ -48,7 +48,7 @@
   text(size: 2em, style: if chapter.number == 1 { "normal" } else { "italic" }, str(chapter.number))
   h(.5em)
   [\[ ]
-  inline(chapter.topic)
+  upper(inline(chapter.topic))
   [ \]]
 }
 
