@@ -52,7 +52,7 @@ export function SearchField(
           <IconX className="size-5" />
         </button>
       ) : (
-        <kbd aria-hidden className="absolute top-1/2 right-3 hidden -translate-y-1/2 lg:block">
+        <kbd aria-hidden className="absolute top-1/2 right-3 hidden -translate-y-1/2 lg:flex">
           /
         </kbd>
       )}
