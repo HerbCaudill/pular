@@ -19,6 +19,9 @@ export function GrammarTable(
   const ruled = block.rules !== "none"
   const edges = cellEdges(block.rows, block.rules)
   const hasSerif = block.rows.flat().some(isSerif)
+  // the verb tables with the most columns have no width to spare for roomier sides
+  const columns = block.rows[0].reduce((sum, cell) => sum + (cell.colspan ?? 1), 0)
+  const roomy = columns < 10
   const wrapper = useRef<HTMLDivElement>(null)
   // how many rows at the top stay in view; a note in the margin is too short to need it
   const held = block.margin ? 0 : countHeadingRows(block.rows)
@@ -40,12 +43,14 @@ export function GrammarTable(
           besideSerif={hasSerif && isSans(cell)}
           className={cn(
             isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
-            ruled ? "py-1.5" : "py-0.5",
+            ruled ? "py-2" : "py-1",
+            // phones have less width to spare, and more tables that already scroll
+            roomy && "@xl:px-2",
             // a heading's tight lines would end lower than those of the words that head other columns
             isHeading(cell) &&
               isColumnHeadings(block.rows, index) &&
               row.some(it => !isHeading(it) && it.text !== "") &&
-              "pb-2.25",
+              "pb-2.75",
             // a row with a brace of its own starts a new group
             !ruled && index > 0 && row.some(isBrace) && "pt-4",
             // the table's own top line scrolls away, so held headings bring theirs
