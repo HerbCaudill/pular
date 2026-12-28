@@ -171,6 +171,12 @@
 /// The lines of one entry in a word or phrase list sit closer together than two entries do.
 #let entry-leading = .4em
 #let entry-gap = 8pt
+/// How close entries may come, where that saves a page, and how much the space over and under a
+/// heading may close up with them.
+#let tight-entry-gap = 6.5pt
+#let heading-give = 3pt
+/// The space after the last entry of a list, which can give up as much again as two entries can.
+#let list-end-gap = 16pt
 // A list set as a table is tighter, so that the long list of numbers fits its column on A4, and has
 // narrow sides so that few of its entries wrap.
 #let table-entry-leading = .3em
@@ -333,21 +339,32 @@
 
 // VOCABULARY
 
+/// A unit as a block, with its gap closed up by `squeeze`, from none of what it can give (0) to all
+/// of it (1).
+#let set-unit(unit, squeeze: 0) = block(width: 100%, inset: (bottom: unit.gap - unit.give * squeeze), unit.body)
+
 /// Pour units into `n` even columns, over as many pages as they need. Each unit is a row; one that is
 /// `sticky`, such as a title, stays with the rows after it. Margin notes travel with the unit they
-/// precede.
+/// precede. Where closing up the gaps saves a page, they close as little as will do it, so that a few
+/// rows don't run on to a page of their own.
 /// Under a section title at the top of a page, `below-title` is whatever comes between the two; the
 /// room left is then known without looking up a position, which keeps the layout from chasing itself.
-#let balanced(units, n: 2, gutter: 18pt, below-title: none, reserve: 0pt) = layout(size => context {
+/// `footnotes` is what will be at the foot of that page.
+#let balanced(units, n: 2, gutter: 18pt, below-title: none, footnotes: none) = layout(size => context {
   let width = (size.width - gutter * (n - 1)) / n
-  let heights = units.map(unit => measure(width: width, unit.body).height)
+  let heights-at(squeeze) = units.map(unit => measure(width: width, set-unit(unit, squeeze: squeeze)).height)
   let full = page.height - page-top - page-bottom
   let bottom = full + page-top
   let here-left = if below-title == none { bottom - here().position().y } else {
-    full - 66pt - reserve - measure(width: size.width, below-title).height
+    let reserve = if footnotes == none { 0pt } else { measure(width: size.width, footnotes).height + 10pt }
+    // the title with the space under it, and the space under whatever follows it
+    let title = measure(width: size.width, section-title[Vocabulary]).height + 12pt
+    let between = measure(width: size.width, below-title).height
+    // and what the margin notes and the space between paragraphs take besides
+    full - title - between - (if between > 0pt { 10pt } else { 0pt }) - reserve - 12pt
   }
   // Fill columns of one height; returns the rows in each column and the first row left over.
-  let fill(from, height) = {
+  let fill(heights, from, height) = {
     let columns = ()
     let index = from
     for _ in range(n) {
@@ -372,33 +389,55 @@
     }
     (columns, index)
   }
+  let first-room = if here-left < 150pt { full } else { here-left }
+  let count-pages(heights) = {
+    let (from, room, pages) = (0, first-room, 0)
+    while from < units.len() {
+      let next = fill(heights, from, room).at(1)
+      if next == from { panic("A row is taller than the page") }
+      (from, room, pages) = (next, full, pages + 1)
+    }
+    pages
+  }
+  let squeezes = (0, .25, .5, .75, 1)
+  let fewest = count-pages(heights-at(1))
+  let squeeze = squeezes.find(squeeze => count-pages(heights-at(squeeze)) == fewest)
+  let heights = heights-at(squeeze)
   let from = 0
-  let room = if here-left < 150pt { full } else { here-left }
+  let room = first-room
   while from < units.len() {
-    let (columns, next) = fill(from, room)
+    let (columns, next) = fill(heights, from, room)
     if next == units.len() {
       let (low, high) = (0pt, room)
       for _ in range(12) {
         let middle = (low + high) / 2
-        if fill(from, middle).at(1) == units.len() { high = middle } else { low = middle }
+        if fill(heights, from, middle).at(1) == units.len() { high = middle } else { low = middle }
       }
-      columns = fill(from, high).at(0)
+      columns = fill(heights, from, high).at(0)
     }
-    if next == from { panic("A row is taller than the page") }
     block(breakable: false, spacing: 0pt, width: 100%, {
       for index in range(from, next) { for item in units.at(index).at("notes", default: ()) { item } }
-      grid(columns: (width,) * n, column-gutter: gutter, ..columns.map(rows => stack(..rows.map(index => units.at(index).body))))
+      grid(columns: (width,) * n, column-gutter: gutter, ..columns.map(rows => stack(..rows.map(index => set-unit(units.at(index), squeeze: squeeze)))))
     })
     from = next
     room = full
   }
 })
 
-#let unit(body, sticky: false, notes: (), gap: entry-gap) = (
-  body: block(width: 100%, inset: (bottom: gap), body),
+/// A row for `balanced`, with the space under it and how much of that space it can give up.
+#let unit(body, sticky: false, notes: (), gap: entry-gap, give: 0pt) = (
+  body: body,
+  gap: gap,
+  give: give,
   sticky: sticky,
   notes: notes,
 )
+
+/// A row of a word or phrase list, the last of which is set apart from what follows.
+#let entry-unit(body, last: false) = {
+  let give = entry-gap - tight-entry-gap
+  unit(body, gap: if last { list-end-gap } else { entry-gap }, give: if last { 2 * give } else { give })
+}
 
 /// Rows of words and meanings, with four-column lists read down one pair and then the other.
 #let vocabulary-rows(item) = if item.columns.len() == 4 {
@@ -424,14 +463,14 @@
   let units = ()
   if "head" in item { units.push(unit(cells(item.head, head: true), sticky: true)) }
   let rows = vocabulary-rows(item)
-  units + rows.enumerate().map(((index, row)) => unit(cells(row), gap: if index == rows.len() - 1 { 16pt } else { entry-gap }))
+  units + rows.enumerate().map(((index, row)) => entry-unit(cells(row), last: index == rows.len() - 1))
 }
 
 #let phrase-units(item) = {
   item
   .rows
   .enumerate()
-  .map(((index, (pular, english))) => unit(gap: if index == item.rows.len() - 1 { 16pt } else { entry-gap }, {
+  .map(((index, (pular, english))) => entry-unit(last: index == item.rows.len() - 1, {
     set par(leading: entry-leading)
     condensed(size: 9pt, weight: 700, inline(pular, voice: "condensed"))
     linebreak()
@@ -440,6 +479,13 @@
 }
 
 #let vocabulary-columns = (food: 3, travel-directions: 3, shopping: 3)
+
+/// The numbers of the footnotes marked anywhere in some content.
+#let footnote-ids(value) = if type(value) == array {
+  value.map(footnote-ids).flatten()
+} else if type(value) == dictionary {
+  if value.at("tag", default: none) == "fn" { (int(value.attributes.id),) } else { footnote-ids(value.values()) }
+} else { () }
 
 #let vocabulary-section(blocks, chapter) = {
   let units = ()
@@ -452,11 +498,12 @@
     // more space over a heading than the gap that ends what is before it; inside that unit, so that
     // it takes no room over a heading at the top of a column
     if item.type == "heading" and units.len() > 0 {
-      units.last().body = block(width: 100%, inset: (bottom: 6pt), units.last().body)
+      units.last().gap += 6pt
+      units.last().give += heading-give
     }
     let made = if item.type == "heading" {
       (
-        unit(sticky: true, gap: 7.5pt, [
+        unit(sticky: true, gap: 7.5pt, give: heading-give, [
           #show heading: it => ruled-title(it.body, size: 9.4pt, above: 0pt, below: 0pt)
           #heading(level: 3, inline(item.text))#label(chapter.id + "/" + item.id)
         ]),
@@ -467,7 +514,7 @@
       vocabulary-units(item, chapter)
     } else if item.type == "art" { (unit(image(art-path(item.art), width: 100%), gap: 12pt),) } else if (
       item.type == "table"
-    ) { (unit(data-table(item, entries: true), gap: entry-gap),) } else {
+    ) { (entry-unit(data-table(item, entries: true)),) } else {
       panic("No vocabulary style for " + item.type)
     }
     // a remark under a table stays with it
@@ -480,9 +527,14 @@
   for part in lead { part }
   for item in notes { item }
   // footnotes take room at the foot of the page
-  let footnotes = if repr(blocks).contains("tag: \"fn\"") { 34pt } else { 0pt }
+  let ids = footnote-ids(blocks)
+  let footnotes = if ids.len() > 0 {
+    set text(font: sans, stretch: 75%, size: 7.8pt)
+    // each with the space over it, its raised number included
+    for id in ids { block(spacing: 5pt, inset: (top: 3pt), inline(chapter.footnotes.at(id - 1), voice: "condensed")) }
+  }
   if units.len() > 0 {
-    balanced(units, n: vocabulary-columns.at(chapter.id, default: 2), below-title: [#for part in lead { part }], reserve: footnotes)
+    balanced(units, n: vocabulary-columns.at(chapter.id, default: 2), below-title: [#for part in lead { part }], footnotes: footnotes)
   }
 }
 
@@ -526,7 +578,7 @@
     need-room(150pt)
     balanced(entries, n: 2)
   } else {
-    for entry in entries { block(breakable: false, spacing: 0pt, entry.body) }
+    for entry in entries { block(breakable: false, spacing: 0pt, set-unit(entry)) }
   }
 }
 
@@ -753,7 +805,7 @@
     )), ..item.captions.map(caption => text(size: 9.4pt, { set par(leading: .45em); inline(caption) })))
   } else if kind == "vocab" or kind == "phrases" {
     let units = if kind == "vocab" { vocabulary-units(item, chapter) } else { phrase-units(item) }
-    block(above: 7pt, below: 0pt, inset: (left: 24pt), for row in units { block(spacing: 0pt, row.body) })
+    block(above: 7pt, below: 0pt, inset: (left: 24pt), for row in units { block(spacing: 0pt, set-unit(row)) })
   } else { panic("No style for " + kind) }
 }
 
