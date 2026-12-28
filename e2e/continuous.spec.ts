@@ -1,8 +1,9 @@
 import { expect, test, type Page } from "@playwright/test"
+import { waitForWholeBook } from "./waitForWholeBook"
 
 test("reads on from one chapter into the next, through the whole book", async ({ page }) => {
   await page.goto("/introduction")
-  await expect(chapter(page, "Reference tables")).toBeAttached()
+  await waitForWholeBook(page)
   const visited: string[] = []
   for (const name of names) {
     // a screen at a time from the heading, as a reader's scrolling would arrive there
@@ -21,7 +22,7 @@ test("reads on from one chapter into the next, through the whole book", async ({
 
 test("leaves much more room between chapters than between sections", async ({ page, isMobile }) => {
   await page.goto("/greetings")
-  await expect(chapter(page, "Reference tables")).toBeAttached({ timeout: 30_000 })
+  await waitForWholeBook(page)
   const spaces = await page.getByRole("article").evaluateAll(articles =>
     articles.map(article => ({
       above:
@@ -64,7 +65,7 @@ test("opens the introduction at its own address, below the cover and overview", 
   page,
 }) => {
   await page.goto("/introduction")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await expect(page).toHaveURL("/introduction")
   const main = (await page.getByRole("main").boundingBox())!
   const introduction = (await chapter(page, "Introduction").boundingBox())!
@@ -93,7 +94,7 @@ test("adds the chapters before the one opened without moving the text", async ({
     requestAnimationFrame(watch)
   })
   await page.goto("/food#the-stative")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await expect(page).toHaveURL("/food#the-stative")
   const heading = page.getByRole("heading", { name: "The stative", exact: true })
   await expect(heading).toBeInViewport()
@@ -110,7 +111,7 @@ test("adds the chapters before the one opened without moving the text", async ({
 
 test("keeps the reader's place when the text is set to another width", async ({ page }) => {
   await page.goto("/ceremonies#gooto")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
   const { width, height } = page.viewportSize()!
   await page.setViewportSize({ width: Math.round(width * 0.8), height })
@@ -124,10 +125,10 @@ test("keeps the reader's place when the text changes width just after a reload",
   page,
 }) => {
   await page.goto("/ceremonies#gooto")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await page.getByRole("main").evaluate(element => (element.scrollTop += 40))
   await page.reload()
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   const { width, height } = page.viewportSize()!
   await page.setViewportSize({ width: Math.round(width * 0.8), height })
@@ -138,7 +139,7 @@ test("keeps the reader's place when the text changes width just after a reload",
 
 test("tells apart the notes of different chapters", async ({ page }) => {
   await page.goto("/family#fn-1")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   const marker = chapter(page, "Family").getByRole("button", { name: "Footnote 1" })
   await expect(marker).toBeInViewport()
   await marker.click()
@@ -147,7 +148,7 @@ test("tells apart the notes of different chapters", async ({ page }) => {
 
 test("comes back to the chapter being read, not the one first opened", async ({ page }) => {
   await page.goto("/greetings")
-  await expect(chapter(page, "Reference tables")).toBeAttached()
+  await waitForWholeBook(page)
   await chapter(page, "Family").evaluate(element => {
     const main = element.closest("main")!
     main.scrollTop += element.getBoundingClientRect().top - main.getBoundingClientRect().top + 900
@@ -163,7 +164,7 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
     await route.continue()
   })
   await page.reload()
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   const reloaded = await top()
   expect(Math.abs(reloaded - read)).toBeLessThan(ROUNDING)
@@ -174,7 +175,7 @@ test("comes back to the chapter being read, not the one first opened", async ({ 
   await expect(page).toHaveURL(/search/)
   await page.goBack()
   await expect(page).toHaveURL("/family")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   expect(Math.abs((await top()) - reloaded)).toBeLessThan(ROUNDING)
 })
 

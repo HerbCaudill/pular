@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { waitForWholeBook } from "./waitForWholeBook"
 
 test("follows the section being read, without adding to the history", async ({ page }) => {
   await open(page, "/greetings")
@@ -94,7 +95,7 @@ async function open(
   address: string,
 ) {
   await page.goto(address)
-  await expect(page.locator('[data-address="/reference-tables"]')).toBeAttached()
+  await waitForWholeBook(page)
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
 }
 

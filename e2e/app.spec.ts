@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { waitForWholeBook } from "./waitForWholeBook"
 
 test("opens a chapter from the contents", async ({ page }) => {
   await page.goto("/")
@@ -75,8 +76,7 @@ test("shows a footnote beside its marker, without moving the page", async ({ pag
   // The text moves as its fonts arrive, and the page scrolls to keep its place.
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   // Playwright scrolls things about itself if the page is still growing when it clicks
-  await expect(page.getByRole("article")).toHaveCount(15)
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await marker.evaluate(element => element.scrollIntoView({ block: "center" }))
   /** Where the marker is on the screen. */
   const top = async () => Math.round((await marker.boundingBox())!.y)

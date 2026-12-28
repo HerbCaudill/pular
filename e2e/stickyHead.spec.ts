@@ -1,5 +1,6 @@
 import { expect, test, type Locator, type Page } from "@playwright/test"
 import sharp from "sharp"
+import { waitForWholeBook } from "./waitForWholeBook"
 
 /** How far below the top of the view held headings stop, in pixels. */
 const GAP = 8
@@ -42,7 +43,7 @@ test("scrolls no further than asked after arriving at the heading row", async ({
   // a new hash alone wouldn't load the page afresh
   await page.goto("about:blank")
   await page.goto(`/${id!.replace("/", "#")}`)
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
+  await waitForWholeBook(page)
   await expect(table.getByRole("row").first()).toBeInViewport()
   expect(await scrollSteps(page)).toEqual([40, 40, 40, 40])
 })
@@ -103,8 +104,7 @@ async function openPronunciation(
   page: Page,
 ) {
   await page.goto("/greetings")
-  await expect(page.getByRole("table", { name: "Overview" })).toBeAttached()
-  await expect(chapter(page, "Reference tables")).toBeAttached()
+  await waitForWholeBook(page)
   await page.evaluate(() => document.fonts.ready)
   return chapter(page, "Greetings").getByRole("table").filter({ hasText: "writing systems" })
 }
@@ -115,7 +115,7 @@ async function openReferenceTables(
   page: Page,
 ) {
   await page.goto("/reference-tables")
-  await expect(chapter(page, "Introduction")).toBeAttached()
+  await waitForWholeBook(page)
   await page.evaluate(() => document.fonts.ready)
   return chapter(page, "Reference tables").getByRole("table")
 }
