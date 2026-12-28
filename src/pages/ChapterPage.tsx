@@ -55,7 +55,13 @@ export const ChapterPage = memo(function ChapterPage(
             </nav>
           </header>
           {chapter.sections.map(({ kind, blocks }, index) => (
-            <section key={index} className="flow-root">
+            <section
+              key={index}
+              className={cn(
+                "flow-root",
+                chapter.kind === "text" && kind === "opening" && "book-text-opening",
+              )}
+            >
               {kind !== "opening" && (
                 <h2
                   id={`${chapter.id}/${kind}`}

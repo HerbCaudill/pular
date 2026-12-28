@@ -92,13 +92,27 @@
   }
 
   /*
-    English to read at length: introductions, grammar and what an exercise asks. As in the 2001
+    English to read at length: grammar, what an exercise asks and introductions. As in the 2001
     book, it is smaller and closer set than the Pular passages. Notes in the margin keep their own
     size, and tables aren't affected.
   */
   .book-prose {
     font-size: 1.0625rem;
     line-height: 1.35;
+  }
+  /*
+    The introduction to a Pular text is in the sans at its regular width, bold words included, which
+    sets it apart from the text. Fira's letters are tall, so it is a little smaller. The PDFs'
+    `introduction-text` in pdf/blocks.typ is the same.
+  */
+  .book-text-opening .book-prose {
+    --beside-serif: 1em;
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .book-text-opening .book-prose :is(b, .book-reference) {
+    font-family: inherit;
   }
 
   .book-words {
