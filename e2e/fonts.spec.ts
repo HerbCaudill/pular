@@ -5,6 +5,7 @@ const pairs = [
   { pair: "LƁ", font: "800 100px 'Fira Sans'" },
   { pair: "LƁ", font: "700 100px 'Fira Sans Condensed'" },
   { pair: "ɗo", font: "100px 'Caveat-Yamberen'" },
+  { pair: "ɗo", font: "100px 'Caveat-Yamberen'" },
 ]
 
 for (const { pair, font } of pairs)

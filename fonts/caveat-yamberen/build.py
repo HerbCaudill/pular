@@ -99,9 +99,17 @@ low_dots={n:lower_dot(n,50) for n in ('i','i.ss01','i.ss02')}
 for name,(adv,lsb) in list(t['hmtx'].metrics.items()):
     if adv: t['hmtx'][name]=(max(adv-40,0),lsb)
 
-# The hook of one ƴ would touch the next in words like feƴƴaa.
+# ɗ is wide enough to keep its hook off a tall letter. Anything that stays below the hook moves back
+# in, to sit as close as it does to a plain d. A low-dotted i can't move as far, because of its dot.
 order=t.getReverseGlyphMap()
-pair=otl.buildPairPosGlyphs({('uni01B4','uni01B4'):(otl.buildValue({'XAdvance':45}),None)},order)
+def top(name): return getattr(t['glyf'][name],'yMax',0)
+def space(by): return (otl.buildValue({'XAdvance':by}),None)
+under_hook=[n for n,(adv,lsb) in t['hmtx'].metrics.items() if adv and 0<top(n)<460]
+pairs={('uni0257',n):space(-45) for n in under_hook}
+pairs.update({('uni0257.before_i',n):space(-25) for n in low_dots.values()})
+# The hook of one ƴ would touch the next in words like feƴƴaa.
+pairs['uni01B4','uni01B4']=space(45)
+pair=otl.buildPairPosGlyphs(pairs,order)
 gpos=t['GPOS'].table
 gpos.LookupList.Lookup.append(otl.buildLookup(pair)); gpos.LookupList.LookupCount=len(gpos.LookupList.Lookup)
 for f in gpos.FeatureList.FeatureRecord:
