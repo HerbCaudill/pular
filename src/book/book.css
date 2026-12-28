@@ -66,6 +66,11 @@
     text-transform: uppercase;
   }
 
+  /* Column headings sit at the foot of their row, so long ones and short ones share a line. */
+  .book th {
+    vertical-align: bottom;
+  }
+
   .book-defined {
     border-bottom: 2px dotted var(--line);
   }

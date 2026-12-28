@@ -20,7 +20,14 @@ export function GrammarTable(
           {block.rows.map((row, index) => (
             <tr key={index} id={blockAnchor(path, index)}>
               {row.map((cell, column) => (
-                <Cell key={column} cell={cell} />
+                <Cell
+                  key={column}
+                  cell={cell}
+                  className={cn(
+                    isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
+                    "border-border border py-1.5",
+                  )}
+                />
               ))}
             </tr>
           ))}
@@ -33,17 +40,17 @@ export function GrammarTable(
 /** One cell, set according to what it holds. */
 function Cell(
   /** What to show. */
-  { cell }: CellProps,
+  { cell, className }: CellProps,
 ) {
-  const heading = /^(head|head2|vert)$/.test(cell.kind)
+  const heading = isHeading(cell)
   const Tag = heading ? "th" : "td"
-  const brace = cell.text === "{" || cell.text === "}"
   return (
     <Tag
       colSpan={cell.colspan}
       rowSpan={cell.rowspan}
       className={cn(
-        "border border-border px-1.5 py-1.5 text-left align-middle",
+        "px-1.5 text-left",
+        className,
         // in a heading set in capitals, what isn't bold is light
         heading && "text-sm font-bold [&_.book-caps_.font-normal]:font-light",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
@@ -51,7 +58,7 @@ function Cell(
         /^(text|example)$/.test(cell.kind) && "font-serif",
         cell.shade === true && "bg-muted",
         cell.shade === "hatch" && "book-hatched",
-        brace && "text-3xl",
+        isBrace(cell) && "text-3xl",
         cell.text.split("<br/>").every(isShort) && "whitespace-nowrap",
       )}
     >
@@ -66,6 +73,29 @@ function Cell(
   )
 }
 
+/** Does this row label the columns under it, rather than hold forms of its own? */
+const isColumnHeadings = (
+  /** The whole table. */
+  rows: TableCell[][],
+  /** Which row. */
+  index: number,
+) =>
+  rows[index].every(cell => isHeading(cell) || cell.text === "") ||
+  // a first row may head its columns with words, unless it only starts a column of row labels
+  (index === 0 && isHeading(rows[0][0]) && !rows.slice(1, 2).some(row => isHeading(row[0])))
+
+/** Is this cell a label? */
+const isHeading = (
+  /** The cell. */
+  cell: TableCell,
+) => /^(head|head2|vert)$/.test(cell.kind)
+
+/** Is this cell a brace joining the forms beside it? */
+const isBrace = (
+  /** The cell. */
+  cell: TableCell,
+) => cell.text === "{" || cell.text === "}"
+
 /** Is this a word or an ending, which shouldn't break at its hyphen? */
 const isShort = (
   /** One line of a cell, whose tags may run on into the next. */
@@ -75,6 +105,8 @@ const isShort = (
 type CellProps = {
   /** The cell. */
   cell: TableCell
+  /** How it sits in its row. */
+  className: string
 }
 
 type Props = {
