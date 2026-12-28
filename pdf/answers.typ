@@ -65,7 +65,7 @@
   set columns(gutter: 16pt)
   place(top, scope: "parent", float: true, clearance: 16pt, {
     [#heading(level: 1)[Answer key]#label("answer-key")]
-    block(above: 14pt, width: 78%)[These answers were written in 2026, long after the exercises, with the help of dictionaries, a grammar and the Pular New Testament. No native speaker has checked them. Many questions have other good answers too.]
+    block(above: 14pt, width: 78%)[Many of these questions have other good answers too.]
   })
   set text(font: sans, stretch: 75%, size: 8.4pt)
   set par(leading: .42em, spacing: .5em)
