@@ -2234,7 +2234,10 @@
           "rules": {
             "rows": {
               "double": [1],
-              "dashed": [2, 3, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 24, 25, 26]
+              "dashed": [
+                2, 3, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 24, 25, 26, 29, 30, 31, 32, 35,
+                36, 38, 39, 43, 44, 45, 47, 48, 54
+              ]
             }
           },
           "rows": [
@@ -2662,42 +2665,6 @@
               {
                 "text": "<b>-u</b>",
                 "kind": "text"
-              }
-            ]
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "id": "class-system-summary-continued",
-          "text": "Class system summary, continued",
-          "only": "print"
-        },
-        {
-          "type": "table",
-          "rules": {
-            "rows": {
-              "double": [1],
-              "dashed": [2, 3, 4, 5, 8, 9, 11, 12, 16, 17, 18, 20, 21, 27]
-            }
-          },
-          "rows": [
-            [
-              {
-                "text": "Pronoun",
-                "kind": "head"
-              },
-              {
-                "text": "Example",
-                "kind": "head"
-              },
-              {
-                "text": "Semantic usage",
-                "kind": "head"
-              },
-              {
-                "text": "Endings",
-                "kind": "head"
               }
             ],
             [

@@ -23,8 +23,9 @@
 
 /// A table with the printed book's lines. Each cell is a dictionary with a `body` and whatever
 /// `table.cell` takes, plus `heading: true` for a column's heading and `ruled-right: true` for a cell
-/// that keeps the line to its right where the rules leave it out.
-#let ruled-table(rules: (:), columns: (), rows, ..args) = {
+/// that keeps the line to its right where the rules leave it out. The first `header` rows are
+/// repeated on every page the table runs on to.
+#let ruled-table(rules: (:), columns: (), header: 0, rows, ..args) = {
   let ruled = rules != "none"
   let (across, down) = if ruled { (rules.at("rows", default: (:)), rules.at("columns", default: (:))) } else { ((:), (:)) }
   let stroke(lines, line) = if ruled { rule-strokes.at(rule-at(lines, line)) }
@@ -33,6 +34,8 @@
   // how many rows down each column is taken, by cells that started above
   let filled = (0,) * columns.len()
   let cells = ()
+  // how many of the cells are in the header
+  let heading-cells = 0
   for (row, entries) in rows.enumerate() {
     let column = 0
     for (body, ..options) in entries {
@@ -57,6 +60,7 @@
         body,
       ))
     }
+    if row < header { heading-cells = cells.len() }
   }
   table(
     columns: columns,
@@ -64,6 +68,7 @@
     row-gutter: gaps(across, rows.len()),
     stroke: none,
     ..args,
-    ..cells,
+    ..if header > 0 { (table.header(..cells.slice(0, heading-cells)),) },
+    ..cells.slice(heading-cells),
   )
 }

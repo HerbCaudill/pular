@@ -208,6 +208,20 @@
     or (index == 0 and is-heading(rows.at(0).at(0)) and not rows.slice(1, calc.min(2, rows.len())).any(row => is-heading(row.at(0))))
 )
 
+/// How many rows at the top head the columns, counting any that one of their cells reaches down
+/// into. The same rule as in src/book/countHeadingRows.ts.
+#let count-heading-rows(rows) = {
+  let count = 0
+  while count < rows.len() and is-column-headings(rows, count) { count += 1 }
+  let index = 0
+  while index < count {
+    count = calc.max(count, ..rows.at(index).map(cell => index + cell.at("rowspan", default: 1)))
+    index += 1
+  }
+  // a table of nothing but headings has no rows for them to head
+  if count < rows.len() { count } else { 0 }
+}
+
 /// A table's name, in spaced serif capitals like the printed book's, no wider than the table.
 #let table-caption(nodes, body) = block(below: 6pt, sticky: true, layout(size => block(
   width: calc.min(measure(body).width, size.width),
@@ -262,6 +276,8 @@
         ruled-right: cell.at("ruledRight", default: false),
         colspan: cell.at("colspan", default: 1),
         rowspan: cell.at("rowspan", default: 1),
+        // a page breaks between groups of rows, not inside one
+        breakable: false,
         align: (if small { center } else { left }) + vertical,
         inset: (x: x, top: above, bottom: y),
         fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == "dark" {
@@ -269,7 +285,7 @@
         } else if cell.at("shade", default: false) == true { luma(93%) },
       ))
     })
-  let body = ruled-table(rules: item.rules, columns: (auto,) * count, rows)
+  let body = ruled-table(rules: item.rules, columns: (auto,) * count, header: count-heading-rows(item.rows), rows)
   if "title" in item { table-caption(item.title, body) }
   body
 }
@@ -623,7 +639,8 @@
     examples(item)
   } else if kind == "table" {
     if chapter.kind == "reference" {
-      block(above: 8pt, below: 16pt, breakable: false, data-table(item, small: true))
+      // only a table too long for a page breaks across pages
+      block(above: 8pt, below: 16pt, breakable: item.rows.len() > 40, data-table(item, small: true))
     } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
   } else if kind == "cartoon-title" {
     // a story starts on a page with room for a good part of it
