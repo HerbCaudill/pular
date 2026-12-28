@@ -25,7 +25,7 @@ export function ChapterList(
   return (
     <nav ref={list} aria-label="Chapters" className="px-3 py-4 text-base">
       {partTitles.map(([kind, title]) => (
-        <section key={kind} className="mb-3">
+        <section key={kind} className={cn("mb-3", !title && "not-first:mt-6")}>
           {title && (
             <h2 className="text-muted-foreground px-3 pt-2 pb-1 text-xs font-bold">{title}</h2>
           )}
