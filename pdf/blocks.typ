@@ -91,7 +91,7 @@
 
 /// A margin note's own title, one size up from its label.
 #let note-heading(nodes, target: none) = {
-  ruled-title(inline(nodes, voice: "condensed"), size: 8.4pt, above: 16pt, below: 9.5pt)
+  ruled-title(inline(nodes, voice: "condensed"), size: 8.4pt, above: 20pt, below: 9.5pt)
   if target != none { place(top, [#metadata("note")#label(target)]) }
 }
 
@@ -100,11 +100,11 @@
   if kind == "heading" { note-heading(item.text, target: chapter.id + "/" + item.id) } else if kind == "p" {
     par(inline(item.text, voice: "condensed"))
   } else if kind == "proverb" {
-    block(above: 8pt, below: 9pt, text(font: hand, stretch: 100%, weight: 400, size: 21.5pt, {
+    block(above: 17pt, below: 14pt, text(font: hand, stretch: 100%, weight: 400, size: 21.5pt, {
       set par(leading: .28em)
       inline(item.pular, voice: "hand")
     }))
-    block(text(weight: 300, style: "italic", inline(item.english, voice: "condensed")))
+    block(below: 16pt, text(weight: 300, style: "italic", inline(item.english, voice: "condensed")))
   } else if kind == "phrase" {
     block(breakable: false, above: 6pt, below: 6pt, {
       set par(leading: .45em)
@@ -145,7 +145,8 @@
       label-capitals(tracking: .05em, label)
     }),
   )
-  v(13pt, weak: true)
+  // a proverb, in large handwriting, needs more room under the label than text does
+  v(if item.blocks.first().type == "proverb" { 17pt } else { 13pt }, weak: true)
   for part in item.blocks { note-block(part, chapter) }
 })
 
