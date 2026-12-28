@@ -166,7 +166,7 @@
           "blocks": [
             {
               "type": "proverb",
-              "pular": "Caɗi ɗiɗi nagodotaako.",
+              "pular": "Caɗi ɗiɗi nangodotaako.",
               "english": "You can’t catch two rabbits at once."
             }
           ]
@@ -962,7 +962,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["Bareeru <b>humaandu</b> nagataa waandu.", "A tied-up dog catches no monkeys."],
+            ["Bareeru <b>humaandu</b> nangataa waandu.", "A tied-up dog catches no monkeys."],
             ["Wata a ñaamu teew <b>ngu</b> defaaka.", "Don’t eat meat that hasn’t been cooked."],
             ["Wata gerto yaw <b>ko</b> hoccata.", "A chicken shouldn’t sneer at what it gathers."],
             ["Mi andaa <b>ka</b> ɓe woni.", "I don’t know where they are."],

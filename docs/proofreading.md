@@ -15,6 +15,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **faalaa**, **maafe**, **nebban**, **kamɓe**
 - **ɓeynguure**, **miññiraawo**, **leemunneere**, **tanaa**, **kiikiiɗe**, **dow**, **conci**, **lingii**, **doy**, and **bee** for “must”
 - **labegol**, “be beautiful”, and **fandagol**, “give a gift”
+- **nangugol**, “catch”, keeps its n in every form, also in the proverbs with nangodotaako and nangataa, which the 2001 edition spelled nagodotaako and nagataa
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 
 ## Verb endings
