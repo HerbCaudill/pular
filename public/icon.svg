@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1f2f5c"/>
+  <!-- wall -->
+  <path d="M166 268h180v98q0 10-10 10H176q-10 0-10-10z" fill="#e9b872"/>
+  <!-- door -->
+  <path d="M228 376v-62a28 28 0 0 1 56 0v62z" fill="#1f2f5c"/>
+  <!-- thatched roof, in three layers -->
+  <path d="M256 104 L116 282 Q256 322 396 282 Z" fill="#f7ecd7"/>
+  <path d="M190 188 Q256 212 322 188 M150 239 Q256 272 362 239" fill="none" stroke="#1f2f5c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 84v34" stroke="#f7ecd7" stroke-width="14" stroke-linecap="round"/>
+</svg>
