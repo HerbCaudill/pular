@@ -14,7 +14,7 @@ describe("judging an answer", () => {
     expect(judge("Hiɓe e jam", "Hiɓe e jam.")).toBe("right")
     expect(judge("Hibe e jam", "Hiɓe e jam.")).toBe("spelling")
     expect(judge("yial", "yi’al")).toBe("spelling")
-    expect(judge("nogay e jeenay", "nogay e jeetati")).toBe("different")
+    expect(judge("noogay e jeenay", "noogay e jeetati")).toBe("different")
   })
 
   it("doesn’t mind a straight apostrophe", () => {

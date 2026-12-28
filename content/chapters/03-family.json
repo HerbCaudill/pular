@@ -142,7 +142,7 @@
             ["Ko miññiraaɓe njelo maruɗaa?", "How many younger siblings do you have?"],
             ["Ko miññiraaɓe tato mi mari.", "I have three younger siblings."],
             ["Ko duuɓi jelu maruɗaa?", "How old are you?"],
-            ["Ko duuɓi nogay e jeetati mi mari.", "I am twenty-eight years old."],
+            ["Ko duuɓi noogay e jeetati mi mari.", "I am twenty-eight years old."],
             ["Ko duuɓi jelu o mari?", "How old is he?"],
             ["Ko duuɓi sappo e go’o o mari.", "He is eleven years old."],
             ["Adama Hawa ko jaaja an.", "Adama Hawa is my older sister."],
@@ -459,11 +459,11 @@
                 "kind": "word"
               },
               {
-                "text": "nogay",
+                "text": "noogay",
                 "kind": "word"
               },
               {
-                "text": "nogayo",
+                "text": "noogayo",
                 "kind": "word"
               },
               {
@@ -477,11 +477,11 @@
                 "kind": "word"
               },
               {
-                "text": "nogay e go’o",
+                "text": "noogay e go’o",
                 "kind": "word"
               },
               {
-                "text": "nogayo e go’o",
+                "text": "noogayo e go’o",
                 "kind": "word"
               },
               {
@@ -513,11 +513,11 @@
                 "kind": "word"
               },
               {
-                "text": "cappande tati",
+                "text": "cappanɗe tati",
                 "kind": "word"
               },
               {
-                "text": "cappande tato",
+                "text": "cappanɗe tato",
                 "kind": "word"
               },
               {
@@ -531,11 +531,11 @@
                 "kind": "word"
               },
               {
-                "text": "cappande tati e go’o",
+                "text": "cappanɗe tati e go’o",
                 "kind": "word"
               },
               {
-                "text": "cappande tato e go’o",
+                "text": "cappanɗe tato e go’o",
                 "kind": "word"
               },
               {
@@ -567,7 +567,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande nay",
+                "text": "cappanɗe nay",
                 "kind": "word"
               },
               {
@@ -585,7 +585,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande jowi",
+                "text": "cappanɗe jowi",
                 "kind": "word"
               },
               {
@@ -603,7 +603,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande jeego",
+                "text": "cappanɗe jeego",
                 "kind": "word"
               },
               {
@@ -621,7 +621,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande jeeɗiɗi",
+                "text": "cappanɗe jeeɗiɗi",
                 "kind": "word",
                 "colspan": 2
               },
@@ -636,7 +636,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande jeetati",
+                "text": "cappanɗe jeetati",
                 "kind": "word",
                 "colspan": 2
               },
@@ -651,7 +651,7 @@
                 "kind": "word"
               },
               {
-                "text": "cappande jeenay",
+                "text": "cappanɗe jeenay",
                 "kind": "word",
                 "colspan": 2
               },
@@ -952,7 +952,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Woo himo mari ɓiɓɓe nogayo.",
+              "pular": "Woo himo mari ɓiɓɓe noogayo.",
               "english": "They say he has twenty children."
             },
             {
@@ -970,7 +970,7 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["33", "cappande tati e tati"],
+                ["33", "cappanɗe tati e tati"],
                 ["twelve", ""],
                 ["43", ""],
                 ["twenty-nine", ""],
@@ -1331,22 +1331,22 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["nogay e jeenay", "29"],
+                ["noogay e jeenay", "29"],
                 ["gooto", ""],
-                ["cappande tati e jeetati", ""],
-                ["nogay e jeetati", ""],
+                ["cappanɗe tati e jeetati", ""],
+                ["noogay e jeetati", ""],
                 ["sappo", ""],
-                ["cappande jeetati e tati", ""],
-                ["nogay", ""],
-                ["cappande jeenay e jeenayo", ""],
+                ["cappanɗe jeetati e tati", ""],
+                ["noogay", ""],
+                ["cappanɗe jeenay e jeenayo", ""],
                 ["tati", ""],
                 ["sappo e jeenay", ""],
                 ["jeeɗiɗi", ""],
-                ["cappande jeeɗiɗi", ""],
-                ["cappande jeetati e go’o", ""],
-                ["cappande nay e ɗiɗo", ""],
+                ["cappanɗe jeeɗiɗi", ""],
+                ["cappanɗe jeetati e go’o", ""],
+                ["cappanɗe nay e ɗiɗo", ""],
                 ["jeenay", ""],
-                ["cappande jowi", ""]
+                ["cappanɗe jowi", ""]
               ]
             },
             {

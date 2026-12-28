@@ -3,20 +3,20 @@
     "modes": ["exact"],
     "answers": [
       { "accept": ["sappo e ɗiɗi"] },
-      { "accept": ["cappande nay e tati", "cappande nayi e tati"] },
-      { "accept": ["nogay e jeenay"] },
+      { "accept": ["cappanɗe nay e tati", "cappanɗe nayi e tati"] },
+      { "accept": ["noogay e jeenay"] },
       { "accept": ["ɗiɗi"] },
       { "accept": ["sappo e jowi"] },
-      { "accept": ["cappande tati e nay", "cappande tati e nayi"] },
-      { "accept": ["cappande jeeɗiɗi"] },
-      { "accept": ["cappande jeetati e jowi"] },
-      { "accept": ["nogay"] },
-      { "accept": ["cappande jowi e jeenay"] },
+      { "accept": ["cappanɗe tati e nay", "cappanɗe tati e nayi"] },
+      { "accept": ["cappanɗe jeeɗiɗi"] },
+      { "accept": ["cappanɗe jeetati e jowi"] },
+      { "accept": ["noogay"] },
+      { "accept": ["cappanɗe jowi e jeenay"] },
       { "accept": ["sappo"] },
       { "accept": ["sappo e tati"] },
-      { "accept": ["cappande jeego e jowi"] },
+      { "accept": ["cappanɗe jeego e jowi"] },
       { "accept": ["jeeɗiɗi"] },
-      { "accept": ["nogay e ɗiɗi"] }
+      { "accept": ["noogay e ɗiɗi"] }
     ]
   },
   "hows-the-wife-and-kids": {
@@ -121,9 +121,9 @@
       { "accept": ["Ko o gooto.", "Ko ɓe gooto."], "english": "There is one of them." },
       { "accept": ["Ko ɓe jeeɗiɗo."], "english": "There are seven of them." },
       { "accept": ["Ko ɓe jeenayo."], "english": "There are nine of them." },
-      { "accept": ["Ko ɓe nogayo.", "Ko ɓe nogay."], "english": "There are twenty of them." },
-      { "accept": ["Ko ɓe cappande jowo."], "english": "There are fifty of them." },
-      { "accept": ["Ko ɓe cappande tato e jowo."], "english": "There are thirty-five of them." },
+      { "accept": ["Ko ɓe noogayo.", "Ko ɓe noogay."], "english": "There are twenty of them." },
+      { "accept": ["Ko ɓe cappanɗe jowo."], "english": "There are fifty of them." },
+      { "accept": ["Ko ɓe cappanɗe tato e jowo."], "english": "There are thirty-five of them." },
       { "accept": ["Ko ɓe sappo e nayo."], "english": "There are fourteen of them." }
     ]
   },
@@ -157,14 +157,14 @@
           "Miɗo mari jaajaaɓe tato."
         ]
       },
-      { "accept": ["Ko duuɓi cappande jowi e tati o mari."] },
+      { "accept": ["Ko duuɓi cappanɗe jowi e tati o mari."] },
       { "accept": ["Ko miñan makko nii.", "Ko miññiraawo makko nii."] },
       { "accept": ["Ko duuɓi jelu baaba maɓɓe mari?"] },
       { "accept": ["Ko hombo nii?"] },
       { "accept": ["Neene Karim ko defoowo.", "Yumma Karim ko defoowo."] },
       { "accept": ["Pati makko ko Sosoojo."] },
       { "accept": ["Baaba an no mari rewɓe nayo.", "Ko rewɓe nayo baaba an mari."] },
-      { "accept": ["Ko duuɓi nogay e jeetati mi mari."] },
+      { "accept": ["Ko duuɓi noogay e jeetati mi mari."] },
       { "accept": ["Saliu ko koto Ablaye.", "Saliu ko kotiraawo Ablaye."] },
       { "accept": ["Ko honno jaaja makko innetee?"] },
       { "accept": ["Kaawu an ko meniisiyeejo."] },

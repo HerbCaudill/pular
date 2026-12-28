@@ -72,7 +72,8 @@
             ["leppi <n>ɗin</n>", "hand-woven cotton cloth"],
             ["mbasan <n>on</n>", "imported white cotton cloth (may be locally dyed)"],
             ["waksi <n>on</n>", "imported printed cloth"],
-            ["sudaare <n>nden</n>", "blanket"]
+            ["suddaare <n>nden</n>", "blanket"],
+            ["komplee <n>on</n>", "enough cloth for a full outfit"]
           ]
         },
         {
@@ -93,12 +94,16 @@
             ["suɓagol", "choose"],
             ["marugol", "have, save"],
             ["jogagol", "have, hold"],
-            ["ñawlagol", "lend"],
+            ["ñawlugol", "lend (money)"],
+            ["ñawlagol", "borrow (money)"],
+            ["luɓugol", "lend (a thing)"],
+            ["luɓagol", "borrow (a thing)"],
             ["yoɓugol", "pay"],
             ["sensugol", "change"],
             ["landagol", "ask"],
             ["haldugol", "negotiate"],
-            ["termugol", "bargain"]
+            ["termugol", "bargain"],
+            ["accugol", "leave, let"]
           ],
           "columns": ["pular", "english"]
         },
@@ -143,7 +148,7 @@
             ["luumo <n>ngon</n>", "weekly market"],
             ["bitiki <n>on</n>", "store"],
             ["coggu <n>ngun</n>", "price"],
-            ["mbuuɗi <n>ndin</n>", "money"],
+            ["mbuuɗi <n>ɗin</n>", "money"],
             ["kaalisi <n>on</n>", "money"],
             ["cewɗi <n>ɗin</n>", "change"]
           ]
@@ -162,10 +167,12 @@
             ["teemeɗɗe jowi", "five hundred"],
             ["wuluure", "one thousand"],
             ["guluuji jowi", "five thousand"],
+            ["guluuji sappo", "ten thousand"],
             [
-              "guluuji ɗiɗi e teemeɗɗe jeeɗiɗi e cappande jowi",
+              "guluuji ɗiɗi e teemeɗɗe jeeɗiɗi e cappanɗe jowi",
               "two thousand seven<br/>hundred and fifty"
-            ]
+            ],
+            ["guluuji cappanɗe jowi", "fifty thousand"]
           ]
         },
         {
@@ -178,7 +185,7 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["horɗe <n>nden</n>", "calabash"],
+            ["horde <n>nden</n>", "calabash"],
             ["korun <n>kun</n>", "small calabash"],
             ["pooti <n>on</n>", "can, jar"],
             ["kilo <n>on</n>", "kilogram"],
@@ -186,7 +193,7 @@
             ["liitar <n>on</n>", "liter"],
             ["sariyaare <n>nden</n>", "measure"],
             ["haɓɓere <n>nden</n>", "bundle"],
-            ["sadaare <n>nden</n>", "pile"]
+            ["saadere <n>nden</n>", "pile"]
           ]
         },
         {
@@ -205,6 +212,7 @@
             ["Fii soodugol ko jelu?", "How much is it really?"],
             ["Ɗuytanan seeɗa.", "Come down a bit for me."],
             ["On ɗuytataa seeɗa?", "Won’t you come down a little?"],
+            ["Accu guluuji jeenay, mi sooday.", "Leave it at 9,000 and I’ll buy."],
             ["Ɓeydu seeɗa.", "Give me a little more."],
             ["No moƴƴi.", "That’s good."],
             ["Miɗo yiɗi ɗun.", "I like that."],
@@ -218,7 +226,7 @@
             ["Hiɗon mari pompiteeri?", "Do you have potatoes?"],
             ["Mi maraa pompiteeri.", "I don’t have potatoes."],
             ["Miɗo mari pompiteeri.", "I do have potatoes."],
-            ["Ko honto mi heɓotoo farin?", "Where could I get flour?"]
+            ["Ko honto mi heɓata farin?", "Where could I get flour?"]
           ]
         }
       ]
@@ -446,7 +454,7 @@
         },
         {
           "type": "p",
-          "text": "These are all <i>active</i> verb forms, as opposed to <i>stative</i>; so they always take the short pronoun (<term>mi</term>, <term>a</term>, <term>o</term>, etc.) and never the long pronoun (<term>miɗo</term>, <term>hiɗa</term>, <term>himo</term>, etc.). Some examples:"
+          "text": "The forms in the shaded columns always take the short pronoun (<term>mi</term>, <term>a</term>, <term>o</term>, etc.) and never the long pronoun (<term>miɗo</term>, <term>hiɗa</term>, <term>himo</term>, etc.). Some examples:"
         },
         {
           "type": "examples",
@@ -458,7 +466,7 @@
             ],
             [
               "Mi suɓ<b>ike</b> oo bagi ɗoo.<br/>Mi suɓ<b>oto</b> oo bagi ɗoo.",
-              "I chose that cloth there.<br/>I will choose that cloth there."
+              "I chose this cloth here.<br/>I will choose this cloth here."
             ],
             [
               "Ɓe loot<b>aama</b>.<br/>Ɓe loot<b>ete</b>.",
@@ -475,12 +483,12 @@
           "columns": ["pular", "english"],
           "rows": [
             [
-              "O sood<b>aali</b> bireedi.<br/>O sod<b>ataa</b> bireedi.",
+              "O sood<b>aali</b> bireedi.<br/>O sood<b>ataa</b> bireedi.",
               "He didn’t buy bread.<br/>He won’t buy bread."
             ],
             [
               "Mi suɓ<b>aaki</b> oo bagi ɗoo.<br/>Mi suɓ<b>otaako</b> oo bagi ɗoo.",
-              "I didn’t choose that cloth there.<br/>I won’t choose that cloth there."
+              "I didn’t choose this cloth here.<br/>I won’t choose this cloth here."
             ],
             [
               "Ɓe loot<b>aaka</b>.<br/>Ɓe loot<b>etaake</b>.",
@@ -521,7 +529,7 @@
         },
         {
           "type": "p",
-          "text": "This is equivalent to"
+          "text": "This is close in meaning to"
         },
         {
           "type": "examples",
@@ -564,7 +572,7 @@
             },
             {
               "type": "p",
-              "text": "The participle is <b>jon</b>, meaning “owner” (see participles, page <page to=\"ceremonies/participles\"/>). <b>Jeyɗo</b> is also heard."
+              "text": "<b>Jon</b> or <b>jom</b> means “owner”. You’ll also hear <b>jeyɗo</b>, the participle of <b>jeyugol</b> (see page <page to=\"ceremonies/participles\"/>)."
             },
             {
               "type": "phrase",
@@ -693,7 +701,7 @@
           "type": "list",
           "items": [
             "It goes before the noun, instead of after, as the article does.",
-            "If the article ends in <term>n</term> (<term>nden</term>, <term>kin</term>) drop the <term>n</term> and double the vowel (<term>ndee</term>, <term>kii</term>).",
+            "For most articles ending in <term>n</term> (<term>nden</term>, <term>kin</term>), drop the <term>n</term> and double the vowel (<term>ndee</term>, <term>kii</term>).",
             "If the article doesn’t end in <term>n</term> (<term>ngal</term>, <term>koy</term>) then the demonstrative is identical (<term>ngal</term>, <term>koy</term>)."
           ]
         },
@@ -711,12 +719,17 @@
             ["leppi <b>ɗin</b>", "<b>the</b> cloth", "<b>ɗii</b> leppi", "<b>this</b> cloth"],
             ["paɗe <b>ɗen</b>", "<b>the</b> shoes", "<b>ɗee</b> paɗe", "<b>these</b> shoes"],
             [
-              "horɗe <b>nden</b>",
+              "horde <b>nden</b>",
               "<b>the</b> calabash",
-              "<b>ndee</b> horɗe",
+              "<b>ndee</b> horde",
               "<b>this</b> calabash"
             ],
-            ["buudi <b>ndin</b>", "<b>the</b> papaya", "<b>ndii</b> buudi", "<b>this</b> papaya"],
+            [
+              "biiniiri <b>ndin</b>",
+              "<b>the</b> bottle",
+              "<b>ndii</b> biiniiri",
+              "<b>this</b> bottle"
+            ],
             ["suudu <b>ndun</b>", "<b>the</b> hut", "<b>nduu</b> suudu", "<b>this</b> hut"],
             ["nagge <b>ngen</b>", "<b>the</b> cow", "<b>ngee</b> nagge", "<b>this</b> cow"],
             ["luumo <b>ngon</b>", "<b>the</b> market", "<b>ngoo</b> luumo", "<b>this</b> market"],
@@ -734,15 +747,25 @@
         },
         {
           "type": "p",
-          "text": "The <term>ɗan</term> class is the only exception to this rule."
+          "text": "The exceptions are <term>ɗan</term>, <term>kun</term> and <term>ɗun</term>, which stay the same."
         },
         {
           "type": "examples",
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
             ["nebban <b>ɗan</b>", "<b>the</b> oil", "<b>ɗan</b> nebban", "<b>this</b> oil"],
-            ["ndiyan <b>ɗan</b>", "<b>the</b> water", "<b>ɗan</b> ndiyan", "<b>this</b> water"]
+            ["ndiyan <b>ɗan</b>", "<b>the</b> water", "<b>ɗan</b> ndiyan", "<b>this</b> water"],
+            ["paykun <b>kun</b>", "<b>the</b> child", "<b>kun</b> paykun", "<b>this</b> child"]
           ]
+        },
+        {
+          "type": "p",
+          "text": "You’ll also see the plain article before a noun. It points to something you’ve just mentioned:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["<b>nden</b> fayande", "<b>that</b> pot (the one we were talking about)"]]
         },
         {
           "type": "p",
@@ -750,7 +773,7 @@
         },
         {
           "type": "p",
-          "text": "To distinguish between two things being pointed to, use the prolocatives <term>ɗoo</term> and <term>ɗaa</term> (more about prolocatives on page <page to=\"places-things/prolocatives\"/>)."
+          "text": "To point out two things, use <term>ɗoo</term> for the nearer one and <term>ɗaa</term> for the farther one (more about prolocatives on page <page to=\"places-things/prolocatives\"/>)."
         },
         {
           "type": "examples",
@@ -758,7 +781,7 @@
           "rows": [
             [
               "Ko <b>ngal</b> bireediwal <b>ɗoo</b> faalaɗaa, kaa ko <b>ngal ɗaa</b>?",
-              "Do you want <b>that</b> loaf of bread, or <b>that one</b>?"
+              "Do you want <b>this</b> loaf of bread, or <b>that one</b>?"
             ]
           ]
         },
@@ -786,7 +809,7 @@
               "type": "grid",
               "columns": ["given", "answer"],
               "rows": [
-                ["123", "teemedere e nogay e tati"],
+                ["123", "teemedere e noogay e tati"],
                 ["220", ""],
                 ["750", ""],
                 ["1,200", ""],
@@ -888,7 +911,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Moodi Bubakar is my landlord.",
+                  "prompt": "Moodi Bubakar owns the house.",
                   "answers": [""]
                 }
               ]
@@ -959,7 +982,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Joganolan nden deftere.",
+                  "pular": "Jogano lan ndee deftere.",
                   "english": "Hold this book for me."
                 },
                 {
@@ -1095,7 +1118,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ɓee ɗoo sensi mbuuɗi wuluure an.",
+                  "prompt": "Ko ɓee ɗoo sensi wuluure an.",
                   "answers": [""]
                 },
                 {
@@ -1196,7 +1219,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi yahii Mamou.",
+                  "prompt": "Mi yahii Maamu.",
                   "answers": [""]
                 },
                 {
@@ -1252,7 +1275,7 @@
                 ["", "siyon", ""],
                 ["", "gertogal", ""],
                 ["", "leppi", ""],
-                ["", "gatal", ""]
+                ["", "coggu", ""]
               ]
             }
           ],
@@ -1279,7 +1302,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "En habbaama hanki.",
+                  "prompt": "En habbike hanki.",
                   "answers": [""]
                 },
                 {
@@ -1303,7 +1326,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ɓe waynike.",
+                  "prompt": "Ɓe waynike. <en>(waynagol: say goodbye)</en>",
                   "answers": [""]
                 },
                 {
@@ -1311,7 +1334,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Paɗe maa no foti.",
+                  "prompt": "Paɗe maa no foti. <en>(fotugol: be pretty)</en>",
                   "answers": [""]
                 },
                 {
@@ -1327,7 +1350,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi yaray ndiyan ka fulawa.",
+                  "prompt": "Mi yaray ndiyan ka fulawa. <en>(fulawa: countryside)</en>",
                   "answers": [""]
                 },
                 {
@@ -1355,6 +1378,10 @@
                 },
                 {
                   "type": "p",
+                  "text": "The prices in this chapter are from 2001. Ask around to find out what things cost today."
+                },
+                {
+                  "type": "p",
                   "text": "Take into account what your time and energy are worth to you. Is it really worth a half hour of arguing to get from 11,000F to 10,500F?"
                 },
                 {
@@ -1376,7 +1403,7 @@
               ]
             }
           ],
-          "instructions": "Negate the following sentences, then translate."
+          "instructions": "Negate the following sentences, then translate. <b>Waawugol</b> is an exception: say <b>waawataa</b> for “can’t” and <b>waawaali</b> for “couldn’t”."
         },
         {
           "type": "exercise",
@@ -1476,7 +1503,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Miɗo landaade maa.",
+                  "prompt": "Miɗo landaade ma.",
                   "answers": [""]
                 },
                 {
@@ -1488,7 +1515,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Miɗo haylaade tun.",
+                  "prompt": "Miɗo haylaade tun. <en>(haylagol: wander around)</en>",
                   "answers": [""]
                 },
                 {
@@ -1521,7 +1548,7 @@
                 {
                   "type": "list",
                   "items": [
-                    "anything costing 500F or less",
+                    "small everyday purchases",
                     "items already grouped into little piles",
                     "most items in a store (mayonnaise, sardines, Coca-Cola)",
                     "cooked food",
@@ -1544,7 +1571,7 @@
               ]
             }
           ],
-          "instructions": "Rewrite the following progressive sentences using the <b>–ay woni</b> construction, then translate."
+          "instructions": "Rewrite the following progressive sentences using the <b>–ay woni</b>, <b>–oto woni</b> or <b>–ete woni</b> construction, as appropriate, then translate."
         },
         {
           "type": "exercise",
@@ -1555,15 +1582,15 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "Ɓe wujjii siyon men.",
+                  "prompt": "Ɓe wujjii siyon men. <en>(wujjugol: steal)</en>",
                   "answers": ["Siyon men wujjaama. <caps>(our bucket was stolen.)</caps>"]
                 },
                 {
-                  "prompt": "Goɗɗo piyiimo ka saare.",
+                  "prompt": "Goɗɗo piyii mo ka saare.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "O wuppay conci ɗin.",
+                  "prompt": "O wuppay conci ɗin. <en>(wuppugol: wash clothes)</en>",
                   "answers": [""]
                 },
                 {
@@ -1571,7 +1598,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Hay gooto wujjaali deftere maa.",
+                  "prompt": "Hay gooto wujjaali deftere maa. <en>(hay gooto: nobody)</en>",
                   "answers": [""]
                 },
                 {
@@ -1583,7 +1610,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi ƴoogaali ndiyan ɗan taho.",
+                  "prompt": "Mi ƴoogaali ndiyan ɗan taho. <en>(ƴoogugol: draw water)</en>",
                   "answers": [""]
                 },
                 {
@@ -1597,7 +1624,7 @@
               ]
             }
           ],
-          "instructions": "Rewrite the following sentences in the passive, then translate the result."
+          "instructions": "Rewrite the following sentences in the passive. Make the object the subject, and leave out whoever did it: Pular has no way to say “by my father” in a passive sentence. Keep the time and the negation the same. Then translate the result."
         },
         {
           "type": "exercise",
@@ -1610,7 +1637,7 @@
               "lines": 11
             }
           ],
-          "instructions": "Imagine a dialogue between the volunteer and the vendor."
+          "instructions": "Imagine a dialogue between the volunteer and the vendor. Ask what the vendor has and what one pile costs. Choose, pay, and ask for change. If you can get to a market, find out the price of five things there."
         }
       ]
     }

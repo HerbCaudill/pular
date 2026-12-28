@@ -21,6 +21,8 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **Alla** in Pular, “Allah” in English; and **Saajo** and **Maamu**, not Sajo and Maamun
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
+- **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
+- **ñawlagol** and **luɓagol**, “borrow”, against **ñawlugol** and **luɓugol**, “lend”. The ñ words are for money, and the l words for things.
 
 ## Verb endings
 
@@ -36,6 +38,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - In the focus form, “you” as an object is **maa**, and the verb’s ending changes: “Ko hombo jonnu maa ɗun?”, “Ko honɗun muusay maa?” Everywhere else the ending is -i or -ata: “Ko jonte nangi lan.” It is two words, **nangu maa**.
 - **Ko honɗun wonɗaa e ñaamude?**, not “wonuɗaa”. Barrie's dictionary and the New Testament have wonɗaa.
 - After a helper verb, the object pronoun goes before the second verb: “Hiɗa waawi lan ñawndude?”
+- “This” is **kun paykun**, not “kuu paykun”: ɗan, kun and ɗun don't change in front of a noun.
 
 ## The answer key
 
@@ -61,6 +64,8 @@ The sources don't settle these, so each follows what seemed most likely, or what
 - **A jaytii seeɗa?**, because Barrie's grammar has “jaytii”
 - **Enee, himo juuti?** for “Is he/she tall?”, which was “himo njanɗi?”, “Is he/she big?”
 - **Aamiina** for “amen”, which was also spelled Amiina and Amina
+- **Ko honto mi heɓata farin?**, which was “heɓotoo”. The New Testament asks nearly the same question with heɓata.
+- **buudi on**, “papaya”. The university's dictionary has it as a plural, with ɗin, but the book treats it as one fruit.
 - **Anglee** for “English”, which was also spelled Angele, Angle and anglee
 - **Seetare** for the village in the “directions” cartoons, which was also spelled Setaare
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.

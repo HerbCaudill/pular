@@ -2,16 +2,16 @@
   "numbers-over-100-2": {
     "modes": ["exact"],
     "answers": [
-      { "accept": ["teemeɗɗe ɗiɗi e nogay"] },
-      { "accept": ["teemeɗɗe jeeɗiɗi e cappande jowi"] },
+      { "accept": ["teemeɗɗe ɗiɗi e noogay"] },
+      { "accept": ["teemeɗɗe jeeɗiɗi e cappanɗe jowi"] },
       { "accept": ["wuluure e teemeɗɗe ɗiɗi"] },
       { "accept": ["guluuji jeeɗiɗi"] },
       { "accept": ["teemeɗɗe jowi"] },
-      { "accept": ["wuluure e teemeɗɗe tati e cappande jowi"] },
+      { "accept": ["wuluure e teemeɗɗe tati e cappanɗe jowi"] },
       { "accept": ["guluuji sappo e jowi"] },
-      { "accept": ["nogay e jowi"] },
+      { "accept": ["noogay e jowi"] },
       { "accept": ["guluuji nay e teemeɗɗe tati", "guluuji nayi e teemeɗɗe tati"] },
-      { "accept": ["guluuji jeego e teemedere e cappande jowi"] }
+      { "accept": ["guluuji jeego e teemedere e cappanɗe jowi"] }
     ]
   },
   "plural-demonstratives": {
@@ -71,18 +71,10 @@
       { "accept": ["Ko hombo jey ngal gertogal?", "Ko hombo jey oo gerto?"] },
       { "accept": ["Saliu ko jon hakkil."] },
       {
-        "accept": [
-          "Ko hombo jey oo bagi ɗoo?",
-          "Ko hombo jey oo bagi ɗaa?",
-          "Ko hombo jey oo bagi too?"
-        ]
+        "accept": ["Ko hombo jey oo bagi ɗaa?", "Ko hombo jey oo bagi too?"]
       },
       {
-        "accept": [
-          "Ko Moodi Bubakar jey suudu an ndun.",
-          "Moodi Bubakar jey suudu an ndun.",
-          "Moodi Bubakar ko jon suudu an ndun."
-        ]
+        "accept": ["Ko Moodi Bubakar jey suudu ndun.", "Moodi Bubakar jey suudu ndun."]
       }
     ]
   },
@@ -95,7 +87,7 @@
       { "accept": ["A heɓii ndiyan?", "On heɓii ndiyan?"] },
       { "accept": ["O maraa hakkil.", "O alaa hakkil.", "O maraa hakkil few."] },
       { "accept": ["Mi jogaaki cewɗi.", "Mi maraa cewɗi.", "Mi alaa cewɗi."] },
-      { "accept": ["Ko honto mi heɓotoo tamaati?", "Ko honto mi heɓata tamaati?"] },
+      { "accept": ["Ko honto mi heɓata tamaati?"] },
       { "accept": ["Hiɗa jogii saabiwal ngal?", "Hiɗa jogii saabi on?"] },
       { "accept": ["O heɓii boobo debbo.", "O heɓii boobo jiwo."] }
     ]
@@ -114,11 +106,11 @@
       },
       {
         "accept": ["Aamadu ñawloto lan kaalisi seeɗa."],
-        "english": "Amadou will lend me a little money."
+        "english": "Amadou will borrow a little money from me."
       },
       { "accept": ["Mi suɓike oo dolokke."], "english": "I chose this shirt." },
       {
-        "accept": ["Ɓee ɗoo sensii mbuuɗi wuluure an."],
+        "accept": ["Ɓee ɗoo sensii wuluure an."],
         "english": "These people changed my thousand francs."
       },
       { "accept": ["Aamadu yahay Labe jango."], "english": "Amadou will go to Labe tomorrow." },
@@ -135,10 +127,7 @@
       { "accept": ["Ko oo gorko ɗoo faalaɗaa, kaa ko oo ɗaa?"] },
       { "accept": ["Ko kun pootihun ɗoo faalaɗaa, kaa ko kun ɗaa?"] },
       {
-        "accept": [
-          "Ko ndii buudi ɗoo faalaɗaa, kaa ko ndii ɗaa?",
-          "Ko oo buudi ɗoo faalaɗaa, kaa ko oo ɗaa?"
-        ]
+        "accept": ["Ko oo buudi ɗoo faalaɗaa, kaa ko oo ɗaa?"]
       },
       { "accept": ["Ko koo maaro ɗoo faalaɗaa, kaa ko koo ɗaa?"] },
       {
@@ -162,7 +151,7 @@
         "accept": ["Ɓe yahii ka esiraaɓe maɓɓe."],
         "english": "They went to their in-laws’ place."
       },
-      { "accept": ["O ñawlike lan kaalisi."], "english": "He lent me money." },
+      { "accept": ["O ñawlike lan kaalisi."], "english": "He borrowed money from me." },
       { "accept": ["Ɓe naɓaali ñiiri."], "english": "They didn’t take any rice." },
       { "accept": ["Mi suɓike jiwo."], "english": "I chose a girl." }
     ]
@@ -174,7 +163,7 @@
         "accept": ["On yi’ay Portooɓe ka maakiti."],
         "english": "You will see white people at the market."
       },
-      { "accept": ["Mi yahay Mamou."], "english": "I will go to Mamou." },
+      { "accept": ["Mi yahay Maamu."], "english": "I will go to Mamou." },
       {
         "accept": ["Mi ittay kooƴe ka gaar watiir."],
         "english": "I will eat breakfast at the taxi park."
@@ -210,8 +199,8 @@
       { "accept": ["no sembi"] },
       { "accept": ["ɗii"] },
       { "accept": ["no foti"] },
-      { "accept": ["ngal"] },
-      { "accept": ["no tuuni"] }
+      { "accept": ["nguu"] },
+      { "accept": ["no satti"] }
     ]
   },
   "no-you-didnt": {
@@ -219,13 +208,13 @@
     "answers": [
       { "accept": ["Mi yahaali hanki jemma."], "english": "I didn’t go last night." },
       { "accept": ["O lootaaki ka caangol."], "english": "He didn’t bathe in the river." },
-      { "accept": ["En habbaaka hanki."], "english": "Nobody waited for us yesterday." },
+      { "accept": ["En habbaaki hanki."], "english": "We didn’t wait yesterday." },
       { "accept": ["On luɓaaki mo laɓi kin."], "english": "You didn’t borrow the knife from him." },
       { "accept": ["Mi faalaaka tamaati."], "english": "I don’t want tomatoes." },
       { "accept": ["Mi haaraali."], "english": "I’m not full." },
       { "accept": ["Kun paykun lootetaake."], "english": "That child won’t be washed." },
       {
-        "accept": ["Buubakar waawataa Anglee.", "Buubakar waawaa Anglee."],
+        "accept": ["Buubakar waawataa Anglee."],
         "english": "Boubacar can’t speak English."
       },
       { "accept": ["Ɓe waynaaki."], "english": "They didn’t say goodbye." },
@@ -250,7 +239,7 @@
       { "accept": ["Miɗo faalaa yahugol ka maakiti."], "english": "I want to go to the market." },
       { "accept": ["Ɗun no moƴƴi."], "english": "That’s good." },
       { "accept": ["Mi ñaamay teewu."], "english": "I will eat meat." },
-      { "accept": ["O ñawlike lan mbuuɗi."], "english": "He lent me money." },
+      { "accept": ["O ñawlike lan mbuuɗi."], "english": "He borrowed money from me." },
       { "accept": ["Men yahii."], "english": "We went." },
       { "accept": ["Miɗo yiɗi kobokobo."], "english": "I like eggplant." },
       { "accept": ["Coggu maa ngun no satti."], "english": "Your price is high." },
@@ -275,7 +264,7 @@
         "english": "I am just looking."
       },
       { "accept": ["Ɓe yahay woni Kankalabe."], "english": "They are going to Kankalabe." },
-      { "accept": ["Mi landoto woni maa.", "Mi landoto woni ma."], "english": "I am asking you." },
+      { "accept": ["Mi landoto woni ma."], "english": "I am asking you." },
       { "accept": ["Men jannay woni ka lekkol."], "english": "We are teaching at the school." },
       { "accept": ["O piyete woni."], "english": "He is being beaten." },
       {
@@ -309,7 +298,7 @@
     "answers": [
       {
         "accept": [
-          "Susan: On jaraama. Tamaati on ko jelu?\nYeeyoowo: Sadaare nden ko teemeɗɗe jowi.\nSusan: Ee! No satti. Ɗuytanan seeɗa.\nYeeyoowo: Awa, ko jelu yoɓataa?\nSusan: Mi yoɓay teemeɗɗe tati.\nYeeyoowo: Ɗun ɗoo no fanɗi. Addu teemeɗɗe nayi.\nSusan: Awa. Hiɗon jogii cewɗi wuluure?\nYeeyoowo: Hii-hi, miɗo jogii. A jaraama, naani!"
+          "Susan: On jaraama. Tamaati on ko jelu?\nYeeyoowo: Saadere nden ko teemeɗɗe jowi.\nSusan: Ee! No satti. Ɗuytanan seeɗa.\nYeeyoowo: Awa, ko jelu yoɓataa?\nSusan: Mi yoɓay teemeɗɗe tati.\nYeeyoowo: Ɗun ɗoo no fanɗi. Addu teemeɗɗe nayi.\nSusan: Awa. Hiɗon jogii cewɗi wuluure?\nYeeyoowo: Hii-hi, miɗo jogii. A jaraama, naani!"
         ]
       }
     ]
