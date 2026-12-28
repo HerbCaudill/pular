@@ -37,7 +37,7 @@ function Forms({ block, path }: Props) {
         <thead>
           <tr>
             {block.head.map((cell, index) => (
-              <th key={index} className="text-muted-foreground pr-3 pb-1 text-left font-normal">
+              <th key={index} className="book-label pr-3 pb-1 text-left">
                 <InlineText source={cell} />
               </th>
             ))}

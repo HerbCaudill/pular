@@ -17,7 +17,7 @@ export function AnswerGrid(
             <tr>
               {!drill && <th className="w-7" />}
               {block.head.map((cell, index) => (
-                <th key={index} className="pr-4 text-left font-sans text-sm">
+                <th key={index} className="book-label pr-4 text-left">
                   <InlineText source={cell} />
                 </th>
               ))}

@@ -55,7 +55,7 @@ function Cell(
       )}
     >
       {cell.kind === "vert" ? (
-        <span className="mx-auto block rotate-180 tracking-widest whitespace-nowrap uppercase [writing-mode:vertical-rl]">
+        <span className="book-label mx-auto block rotate-180 whitespace-nowrap [writing-mode:vertical-rl]">
           <InlineText source={cell.text} />
         </span>
       ) : (

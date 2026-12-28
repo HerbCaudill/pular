@@ -56,6 +56,15 @@
     text-transform: uppercase;
   }
 
+  /* The small spaced capitals that label a column or a group of rows. */
+  .book-label {
+    font-family: var(--font-condensed);
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
   .book-defined {
     border-bottom: 2px dotted var(--line);
   }
