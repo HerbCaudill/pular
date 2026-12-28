@@ -91,6 +91,16 @@
     font-size: var(--beside-serif);
   }
 
+  /*
+    English to read at length: introductions, grammar and what an exercise asks. As in the 2001
+    book, it is smaller and closer set than the Pular passages. Notes in the margin keep their own
+    size, and tables aren't affected.
+  */
+  .book-prose {
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+
   .book-words {
     font-family: var(--font-condensed);
     font-size: 1.0625rem;
@@ -359,7 +369,7 @@
   .book-list > li::before {
     content: "";
     position: absolute;
-    top: 0.62em;
+    top: calc(0.5lh - 0.16em); /* level with the middle of the first line */
     left: 0;
     width: 0.32em;
     height: 0.32em;

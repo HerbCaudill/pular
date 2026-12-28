@@ -44,7 +44,7 @@ export function BlockView(
     }
     case "p":
       return (
-        <p id={id} className={cn("my-4", block.dropCap && "book-drop-cap")}>
+        <p id={id} className={cn("book-prose my-4", block.dropCap && "book-drop-cap")}>
           <InlineText source={block.text} />
         </p>
       )
@@ -60,7 +60,7 @@ export function BlockView(
       )
     case "list":
       return (
-        <ul className="book-list my-4">
+        <ul className="book-list book-prose my-4">
           {block.items.map((item, index) => (
             <li key={index} id={address(blockAnchor(path, index))}>
               <InlineText source={item} />
