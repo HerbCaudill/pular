@@ -198,6 +198,11 @@
 
 #let hatching = tiling(size: (5pt, 5pt), place(line(start: (0%, 100%), end: (100%, 0%), stroke: .4pt + luma(175))))
 
+/// Is this cell all handwriting?
+#let is-handwritten(nodes) = nodes.len() == 1 and type(nodes.at(0)) != str and (
+  nodes.at(0).tag == "hand" or is-handwritten(nodes.at(0).children)
+)
+
 /// Is this cell a label?
 #let is-heading(cell) = cell.kind in ("head", "head2", "vert")
 
@@ -236,12 +241,17 @@
   let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
   let in-margin = item.at("margin", default: false)
   let heading-size = if in-margin { 6pt } else { 7.4pt }
+  let serif-size = 9.6pt
+  let is-serif(cell) = cell.kind in ("text", "example") and not small
+  // sans words beside serif ones are set to match them
+  let has-serif = item.rows.flatten().any(cell => is-serif(cell) and cell.text.len() > 0 and not is-brace(cell.text))
   let styled(cell) = {
     let kind = cell.kind
+    let sans-size(alone) = if has-serif and not is-handwritten(cell.text) { serif-size * beside-serif.em } else { alone * scale }
     // in a heading, what isn't bold is light
     let body = inline(
       cell.text,
-      voice: if kind in ("text", "example") and not small { "serif" } else { "condensed" },
+      voice: if is-serif(cell) { "serif" } else { "condensed" },
       plain: if is-heading(cell) { 300 } else { 400 },
     )
     // a heading's lines are set tightly, as in the printed book; the web's line height matches
@@ -251,12 +261,12 @@
       condensed(size: heading-size * scale, weight: 700, label-capitals(body))
     } else if kind == "vert" {
       rotate(-90deg, reflow: true, condensed(size: heading-size * scale, weight: 700, label-capitals(body)))
-    } else if kind in ("form", "strong", "word") { condensed(size: 9.2pt * scale, weight: 700, body) } else if (
+    } else if kind in ("form", "strong", "word") { condensed(size: sans-size(9.2pt), weight: 700, body) } else if (
       kind in ("thin", "english")
-    ) { condensed(size: 9pt * scale, weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (
+    ) { condensed(size: sans-size(9pt), weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: sans-size(9.2pt), body) } else if (
       kind == "list"
-    ) { condensed(size: 8.6pt * scale, body) } else if small { text(font: sans, stretch: 75%, size: 7.8pt, body) } else {
-      text(size: 9.6pt, body)
+    ) { condensed(size: sans-size(8.6pt), body) } else if small { text(font: sans, stretch: 75%, size: 7.8pt, body) } else {
+      text(size: serif-size, body)
     }
   }
   let ruled = item.rules != "none"
@@ -491,7 +501,7 @@
   } else if name == "answer" { answer-line(value) } else if name == "prompt" {
     numbered(index, inline(value))
   } else {
-    grid(columns: (11pt, 1fr), if value.len() > 0 { text(font: sans, stretch: 100%, weight: 700, size: 7pt, letter(index)) }, condensed(size: 9.4pt, inline(
+    grid(columns: (11pt, 1fr), if value.len() > 0 { text(font: sans, stretch: 100%, weight: 700, size: 7pt, letter(index)) }, condensed(size: beside-serif, inline(
       value,
       voice: "condensed",
     )))

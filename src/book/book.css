@@ -36,18 +36,40 @@
   }
 
   /*
-    Bold in running text is condensed sans, which keeps Pular words apart from the English. Fira's
-    lowercase letters are taller than Gentium's, so beside the serif it is set smaller to match.
-    The PDFs' `beside-serif` in pdf/text.typ is the same.
+    Fira's lowercase letters are taller than Gentium's, so beside the serif it is set smaller to
+    match. This is the one place that says how much; `beside-serif` in pdf/text.typ is the same.
+    `--beside-serif` is the size for sans within the text around it: smaller in serif text, and no
+    smaller in text that is sans already.
   */
+  .book {
+    --sans-beside-serif: 0.86em;
+  }
   .book,
   .book .font-serif {
-    --beside-serif: 0.86em;
+    --beside-serif: var(--sans-beside-serif);
   }
-  .book :is(.book-words, .book-hint, .book-margin, .book-ruled, .font-condensed, .font-sans),
+  .book
+    :is(
+      .book-words,
+      .book-beside-serif,
+      .book-hint > *,
+      .book-margin,
+      .book-ruled,
+      .font-condensed,
+      .font-sans
+    ),
   .book.font-condensed {
     --beside-serif: 1em;
   }
+
+  /* Sans text next to serif text of the size it inherits, such as one cell of a table by another. */
+  .book-beside-serif {
+    font-family: var(--font-condensed);
+    font-size: var(--sans-beside-serif);
+    line-height: 1; /* the serif around it sets the height of its lines */
+  }
+
+  /* Bold in running text is condensed sans, which keeps Pular words apart from the English. */
   .book :is(p, li, td, dd, figcaption, h4) > b,
   .book :is(i, span) > b {
     font-family: var(--font-condensed);
@@ -70,7 +92,7 @@
 
   .book-hint {
     font-family: var(--font-condensed);
-    font-size: 0.88em;
+    font-size: var(--beside-serif);
     font-weight: 300;
   }
 

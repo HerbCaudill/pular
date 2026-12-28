@@ -14,8 +14,9 @@ for (const { path, heading, neighbor } of [
       .filter({ hasText: heading })
       .filter({ hasText: neighbor })
       .first()
-    const [bottom, neighborBottom] = await textBottoms(row, [heading, neighbor])
-    expect(neighborBottom).toBeCloseTo(bottom, 0)
+    const [baseline, neighborBaseline] = await baselines(row, [heading, neighbor])
+    // browsers round where a line falls to whole pixels
+    expect(Math.abs(neighborBaseline - baseline)).toBeLessThan(1)
   })
 
 test("ranks the lines of a table as the printed book does", async ({ page }) => {
@@ -74,10 +75,10 @@ test("parts stative from the empty cell beside it", async ({ page }) => {
 })
 
 /**
- * Where the last line of text ends in the first cell holding each of these words. They are measured
+ * The line that the last words stand on in the first cell holding each of these. They are measured
  * together, because the page can move between one measurement and the next while chapters are added.
  */
-const textBottoms = (
+const baselines = (
   /** A table row. */
   row: Locator,
   /** A word from each cell to measure. */
@@ -87,9 +88,13 @@ const textBottoms = (
     (node, words) =>
       words.map(word => {
         const cell = [...node.querySelectorAll("th, td")].find(it => it.textContent.includes(word))!
-        const range = document.createRange()
-        range.selectNodeContents(cell)
-        return Math.max(...[...range.getClientRects()].map(rect => rect.bottom))
+        // an empty inline block stands on the baseline
+        const probe = document.createElement("span")
+        probe.style.display = "inline-block"
+        cell.append(probe)
+        const { bottom } = probe.getBoundingClientRect()
+        probe.remove()
+        return bottom
       }),
     words,
   )

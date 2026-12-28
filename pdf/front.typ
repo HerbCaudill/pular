@@ -159,7 +159,7 @@
       (
         (head(""), head(""), head("Theme"), head("Title", colspan: 2), head("Page")),
         ..rows(chapter => (
-          text(font: sans, weight: 700, size: 8.4pt, inline(chapter.topic)),
+          text(font: sans, weight: 700, size: beside-serif, inline(chapter.topic)),
           inline(chapter.title),
           text(style: "italic", size: 9.4pt, inline(chapter.english)),
           page-of(chapter.id),

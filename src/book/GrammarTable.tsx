@@ -15,6 +15,7 @@ export function GrammarTable(
   const address = useAddress()
   const ruled = block.rules !== "none"
   const edges = cellEdges(block.rows, block.rules)
+  const hasSerif = block.rows.flat().some(isSerif)
   const wrapper = useRef<HTMLDivElement>(null)
   const fits = useFitsWidth(wrapper, block.stickyHead === true)
   // how many rows at the top stay in view
@@ -35,9 +36,15 @@ export function GrammarTable(
           key={column}
           cell={cell}
           edges={edges[index][column]}
+          besideSerif={hasSerif && isSans(cell)}
           className={cn(
             isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
             ruled ? "py-1.5" : "py-0.5",
+            // a heading's tight lines would end lower than those of the words that head other columns
+            isHeading(cell) &&
+              isColumnHeadings(block.rows, index) &&
+              row.some(it => !isHeading(it) && it.text !== "") &&
+              "pb-2",
             // a row with a brace of its own starts a new group
             !ruled && index > 0 && row.some(isBrace) && "pt-4",
             // the table's own top line scrolls away, so held headings bring theirs
@@ -85,7 +92,7 @@ export function GrammarTable(
 /** One cell, set according to what it holds. */
 function Cell(
   /** What to show. */
-  { cell, edges, className }: CellProps,
+  { cell, edges, besideSerif, className }: CellProps,
 ) {
   const heading = isHeading(cell)
   const Tag = heading ? "th" : "td"
@@ -101,7 +108,7 @@ function Cell(
         heading && "book-label [&_.font-normal]:font-light",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
-        /^(text|example)$/.test(cell.kind) && "font-serif",
+        (isSerifKind(cell) || besideSerif) && "font-serif",
         cell.shade === true && "bg-muted",
         cell.shade === "dark" && "bg-shade-dark",
         cell.shade === "hatch" && "book-hatched",
@@ -111,6 +118,11 @@ function Cell(
     >
       {cell.kind === "vert" ? (
         <span className="mx-auto block rotate-180 whitespace-nowrap [writing-mode:vertical-rl]">
+          <InlineText source={cell.text} />
+        </span>
+      ) : besideSerif ? (
+        // the cell itself stays in the serif, which keeps the whole row on one baseline
+        <span className="book-beside-serif">
           <InlineText source={cell.text} />
         </span>
       ) : (
@@ -137,6 +149,24 @@ const isHeading = (
   cell: TableCell,
 ) => /^(head|head2|vert)$/.test(cell.kind)
 
+/** Is this cell set in the serif? */
+const isSerifKind = (
+  /** The cell. */
+  cell: TableCell,
+) => /^(text|example)$/.test(cell.kind)
+
+/** Is this cell set in the sans? Headings have a size of their own, and handwriting is neither. */
+const isSans = (
+  /** The cell. */
+  cell: TableCell,
+) => !isSerifKind(cell) && !isHeading(cell) && !cell.text.includes("<hand>")
+
+/** Does this cell hold serif words, which any sans beside them should match? */
+const isSerif = (
+  /** The cell. */
+  cell: TableCell,
+) => isSerifKind(cell) && cell.text !== "" && !isBrace(cell)
+
 /** Is this cell a brace joining the forms beside it? */
 const isBrace = (
   /** The cell. */
@@ -154,6 +184,8 @@ type CellProps = {
   cell: TableCell
   /** The lines beside it. */
   edges: CellEdges
+  /** Whether it holds sans words in a table that also has serif ones. */
+  besideSerif: boolean
   /** How it sits in its row. */
   className: string
 }

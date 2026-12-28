@@ -26,7 +26,7 @@ export function Matching(
                         <span className="shrink-0 font-sans text-xs font-bold">{mark}</span>
                         {/* the outer span keeps both lists on the same baseline, whatever their fonts */}
                         <span>
-                          <span className={cn(kind === "match" && "book-words")}>
+                          <span className={cn(kind === "match" && "book-beside-serif")}>
                             <InlineText source={cell} />
                           </span>
                         </span>

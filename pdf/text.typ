@@ -28,7 +28,7 @@
 #let current-footnotes = state("footnotes", ())
 
 /// How large Fira Sans is set beside Gentium, so that their lowercase letters are the same height.
-/// The web edition's `--beside-serif` in src/book/book.css is the same.
+/// The web edition's `--sans-beside-serif` in src/book/book.css is the same.
 #let beside-serif = .86em
 
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
@@ -46,7 +46,7 @@
     } else if tag == "n" { text(weight: plain, inside()) } else if tag == "fr" {
       text(style: "italic", inside())
     } else if tag == "en" {
-      if voice == "hand" { inside() } else { small(size: .84em, weight: 300, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { small(weight: 300, inside(voice: "condensed")) }
     } else if tag == "def" {
       box(stroke: (bottom: dotted(thickness: .8pt)), outset: (bottom: 2pt), inside())
     } else if tag == "hand" { text(font: hand, stretch: 100%, weight: 400, size: 1.35em, inside(voice: "hand")) } else if (
