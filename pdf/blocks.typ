@@ -777,6 +777,14 @@
   body
 }
 
+/// The introduction to a Pular text: the condensed sans, which sets it apart from the text. The web
+/// edition's `.book-text-opening .book-prose` in src/book/book.css is the same.
+#let introduction-text(body) = {
+  set text(font: sans, stretch: 75%, size: 9.1pt)
+  set par(leading: .68em, spacing: 1em)
+  body
+}
+
 /// The space between two items of a list.
 #let list-gap = 6pt
 
@@ -866,8 +874,9 @@
 #let anchored(body) = block(sticky: true, above: 0pt, below: 0pt, height: 0pt, body)
 
 /// Lay blocks out in order, putting a table that sits `beside` its text in a second column. `before`
-/// makes something to put ahead of the block at an index.
-#let render-all(blocks, chapter, before: index => none) = {
+/// makes something to put ahead of the block at an index. `introducing` is for the blocks that open a
+/// Pular text, whose English paragraphs are its introduction.
+#let render-all(blocks, chapter, before: index => none, introducing: false) = {
   let index = 0
   let notes = ()
   while index < blocks.len() {
@@ -917,11 +926,12 @@
       story-text(block(above: 1.1em, below: 1.1em, drop-cap(item.text, notes: notes)))
       notes = ()
     } else if item.type in ("p", "story") and "dropCap" not in item {
+      let introduces = introducing and item.type == "p"
       let paragraph = {
-        show: body => if item.type == "story" or chapter.kind == "reference" { story-text(body) } else { body }
+        show: body => if introduces { introduction-text(body) } else if item.type == "story" or chapter.kind == "reference" { story-text(body) } else { body }
         par({
           for item in notes { item }
-          inline(item.text)
+          inline(item.text, voice: if introduces { "condensed" } else { "serif" })
         })
       }
       // an introduction stays with its examples
@@ -983,7 +993,9 @@
         index += 1
       } else { render(item, chapter) }
     }
-  } else if chapter.kind == "reference" { reference-tables(section.blocks, chapter) } else { render-all(section.blocks, chapter) }
+  } else if chapter.kind == "reference" { reference-tables(section.blocks, chapter) } else {
+    render-all(section.blocks, chapter, introducing: chapter.kind == "text" and section.kind == "opening")
+  }
 }
 
 /// "In this chapter", in the margin of a chapter's first page. The note starts at the title's
