@@ -1,6 +1,5 @@
 import { IconDownload } from "@tabler/icons-react"
 import { Cover } from "@/book/Cover"
-import { InlineText } from "@/book/InlineText"
 import { OverviewTable } from "@/book/OverviewTable"
 import { pdfs } from "@/content/pdfs"
 
