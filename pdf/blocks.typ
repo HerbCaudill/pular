@@ -171,6 +171,10 @@
 /// The lines of one entry in a word or phrase list sit closer together than two entries do.
 #let entry-leading = .4em
 #let entry-gap = 8pt
+// A list set as a table is tighter, so that the long list of numbers fits its column on A4, and has
+// narrow sides so that few of its entries wrap.
+#let table-entry-leading = .3em
+#let table-entry-gap = 4.5pt
 
 /// The space between two rows of examples.
 #let examples-gap = 6.4pt
@@ -250,7 +254,8 @@
 )))
 
 /// A table. `small` is for the reference tables; with a `width`, it fills that, and needs `context`.
-#let data-table(item, small: false, width: none) = {
+/// `entries` marks a table that is a list in a vocabulary section, whose rows are spaced like one.
+#let data-table(item, small: false, width: none, entries: false) = {
   let scale = if small { .84 } else { 1 }
   let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
   let in-margin = item.at("margin", default: false)
@@ -269,7 +274,7 @@
       plain: if is-heading(cell) { 300 } else { 400 },
     )
     // a heading's lines are set tightly, as in the printed book; the web's line height matches
-    set par(leading: if is-heading(cell) { .36em } else { .54em })
+    set par(leading: if is-heading(cell) { .36em } else if entries { table-entry-leading } else { .54em })
     set text(weight: 400)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
       condensed(size: heading-size * scale, weight: 700, label-capitals(body))
@@ -284,7 +289,7 @@
     }
   }
   let ruled = item.rules != "none"
-  let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else {
+  let (x, y) = if item.at("roomy", default: false) { (9pt, 8pt) } else if entries { (3pt, table-entry-gap / 2) } else {
     // a table with many columns needs the room for its words
     (if in-margin { 2.2pt } else if count > 8 { 4.5pt } else if small { 5pt } else if ruled { 7.5pt } else { 6pt }, if ruled { 4.4pt } else { 1.6pt })
   }
@@ -440,6 +445,7 @@
   let units = ()
   let notes = ()
   let lead = ()
+  let after-table = false
   for item in blocks {
     if item.type == "note" { notes.push(note(item, chapter)); continue }
     if item.type == "p" and units.len() == 0 { lead.push(par(inline(item.text))); continue }
@@ -461,9 +467,12 @@
       vocabulary-units(item, chapter)
     } else if item.type == "art" { (unit(image(art-path(item.art), width: 100%), gap: 12pt),) } else if (
       item.type == "table"
-    ) { (unit(data-table(item), gap: 12pt),) } else {
+    ) { (unit(data-table(item, entries: true), gap: entry-gap),) } else {
       panic("No vocabulary style for " + item.type)
     }
+    // a remark under a table stays with it
+    if item.type == "p" and after-table { units.at(-1).sticky = true }
+    after-table = item.type == "table"
     made.at(0).notes = notes
     notes = ()
     units += made
