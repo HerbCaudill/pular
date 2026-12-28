@@ -29,14 +29,18 @@ async function main() {
   let problems = 0
   for (const file of readdirSync(resolve(root, "art")).filter(name => name.endsWith(".svg"))) {
     const svg = readFileSync(resolve(root, "art", file), "utf8")
-    if (!svg.includes("<text") || file.startsWith("map-")) continue // map lettering is set letter by letter on curves
+    if (!svg.includes("<text")) continue
     await page.setContent(
       `<style>${css} svg{width:1000px;display:block;overflow:visible}</style>${svg}`,
     )
     await page.evaluate(() => document.fonts.ready.then(() => undefined))
     const found = await page.evaluate(() => {
       const frame = document.querySelector("svg")!.getBoundingClientRect()
-      const lines = [...document.querySelectorAll("text")].map(node => {
+      // the maps set some names on a curve, where a box says little about the lettering in it
+      const straight = [...document.querySelectorAll("text")].filter(
+        node => !node.closest("[transform*=rotate]") && !node.querySelector("textPath"),
+      )
+      const lines = straight.map(node => {
         const box = node.getBoundingClientRect()
         const trim = box.height * 0.22
         return {
