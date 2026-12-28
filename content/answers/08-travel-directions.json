@@ -100,7 +100,7 @@
       { "accept": ["Mi suusataa ngol laawol."] },
       { "accept": ["Wata ɓe hulu, bolle alaa ɗoo."] },
       { "accept": ["Oo boobo no huli portooɓe.", "Oo boobo suusataa portooɓe."] },
-      { "accept": ["Himo huli wata hoore makko nden taƴe.", "Himo huli wata hoore makko taƴe."] },
+      { "accept": ["Himo huli wata hoore makko nden taƴee.", "Himo huli wata hoore makko taƴee."] },
       { "accept": ["Paykun maa kun no huli reedu.", "Ɓiɗɗo maa no huli reedu."] },
       { "accept": ["Mi suusataa taku."] },
       { "accept": ["Miɗo huli ɓeyngu maa.", "Mi suusataa ɓeyngu maa."] },
@@ -193,7 +193,11 @@
           "Iwu ka galle Amerikenɓe, rewu takko pompi on, jokku ɗatal ngal. Lumbu caangol ngol. Si a hewtii ka laawol, selir ka ñaamo, yahu seeɗa, selir ka nano. Bicigui no ton."
         ]
       },
-      null
+      {
+        "accept": [
+          "Iwu ka maakiti, jokku laawol ngol, lumbu caangol ngol. Rewu takko otel on. Si a hewtii ka Poste, selir ka nano, jokku traawo on. Rewu takko Sotelgui, yahu seeɗa. Farmasii on no ton, ka ñaamo."
+        ]
+      }
     ]
   },
   "using-instruments": {

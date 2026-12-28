@@ -58,7 +58,13 @@
   "translation-drill-part-1": {
     "modes": ["compare"],
     "answers": [
-      { "accept": ["jannoowo arayɗo hikka aroore on"] },
+      {
+        "accept": [
+          "jannoowo arayɗo hitaande aroore on",
+          "jannoowo arayɗo hitaande aroore nden on",
+          "jannoowo arayɗo hikka aroore on"
+        ]
+      },
       { "accept": ["ɗatal yahangal Somba ngal"] },
       {
         "accept": [
@@ -68,7 +74,7 @@
         ]
       },
       { "accept": ["nebban wonnɗan ka biiniiri ɗan", "nebban wonnɗan ka nder biiniiri ɗan"] },
-      { "accept": ["maafe wonnko ka kuri kon", "maafe wonko ka kuri kon"] },
+      { "accept": ["maafe wonnko ka kuri kon"] },
       { "accept": ["worɓe jooɗiiɓe ka yaasi ɓen"] }
     ]
   },

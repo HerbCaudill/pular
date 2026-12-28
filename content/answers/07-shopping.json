@@ -76,7 +76,13 @@
           "Ko hombo jey oo bagi too?"
         ]
       },
-      { "accept": ["Moodi Bubakar jey suudu an ndun.", "Ko Moodi Bubakar jey suudu an ndun."] }
+      {
+        "accept": [
+          "Ko Moodi Bubakar jey suudu an ndun.",
+          "Moodi Bubakar jey suudu an ndun.",
+          "Moodi Bubakar ko jon suudu an ndun."
+        ]
+      }
     ]
   },
   "possession": {

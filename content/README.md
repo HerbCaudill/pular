@@ -24,7 +24,7 @@ Write `&amp;`, `&lt;` and `&gt;` for those characters.
 
 ## The answer key
 
-`answers/` has the answers to the exercises, in a file with the same name as each chapter's. Only the web app reads them, where they let readers write in the exercises and see how they did.
+`answers/` has the answers to the exercises, in a file with the same name as each chapter's. In the web app they let readers write in the exercises and see how they did. The PDFs print them at the back, where `scripts/readAnswerKey.ts` puts each beside its question’s number and gives only the first wording.
 
 Each exercise is listed by its id. Its `answers` are in reading order, one for each place to write: every empty answer line, `<blank/>` and gap in a drawing. A test checks that the numbers agree, so adding or removing a question means doing the same here. An answer is `null` where we don't have one.
 

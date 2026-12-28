@@ -27,6 +27,22 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - The asserted preterite is **-iino**, **-inoke** and **-anooma**.
 - The stative and focus preterite is **-unoo**, **-inoo** and **-anoo**. A plain statement has the short **-uno**: “Hande mi yahuno ka saare.”
 
+## The answer key
+
+The answers in `content/answers` were written in December 2026, and no native speaker has checked them. Herb left the doubtful ones to be settled from the sources above. Writing them turned up these slips in the exercises, now corrected:
+
+- **ɗowdi**, “shade”, was dowɗi; **ngesa** was nges; **hollugol**, “show”, was holugol; **arnooɗo** was arnoodo
+- **Ben an**, not “Ɓen an”, in the dialogue about parents, and **a jombii?**, not “a jombi?”, in a drawing
+- “The woman who had come here”, for “debbo arnooɗo gaa on”, was “the women”
+- Directions in Labe go to the pharmacy, because the map doesn’t show the hospital
+
+These answers are the least certain:
+
+- **hitaande aroore**, “next year”; **heɓugol kasaara**, “have an accident”; **Sosoore**, the Susu language
+- **neene** for a mother’s sister or a father’s other wife, and **soro** for the father of one
+- “This field” is **mban ngesa** in the New Testament but **mbaa ngesa** by the book’s rule
+- **ɓeyditugol** has no answer, because no source has it
+
 ## Judgment calls
 
 The sources don't settle these, so each follows what seemed most likely, or what the rest of the book does.

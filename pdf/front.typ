@@ -115,6 +115,7 @@
     contents-group([Reference tables], for chapter in of("reference") {
       for item in headings(chapter) { contents-line(inline(item.text), chapter.id + "/" + item.id) }
     })
+    contents-group([Answers], contents-line([Answer key to the exercises], "answer-key"))
   })
 }
 

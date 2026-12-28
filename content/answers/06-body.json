@@ -105,14 +105,7 @@
       { "accept": ["Ko honɗun o inni ma?"] },
       { "accept": ["Naɓor men ka saare.", "Naɓoree men ka saare."] },
       { "accept": ["Yo Alla dandu en.", "Yo Alla dandu men."] },
-      {
-        "accept": [
-          "Holan kaalisi on.",
-          "Hollan kaalisi on.",
-          "Holan mbuuɗi ndin.",
-          "Hollan mbuuɗi ndin."
-        ]
-      },
+      { "accept": ["Hollan kaalisi on.", "Hollan mbuuɗi ndin."] },
       { "accept": ["Himo faalaa yo ɓe accitu men.", "Himo faalaa yo ɓe accitu en."] },
       { "accept": ["Howru makko ndun no muusude mo.", "Howru makko no muusude mo."] },
       { "accept": ["Wata a ƴakkinan."] },

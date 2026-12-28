@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"
 import { join, resolve } from "node:path"
 import { parseMarkup } from "../src/markup/parseMarkup"
 import type { Element, Inline } from "../src/markup/types"
+import { readAnswerKey } from "./readAnswerKey"
 import { setPageLayout } from "./setPageLayout"
 
 /* Build the letter and A4 editions of the book from the same content files the web app reads. The
@@ -65,13 +66,17 @@ function copyDrawings() {
   }
 }
 
-/** Read the cover and every chapter with their text parsed, plus the size of each drawing. */
+/** Read the cover and every chapter with their text parsed, with its answer key, plus the size of each drawing. */
 function readBook() {
   const folder = join(root, "content/chapters")
   const chapters = readdirSync(folder)
     .filter(file => file.endsWith(".json"))
     .sort()
-    .map(file => placeFootnotes(parseText(JSON.parse(readFileSync(join(folder, file), "utf8")))))
+    .map(file => {
+      const chapter = JSON.parse(readFileSync(join(folder, file), "utf8"))
+      const key = readAnswerKey(chapter, join(root, "content/answers", file))
+      return { ...(placeFootnotes(parseText(chapter)) as object), key: parseText(key) }
+    })
   const drawings = JSON.parse(readFileSync(join(root, "content/drawings.json"), "utf8"))
   const cover = parseText(JSON.parse(readFileSync(join(root, "content/cover.json"), "utf8")))
   return { chapters, cover, drawings }
@@ -126,6 +131,8 @@ const IDENTIFIERS = new Set([
   "shade",
   "columns",
   "rules",
+  "letter",
+  "label",
 ])
 
 main()

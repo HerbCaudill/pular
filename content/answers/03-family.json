@@ -54,7 +54,7 @@
       { "accept": ["Honno moodi maa waɗi?"], "english": "How is your husband doing?" },
       { "accept": ["Hiɓe e jam.", "Himo e jam."], "english": "He is well." },
       { "accept": ["Honno baaba men waɗi?"], "english": "How is our father doing?" },
-      { "accept": ["Hiɓe e jam."], "english": "He is well." }
+      { "accept": ["Hiɓe e jam.", "Himo e jam."], "english": "He is well." }
     ]
   },
   "family-ties": {

@@ -3,6 +3,7 @@
 #import "text.typ": *
 #import "blocks.typ": *
 #import "front.typ": *
+#import "answers.typ": *
 #import "marginalia/lib.typ" as marginalia
 
 #let paper = sys.inputs.at("paper", default: "letter")
@@ -100,3 +101,5 @@
     }
   }
 }
+
+#answer-key(book, size)
