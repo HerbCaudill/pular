@@ -14,8 +14,8 @@ export function HomePage(
   _props: Props,
 ) {
   return (
-    <div className="grid max-w-6xl gap-x-14 gap-y-8 px-5 py-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:px-10">
-      <div className="max-w-md">
+    <div className="max-w-60rem @container">
+      <div className="book-page">
         <h1 lang="ff" className="sr-only">
           Miɗo waawi Pular!
         </h1>
@@ -26,9 +26,7 @@ export function HomePage(
           <InlineText source={cover.subtitle} />
         </p>
         <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />
-      </div>
-      <div>
-        <nav aria-label="Contents">
+        <nav aria-label="Contents" className="mt-14">
           {partTitles.map(([kind, title]) => (
             <section key={kind} className="mb-6">
               {title && <h2 className="book-ruled mb-2 font-sans text-base">{title}</h2>}
