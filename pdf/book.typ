@@ -23,6 +23,8 @@
 // Gentium's own superscripts are too small to read at this size
 #set super(typographic: false, size: .66em, baseline: -.42em)
 #set footnote(numbering: "1")
+// the number stands upright, even beside an italic translation
+#show footnote: set text(style: "normal")
 #set footnote.entry(separator: line(length: 34%, stroke: .5pt + ink), gap: .5em)
 #show footnote.entry: set text(font: sans, stretch: 75%, size: 7.8pt)
 #show regex("[❶❷❸❹❺❻❼❽❾]"): it => circled(it.text)

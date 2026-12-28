@@ -21,7 +21,7 @@ export function FootnoteMark(
         {/* sup has no line height, so padding gives the number its box; the invisible edge makes it big enough to tap */}
         <PopoverTrigger
           aria-label={name}
-          className="book-link aria-expanded:bg-selected relative -my-[0.6em] rounded-sm px-0.5 py-[0.6em] after:absolute after:-inset-x-2.5 after:-inset-y-2"
+          className="text-link aria-expanded:bg-selected relative -my-[0.6em] rounded-sm px-0.5 py-[0.6em] not-italic after:absolute after:-inset-x-2.5 after:-inset-y-2 hover:underline"
         >
           {number}
         </PopoverTrigger>
