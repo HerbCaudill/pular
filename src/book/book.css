@@ -181,10 +181,56 @@
   }
 
   /*
-    A table's column headings stay under the app header while its rows scroll, by being sticky. In
-    a table wider than the screen, which scrolls sideways, they would stick to that scroller
-    instead, so there the page's scrolling carries them down. GrammarTable measures how far.
+    A table's column headings stay in view while its rows scroll, by being sticky. They stop a
+    little short of the top. In a table wider than the screen, which scrolls sideways, they would
+    stick to that scroller instead, so there the page's scrolling carries them down. GrammarTable
+    measures how far.
   */
+  [data-sticky-head] {
+    --held-gap: 8px;
+    position: sticky;
+    top: var(--held-gap);
+    z-index: 1;
+  }
+  .book-held-sideways [data-sticky-head] {
+    position: relative;
+    top: auto;
+  }
+  /*
+    The rows passing under the headings mustn't show in the gap above them, so each heading in the
+    top row covers its part of the gap. Neighboring covers overlap, or rounding would let the lines
+    between the columns show. They are a pixel taller than the gap, for headings that are carried
+    to between two pixels.
+  */
+  [data-sticky-head] > tr:first-child > * {
+    position: relative;
+  }
+  [data-sticky-head] > tr:first-child > *::before {
+    content: "";
+    position: absolute;
+    right: -3px;
+    bottom: 100%;
+    left: -3px;
+    height: calc(var(--held-gap) + 1px);
+    background: var(--background);
+  }
+  /* no wider than the table, or one that scrolls sideways would have further to go */
+  [data-sticky-head] > tr:first-child > :first-child::before {
+    left: 0;
+  }
+  [data-sticky-head] > tr:first-child > :last-child::before {
+    right: 0;
+  }
+  /* A ruled table's top line stays clear. Its left line is outside the cells, and is covered too. */
+  .book-table [data-sticky-head] > tr:first-child > *::before {
+    bottom: calc(100% + 1px);
+  }
+  .book-table [data-sticky-head] > tr:first-child > :first-child::before {
+    left: -1px;
+  }
+  .book-table [data-sticky-head] > tr:first-child > :last-child::before {
+    right: -1px;
+  }
   @supports (animation-timeline: view()) {
     .book-held-sideways {
       view-timeline: --held-table block;

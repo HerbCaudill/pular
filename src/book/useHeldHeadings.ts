@@ -3,7 +3,7 @@ import { useLayoutEffect, useState, type RefObject } from "react"
 /**
  * How a table's column headings can be held in view. While the table is no wider than its box, CSS
  * can hold them. Once it scrolls sideways, this gives how far the page scrolls before the headings
- * reach the top (`from`) and how far they are then carried down (`travel`).
+ * reach where they are held (`from`) and how far they are then carried down (`travel`).
  */
 export function useHeldHeadings(
   /** The box, whose only child is the table. */
@@ -26,8 +26,9 @@ export function useHeldHeadings(
       if (!head || !body || table.offsetWidth <= element.clientWidth) return setTravel(undefined)
       // the rows under the headings are never moved, unlike the headings themselves
       const top = body.getBoundingClientRect().top - element.getBoundingClientRect().top
-      // a pixel more, so that the line above the headings tucks under the app header's
-      setFrom(top - head.offsetHeight + 1)
+      // they are carried from the same short way below the top as where CSS would hold them
+      const gap = parseFloat(getComputedStyle(head).getPropertyValue("--held-gap"))
+      setFrom(top - head.offsetHeight - gap)
       setTravel(body.offsetHeight)
     }
     measure()

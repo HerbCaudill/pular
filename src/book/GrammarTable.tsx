@@ -89,12 +89,7 @@ export function GrammarTable(
             <InlineText source={block.title} />
           </caption>
         )}
-        {held > 0 && (
-          // a pixel up, so that the line above it gives way to the app header's
-          <thead data-sticky-head className="sticky -top-px z-1">
-            {block.rows.slice(0, held).map(renderRow)}
-          </thead>
-        )}
+        {held > 0 && <thead data-sticky-head>{block.rows.slice(0, held).map(renderRow)}</thead>}
         <tbody>{block.rows.slice(held).map((row, index) => renderRow(row, held + index))}</tbody>
       </table>
     </div>

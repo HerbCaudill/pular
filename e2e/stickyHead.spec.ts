@@ -1,16 +1,25 @@
 import { expect, test, type Locator, type Page } from "@playwright/test"
+import sharp from "sharp"
 
-test("keeps the column headings under the app header while the rows scroll", async ({ page }) => {
+/** How far below the top of the view held headings stop, in pixels. */
+const GAP = 8
+
+test("keeps the column headings just below the top while the rows scroll", async ({ page }) => {
   const table = await openPronunciation(page)
   await scrollWithin(page, 0.5)
   const main = (await page.getByRole("main").boundingBox())!
   const heading = table.getByRole("columnheader", { name: "English" })
-  // the line above the headings tucks under the app header's own
-  expect((await heading.boundingBox())!.y).toBeCloseTo(main.y - 1, 0)
+  expect((await heading.boundingBox())!.y).toBeCloseTo(main.y + GAP, 0)
   const cell = table.getByRole("cell", { name: "mouse", exact: true })
   expect((await heading.boundingBox())!.x).toBeCloseTo((await cell.boundingBox())!.x, 0)
   await expect(heading).toHaveCSS("border-bottom-style", "double")
   await expect(heading).not.toHaveCSS("background-color", "rgba(0, 0, 0, 0)")
+})
+
+test("shows no rows above the held headings", async ({ page }) => {
+  const table = await openPronunciation(page)
+  await scrollWithin(page, 0.5)
+  await expectGapBlank(table)
 })
 
 test("lets the column headings leave with the end of the table", async ({ page }) => {
@@ -51,6 +60,7 @@ test("still scrolls sideways when the table is wider than the screen", async ({ 
   // the headings stay, though the table now has its own scroller
   await scrollWithin(page, 0.5)
   await expectHeld(table)
+  await expectGapBlank(table)
 })
 
 test("holds the headings of every reference table while its rows scroll", async ({ page }) => {
@@ -70,6 +80,7 @@ test("keeps a wide table's headings over their columns as it scrolls sideways", 
   await scrollInto(table, 0.5)
   await table.locator("..").evaluate(node => (node.scrollLeft = 200))
   await expectHeld(table)
+  await expectGapBlank(table)
   const heading = table.getByRole("columnheader", { name: "Possessive" })
   const cell = table.getByRole("cell", { name: "makko", exact: true }).first()
   expect((await heading.boundingBox())!.x).toBeCloseTo((await cell.boundingBox())!.x, 0)
@@ -82,7 +93,7 @@ test("keeps both rows of a two-row heading together", async ({ page }) => {
   const main = (await page.getByRole("main").boundingBox())!
   const upper = (await table.getByRole("columnheader", { name: "Subject" }).boundingBox())!
   const lower = (await table.getByRole("columnheader", { name: "Stative" }).boundingBox())!
-  expect(upper.y).toBeCloseTo(main.y - 1, 0)
+  expect(upper.y).toBeCloseTo(main.y + GAP, 0)
   expect(lower.y).toBeCloseTo(upper.y + upper.height, 0)
 })
 
@@ -109,7 +120,7 @@ async function openReferenceTables(
   return chapter(page, "Reference tables").getByRole("table")
 }
 
-/** Is the table's first column heading just under the app header, give or take the line above it? */
+/** Is the table's first column heading held just below the top of the view? */
 const expectHeld = (
   /** A table that is scrolled part way. */
   table: Locator,
@@ -122,7 +133,23 @@ const expectHeld = (
         return Math.round(heading.getBoundingClientRect().top - main.getBoundingClientRect().top)
       }),
     )
-    .toBe(-1)
+    .toBe(GAP)
+
+/** Is the gap above the headings blank, all the way across the table? */
+const expectGapBlank = async (
+  /** A table that is scrolled part way. */
+  table: Locator,
+) => {
+  const page = table.page()
+  const main = (await page.getByRole("main").boundingBox())!
+  const box = (await table.locator("..").boundingBox())!
+  const { width } = (await table.boundingBox())!
+  // a pixel inside the gap, so that the lines on either side of it can't bleed in
+  const clip = { x: box.x, y: main.y + 1, width: Math.min(box.width, width), height: GAP - 2 }
+  const image = await page.screenshot({ clip })
+  const { channels } = await sharp(image).stats()
+  expect(channels.slice(0, 3).map(({ min }) => min)).toEqual([255, 255, 255])
+}
 
 /** A chapter of the book. */
 const chapter = (
