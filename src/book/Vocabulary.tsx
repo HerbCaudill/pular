@@ -71,7 +71,7 @@ function Forms({ block, path }: Props) {
                   {...languageProps[block.columns[column]]}
                   className={cn(
                     "py-0.5 pr-4 align-top @xl:pr-10",
-                    block.columns[column] === "pular" ? "font-bold" : "font-light italic",
+                    block.columns[column] === "pular" ? "weight-strong" : "font-light italic",
                   )}
                 >
                   <InlineText source={cell} />
