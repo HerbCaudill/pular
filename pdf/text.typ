@@ -28,9 +28,9 @@
 /// The web edition's `--sans-beside-serif` in src/book/book.css is the same.
 #let beside-serif = .86em
 
-/// How heavy a bold word is. Within light text it is semi-bold, because full bold is too great a jump.
+/// How heavy a bold word is. Within light text it is only medium, because anything heavier is too great a jump.
 /// The web edition's `--bold` in src/book/book.css is the same. Needs `context`.
-#let bold-weight() = if text.weight in (300, "light") { 600 } else { 700 }
+#let bold-weight() = if text.weight in (300, "light") { 500 } else { 700 }
 
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
 /// `plain` is the weight of words marked as not bold.

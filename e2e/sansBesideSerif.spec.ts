@@ -29,21 +29,6 @@ test("sets a table with no serif text at its full size", async ({ page }) => {
   expect(await fontSize(table.getByRole("cell").first())).toBe(16)
 })
 
-test("uses a lighter bold within light text only", async ({ page }) => {
-  await page.goto("/reference-tables")
-  const table = page.getByRole("table").filter({ hasText: "diminutive (pejorative)" })
-  await expect(table.locator("b").filter({ hasText: /^kun$/ })).toHaveCSS("font-weight", "600")
-  await expect(table.getByText("ngel", { exact: true })).toHaveCSS("font-weight", "700")
-  // a font of its own, not the bold one standing in for it
-  const styles = await page.evaluate(async () => {
-    await document.fonts.ready
-    return [...document.fonts]
-      .filter(face => face.family.includes("Condensed") && face.weight === "600")
-      .map(face => `${face.style} ${face.status}`)
-  })
-  expect(styles).toContain("italic loaded")
-})
-
 /** The size an element's text is set in, in pixels. */
 const fontSize = (
   /** The element. */

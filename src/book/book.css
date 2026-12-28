@@ -6,8 +6,7 @@
     800 (font-extrabold)  headings, the first words of black captions and “Includes” on the cover, in the
                           normal-width sans
     700 (font-bold)       Pular words and phrases, and small labels
-    600                   bold words within light text
-    500 (font-label)      the headings in tables
+    500                   the headings in tables (font-label), and bold words within light text (font-stress)
     400                   text to read at length
     300 (font-light)      translations and hints beside Pular, and the text of margin notes, in the
                           condensed sans
@@ -71,11 +70,11 @@
   }
 
   /*
-    A bold word within light text is semi-bold, because full bold is too great a jump. Text that is
-    bold throughout keeps its weight. The PDFs' `bold-weight` in pdf/text.typ is the same.
+    A bold word within light text is only medium, because anything heavier is too great a jump. Text
+    that is bold throughout keeps its weight. The PDFs' `bold-weight` in pdf/text.typ is the same.
   */
   .book :is(.font-light, .book-hint, .book-margin) {
-    --bold: 600;
+    --bold: var(--font-weight-stress);
   }
   .book :is(.font-bold, .font-extrabold, .book-ruled) {
     --bold: 700;

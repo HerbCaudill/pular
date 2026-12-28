@@ -14,6 +14,7 @@
 /* What each weight of the sans is for. The list at the top of book/book.css says more. */
 @theme {
   --font-weight-label: 500;
+  --font-weight-stress: 500;
 }
 
 @theme inline {

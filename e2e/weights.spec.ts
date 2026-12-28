@@ -25,6 +25,19 @@ test("sets table headings between regular and bold, in a font of their own", asy
   await expect.poll(() => loadedFaces(page)).toContain("Fira Sans Condensed 500 normal")
 })
 
+test("uses a lighter bold within light text only", async ({ page }) => {
+  await page.goto("/reference-tables")
+  const table = page.getByRole("table").filter({ hasText: "diminutive (pejorative)" })
+  await expect(table.locator("b").filter({ hasText: /^kun$/ })).toHaveCSS("font-weight", "500")
+  await expect(table.getByText("ngel", { exact: true })).toHaveCSS("font-weight", "700")
+  const note = page.getByRole("complementary").filter({ hasText: "The little word" }).first()
+  await expect(note.locator("p b").filter({ hasText: /^woo$/ }).first()).toHaveCSS(
+    "font-weight",
+    "500",
+  )
+  await expect.poll(() => loadedFaces(page)).toContain("Fira Sans Condensed 500 italic")
+})
+
 /** The fonts the page has loaded so far. */
 const loadedFaces = (
   /** The page. */
