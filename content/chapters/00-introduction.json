@@ -1,0 +1,349 @@
+{
+ "id": "introduction",
+ "kind": "introduction",
+ "topic": "Introduction",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "about-pular",
+     "text": "About Pular"
+    },
+    {
+     "type": "art",
+     "art": "map-fuuta-jallon",
+     "caption": "<r>Approximate extent of the Islamic kingdom of the Fuuta Jallon, 19th century. Towns established or made important by the French are in parentheses.</r>"
+    },
+    {
+     "type": "p",
+     "text": "Pular is in the Atlantic branch of the Niger-Congo language family. Other languages in the Atlantic branch are Wolof, Serer, Koñagi, Baga, Landuma, and Kissi. The Mandé branch is also in the Niger-Congo family, and includes Maninka, Susu, Jakanke, Jalonke, and Soninke.",
+     "dropCap": true
+    },
+    {
+     "type": "p",
+     "text": "The dialect taught in this book, known as <term>Pular Fuuta</term>, is spoken in the area that once comprised the theocratic kingdom of the Fuuta Jallon (most of which is in modern-day Guinea). Other dialects in the area are <b>Fulakunda</b>, spoken in Casamance (southern Senegal) and parts of Guinea-Bissau and Gambia; and <b>Pulaar</b>, the language of the Torooɓe (Toucouleur) in Northern and southeastern Senegal and southern Mauritania (as well as in Dinguiraye in Guinea). Other forms of Pular are spoken in Niger, Mali, Nigeria, Burkina Faso, and Cameroon. Linguists sometimes refer to Pular and its first cousins by the generic name of <b>Fulfulde</b>."
+    },
+    {
+     "type": "p",
+     "text": "It is a useful language in West Africa, not only because it has relatives in so many different countries, but also because the Fulɓe-Fuuta are everywhere. As a result of large emigration movements over the last 50-60 years, every West African capital has a colony of Fulɓe traders, merchants, etc. Today there are over 2.5 million speakers of the Fuuta Jallon dialect, out of around 14 million Pular speakers total."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "a-brief-history-of-the-fuuta-jallon-fulbe",
+     "text": "A brief history of the Fuuta-Jallon Fulɓe"
+    },
+    {
+     "type": "p",
+     "text": "You may hear a lot of stories about the origin of the Fulɓe<fn id=\"1\"/>: they came from Ethiopia, they came from Australia, they’re the lost tribe of Israel, and so on. There are several causes for this speculation: The French wondered about their light skin and fine features, and their language seemed unrelated to any of the surrounding languages; add to this the fact that there are credible historical sightings of the Fulɓe as far east as Libya and Egypt. And the Fulɓe themselves like the idea that they are somehow mysterious, different from (and perhaps superior to) their neighbors."
+    },
+    {
+     "type": "p",
+     "text": "More recent research in anthropology and linguistics lends support to the following story: The Fulɓe originated north of the Senegal river, in what is now Mauritania. They traveled widely; some wandered east, where they were islamicized by Arabs or Berbers, and eventually returned west."
+    },
+    {
+     "type": "p",
+     "text": "The Fuuta Jallon was settled by the Fulɓe in two waves: the first, possibly as early as the 13<sup>th</sup> century, consisted of pagan (non-Islamic) Fulɓe, known as <term>Pulli</term>. The second began in the 16<sup>th</sup> century and consisted of Moslem Fulɓe from Macina in what is now the republic of Mali."
+    },
+    {
+     "type": "p",
+     "text": "This clan of Fulɓe originally shared the Fuuta Jallon with its other inhabitants, non-Muslim Fulɓe and Jallonke. Sometime in the 17<sup>th</sup> century, though, they became fed up with the pagans’ drinking and dancing, and declared holy war."
+    },
+    {
+     "type": "p",
+     "text": "This <term>jihad</term> was long and bloody and featured a number of atrocities, if the Fulɓe’s own oral history is to be believed. When the dust settled (around 1725), the Muslim Fulɓe had established a federal theocracy under Islamic law, with a central ruler in Timbo (near present-day Mamou), a holy city in Fougoumba, and seven other provinces (<term>diwe</term>) with a certain amount of autonomy. Labe quickly became the wealthiest and most powerful of these, expanding its borders to the north and west until it encompassed an area nearly as long as the rest of the kingdom put together."
+    },
+    {
+     "type": "p",
+     "text": "From the outset this kingdom was plagued by power struggles. The descendants of the first <term>Almaami</term> (Imam/king) quickly split into two houses, the <term>Alfaya</term> and the <term>Soriya</term>, which fought more or less incessantly throughout the history of the kingdom."
+    },
+    {
+     "type": "p",
+     "text": "For a while a system of <i>bicephalism</i> was formalized, in which there were always two Almaamis, one from each house, who would trade off power every two years. In practice this didn’t work out very well, as one might expect; and reigning Almaamis stood a good chance of having their heads cut off and delivered in a gourd to the Almaami-in-waiting."
+    },
+    {
+     "type": "p",
+     "text": "The French were able to establish themselves in all the surrounding areas long before they made any headway in the Fuuta. They were finally able to capitalize on internal power struggles, and on Labe’s hopes for greater autonomy. In 1896, at the battle of Pore-Daka, the French, along with the armies of <term>Alfa Yaya</term>, chief of Labe, defeated the last Almaami, <term>Buubakar Biro</term>."
+    },
+    {
+     "type": "p",
+     "text": "The colonial authorities moved quickly to consolidate their power over the area, putting puppet chiefs in place, dividing the Fuuta in order to strengthen leaders favorable to them, and little by little diluting the role of the Almaami. As Alfa Yaya watched his authority slip away, he tried to organize an uprising against the colonists; but his plot was discovered, and he was sent into exile. He died in a prison colony in Mauritania."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "how-to-use-this-book",
+     "text": "How to use this book"
+    },
+    {
+     "type": "p",
+     "text": "This book was written to complement and support an intensive 3-month training for Peace Corps volunteers. It is primarily intended to be used alongside daily classes led by an instructor who is a native speaker of Pular. It is also designed to serve as a reference and study tool for the volunteer once at site, whether or not they received extensive language training beforehand."
+    },
+    {
+     "type": "p",
+     "text": "The vocabulary, texts, and examples draw heavily from the experience of volunteers, and the competences reflect the communications needs of someone living and working in a village or town in the Fuuta Jallon."
+    },
+    {
+     "type": "p",
+     "text": "Having said all that, there is no reason why this book couldn’t be used by someone learning entirely on their own, or by someone with needs different from those of a PCV. We hope that travelers, researchers, development workers, missionaries, and others might find this guide useful."
+    },
+    {
+     "type": "p",
+     "text": "The book is divided into two parts: 9 competence-based chapters, based on cartoon dialogues, which can be covered in three months of training; and 4 chapters based on texts, intended for independent study at site. These texts are considerably more difficult than the dialogues given in the competences; they are raw excerpts from documents written by and for native speakers, and have not been simplified for the learner. They offer a variety of writing styles and illustrate some more advanced grammatical structures."
+    },
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A <b>tindol</b> is a proverb or pithy saying. We’ve featured a few of our favorites more or less at random throughout the chapters."
+      }
+     ],
+     "title": "Marginalia"
+    },
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pular is a lot more different from English than, say, Spanish or French. This means that many concepts are expressed in fundamentally different ways. Throughout this book we try to explain common words that may have no direct equivalent in English, but which are essential to the way the Fulɓe express themselves."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "culture",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No language exists in a vacuum; it is impossible to understand Pular without understanding the culture of the Fulɓe. Each chapter includes cultural notes to provide context for the language and to prepare the learner for life in the Fuuta. Many of these notes include set phrases that are useful in certain situations. The grammar or vocabulary presented in these phrases may not be covered until later in the book."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Each chapter includes one or more dialogues or texts, a vocabulary list, one or more points of grammar, cultural notes, and exercises. For those using this book to study independently, we suggest the following approach to each chapter:"
+    },
+    {
+     "type": "p",
+     "text": "❶ Read the <b>dialogues</b> or text, trying to figure out words you don’t understand from the pictures or the context, before peeking at the vocabulary list. In the vocabulary lists, we’ve tried to be comprehensive; don’t be intimidated. The lists are intended to serve as a reference, and you shouldn’t feel that you need to memorize every word right away. Sometimes the essential beginners’ vocabulary is highlighted; focus on this, then learn more of the vocabulary when you can."
+    },
+    {
+     "type": "p",
+     "text": "❷ Review the <b>grammar</b> points, looking back to the dialogue or text for examples. Don’t be intimidated by the grammar either; it is there for your reference. Just read through it once, then refer back to it when necessary. These explanations are here to help answer any questions you may have about the way the language works, not to make you feel like you don’t speak Pular until you master all the rules."
+    },
+    {
+     "type": "p",
+     "text": "❸ Work the <b>exercises</b>, then have a native speaker help you correct your work (see below for more about working with an informant). Do them in pencil and fix any errors, so that the worked exercises themselves provide a useful resource."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "tips-on-learning-pular-at-post",
+     "text": "Tips on learning Pular at post"
+    },
+    {
+     "type": "p",
+     "text": "Not everyone has the benefit of months of intensive language training before arriving at post; even if you did have this training, you will need to continue to put effort into learning the language on your own once you’re at your site."
+    },
+    {
+     "type": "p",
+     "text": "Perhaps this goes without saying, but we’ll say it anyway: <i>this book should not be the focus of your self-directed language study.</i> You will learn Pular from Pular speakers, not from a book; this manual is just a crutch, a reference to help answer your questions, a shortcut to understanding how the language works."
+    },
+    {
+     "type": "p",
+     "text": "You need to spend a lot of time just listening to Pular being spoken, but you also need time focused on studying the language. Hire a tutor/informant, make a schedule, and keep to it."
+    },
+    {
+     "type": "p",
+     "text": "Much of the following advice is summarized from <i>Learning a Field Language</i> by Robbins Burling (Ann Arbor: U. Michigan Press, 1984), which is full of helpful hints and takes about an hour to read cover to cover. It is a small green paperback; Peace Corps has many copies."
+    },
+    {
+     "type": "list",
+     "items": [
+      "<i>Focus on comprehension rather than production.</i> Once you can understand a certain percentage of what is being said, you will begin to make much more rapid progress. You will come to speak correctly without having to think about the grammar involved, because you already have an ear for what “sounds right.”",
+      "When you do speak Pular, <i>don’t be afraid to make mistakes</i>. Focus on getting out whatever message it is you want to communicate. In fact, it is better if your Pular is a little broken, because this indicates that you are learning, and prompts the other person to speak slowly and be patient with you.",
+      "<i>Focus on vocabulary rather than grammar.</i> Your priority is to communicate, not to speak elegantly. You can get by with a minimum of grammar; “me want water” is understandable and unambiguous. Without vocabulary, you can neither speak nor understand.",
+      "<i>Use mnemonic tricks</i> to learn many words quickly: associate a Pular word with a similar-sounding English word, and then make up a visual association between the two concepts, no matter how far-fetched. <b>Dogugol</b> means “to run”; so picture a dog running. <b>Ngesa</b> means “field”; so picture a flock of geese sitting in a field."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "working-with-an-informant",
+     "text": "Working with an informant"
+    },
+    {
+     "type": "p",
+     "text": "If you hire someone to help you learn Pular, you should not think of them as your teacher or tutor. Very few Fulɓe have ever needed to think about how Pular grammar works or have been trained to teach Pular as a second language. If they are educated, they may try to shoehorn Pular into French grammatical structures they have studied."
+    },
+    {
+     "type": "p",
+     "text": "You should think of this person as an <i>informant</i>, a natural source of authentic Pular speech. This book should be able to answer your grammatical questions. Your informant is there to provide you with spontaneous spoken language to learn from, and to help you build your vocabulary."
+    },
+    {
+     "type": "p",
+     "text": "You will need to take the lead in giving structure to sessions with your informant; decide what you want to learn, and how you want to go about it."
+    },
+    {
+     "type": "p",
+     "text": "More advice:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "<i>Use a tape recorder</i>. Give your tutor a topic and have them speak for three–five minutes into the tape recorder; even better, record a conversation between two people. Transcribe the recording with their help. Afterwards listen to the recording over and over until you can understand everything that is said without referring back to your notes. Completing this exercise <i>just once</i> can push your ability to understand spoken Pular to a new level.",
+      "<i>Don’t start from French.</i> Don’t ask, “How do you say X in Pular?” This forces your informant to grope for a Pular equivalent to a French word, when such an equivalent may not really exist, or where several different words could be used in different contexts. Rather, have your informant generate speech, and then attempt to understand the words he or she has spontaneously used.",
+      "<i>Dedicate a lot of time to learning the language when you first arrive at post</i>, particularly if you are a health or NRM volunteer and don’t have a lot to do at first<i>.</i> This is the time you should spend getting to know your community, and learning Pular is an integral part of that process. Research shows that the more hours a day you spend studying a language, the more you get out of each hour; in other words, you get more from studying four hours a day for a week than from studying one hour a day for four weeks. This investment in time will serve you well once you shift into a more active role in your community."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "about-mixing-pular-and-french",
+     "text": "About mixing Pular and French"
+    },
+    {
+     "type": "p",
+     "text": "Pular borrows promiscuously from other languages—and this dialect does so more than others. For obvious reasons, most religious and legal terminology comes from Arabic; and huge amounts of French vocabulary have made their way into everyday conversation. There are also words from English, Portuguese, Malinke, Susu, Wolof, and others."
+    },
+    {
+     "type": "p",
+     "text": "Every learner of Pular will need to strike a balance between using French words when appropriate, and speaking as pure a Pular as possible without using French as a crutch. On the one hand, if a French word is more widely used and understood than the “pure” Pular equivalent, then it makes more sense to use the borrowed term; for instance, <term>fuleer</term> (from <i>fleur</i>) is more widely used to say “flower” than <term>pindi</term> (the correct Pular word). And it makes little sense to make up words in Pular when there is already a French word being used; thus we prefer <term>soferjo</term> (from <fr>chauffeur</fr>) for “driver,” rather than the contrived <term>doginoowo</term> (“one who causes to run”). We don’t tell you how to tell clock time in Pular because no one ever does so; everyone either uses the French words (or the Arabic prayer times)."
+    },
+    {
+     "type": "p",
+     "text": "On the other hand, one can easily get into the lazy habit of lapsing into French when the Pular word doesn’t come to mind; in fact, many educated Fulɓe speak this way. The danger is that this reliance on French may prevent you from expanding your vocabulary and refining your Pular."
+    },
+    {
+     "type": "p",
+     "text": "In this book we try to teach Pular as it is spoken today by the average Pullo <i>who speaks little or no French;</i> if you are learning Pular, it is presumably in order to communicate with this person. This still includes borrowed vocabulary, but only those words that have been absorbed into the language and are universally understood by the Fulɓe."
+    },
+    {
+     "type": "p",
+     "text": "Depending on a given word’s degree of assimilation into the Pular language, we either render it in the Pular orthography (<term>dwaagol</term>, to need to, from <fr>doit</fr>) or in its original French spelling, in italics (<fr>huit heures trente</fr><i>).</i>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "other-pular-resources",
+     "text": "Other Pular resources"
+    },
+    {
+     "type": "p",
+     "text": "This manual is intended to give an introduction to the basics of the Pular language. There is a great deal that has been deliberately left out or simplified to keep things accessible and friendly. The learner who wishes to study the language seriously on their own may find that this book doesn’t go deep enough or that some of the complexities of the language have been smoothed over."
+    },
+    {
+     "type": "p",
+     "text": "The Protestant missionaries in Labe and Conakry, some of whom are trained linguists working to translate the Bible into Pular, are the best source of Pular learning materials. The Peace Corps resource centers in Conakry and Labe also have a variety of documents. Here are some of the most useful resources for continued study."
+    },
+    {
+     "type": "list",
+     "items": [
+      "<b>Evans, Barrie.</b> <b><i>Teaching Grammar of Pular</i></b> <i>(Christian Reformed World Missions)</i>. This is the most complete and reliable Pular grammar around, and most of the grammatical explanations in this book are based on it. It was written by a missionary linguist, and some may find the technical language and occasional forays into obscure points of linguistics intimidating; but this is the definitive guide to the language and there are few grammatical questions it doesn’t answer. It is available at cost from the missionaries in Labe. Fuzzy copies of an older draft version are floating around Peace Corps as well.",
+      "<b>Evans, Barrie.</b> <fr><b>Dictionnaire Pular-Français-Anglais</b></fr> <i>(Christian Reformed World Missions)</i>. This companion volume to the <i>Teaching Grammar</i> is the most thorough dictionary we know of. Although it is officially still a work in progress, the missionaries in Labe may provide you a copy of the most recent version for the cost of reproducing it.",
+      "<b>Fagerberg-Diallo, Sonja, Ph.D.</b> <b><i>Pular: A Guide for the Dialect of Fuuta Jallon (Guinea)</i></b> <i>(Joint Christian Mission to West Africa)</i>. Written by a linguist who has studied a number of Fufulde dialects, this book complements Evans in some ways: it provides a wealth of cultural and historical background, and a number of useful annotated texts; and it puts this dialect in the context of its near relatives. However, some of the grammar explanations are just wrong, and a number of phrases from other dialects—which would be incomprehensible to most Fulɓe Fuuta—have crept in; so use with care, and with the help of a local informant. Peace Corps has a number of red, hard-bound copies."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "pular-texts",
+     "text": "Pular texts"
+    },
+    {
+     "type": "p",
+     "text": "You may find written texts a useful tool for learning the language. One way to obtain large quantities of text to work with is to record <fr>radio rurale</fr> broadcasts (<fr>Contes et légendes en langue Pular</fr> or <i>Tinndi e Taali e Haala Pular</i><fr>,</fr> Wednesdays at 11:00 p.m. is often good). Even better, give people a topic and have them talk into a tape recorder; and then transcribe (see “Tips on learning Pular at post,” above)"
+    },
+    {
+     "type": "p",
+     "text": "Here are some other sources of text:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "<b>Diallo, Abdalla.</b> <b><i>Taali</i></b><b>.</b> These 19 folk tales were compiled as a masters’ thesis at Kankan University. They provide a wealth of raw material, and the stories provide an interesting look at the Pullo imagination at work. Peace Corps has a few copies, and so do the missionaries in Labe.",
+      "<b>Diallo, Al-Hajji Malaaɗo Baame-Kuree.</b> <b><i>Taarixa Fii Alsilaamaaku</i></b> <i>(History of the Islamic State)</i>. This is a transcription made by Barrie Evans of an oral history of the Islamic state of the Fuuta Jallon. The English translation is included, which makes it a very useful study tool; and the story itself is fascinating.",
+      "<term>Diallo, Aliou et Abdourahmane Diallo</term> <term><n><i>(trans.)</i></n></term> <term><i>Anndugol fii Danndugol: Savoir Pour Sauver en Pular</i></term> <i>(Service National d’Alphabétisation, 1995).</i> This 90-page guide to basic health care is particularly useful for health volunteers. There are chapters on birth control, childhood diseases, AIDS, etc."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "There are a few publishers in Conakry, such as Editions Ganndal, producing Pular-language books—mostly poetry and songs. These can be found in bookstores around Conakry. The poetry is interesting but often the vocabulary is so elevated and the language so stylized that even native speakers end up scratching their heads trying to decipher them."
+    },
+    {
+     "type": "p",
+     "text": "There are also a number of Pular texts available on the Internet; just type “Pular” into a search engine and see what turns up. Another good starting point is <b>www.fuuta–jaloo.org</b>."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "about-this-edition",
+     "text": "About this edition"
+    },
+    {
+     "type": "p",
+     "text": "This is the second edition of this book. The first was written by Alfa Oumar Kona Baldé, with technical assistance and supervision from Mane Sylla of the CHP/Peace Corps training center in Thies, Senegal, in 1998. This second edition was produced by Herb Caudill (PCV Guinea 1997-99) and Ousmane Besseko Diallo."
+    },
+    {
+     "type": "p",
+     "text": "We have attempted to add in this edition:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "the perspective of recent learners of Pular on how to approach the language;",
+      "volunteers’ views on what language (grammar, vocabulary) is most useful;",
+      "enough substance to be useful as a reference at post;",
+      "a functional and compact layout and design to lower reproduction costs; and",
+      "a sense of humor to keep the learner interested and to make the whole process of learning a strange tongue a little more bearable."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "We suggest that this approach—collaboration between a Peace Corps volunteer who has learned the language and a trainer who speaks it as his or her mother tongue—is the best way to come up with a manual that is relevant, useful, and user-friendly for volunteers, while remaining accurate."
+    },
+    {
+     "type": "p",
+     "text": "This is a work in progress, and we welcome advice and criticism from all sides: trainers, trainees, volunteers, Peace Corps staff, and others. This manual is available online at <b>www.ibamba.net/pular</b>; the authors’ email addresses are given below."
+    },
+    {
+     "type": "p",
+     "text": "Herb Caudill thanks Ibrahima Barry, Oumar Diallo, Ousmane Besseko Diallo and Mamadou Ciré Pellal Diallo, as well as the people of Maali-Yamberen and surrounding villages, for teaching him Pular before, during, and after his service as a volunteer."
+    },
+    {
+     "type": "p",
+     "text": "In addition the authors thank those who have looked over the first drafts of this document and who have suggested improvements: in particular, Becky Furth and Beverly Roberts."
+    },
+    {
+     "type": "p",
+     "text": "<b>Herbert Caudill</b>"
+    },
+    {
+     "type": "p",
+     "text": "herb@ibamba.net"
+    },
+    {
+     "type": "p",
+     "text": "<b>Ousmane Besseko Diallo</b>"
+    },
+    {
+     "type": "p",
+     "text": "besseko@yahoo.fr"
+    },
+    {
+     "type": "p",
+     "text": "<i>Conakry, Guinea, July 2000</i>"
+    }
+   ]
+  }
+ ],
+ "footnotes": [
+  "Also known as the <b>Peulh</b> (the Wolof word for them) or the <b>Fula</b> (the Hausa word for them). <b>Fulɓe</b> is what they call themselves (<b>Pullo</b> in the singular)."
+ ]
+}

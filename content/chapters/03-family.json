@@ -1,0 +1,1919 @@
+{
+ "id": "family",
+ "kind": "competence",
+ "number": 3,
+ "topic": "Family",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Miñan an Bubakar",
+       "english": "My little brother Bubakar"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "family-brother"
+    },
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Ɓeyngure an",
+       "english": "My family"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "family-tree-mine"
+    },
+    {
+     "type": "note",
+     "icon": "culture",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Family terminology",
+       "id": "family-terminology"
+      },
+      {
+       "type": "p",
+       "text": "The words brother, father, mother, uncle, etc. are applied loosely in Fulɓe society; Aamadu’s “brother” may in fact be his half-brother, cousin, a distant relative, someone from the same village, or just a good buddy. “Father” can mean uncle or grandfather; my “child” could be my son, daughter, nephew, grandchild, etc."
+      },
+      {
+       "type": "p",
+       "text": "If you want to establish the exact genealogical relationship, you need to ask specific questions: Do you have the same mother? Is he your mother’s older brother?"
+      }
+     ]
+    },
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Ɓeyngure Sellu",
+       "english": "Sellu’s family"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "family-tree-sellu"
+    }
+   ]
+  },
+  {
+   "kind": "vocabulary",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Wata boobotihun hawjan gala; ko ko kun maydaa.",
+       "english": "The calf shouldn’t be in a hurry to grow horns; he’ll have them until he dies."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "family-members",
+     "text": "Family Members"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "baaba",
+       "father"
+      ],
+      [
+       "neene",
+       "mother"
+      ],
+      [
+       "ben",
+       "father (respectful)"
+      ],
+      [
+       "yuuma",
+       "mother (respectful)"
+      ],
+      [
+       "ɓen mawɗo",
+       "father’s older brother"
+      ],
+      [
+       "miñan",
+       "younger brother or sister"
+      ],
+      [
+       "koto",
+       "older brother"
+      ],
+      [
+       "jaaja",
+       "older sister"
+      ],
+      [
+       "kaawu",
+       "mother’s brother"
+      ],
+      [
+       "bappa",
+       "father’s younger brother"
+      ],
+      [
+       "yaaye",
+       "father’s sister"
+      ],
+      [
+       "soro",
+       "grandfather"
+      ],
+      [
+       "pati",
+       "grandmother"
+      ],
+      [
+       "ɓeyngu",
+       "wife"
+      ],
+      [
+       "moodi",
+       "husband"
+      ],
+      [
+       "keynan",
+       "older sister’s husband OR wife’s younger brother"
+      ],
+      [
+       "esiraawo",
+       "in-law"
+      ],
+      [
+       "neenegooto",
+       "full sibling<br/>(same mother, same father)"
+      ],
+      [
+       "baabagooto",
+       "half sibling<br/>(same father, different mothers)"
+      ],
+      [
+       "siinaa",
+       "co-wife"
+      ],
+      [
+       "taanira",
+       "grandchild"
+      ],
+      [
+       "mawɓe",
+       "parents, older relatives<br/>(literally,. old ones)"
+      ],
+      [
+       "biɗɗo",
+       "child (son, daughter, nephew, etc.)"
+      ],
+      [
+       "goreejo",
+       "age-mate"
+      ],
+      [
+       "ɓeynguure <n>nden</n>",
+       "nuclear family (wives &amp; children)"
+      ],
+      [
+       "musidal <n>ngal</n>",
+       "extended family"
+      ],
+      [
+       "musiɗɗo <n>or</n> siɗɗo",
+       "relative"
+      ],
+      [
+       "njaatigi",
+       "friend OR lover"
+      ],
+      [
+       "giɗo",
+       "friend"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-introductions",
+     "text": "Phrasebook: Introductions"
+    },
+    {
+     "type": "p",
+     "text": "(The grammar behind these structures is explained on page <page to=\"food/the-focused-perfective\"/>)."
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ko hombo nii?",
+       "Who is that?"
+      ],
+      [
+       "Ko Saliu nii.",
+       "That is Saliou."
+      ],
+      [
+       "Ko koto an nii.",
+       "That is my older brother."
+      ],
+      [
+       "Ko miñiraaɓe njelo maruɗaa?",
+       "How many younger siblings do you have?"
+      ],
+      [
+       "Ko miñiraaɓe tato mi mari.",
+       "I have three younger siblings."
+      ],
+      [
+       "Ko duuɓi jelu maruɗaa?",
+       "How old are you?"
+      ],
+      [
+       "Ko duuɓi nogay e jeetati mi mari.",
+       "I am twenty-eight years old."
+      ],
+      [
+       "Ko duuɓi jelu o mari?",
+       "How old is he?"
+      ],
+      [
+       "Ko duuɓi sappo e goo o mari.",
+       "He is eleven years old."
+      ],
+      [
+       "Adama Hawa ko jaaja an.",
+       "Adama Hawa is my older sister."
+      ],
+      [
+       "Jariatu ko ɓeyngu Yunuusa.",
+       "Jariatou is Younoussa’s wife."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "numbers-up-to-99",
+     "text": "Numbers (Up to 99)"
+    },
+    {
+     "type": "p",
+     "text": "When counting people instead of things or animals, the numbers are slightly different."
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<n>Amerikenɓe</n> tato",
+       "<b>three</b> Americans"
+      ],
+      [
+       "<n>duuɓi</n> tati",
+       "<b>three</b> years"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Similarly, the words for “how many” are different."
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<n>Amerikenɓe</n> njelo",
+       "<b>how many</b> Americans"
+      ],
+      [
+       "<n>duuɓi</n> jelu",
+       "<b>how many</b> years"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       {
+        "text": "",
+        "kind": "head"
+       },
+       {
+        "text": "things,<br/>animals",
+        "kind": "head"
+       },
+       {
+        "text": "people",
+        "kind": "head"
+       },
+       {
+        "text": "",
+        "kind": "head"
+       }
+      ],
+      [
+       {
+        "text": "1",
+        "kind": "pular"
+       },
+       {
+        "text": "go’o<fn id=\"1\"/>",
+        "kind": "pular"
+       },
+       {
+        "text": "gooto",
+        "kind": "pular"
+       },
+       {
+        "text": "one",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "2",
+        "kind": "pular"
+       },
+       {
+        "text": "ɗiɗi",
+        "kind": "pular"
+       },
+       {
+        "text": "ɗiɗo",
+        "kind": "pular"
+       },
+       {
+        "text": "two",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "3",
+        "kind": "pular"
+       },
+       {
+        "text": "tati",
+        "kind": "pular"
+       },
+       {
+        "text": "tato",
+        "kind": "pular"
+       },
+       {
+        "text": "three",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "4",
+        "kind": "pular"
+       },
+       {
+        "text": "nay",
+        "kind": "pular"
+       },
+       {
+        "text": "nayo",
+        "kind": "pular"
+       },
+       {
+        "text": "four",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "5",
+        "kind": "pular"
+       },
+       {
+        "text": "jowi",
+        "kind": "pular"
+       },
+       {
+        "text": "jowo",
+        "kind": "pular"
+       },
+       {
+        "text": "five",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "6",
+        "kind": "pular"
+       },
+       {
+        "text": "jeego",
+        "kind": "pular"
+       },
+       {
+        "text": "jeego",
+        "kind": "pular"
+       },
+       {
+        "text": "six",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "7",
+        "kind": "pular"
+       },
+       {
+        "text": "jeeɗiɗi",
+        "kind": "pular"
+       },
+       {
+        "text": "jeeɗiɗo",
+        "kind": "pular"
+       },
+       {
+        "text": "seven",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "8",
+        "kind": "pular"
+       },
+       {
+        "text": "jeetati",
+        "kind": "pular"
+       },
+       {
+        "text": "jeetato",
+        "kind": "pular"
+       },
+       {
+        "text": "eight",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "9",
+        "kind": "pular"
+       },
+       {
+        "text": "jeenay",
+        "kind": "pular"
+       },
+       {
+        "text": "jeenayo",
+        "kind": "pular"
+       },
+       {
+        "text": "nine",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "10",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo",
+        "kind": "pular"
+       },
+       {
+        "text": "ten",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "11",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "eleven",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "12",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e ɗiɗi",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e ɗiɗo",
+        "kind": "pular"
+       },
+       {
+        "text": "twelve",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "…",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "19",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e jeenay",
+        "kind": "pular"
+       },
+       {
+        "text": "sappo e jeenayo",
+        "kind": "pular"
+       },
+       {
+        "text": "nineteen",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "20",
+        "kind": "pular"
+       },
+       {
+        "text": "nogay",
+        "kind": "pular"
+       },
+       {
+        "text": "nogayo",
+        "kind": "pular"
+       },
+       {
+        "text": "twenty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "21",
+        "kind": "pular"
+       },
+       {
+        "text": "nogay e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "nogayo e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "twenty-one",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "…",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "30",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande tati",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande tato",
+        "kind": "pular"
+       },
+       {
+        "text": "thirty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "31",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande tati e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande tato e go’o",
+        "kind": "pular"
+       },
+       {
+        "text": "thirty-one",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "…",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "40",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande nay",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "forty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "50",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande jowi",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "fifty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "60",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande jeego",
+        "kind": "pular"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       },
+       {
+        "text": "sixty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "70",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande jeeɗiɗi",
+        "kind": "pular",
+        "colspan": 2
+       },
+       {
+        "text": "seventy",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "80",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande jeetati",
+        "kind": "pular",
+        "colspan": 2
+       },
+       {
+        "text": "eighty",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "90",
+        "kind": "pular"
+       },
+       {
+        "text": "cappande jeenay",
+        "kind": "pular",
+        "colspan": 2
+       },
+       {
+        "text": "ninety",
+        "kind": "english"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "(The numbers from 100 up are on page <page to=\"shopping/numbers-over-100\"/>)."
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "possessive-pronouns",
+     "text": "Possessive pronouns"
+    },
+    {
+     "type": "p",
+     "text": "The possessive pronoun follows the noun:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ko baaba <b>an</b> nii.",
+       "That is <b>my</b> father."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It can be replaced by a person’s name:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ko baaba <b>Aamadu</b> nii.",
+       "That is <b>Amadou’s</b> father."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       {
+        "text": "",
+        "kind": "head"
+       },
+       {
+        "text": "<n>subject</n>",
+        "kind": "head"
+       },
+       {
+        "text": "<n>independent</n>",
+        "kind": "head"
+       },
+       {
+        "text": "possessive",
+        "kind": "head",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "I",
+        "kind": "form"
+       },
+       {
+        "text": "mi",
+        "kind": "text"
+       },
+       {
+        "text": "min",
+        "kind": "text"
+       },
+       {
+        "text": "an",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "you",
+        "kind": "form"
+       },
+       {
+        "text": "a",
+        "kind": "text"
+       },
+       {
+        "text": "an",
+        "kind": "text"
+       },
+       {
+        "text": "maa",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "he/she",
+        "kind": "form"
+       },
+       {
+        "text": "o",
+        "kind": "text"
+       },
+       {
+        "text": "kanko",
+        "kind": "text"
+       },
+       {
+        "text": "makko",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "we <n>(incl)</n>",
+        "kind": "form"
+       },
+       {
+        "text": "en",
+        "kind": "text"
+       },
+       {
+        "text": "enen",
+        "kind": "text"
+       },
+       {
+        "text": "men",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "we <n>(excl)</n>",
+        "kind": "form"
+       },
+       {
+        "text": "men",
+        "kind": "text"
+       },
+       {
+        "text": "menen",
+        "kind": "text"
+       },
+       {
+        "text": "amen",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "you <n>(pl)</n>",
+        "kind": "form"
+       },
+       {
+        "text": "on",
+        "kind": "text"
+       },
+       {
+        "text": "onon",
+        "kind": "text"
+       },
+       {
+        "text": "mo’on",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "they",
+        "kind": "form"
+       },
+       {
+        "text": "ɓe",
+        "kind": "text"
+       },
+       {
+        "text": "kanɓe",
+        "kind": "text"
+       },
+       {
+        "text": "maɓɓe",
+        "kind": "text",
+        "shade": true
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The table to the right shows all the pronouns we’ve seen so far."
+    },
+    {
+     "type": "p",
+     "text": "The pronouns <term>an</term>, <term>maa</term>, <term>men</term>, and <term>amen</term> are particularly hard to keep straight because they sound like other pronouns."
+    },
+    {
+     "type": "p",
+     "text": "Two of these pronouns, <term>men</term> and <term>mon</term>, have lengthened forms as well, which are perhaps more insistent: <term>me’en</term> and <term>mo’on</term>, respectively."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       {
+        "text": "baaba <b>men</b><br/>baaba <b>me’en</b>",
+        "kind": "pular"
+       },
+       {
+        "text": "}",
+        "kind": "text"
+       },
+       {
+        "text": "our father",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "baaba <b>mon</b><br/>baaba <b>mo’on</b>",
+        "kind": "pular"
+       },
+       {
+        "text": "}",
+        "kind": "text"
+       },
+       {
+        "text": "your father",
+        "kind": "english"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercises",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "woo",
+       "id": "woo"
+      },
+      {
+       "type": "p",
+       "text": "The little word <b>woo</b> has a number of uses. One is to precede reported speech."
+      },
+      {
+       "type": "p",
+       "text": "Andy to Binta:"
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi waawataa Pular.",
+       "english": "I don’t speak Pular."
+      },
+      {
+       "type": "p",
+       "text": "Binta to Cerno:"
+      },
+      {
+       "type": "phrase",
+       "pular": "Woo, o wawataa Pular.",
+       "english": "(He says) he doesn’t speak Pular."
+      },
+      {
+       "type": "p",
+       "text": "The original speaker may be definite; or, it may be vague, as in “they say” or “I heard”."
+      },
+      {
+       "type": "phrase",
+       "pular": "Woo himo mari biɓɓe nogayo.",
+       "english": "They say he has twenty children."
+      },
+      {
+       "type": "p",
+       "text": "We’ll see other uses of <b>woo</b> later."
+      }
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "fun-with-numbers-part-1",
+     "title": "Fun with numbers, part 1",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "33",
+         "cappande tati e tati"
+        ],
+        [
+         "twelve",
+         ""
+        ],
+        [
+         "43",
+         ""
+        ],
+        [
+         "twenty-nine",
+         ""
+        ],
+        [
+         "2",
+         ""
+        ],
+        [
+         "fifteen",
+         ""
+        ],
+        [
+         "34",
+         ""
+        ],
+        [
+         "seventy",
+         ""
+        ],
+        [
+         "85",
+         ""
+        ],
+        [
+         "20",
+         ""
+        ],
+        [
+         "fifty-nine",
+         ""
+        ],
+        [
+         "ten",
+         ""
+        ],
+        [
+         "13",
+         ""
+        ],
+        [
+         "sixty-five",
+         ""
+        ],
+        [
+         "7",
+         ""
+        ],
+        [
+         "22",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write out the following numbers in Pular."
+    },
+    {
+     "type": "exercise",
+     "id": "hows-the-wife-and-kids",
+     "title": "How’s the wife and kids?",
+     "blocks": [
+      {
+       "type": "note",
+       "icon": "culture",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "Polygamy",
+         "id": "polygamy"
+        },
+        {
+         "type": "p",
+         "text": "Many men have two, three or four wives. This complicates family relationships from a westerner’s point of view—co-wives, half-brothers, etc. are new concepts."
+        }
+       ]
+      },
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "ɓeyngu maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": "Honno ɓeyngu maa waɗi? <en><caps>(HOW IS YOUR WIFE DOING?)</caps></en>"
+          },
+          {
+           "label": "B:",
+           "text": "Himo e jam. <en><caps>(she is well)</caps></en>"
+          }
+         ]
+        },
+        {
+         "prompt": "mawɓe maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "miñan maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "Ayssatu",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "neene Sulayman",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "ɓeynguure maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "kotiraaɓe an",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "fayɓe maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "moodi maa",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        },
+        {
+         "prompt": "baaba men",
+         "answers": [
+          {
+           "label": "A:",
+           "text": ""
+          },
+          {
+           "label": "B:",
+           "text": ""
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Write out greetings based on the following model, then translate into English. Be sure to use the appropriate pronoun (<term>himo</term> or <term>hiɓe</term>) based on the level of respect."
+    },
+    {
+     "type": "exercise",
+     "id": "field-work",
+     "title": "Field work",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Ask someone (preferably someone in your homestay household) to describe their family. Sketch a family tree. Take note of new words you hear. Report the answers you get in class.",
+         "answers": []
+        },
+        {
+         "prompt": "Show someone pictures of your family. Tell them what everyone does and how they’re related to you.",
+         "answers": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "family-ties",
+     "title": "Family ties",
+     "blocks": [
+      {
+       "type": "art",
+       "art": "family-tree-exercise"
+      },
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Aliu ko <blank w=\"14\">koto</blank> Binta.",
+         "answers": []
+        },
+        {
+         "prompt": "Mamadu ko <blank w=\"18\"/> Hannatu.",
+         "answers": []
+        },
+        {
+         "prompt": "Binta e Jariatu, ko ɓe <blank w=\"18\"/>.",
+         "answers": []
+        },
+        {
+         "prompt": "Fatumata ko <blank w=\"17\"/> Jariatu.",
+         "answers": []
+        },
+        {
+         "prompt": "Issa e Aysata ko <blank w=\"17\"/> Mamadu.",
+         "answers": []
+        },
+        {
+         "prompt": "Hawa ko <blank w=\"17\"/> Usman.",
+         "answers": []
+        },
+        {
+         "prompt": "Cerno ko <blank w=\"17\"/> Saliu.",
+         "answers": []
+        },
+        {
+         "prompt": "Saliu ko <blank w=\"17\"/> Cerno.",
+         "answers": []
+        },
+        {
+         "prompt": "Hannatu ko <blank w=\"17\"/> Aamadu.",
+         "answers": []
+        },
+        {
+         "prompt": "Issa ko <blank w=\"17\"/> Aliu.",
+         "answers": []
+        },
+        {
+         "prompt": "Aliu ko <blank w=\"17\"/> Aysata.",
+         "answers": []
+        },
+        {
+         "prompt": "Issa ko <blank w=\"17\"/> Ibrahima.",
+         "answers": []
+        },
+        {
+         "prompt": "Mamadu ko <blank w=\"17\"/> Kajatu.",
+         "answers": []
+        },
+        {
+         "prompt": "Jariatu e Usman e Cerno, ko ɓe <blank w=\"17\"/>.",
+         "answers": []
+        },
+        {
+         "prompt": "Ibrahima ko <blank w=\"17\"/> Jariatu.",
+         "answers": []
+        },
+        {
+         "prompt": "Jariatu ko <blank w=\"17\"/> Usman.",
+         "answers": []
+        },
+        {
+         "prompt": "Binta ko <blank w=\"17\"/> Aliu.",
+         "answers": []
+        },
+        {
+         "prompt": "Fatumata ko <blank w=\"17\"/> Binta.",
+         "answers": []
+        },
+        {
+         "prompt": "Mamadu ko <blank w=\"17\"/> Hawa.",
+         "answers": []
+        },
+        {
+         "prompt": "Hannatu ko <blank w=\"17\"/> Binta.",
+         "answers": []
+        },
+        {
+         "prompt": "Ɓiɓɓe Ibrahima ko <blank w=\"17\"/> Cerno.",
+         "answers": []
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "wisdom",
+       "blocks": [
+        {
+         "type": "proverb",
+         "pular": "Gerto landetaake ñande eggudu.",
+         "english": "You don’t ask the chickens what day to move house."
+        }
+       ]
+      }
+     ],
+     "instructions": "Use the vocabulary on page <page to=\"family/family-members\"/> to fill in the blanks.."
+    },
+    {
+     "type": "exercise",
+     "id": "questions-answers",
+     "title": "Questions &amp; answers",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Cerno, ko kotiraaɓe njelo mari?",
+         "answers": [
+          "Ko kotiraawo gooto o mari."
+         ]
+        },
+        {
+         "prompt": "Mamadu, ko rewɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Aysata, ko ɓiɓɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mamadu, ko ɓiɓɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Issa, ko rewɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hawa, ko miñiraaɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Cerno, ko baabagootooɓe njelo mari?",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Answer the following questions in complete sentences, based on the family tree above."
+    },
+    {
+     "type": "exercise",
+     "id": "fun-with-numbers-part-2",
+     "title": "Fun with numbers, part 2",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "nogay e jeenay",
+         "29"
+        ],
+        [
+         "gooto",
+         ""
+        ],
+        [
+         "cappande tati e jeetati",
+         ""
+        ],
+        [
+         "nogay e jeetati",
+         ""
+        ],
+        [
+         "sappo",
+         ""
+        ],
+        [
+         "cappande jeetati e tati",
+         ""
+        ],
+        [
+         "nogay",
+         ""
+        ],
+        [
+         "cappande jeenay e jeenayo",
+         ""
+        ],
+        [
+         "tati",
+         ""
+        ],
+        [
+         "sappo e jeenay",
+         ""
+        ],
+        [
+         "jeeɗiɗi",
+         ""
+        ],
+        [
+         "cappande jeeɗiɗi",
+         ""
+        ],
+        [
+         "cappande jeetati e go’o",
+         ""
+        ],
+        [
+         "cappande nay e ɗiɗo",
+         ""
+        ],
+        [
+         "jeenay",
+         ""
+        ],
+        [
+         "cappande jowi",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "culture",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "Age",
+         "id": "age"
+        },
+        {
+         "type": "p",
+         "text": "Traditionally, the Fulɓe don’t make a big deal out of birthdates, and it is not unusual for someone not to be sure exactly how old they are."
+        }
+       ]
+      }
+     ],
+     "instructions": "Write the following numbers in ciphers.."
+    },
+    {
+     "type": "exercise",
+     "id": "how-many-of-them-are-there",
+     "title": "How many of them are there?",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "four",
+         "Ko ɓe nayo. (THERE ARE FOUR OF THEM)"
+        ],
+        [
+         "three",
+         ""
+        ],
+        [
+         "ten",
+         ""
+        ],
+        [
+         "one",
+         ""
+        ],
+        [
+         "seven",
+         ""
+        ],
+        [
+         "nine",
+         ""
+        ],
+        [
+         "twenty",
+         ""
+        ],
+        [
+         "fifty",
+         ""
+        ],
+        [
+         "thirty-five",
+         ""
+        ],
+        [
+         "fourteen",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write this sentence with each of the numbers given; keep in mind that these are people being counted."
+    },
+    {
+     "type": "exercise",
+     "id": "fill-in-the-blanks",
+     "title": "Fill in the blanks",
+     "blocks": [
+      {
+       "type": "conversation",
+       "lines": [
+        {
+         "speaker": "A",
+         "text": "Ko <blank w=\"16\"/> ɓen maa innetee?"
+        },
+        {
+         "speaker": "B",
+         "text": "Ɓen an <blank w=\"33\"/>."
+        },
+        {
+         "speaker": "A",
+         "text": "Ko honno neene <blank w=\"10\"/> innetee?"
+        },
+        {
+         "speaker": "B",
+         "text": "Yumma <blank w=\"38\"/>."
+        },
+        {
+         "speaker": "A",
+         "text": "<blank w=\"7\"/> kotiraaɓe <blank w=\"16\"/> maruɗaa?"
+        },
+        {
+         "speaker": "B",
+         "text": "<blank w=\"34\"/> gooto."
+        },
+        {
+         "speaker": "A",
+         "text": "<blank w=\"25\"/> gollataa?"
+        },
+        {
+         "speaker": "B",
+         "text": "<blank w=\"25\"/> remoowo."
+        }
+       ]
+      }
+     ],
+     "instructions": "Complete the following dialogue:"
+    },
+    {
+     "type": "exercise",
+     "id": "put-the-family-back-together",
+     "title": "Put the family back together",
+     "blocks": [
+      {
+       "type": "statements",
+       "lines": [
+        "Aliu e Harissatu ko mawɓe Kajatu.",
+        "Mamudu ko soro Alfa e Sellu.",
+        "Kajatu e Baata ko miñiraaɓe Jan.",
+        "Samba ko baaba Sori.",
+        "Alfa e Idrissa ko baabagotooɓe",
+        "Idrissa ko taanira Assiatu.",
+        "Sori ko denɗan Sellu.",
+        "Añaa e Bataa ko siinaaɓe.",
+        "Sellu e Alfa ko ɓiɓɓe Bataa.",
+        "Jan ko kaawu Sellu.",
+        "Habi ko neene Sori.",
+        "Moodi Baata ko biddo Assiatu.",
+        "Baaba moodi Habi ko Mamudu.",
+        "Saliu ko bappa Idrissa.",
+        "Miñan Kajatu ko ɓeyngu Sajo.",
+        "Moodi Habi ko miñan Saliu.",
+        "Moodi Añaa ko koto Samba."
+       ]
+      }
+     ],
+     "instructions": "Reconstruct a family tree based on the following information:"
+    },
+    {
+     "type": "exercise",
+     "id": "translation-drill",
+     "title": "Translation drill",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "How many (younger) brothers and sisters do you have?",
+         "Ko miñiraaɓe njelo maruɗaa?"
+        ],
+        [
+         "How old are you?",
+         ""
+        ],
+        [
+         "I have three (older) sisters.",
+         ""
+        ],
+        [
+         "He is fifty-three years old.",
+         ""
+        ],
+        [
+         "This is his younger brother.",
+         ""
+        ],
+        [
+         "How old is their father?",
+         ""
+        ],
+        [
+         "Who is that?",
+         ""
+        ],
+        [
+         "Karim’s mother is a cook.",
+         ""
+        ],
+        [
+         "His grandmother is Susu.",
+         ""
+        ],
+        [
+         "My father has four wives.",
+         ""
+        ],
+        [
+         "I am twenty-eight years old.",
+         ""
+        ],
+        [
+         "Saliu is Ablaye’s older brother.",
+         ""
+        ],
+        [
+         "What is his big sister’s name?",
+         ""
+        ],
+        [
+         "My maternal uncle is a carpenter.",
+         ""
+        ],
+        [
+         "My grandfather’s name is Cerno Aliu.",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Put the following into Pular."
+    },
+    {
+     "type": "exercise",
+     "id": "describe-this-family",
+     "title": "Describe this family",
+     "blocks": [
+      {
+       "type": "art",
+       "art": "family-portrait"
+      },
+      {
+       "type": "lines",
+       "count": 14
+      }
+     ],
+     "instructions": "Give them names and occupations, and tell how they are related."
+    }
+   ]
+  }
+ ],
+ "title": "Ɓeyngure nden no e jam?",
+ "english": "Is your family well?",
+ "contents": [
+  {
+   "head": "Vocabulary",
+   "items": [
+    {
+     "text": "Family Members",
+     "to": "family-members"
+    },
+    {
+     "text": "Phrasebook: Introductions",
+     "to": "phrasebook-introductions"
+    },
+    {
+     "text": "Numbers (Up to 99)",
+     "to": "numbers-up-to-99"
+    }
+   ]
+  },
+  {
+   "head": "Grammar",
+   "items": [
+    {
+     "text": "Possessive pronouns",
+     "to": "possessive-pronouns"
+    }
+   ]
+  },
+  {
+   "head": "Cultural Notes",
+   "items": [
+    {
+     "text": "Family terminology",
+     "to": "family-terminology"
+    },
+    {
+     "text": "Polygamy",
+     "to": "polygamy"
+    },
+    {
+     "text": "Age",
+     "to": "age"
+    }
+   ]
+  },
+  {
+   "head": "Key Words",
+   "items": [
+    {
+     "text": "woo",
+     "to": "woo"
+    }
+   ]
+  }
+ ],
+ "footnotes": [
+  "The word “one” has many different forms; this is the counting form. If there is a noun attached to the number “one” (one sheep, one rock) there is a different form for each noun class. See page <page to=\"ceremonies/gooto\"/> for details."
+ ]
+}

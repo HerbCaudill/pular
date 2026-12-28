@@ -1,0 +1,122 @@
+{
+ "id": "oral-history",
+ "kind": "text",
+ "number": 4,
+ "topic": "Oral History",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The Fulɓe have a strong tradition of oral history. Accounts of the history of the Fuuta Jallon theocracy are remarkably consistent over time and from one end of the Fuuta to the other."
+    },
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Geegere, si no sa’ideede, wata ɗi latindir.",
+       "english": "Crickets shouldn’t kick at each other while they’re being sautéed together."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "This text, taken from Alhajji Malaaɗo Baame Kuree’s oral history of the Fuuta Jallon, recounts how Buubakar Biro, the last Almaami, came to power. The reigning Almaami had just died; the chiefs of the nine provinces favored Buubakar Biro’s half-brother, Mammadu Paate, who was weaker and would have likely let them do as they pleased. Buubakar Biro bullied the elders into crowning him anyway, he then defeated Mammadu Paate’s armies in Timbo, the capital, and hunted down his own brother and killed him."
+    },
+    {
+     "type": "p",
+     "text": "His victory was short-lived, though; the provincial chiefs conspired with the French against him, defeating him at Poredaka in 1896. Of course, they found before long that they had given away the kingdom to a far less accommodating power."
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>faatagol</r></b> pass away (high respect)",
+      "<b><r>lontagol</r></b> succeed, replace",
+      "<b><r>Soriyaa</r></b> house of Sori (with the Alfayaa, one of the two houses sharing power in the Fuuta)",
+      "<b><r>geɗal</r></b> child, heir",
+      "<r>A</r> <b><r>mo</r></b> <r>B</r> A son of B",
+      "<b><r>feere</r></b> different, separate",
+      "<b><r>taaraajo</r></b> slave wife; concubine",
+      "<b><r>surrugol</r></b> bury",
+      "<r>lanɗo (</r>pl. <b><r>lamɓe</r></b><r>)</r> chief",
+      "<r>diiwal (</r>pl. <b><r>diwe</r></b><r>)</r> province",
+      "<b><r>Timbo</r></b> capital city of the Fuuta",
+      "<b><r>tumbindirgol</r></b> gather together",
+      "<b><r>ɓayti</r></b> since",
+      "<b><r>huuwugol</r></b> do",
+      "<b><r>laamu</r></b> kingship, government",
+      "<b><r>sahindingol</r></b> assassinate",
+      "<b><r>woowugol</r></b> have the habit of",
+      "<b><r>nandugol</r></b> resemble",
+      "<b><r>ngayuuri</r></b> lion",
+      "<b><r>tagudi</r></b> build",
+      "<b><r>hito</r></b> noise",
+      "<b><r>unsagol</r></b> growl"
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Almaami Doŋol Feelaa <def>faatii</def> e 1889. <def>Lontagol</def> ɓe satti fota ka <def>Soriyaa</def>. Tawi ko <def>geɗalɓe</def> Almaami Umaru ɓen lontotoo. Moodi Mammadu Paate e Abdullaahi Dookire <def>mo</def> maɓɓe, hawri ko yumma gooto. Buubakar Biro ko mo neene <def>feere</def>. Tawi yumma onɗon ko <def>taaraajo</def> inneteeɗo Jaarii’u.",
+     "dropCap": true
+    },
+    {
+     "type": "story",
+     "text": "No Fuuta <def>surrirnoo</def> Almaami Doŋol Feelaa, <def>lamɓe diiwe</def> ɗen e mawɓe <def>Timbo</def> ɓen <def>tumbindiri</def> geɗalɓe Almaami Umaru ɓen. Ɓe inni yo ɓe fottu, ɓe suɓoo goɗɗo e maɓɓe ko lontoo. Ɓe andintini ɓe non wonde Moodi Mammadu Paate ko kañun woni mawɗo on. <def>Ɓayti</def> tawi kamɓe, ko Moodi Mammadu Paate burani ɓe, ɓayti si ko on laamii, ko ko ɓe faalaa ko ɗun ɓe <def>huuwata</def> e nder Fuuta."
+    },
+    {
+     "type": "story",
+     "text": "Buubakar Biro andini ɓe le wonde kanko ɗoo, himo faalaa <def>laamu</def> ngun. Ɓe inni yo o accan koto makko, kanko o wona miññiraawo Almaami on. O jaabii wonde kanko o accantaa hay gooto laamu, kanko e koto makko hiɓe fota e laamu ngun, ko <def>sahindinɗo</def> e oo laamoto."
+    },
+    {
+     "type": "story",
+     "text": "Tawi non, Fuuta fow no andi Buubakar Biro. Himo <def>woowi</def> yaadude e baaba en makko ka jihaadi. Himo <def>nandi</def> e <def>ngayuuri</def> ka <def>tagudi</def>; si o waɗiino <def>hito</def>, a innay kanji <def>unsii</def>."
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>suuɗugol</r></b> hide",
+      "<b><r>taarugol</r></b> crown with the royal turban",
+      "<b><r>janfa</r></b> treachery",
+      "<b><r>konu</r></b> army",
+      "<b><r>Fugumbaa</r></b> holy city of the Fuuta, where the Almaami was crowned",
+      "<b><r>fodde ko o hulɓini...</r></b> he was so afraid that...",
+      "<b><r>jaɓɓagol</r></b> receive",
+      "<b><r>seenagol</r></b> come (high respect)",
+      "<b><r>yiltagol</r></b> go back",
+      "<b><r>luttugol</r></b> remain",
+      "<b><r>sakkagol</r></b> ambush",
+      "<b><r>tartugol</r></b> go around",
+      "<b><r>misiide</r></b> center of town",
+      "<b><r>hare</r></b> battle",
+      "<b><r>foolugol</r></b> win",
+      "<b><r>ley jimbe</r></b> under the eaves of a hut",
+      "<b><r>fellugol</r></b> shoot",
+      "<b><r>soppitugol</r></b> cut to pieces",
+      "<b><r>fesugol</r></b> weep"
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Lamɓe diiwe ɗen e mawɓe Timbo ɓen haldi yo <def>suuɗu</def> Moodi Mammadu Paate, ɓe naba mo Fugumbaa, ɓe <def>taaranoya</def> mo. Woɓɓe andinoyi Buubakar Biro <def>janfa</def> kan. O mooɓi <def>konu</def> makko ngun, o jokkiti ɓe. Ɓe fottoyi e Alfaa Ibrahima, lanɗo <def>Fugumbaa</def>, hakkunde Ɓuriya e Pooredaka. Buubakar Biro landii Alfaa Ibrahima, ko honto ɓe yahata. <def>Fodde ko o hulɓinii</def>, lanɗo Fugumbaa on inni ko <def>jaɓɓagol</def> mo ɓe <def>seenotoo</def>. O innaa yo ɓe <def>yiltodu</def> kisan, ɓe taaranoya mo. Ɓe waɗi ɗun le, ɓe yiltodi. Bimbi law Buubakar Biro taranaa Fugumbaa."
+    },
+    {
+     "type": "story",
+     "text": "<def>Luttitidunooɓe</def> e Maamadu Paate taarani on kadi. Ɓe inni mo Alfaa Mammadu Paate. Ko e on saa’i tun Fuuta heɓi Almaamiiɓe tato: ɗiɗo ka Soriyaa, gooto ka Alfaayaa."
+    },
+    {
+     "type": "story",
+     "text": "Alfaa Mammadu Paate arti tinna Timbo. Kanko e konu makko ɓe <def>sakkitoyii</def> Almaami Buubakar Biro ka naatugol Timbo. Almaami Buubakar <def>tartoyi</def>, naatiroyi laawol Daara. Ka nder <def>misiide</def> Timbo <def>hare</def> mawnde waɗi. Buubakar Biro <def>fooli</def>. Alfaa Mammadu Paate suuɗii e <def>ley jimbe</def>. Buubakar Biro jokkiti mo, yi’i ka Alfaa Mammadu Paate suuɗii. On fokkiti dogugol, Almaamii <def>felli</def> mo, konu mun ngun <def>soppiti</def> mo. Almaami on toolii, <def>fesi</def>."
+    },
+    {
+     "type": "story",
+     "text": "Almaami Buubakar Biro wonti Timbo. Fuuta fow huli, rewi ɓe."
+    }
+   ]
+  }
+ ],
+ "title": "Almaami sakkitoro on.",
+ "english": "The last Almaami."
+}

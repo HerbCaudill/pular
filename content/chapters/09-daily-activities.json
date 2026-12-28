@@ -1,0 +1,1661 @@
+{
+ "id": "daily-activities",
+ "kind": "competence",
+ "number": 9,
+ "topic": "Daily Activities",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Susan ko janoowo <term><n>(Susan is a teacher)</n></term>"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "daily-1"
+    },
+    {
+     "type": "panels",
+     "panels": [
+      [
+       {
+        "text": "Susan ko jannoowo. Himo hoɗi Maamu. Bimbi kala, himo fina law,"
+       }
+      ],
+      [
+       {
+        "text": "o lootoo,"
+       }
+      ],
+      [
+       {
+        "text": "o itta kooƴe,"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "art",
+     "art": "daily-2"
+    },
+    {
+     "type": "panels",
+     "panels": [
+      [
+       {
+        "text": "o salmina kawtal makko, si o fokkita golle."
+       }
+      ],
+      [
+       {
+        "text": "Ka lekkol ton, si o hewtii, himo yewtida e goreeɓe makko ɗon ɗoo e golle ɗen fuɗɗaade."
+       }
+      ],
+      [
+       {
+        "text": "Si golle lannii, kenen himo soƴƴa ka lekkol ton si o hoota ka suudu."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "art",
+     "art": "daily-3"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       {
+        "text": "Kiikide kala si o hootii ka suudu<br/>himo yara attaya si o hirtike.",
+        "kind": "dialogue"
+       },
+       {
+        "text": "Jemma woo,<br/>himo waaloo law.",
+        "kind": "draft"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "vocabulary",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Findinaa piyaa, bonnuno si ɗaanii.",
+       "english": "If you’re woken up with a beating, you must have done something before sleeping."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "verbs",
+     "text": "Verbs"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "leetugol",
+       "be late"
+      ],
+      [
+       "ñallugol",
+       "be late in the day; do something all day"
+      ],
+      [
+       "niɓɓugol",
+       "be dark; be late at night"
+      ],
+      [
+       "hawjugol",
+       "be in a hurry"
+      ],
+      [
+       "finugol",
+       "wake up"
+      ],
+      [
+       "immagol",
+       "get up"
+      ],
+      [
+       "salmingol",
+       "greet"
+      ],
+      [
+       "fokkitugol",
+       "start off"
+      ],
+      [
+       "heɓulagol",
+       "get ready"
+      ],
+      [
+       "yewtugol",
+       "talk, converse"
+      ],
+      [
+       "hootugol",
+       "go home"
+      ],
+      [
+       "waalagol",
+       "lie down"
+      ],
+      [
+       "gosagol",
+       "brush teeth"
+      ],
+      [
+       "jentagol",
+       "listen"
+      ],
+      [
+       "lannugol",
+       "finish"
+      ],
+      [
+       "fuɗɗagol",
+       "start"
+      ],
+      [
+       "hoɗugol",
+       "live (somewhere)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "culture",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Clock time",
+       "id": "clock-time"
+      },
+      {
+       "type": "p",
+       "text": "Clock time is always given in French."
+      },
+      {
+       "type": "p",
+       "text": "<b>Ko leer hombo nii?<br/>Ko</b> <b><i>huit heures trente.</i></b>"
+      },
+      {
+       "type": "p",
+       "text": "However the prayer times (<b>subaka</b>, <b>fanaa</b>, <b>alansara</b>, <b>futuroo</b>, <b>geeƴe</b>) are more often used to refer to time when precision is not necessary."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-time",
+     "text": "Phrasebook: Time"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Ko leer hombo nii?",
+       "What time is it?"
+      ],
+      [
+       "Ko saa’i hombo nii?",
+       "What time is it?"
+      ],
+      [
+       "Ko waqtu hombo arataa?",
+       "What time will you come?"
+      ],
+      [
+       "Ko e subaka mi arata.",
+       "I will come at dawn."
+      ],
+      [
+       "Mi artay e nder balde nayi.",
+       "I’ll come back within four days."
+      ],
+      [
+       "A heɓulike?",
+       "Are you ready?"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "days-of-the-week",
+     "text": "Days of the week"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Alat",
+       "Sunday"
+      ],
+      [
+       "Tenen",
+       "Monday"
+      ],
+      [
+       "Talata",
+       "Tuesday"
+      ],
+      [
+       "Alarba",
+       "Wednesday"
+      ],
+      [
+       "Alkamisa",
+       "Thursday"
+      ],
+      [
+       "Juma",
+       "Friday"
+      ],
+      [
+       "Asewe",
+       "Saturday"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "prayer-times",
+     "text": "Prayer times"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "subaka",
+       "sunrise"
+      ],
+      [
+       "fanaa",
+       "early afternoon"
+      ],
+      [
+       "alansara",
+       "late afternoon"
+      ],
+      [
+       "futuroo",
+       "sunset"
+      ],
+      [
+       "geeƴe",
+       "nighttime"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "nouns",
+     "text": "Nouns"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "pular",
+      "english"
+     ],
+     "head": [
+      "singular",
+      "plural",
+      ""
+     ],
+     "rows": [
+      [
+       "waqtu <n>on</n>",
+       "waqtuuji <n>ɗin</n>",
+       "prayer time"
+      ],
+      [
+       "saa’i <n>on</n>",
+       "saa’iiji <n>ɗin</n>",
+       "time"
+      ],
+      [
+       "ñalaande <n>nden</n>",
+       "balɗe <n>ɗen</n>",
+       "day"
+      ],
+      [
+       "yontere <n>nden</n>",
+       "jonte <n>ɗen</n>",
+       "week"
+      ],
+      [
+       "lewru <n>ndun</n>",
+       "lebbi <n>ɗin</n>",
+       "month"
+      ],
+      [
+       "hitaande <n>nden</n>",
+       "dubbi <n>ɗin</n>",
+       "year"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "time-words",
+     "text": "Time words"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "hande",
+       "today"
+      ],
+      [
+       "jango",
+       "tomorrow"
+      ],
+      [
+       "faɗɗi-jango",
+       "day after tomorrow"
+      ],
+      [
+       "hanki",
+       "yesterday"
+      ],
+      [
+       "hecci-hanki",
+       "day before yesterday"
+      ],
+      [
+       "ontuma",
+       "then; at that time"
+      ],
+      [
+       "woo",
+       "each; every"
+      ],
+      [
+       "kala",
+       "each; every"
+      ],
+      [
+       "ado",
+       "before"
+      ],
+      [
+       "ɗoo e…",
+       "between now and…"
+      ],
+      [
+       "si",
+       "if, when, before"
+      ],
+      [
+       "tuma",
+       "when (habitual; future)"
+      ],
+      [
+       "nde",
+       "when (future)"
+      ],
+      [
+       "fewndo",
+       "when (past)"
+      ],
+      [
+       "wonde wonde",
+       "sometimes"
+      ],
+      [
+       "saa’i goo",
+       "sometimes"
+      ],
+      [
+       "tuma goo",
+       "sometimes"
+      ],
+      [
+       "soono woo",
+       "sometimes"
+      ],
+      [
+       "kenen",
+       "often"
+      ],
+      [
+       "si tawii…",
+       "if it turns out that…"
+      ],
+      [
+       "ko adii kon…",
+       "first of all…"
+      ],
+      [
+       "si ɗun feƴƴi…",
+       "after that happens…"
+      ],
+      [
+       "kisan",
+       "immediately"
+      ],
+      [
+       "ɗon e ɗon",
+       "immediately"
+      ],
+      [
+       "jooni jooni",
+       "very soon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-simple-imperfective",
+     "text": "The simple imperfective"
+    },
+    {
+     "type": "p",
+     "text": "The simple imperfective verb form (<term>-a</term>, <term>-oo</term>, <term>-ee</term>) plays a number of roles. We will see the three most common ones now."
+    },
+    {
+     "type": "table",
+     "title": "simple imperfective verb endings",
+     "rows": [
+      [
+       {
+        "text": "infinitive",
+        "kind": "head",
+        "rowspan": 2
+       },
+       {
+        "text": "perfective",
+        "kind": "head2",
+        "colspan": 3
+       },
+       {
+        "text": "imperfective",
+        "kind": "head2",
+        "colspan": 6
+       }
+      ],
+      [
+       {
+        "text": "asserted (past)",
+        "kind": "head"
+       },
+       {
+        "text": "FOCUS/<br/>stative",
+        "kind": "head"
+       },
+       {
+        "text": "negative",
+        "kind": "head"
+       },
+       {
+        "text": "progressive",
+        "kind": "head"
+       },
+       {
+        "text": "simple",
+        "kind": "head",
+        "shade": true
+       },
+       {
+        "text": "asserted (FUTURE)",
+        "kind": "head"
+       },
+       {
+        "text": "negative",
+        "kind": "head"
+       },
+       {
+        "text": "focus",
+        "kind": "head"
+       },
+       {
+        "text": "imPerative",
+        "kind": "head"
+       }
+      ],
+      [
+       {
+        "text": "-ugol",
+        "kind": "form"
+       },
+       {
+        "text": "-ii",
+        "kind": "text"
+       },
+       {
+        "text": "-I",
+        "kind": "text"
+       },
+       {
+        "text": "-aa<br/>-aali",
+        "kind": "text"
+       },
+       {
+        "text": "-ude",
+        "kind": "text"
+       },
+       {
+        "text": "-a",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-ay",
+        "kind": "text"
+       },
+       {
+        "text": "-ataa",
+        "kind": "text"
+       },
+       {
+        "text": "-ata",
+        "kind": "text"
+       },
+       {
+        "text": "-u<br/>-en<br/>-ee",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "-agol",
+        "kind": "form"
+       },
+       {
+        "text": "-ike",
+        "kind": "text"
+       },
+       {
+        "text": "-ii",
+        "kind": "text"
+       },
+       {
+        "text": "-aaki",
+        "kind": "text"
+       },
+       {
+        "text": "-aade",
+        "kind": "text"
+       },
+       {
+        "text": "-oo",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-oto",
+        "kind": "text"
+       },
+       {
+        "text": "-otaako",
+        "kind": "text"
+       },
+       {
+        "text": "-oto",
+        "kind": "text"
+       },
+       {
+        "text": "-o<br/>-oɗen<br/>-oɗee",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "-egol",
+        "kind": "form"
+       },
+       {
+        "text": "-aama",
+        "kind": "text"
+       },
+       {
+        "text": "-aa",
+        "kind": "text"
+       },
+       {
+        "text": "-aaka",
+        "kind": "text"
+       },
+       {
+        "text": "-eede",
+        "kind": "text"
+       },
+       {
+        "text": "-ee",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-ete",
+        "kind": "text"
+       },
+       {
+        "text": "-etaake",
+        "kind": "text"
+       },
+       {
+        "text": "-ete",
+        "kind": "text"
+       },
+       {
+        "text": "✖",
+        "kind": "text"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "❶ First of all, it is used to express <i>habitual</i> actions. In this role it takes the long (stative) subject pronoun (<term>miɗo</term>, <term>hiɗa</term>, etc)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Himo</b> jang<b>a</b> Pular ñande woo ñande.",
+       "He studies Pular every day."
+      ],
+      [
+       "<b>Hiɓe</b> yah<b>a</b> Labe lewru kala.",
+       "They go to Labe every month."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Note that the asserted imperfective (“future”) verb form (<term>-ay</term>, <term>-oto</term>, <term>-ete</term>; see page <page to=\"shopping/the-asserted-perfective-and-imperfective\"/>) can also be used to express habitual actions. In this case short pronouns are used (<term>mi</term>, <term>a</term>, etc)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>O</b> jang<b>ay</b> Pular ñande woo ñande.",
+       "He studies Pular every day."
+      ],
+      [
+       "<b>Ɓe</b> yah<b>ay</b> Labe lewru kala.",
+       "They go to Labe every month."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The simple imperfective broadly corresponds to the simple present in English:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Himo</b> naan<b>a</b> Pular<b>.</b>",
+       "He understands Pular."
+      ],
+      [
+       "<b>Miɗo</b> hiwr<b>o</b> mawɓe maa.",
+       "I greet your parents."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "❷ Second, the simple imperfective is used in a <i>sequence</i> of linked actions."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>O</b> yah<b>ay</b>, <b>o</b> soodoy<b>a</b> maafeeji, <b>o</b> art<b>a</b>, <b>o</b> def<b>a</b>.",
+       "She will go and buy vegetables and come back and cook."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "This is an interesting structure: notice that the first verb is asserted (<term>-ay</term>), and the rest are simple (<term>-a</term>). Anytime you have two or more verbs in sequence, you will see this pattern. The same applies for sequences of actions in the imperative."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Addu, <b>mi</b> ndaar<b>a</b>.",
+       "Bring it so I can look at it."
+      ],
+      [
+       "Okkoran ndiyan <b>mi</b> yar<b>a</b>.",
+       "Give me water to drink."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "❸ Third, the simple imperfective functions as a sort of subjunctive. We translate into French here since English lacks a proper subjunctive."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Habbo haa <b>mi</b> loot<b>oo</b>.",
+       "Attends jusqu’à ce que je me lave.<br/>(Wait until I bathe.)"
+      ],
+      [
+       "O jabataa <b>mi</b> naat<b>a</b>.",
+       "Il n’accepte pas que j’entre.<br/>(He won’t let me come in.)"
+      ],
+      [
+       "Bee <b>mi</b> yah<b>a</b> kisan.",
+       "Il faut que j’aille tout de suite.<br/>(I must go immediately.)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In other cases the subjunctive in French would be translated by the desiderative (<term>yo</term> + imperative; see page <page to=\"food/yo-wata\"/>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Himo faalaa <b>yo a</b> yah<b>u</b>.",
+       "Il veut que tu ailles.<br/>(He wants you to go.)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "culture",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Synchronize your watches",
+       "id": "synchronize-your-watches"
+      },
+      {
+       "type": "p",
+       "text": "Punctuality is not a particularly important concept in African society. Nevertheless you will find people in the remotest villages who set their watches obsessively with the short-wave radio, and who are fascinated with comparing the time on their watch with the time on other people’s watches."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "saying-when",
+     "text": "Saying “when”"
+    },
+    {
+     "type": "p",
+     "text": "The word “when” is not simple to render in Pular. There is a different set of words for talking about past (perfective) events (“When I arrived…”) and future or habitual (imperfective) events (“When I get home…”).We will look at the imperfective forms now; the perfective forms can wait until the next chapter."
+    },
+    {
+     "type": "p",
+     "text": "The word <term>si</term> means both “when” and “if”:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Si</b> mi hewtoyii, mi ñamay.",
+       "<b>When</b> I get there, I’ll eat."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The word <term>tuma</term> also means “when” in the future. It takes the focused perfective verb form."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Tuma</b> hewtuɗaa, yahu ka makko.",
+       "<b>When</b> you get there, go to his place."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The word <term>nde</term> can be used in the same way:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Nde</b> o arti mi piyay mo.",
+       "<b>When</b> he comes back I’ll beat him."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The construction <term>tuma … woo</term> means “whenever”:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Tuma</b> faalaɗaa yaade <b>woo</b>, mi naɓete.",
+       "<b>Whenever</b> you want to go, I’ll take you."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "putting-things-into-sequence",
+     "text": "Putting things into sequence"
+    },
+    {
+     "type": "p",
+     "text": "In Pular, a series of statements in the simple imperfective are assumed to take place in sequence (see above)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Himo fina law, o lootoo, o itta kooƴe, o salmina kawtal.</b>",
+       "She gets up early, (then) she bathes, (then) she eats breakfast, (then) she greets her neighbors."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "There are several ways to emphasize that one event takes place before another. First, we have the word <term>si</term> again:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Mi ñaamay <b>si</b> mi hoota.",
+       "I’ll eat <b>before</b> going home."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The word <term>ado</term> means “before” as well. It goes with the short progressive verb form (short pronoun + progressive)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ñaamen <b>ado</b> o arde.",
+       "Let’s eat <b>before</b> he gets here."
+      ],
+      [
+       "Mi yahay Maamun <b>ado</b> Tabaski.",
+       "I’ll go to Mamou <b>between now and</b> Tabaski."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The construction <term>ɗoo e …</term> is used in the same way."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ñaamen <b>ɗoo e</b> o arde.",
+       "Let’s eat <b>before</b> he gets here."
+      ],
+      [
+       "Mi yahay Maamun <b>ɗoo e</b> Tabaski.",
+       "I’ll go to Mamou <b>between now and</b> Tabaski."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-distantive-infix-oy",
+     "text": "The distantive infix <n>-oy-</n>"
+    },
+    {
+     "type": "p",
+     "text": "The distantive infix is different from the other infixes in several respects:"
+    },
+    {
+     "type": "p",
+     "text": "❶ It doesn’t affect the basic meaning of the verb."
+    },
+    {
+     "type": "p",
+     "text": "❷ It doesn’t change the number or type of arguments the verb takes."
+    },
+    {
+     "type": "p",
+     "text": "❸ It can apply, in theory, to any verb."
+    },
+    {
+     "type": "p",
+     "text": "The <term>-oy-</term> infix indicates that the action requires prior physical movement; it can translate the English construction “to go and …” do something."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "O sood<b>oy</b>i maafeeji.",
+       "She went and bought vegetables."
+      ],
+      [
+       "Mi jann<b>oy</b>ay Conakry.",
+       "I’ll go to Conakry to teach."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-associative-infix-id",
+     "text": "The associative infix <n>-id-</n>"
+    },
+    {
+     "type": "p",
+     "text": "This infix fills in for the words “with” or “together.”"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "yewtugol",
+       "discuss",
+       "yewt<b>id</b>ugol",
+       "discuss together"
+      ],
+      [
+       "wonugol",
+       "be",
+       "won<b>d</b>ugol",
+       "be with; be together"
+      ],
+      [
+       "haalugol",
+       "talk",
+       "hal<b>d</b>ugol",
+       "talk together; negotiate"
+      ],
+      [
+       "yi’ugol",
+       "see",
+       "yi<b>id</b>ugol",
+       "see each other; meet"
+      ],
+      [
+       "yahugol",
+       "go",
+       "yaa<b>d</b>ugol",
+       "go together"
+      ],
+      [
+       "hoɗugol",
+       "live",
+       "hod<b>d</b>ugol",
+       "live together"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "You will notice that the infix often affects the form of the root verb."
+    },
+    {
+     "type": "p",
+     "text": "<term>EXCEPTION:</term> As with the <term>-ir-</term> infix (page <page to=\"travel-directions/the-manner-infix-ir\"/>), the <term>-id-</term> infix takes a different form, <term>-od-</term>, when applied to a reflexive (<term>-agol</term>) verb; the verb then becomes active (<term>-ugol</term>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "hirtagol",
+       "eat dinner",
+       "hirt<b>od</b>ugol",
+       "eat dinner together"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercises",
+   "blocks": [
+    {
+     "type": "exercise",
+     "id": "name-that-prayertime",
+     "title": "Name that prayertime.",
+     "blocks": [
+      {
+       "type": "art",
+       "art": "prayer-times"
+      },
+      {
+       "type": "grid",
+       "columns": [
+        "answer",
+        "answer",
+        "answer",
+        "answer",
+        "answer"
+       ],
+       "rows": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "futuroo"
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write the prayertime associated with each picture."
+    },
+    {
+     "type": "exercise",
+     "id": "pular-english-translation",
+     "title": "Pular → English translation",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "En yahay nde Alansara on juulaa.",
+         "answers": [
+          "We’ll go as soon as the mid-afternoon prayers are done."
+         ]
+        },
+        {
+         "prompt": "O yi’ay mo tuma o yahi ton.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Habbo haa mi arta.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Muñño haa jango si yahɗen.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi jangay si mi waaloo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Nde o yahi ton woo, o reway ka makko.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "En artay ɗoo e Futuroo yonude.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ñaamen ɗoo si naatoyen.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Si ɓeyngu an arii, mi ñaamay.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi artay ɗoo e Jombente.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O yahay ka lekkol ñande woo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Tuma faalaɗaa",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O aray, o piya ɓe, o hoota.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hiɓe yaha Ameriik hitaande kala.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Accu mi yi’a mo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Naɓu ɓe bireedi ñaande woo ñaande.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Give English equivalents for the following sentences."
+    },
+    {
+     "type": "exercise",
+     "id": "they-call-it-stormy-monday",
+     "title": "They call it stormy Monday…",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "Sunday",
+         "Alat miɗo yaha ka luumo."
+        ],
+        [
+         "Monday",
+         ""
+        ],
+        [
+         "Tuesday",
+         ""
+        ],
+        [
+         "Wednesday",
+         ""
+        ],
+        [
+         "Thursday",
+         ""
+        ],
+        [
+         "Friday",
+         ""
+        ],
+        [
+         "Saturday",
+         [
+          "",
+          ""
+         ]
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write a sentence telling what you do on each day of the week."
+    },
+    {
+     "type": "exercise",
+     "id": "but-tuesdays-just-as-bad",
+     "title": "…but Tuesday’s just as bad.",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Hande ko Alarba.<br/>Faɗɗi-jango ko <blank w=\"15\">Juma</blank>.<br/>Hanki ko <blank w=\"21\"/>.<br/>Jango ko <blank w=\"21\"/>.<br/>Hecci-hanki ko <blank w=\"21\"/>.",
+         "answers": []
+        },
+        {
+         "prompt": "Hanki ko Juma.<br/>Hande ko <blank w=\"21\"/>.<br/>Hecci-hanki ko <blank w=\"21\"/>.<br/>Jango ko <blank w=\"21\"/>.<br/>Faɗɗi-jango ko <blank w=\"21\"/>.",
+         "answers": []
+        },
+        {
+         "prompt": "Jango ko Talata.<br/>Hande ko <blank w=\"21\"/>.<br/>Hanki ko <blank w=\"21\"/>.<br/>Hecci-hanki ko <blank w=\"21\"/>.<br/>Faɗɗi-jango ko <blank w=\"21\"/>.",
+         "answers": []
+        }
+       ]
+      }
+     ],
+     "instructions": "Fill in the blank with the appropriate day of the week."
+    },
+    {
+     "type": "exercise",
+     "id": "your-turn-to-draw-the-funny-pictures",
+     "title": "Your turn to draw the funny pictures",
+     "blocks": [
+      {
+       "type": "cartoon-title",
+       "parts": [
+        {
+         "pular": "Kajatu ko jom suudu",
+         "english": "Kajatu is a housewife"
+        }
+       ]
+      },
+      {
+       "type": "draw-panels",
+       "captions": [
+        "Kajatu ko jom suudu. Himo hoɗi Telimele. Bimbi kala, himo fina law,",
+        "o julla Subaka,",
+        "o ƴooga ka woyndu,"
+       ]
+      },
+      {
+       "type": "draw-panels",
+       "captions": [
+        "o wulnana ndiyan ittirdi kooƴe ɓeyngure makko,",
+        "o defa ñiiri soƴƴaari si o dawa maakiti.",
+        "Ka maakiti ton, himo yeeya maafeeji, o yewtida e goreeɓe makko ɗon."
+       ]
+      }
+     ],
+     "instructions": "Illustrate Kajatu’s daily activities."
+    },
+    {
+     "type": "exercise",
+     "id": "english-pular-translation",
+     "title": "English → Pular translation",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "She’ll come around dusk and cook.",
+         "answers": [
+          "O aray telen Futuroo, o defa."
+         ]
+        },
+        {
+         "prompt": "He understands Susu.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Say hello to your wife for me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He won’t permit me to go to Labe.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He runs every afternoon.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Let’s wait until Bubakar gets here.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Let me pass.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Bring me some rice to eat.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He sells cloth in town.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Let me talk.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Let’s finish before going home.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He wants you to eat.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Wait until I’ve finished eating.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I’ll go to sleep as soon as he leaves.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Whenever he comes, he asks for something.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Whenever you want to go to Labe, let me know.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Render these into Pular as best you can, using the words and structures given in this chapter."
+    },
+    {
+     "type": "exercise",
+     "id": "togetherness",
+     "title": "Togetherness",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Mi yahii Pita.",
+         "answers": [
+          "Men yaadii Pita. <caps>(we went together to pita.)</caps>"
+         ]
+        },
+        {
+         "prompt": "O jangii ka <i>lycée</i>.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo golla ka labutaani.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko min ari Maamu.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko kanko hoɗi ka takko lekkol.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Rewrite the following sentences using a plural pronoun and the associative infix <term>-id-</term> ; then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "translation-drill",
+     "title": "Translation drill",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Let me in!",
+         "answers": [
+          "Accu mi naata!."
+         ]
+        },
+        {
+         "prompt": "She won’t let him go.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Let him eat.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "They didn’t let them cross the border.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He won’t let them sit down.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He will let us sleep at his place.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Translate the following sentences into Pular using the words <b>accugol</b> (to allow) or <b>jaɓugol</b> (to accept) along with the simple imperfective."
+    }
+   ]
+  }
+ ],
+ "title": "Hunde kala e saa’i mun.",
+ "english": "Everything in its own time.",
+ "contents": [
+  {
+   "head": "Vocabulary",
+   "items": [
+    {
+     "text": "Verbs",
+     "to": "verbs"
+    },
+    {
+     "text": "Phrasebook: Time",
+     "to": "phrasebook-time"
+    },
+    {
+     "text": "Days of the week",
+     "to": "days-of-the-week"
+    },
+    {
+     "text": "Prayer times",
+     "to": "prayer-times"
+    },
+    {
+     "text": "Nouns",
+     "to": "nouns"
+    },
+    {
+     "text": "Time words",
+     "to": "time-words"
+    }
+   ]
+  },
+  {
+   "head": "Grammar",
+   "items": [
+    {
+     "text": "The simple imperfective",
+     "to": "the-simple-imperfective"
+    },
+    {
+     "text": "Saying “when”",
+     "to": "saying-when"
+    },
+    {
+     "text": "Putting things into sequence",
+     "to": "putting-things-into-sequence"
+    },
+    {
+     "text": "The distantive infix <b>-oy-</b>",
+     "to": "the-distantive-infix-oy"
+    },
+    {
+     "text": "The associative infix <b>-id-</b>",
+     "to": "the-associative-infix-id"
+    }
+   ]
+  },
+  {
+   "head": "Cultural Notes",
+   "items": [
+    {
+     "text": "Clock time",
+     "to": "clock-time"
+    },
+    {
+     "text": "Synchronize your watches",
+     "to": "synchronize-your-watches"
+    }
+   ]
+  }
+ ]
+}

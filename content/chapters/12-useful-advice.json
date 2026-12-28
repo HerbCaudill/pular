@@ -1,0 +1,766 @@
+{
+ "id": "useful-advice",
+ "kind": "text",
+ "number": 3,
+ "topic": "Useful Advice",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "This text is from the Pular version of <i>Savoir pour Sauver</i>, a basic health manual that has been translated into several local languages. <i>Andugol fii Dandugol</i> (trans. Aliou Diallo and Abdourahmane Diallo. Conakry: Service National d’Alphabetisation, 1995)"
+    },
+    {
+     "type": "story",
+     "text": "S<def>ooɗorgol</def> ndiyan e saabunde waray mikoroobuuji gasayɗi maraade e ɓandu ndun. Ko ɗun <def>haɗata</def> ɗi wonde e ñaametee e naatugol majji ka hunduko. Ɓeyngure kala no haani jogaade ndiyan laaɓuɗan e saabunde fii no fow lootira juuɗe e mun.",
+     "dropCap": true
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>sooɗagol</r></b> wash hands",
+      "<b><r>haɗugol</r></b> prevent",
+      "<b><r>hittugol</r></b> be important",
+      "<b><r>ootigi</r></b> one, someone",
+      "<b><r>laɓɓingol</r></b> clean up",
+      "<b><r>resagol</r></b> defecate (high respect)",
+      "<b><r>hawkugol</r></b> discard, throw away",
+      "<b><r>ɓennugol</r></b> swallow",
+      "<b><r>loowugol</r></b> pour",
+      "<b><r>e kene</r></b> sometimes",
+      "<r>caangol (</r>pl. <b><r>canɗi</r></b><r>)</r> stream",
+      "<r>woyndu (</r>pl. <b><r>ɓoyli</r></b><r>)</r> well",
+      "<b><r>ko hasii kon</r></b> usually",
+      "<b><r>fatingol</r></b> bring to a boil",
+      "<b><r>ɓuttingol</r></b> allow to cóöl",
+      "<b><r>layugol</r></b> spread",
+      "<b><r>ko ɗun waɗi si...</r></b> that is why..."
+     ]
+    },
+    {
+     "type": "story",
+     "text": "No <def>hitti</def> fota ka juuɗe ɗen sooɗoree ndiyan e saabunde, nde <def>ootigi</def> iwtiri ka hurgo maa ado o ñaamude e kadi nde ootigi gayniri <def>laɓɓingol</def> paykun maa boobo <def>resiiɗo</def>. No hitti kadi ka ootigi loota juuɗe mun si o meemii ñaameteeji ɗi defaaka."
+    },
+    {
+     "type": "story",
+     "text": "Feere ɓurnde moƴƴande, danda ɓeyngure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji din ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
+    },
+    {
+     "type": "story",
+     "text": "Ɓeyngure nden no haani <def>loowugol</def> ndiyan yareteeɗan ɗan e ndere miran laaɓuɗo ombotooɗo."
+    },
+    {
+     "type": "story",
+     "text": "Hay si ndiyan ɗan no laaɓi, <def>e kene</def> hiɗan ara wondude e mikoroobuuji. Ndiyan ɓurɗan laaɓude ɗan ko ndiyan iwɗan e pompi. Si hawrii ko ka <def>canɗi</def> maa ka <def>ɓoyli</def> ɗan iwi, <def>ko hasii kon</def> haray hiɗan wondi e mokoroobu."
+    },
+    {
+     "type": "story",
+     "text": "Ko <def>fatingol</def> ndiyan ɗan warata mikoroobuuji ɗin. Ko yo ɗan fatine, ɗan <def>ɓuttinee</def>, woni ko e caangol, maa e woyndu, maa e pompi ɗan ƴooga."
+    },
+    {
+     "type": "story",
+     "text": "Ñaameteeji ɗi defaaka ɗin, kenen haray no wondi e mikoroobuuji. Haray ɓee ɗi lootee maa ɗi defee."
+    },
+    {
+     "type": "story",
+     "text": "Ko e nder ñaameteeji wulɗi, mikoroobuuji ɗin ɓurata <def>layude</def>. <def>Ko ɗun waɗi si</def> no haani ka ñaameteeji ɗin, no ɗi defiraa, ɗi ñaamee kisan. Si hawrii ñaameteeji ɗin marete, nde hiɗi ñaamee, ko yo ɗi wulnitee."
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "tawugol",
+       "id": "tawugol"
+      },
+      {
+       "type": "p",
+       "text": "<b>Tawugol</b> means “to find,” in connection with a person or a situation."
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi tawete ka saare.",
+       "english": "I’ll meet you in town."
+      },
+      {
+       "type": "phrase",
+       "pular": "O tawii hay gooto alaa ka suuɗu.",
+       "english": "He discovered no one was home."
+      },
+      {
+       "type": "p",
+       "text": "<b>Tawi</b> and <b>hari</b> are nearly interchangeable, as are <b>taway</b> and <b>haray</b>."
+      },
+      {
+       "type": "phrase",
+       "pular": "Tawi o alaa ton.",
+       "english": "He wasn’t there."
+      },
+      {
+       "type": "phrase",
+       "pular": "Taway be yahii.",
+       "english": "(You’ll find) they’ve left."
+      },
+      {
+       "type": "p",
+       "text": "<b>Tawi</b> implies an observer, whereas <b>hari</b> just states a fact. <b>Tawi</b> is often used in narratives."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-short-question-form",
+     "text": "The short question form"
+    },
+    {
+     "type": "p",
+     "text": "A subordinate clause (see page <page to=\"ceremonies/subordination\"/>) can stand alone as a question."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular"
+     ],
+     "rows": [
+      [
+       "Mi andaa <b>ka o yahi</b>.",
+       "I don’t know <b>where she went.</b>",
+       "<caps>(clause)</caps>"
+      ],
+      [
+       "<b>Ka o yahi?</b>",
+       "<b>Where’d she go?</b>",
+       "<caps>(question)</caps>"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "This is perhaps a more brusque way of asking a question; in this case <term>Ko honto o yahi?</term> is possibly a more polite way."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Ko faalaɗa?</b>",
+       "What do you want?"
+      ],
+      [
+       "<b>Ko haɗunoɗa arde?</b><fn id=\"1\"/>",
+       "Why didn’t you come?<br/>(literally, What prevented you from coming?)"
+      ],
+      [
+       "<b>Ka yahunoɗa?</b>",
+       "Where’d you go?"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "haray-and-hara",
+     "text": "Haray and Hara"
+    },
+    {
+     "type": "p",
+     "text": "As we have seen (page <page to=\"fable/talking-about-the-past\"/>), <term>hari</term> can be used to situate a clause firmly in the past. A related word, <term>haray</term>, is used to make predictions, although it doesn’t mark the future as unambiguously as <term>hari</term> marks the past. Perhaps it is best translated as “probably.”"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Haray mi artaali.</b>",
+       "I probably won’t have returned"
+      ],
+      [
+       "<b>Haray himo ton.</b>",
+       "He is probably there."
+      ],
+      [
+       "<b>Haray himo jangude.</b>",
+       "He is probably studying."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "<term>Harayno</term> is used to mark things that could have happened, but didn’t."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Si a yahaano, harayno moƴƴaa.</b>",
+       "If you hadn’t gone, it would have been bad."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "<term>Hara</term> can indicate two things happening at once:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>O yahi hara himo andi ɓe alaa ton.</b>",
+       "She went knowing they weren’t there."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Or, if the following clause is negative, it can indicate something happening <i>without</i> something else taking place."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Addu ndiyan, hara a hibbaali ɗan.</b>",
+       "Bring the water without spilling it."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It can also be used to say “but” or “however” in the place of <term>kono</term>."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Mi yahay hara wonaa hande.</b>",
+       "I’ll go, but not today."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercises",
+   "blocks": [
+    {
+     "type": "exercise",
+     "id": "dont-get-short-with-me",
+     "title": "Don’t get short with me",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Ko honto yahataa?",
+         "answers": [
+          "Ka yahataa? <caps>(Where are you going?)</caps>"
+         ]
+        },
+        {
+         "prompt": "Ko honto Usmani woni?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko honɗun wi’unoɗa?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko honɗun wonuɗa e ñaamude?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko fii honɗun a halanaali lan?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko honto iwruɗaa?",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "key",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "ɓee – maa<br/>haanugol – fotugol",
+         "id": "bee-maa-haanugol-fotugol"
+        },
+        {
+         "type": "p",
+         "text": "In English, we have a number of ways to say something is obligatory or desirable: “I must,” “I have to,” “I need to,” “I should,” “I ought to,” etc."
+        },
+        {
+         "type": "p",
+         "text": "In Pular there are also several choices. The following are ordered from strongest to weakest obligation."
+        },
+        {
+         "type": "p",
+         "text": "<b>Ɓee</b> and <b>maa</b> are interchangeable, and express strong obligation."
+        },
+        {
+         "type": "phrase",
+         "pular": "Ɓee mi yaha.",
+         "english": "I must go."
+        },
+        {
+         "type": "phrase",
+         "pular": "Maa mi lootoo.",
+         "english": "I must wash."
+        },
+        {
+         "type": "p",
+         "text": "Notice that the verb is in the simple imperfective (<b>-a</b>, <b>-oo</b>, <b>-ee</b>; see page <page to=\"daily-activities/the-simple-imperfective\"/>)."
+        },
+        {
+         "type": "p",
+         "text": "<b>Haanugol</b> means to be normal or appropriate."
+        },
+        {
+         "type": "phrase",
+         "pular": "Miɗo haani yaade.",
+         "english": "I should go."
+        },
+        {
+         "type": "phrase",
+         "pular": "Woo a haanaa tiggude njaatigi maa.",
+         "english": "They say you shouldn’t marry your girlfriend."
+        },
+        {
+         "type": "phrase",
+         "pular": "Hiɗa haanunoo daraade.",
+         "english": "You should have stopped."
+        },
+        {
+         "type": "p",
+         "text": "<b>Fotugol</b> means “nice” or “pretty,” and also “appropriate.”"
+        },
+        {
+         "type": "phrase",
+         "pular": "Miɗo foti yaade.",
+         "english": "I ought to go."
+        },
+        {
+         "type": "phrase",
+         "pular": "Hiɗa footuno daraade.",
+         "english": "You ought to have stopped."
+        },
+        {
+         "type": "p",
+         "text": "<b>Faalegol</b>, “to want,” can also mean “to need.”"
+        },
+        {
+         "type": "phrase",
+         "pular": "Mi faalaama yaade.",
+         "english": "I need to go."
+        },
+        {
+         "type": "p",
+         "text": "The imperative can be turned on oneself as well."
+        },
+        {
+         "type": "phrase",
+         "pular": "Yo mi yahu.",
+         "english": "I should go."
+        }
+       ]
+      }
+     ],
+     "instructions": "Rewrite the following questions using the short question form. Translate the question if you want."
+    },
+    {
+     "type": "exercise",
+     "id": "review-strange-plurals",
+     "title": "Review: Strange plurals",
+     "blocks": [
+      {
+       "type": "word-bank",
+       "words": [
+        "pete",
+        "galeeji",
+        "taali",
+        "cuudi",
+        "hoɓɓe",
+        "bolle",
+        "budde",
+        "wuyɓe",
+        "ca’e",
+        "jonte",
+        "kaaki",
+        "be’i",
+        "yiɓɓe",
+        "kaafaaje",
+        "ɓeynguuli",
+        "gese",
+        "pelle",
+        "payane",
+        "lebbi",
+        "laawi",
+        "ɗate",
+        "lamɓe",
+        "koɗooli",
+        "canɗi",
+        "cofoy",
+        "noppi"
+       ]
+      },
+      {
+       "type": "grid",
+       "columns": [
+        "answer",
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "STORY",
+         "taalol",
+         "taali"
+        ],
+        [
+         "",
+         "ɓeyngu",
+         ""
+        ],
+        [
+         "",
+         "caangol",
+         ""
+        ],
+        [
+         "",
+         "cofun",
+         ""
+        ],
+        [
+         "",
+         "ɗatal",
+         ""
+        ],
+        [
+         "",
+         "fayande",
+         ""
+        ],
+        [
+         "",
+         "fello",
+         ""
+        ],
+        [
+         "",
+         "fetere",
+         ""
+        ],
+        [
+         "",
+         "galle",
+         ""
+        ],
+        [
+         "",
+         "giɗo",
+         ""
+        ],
+        [
+         "",
+         "gujjo",
+         ""
+        ],
+        [
+         "",
+         "haako",
+         ""
+        ],
+        [
+         "",
+         "hoɗo",
+         ""
+        ],
+        [
+         "",
+         "kaafa",
+         ""
+        ],
+        [
+         "",
+         "koɗo",
+         ""
+        ],
+        [
+         "",
+         "laawol",
+         ""
+        ],
+        [
+         "",
+         "lanɗo",
+         ""
+        ],
+        [
+         "",
+         "lewru",
+         ""
+        ],
+        [
+         "",
+         "mbeewa",
+         ""
+        ],
+        [
+         "",
+         "mboddi",
+         ""
+        ],
+        [
+         "",
+         "ngesa",
+         ""
+        ],
+        [
+         "",
+         "nowru",
+         ""
+        ],
+        [
+         "",
+         "saare",
+         ""
+        ],
+        [
+         "",
+         "suudu",
+         ""
+        ],
+        [
+         "",
+         "wuddere",
+         ""
+        ],
+        [
+         "",
+         "yontere",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "The following words are all plurals. Match each plural with its corresponding singular below, and note the English meaning to the left of the singular word."
+    },
+    {
+     "type": "exercise",
+     "id": "obligations",
+     "title": "Obligations",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "I have to go home.",
+         "answers": [
+          "Ɓee mi hoota."
+         ]
+        },
+        {
+         "prompt": "You shouldn’t have said that.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "They say we should plant corn now.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "You should have talked to me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I need to eat.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He should have gone to Conakry.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "You ought to pay him back.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "A man shouldn’t beat his wife.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Translate the following into Pular."
+    },
+    {
+     "type": "exercise",
+     "id": "translation-drill",
+     "title": "Translation drill",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "It’s probably the wind.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "When ou get back I’ll be gone.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I went to Labe without passing by Yamberen.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "If you hadn’t gone, he would have been angry.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He went by without greeting me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "You probably can’t.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He’s probably at school.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He bought it without talking to me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He went to Fougou carrying a bundle on his head.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "You left without saying goodbye.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Use <b>haray</b> and <b>hara</b> to translate the following."
+    }
+   ]
+  }
+ ],
+ "title": "Ko ɓeyngure kala haani andude fii laabal.",
+ "english": "What every family should know about hygiene.",
+ "contents": [
+  {
+   "head": "Grammar",
+   "items": [
+    {
+     "text": "The short question form",
+     "to": "the-short-question-form"
+    },
+    {
+     "text": "Haray and Hara",
+     "to": "haray-and-hara"
+    }
+   ]
+  },
+  {
+   "head": "Key Words",
+   "items": [
+    {
+     "text": "tawugol",
+     "to": "tawugol"
+    },
+    {
+     "text": "ɓee – maa",
+     "to": "bee-maa-haanugol-fotugol"
+    },
+    {
+     "text": "haanugol – fotugol",
+     "to": "bee-maa-haanugol-fotugol"
+    }
+   ]
+  }
+ ],
+ "footnotes": [
+  "In rapid speech, you will hear <b>Ko hannoɗa arde?</b>"
+ ]
+}

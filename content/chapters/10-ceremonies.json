@@ -1,0 +1,2217 @@
+{
+ "id": "ceremonies",
+ "kind": "text",
+ "number": 1,
+ "topic": "Ceremonies",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Dennaboo"
+      }
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Ko yontere ka debbo on <def>jibini</def>, dennaboo on waɗetee. <def>Gila</def> o jibini, o yaltataa. Debbo on no ɗon haa ñande boobo on <def>fembaa</def>. Nden yontere fow, boobo on ko “<def>sanfa</def>” innetee. Musidal ngal e <def>toolodal</def> ngal fow <def>hollitete</def> ko ñalaande honde woni dennaboo on.",
+     "dropCap": true
+    },
+    {
+     "type": "story",
+     "text": "Jooni non, ko hande <def>yonti</def>. Hanki kiikiiɗe, rewɓe <def>kawtal</def> ngal fow <def>mooɓondiri</def> fii <def>hebulanagol</def> dennaboo on. <def>Cobbal</def> unaa, <def>ñi’e</def> defaa."
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>jibingol</r></b> give birth",
+      "<b><r>gila</r></b> from the time",
+      "<b><r>fembugol</r></b> shave",
+      "<b><r>sanfa</r></b> unnamed baby",
+      "<b><r>toolodal</r></b> community",
+      "<b><r>hollitugol</r></b> inform",
+      "<b><r>yontugol</r></b> complete a week",
+      "<b><r>kawtal</r></b> neighborhood",
+      "<b><r>mooɓondirgol</r></b> gather together",
+      "<b><r>hebulagol</r></b> get ready",
+      "<b><r>cobbal</r></b> treat made of rice and honey",
+      "<r>ñiiri (</r>pl. <b><r>ñi’e</r></b><r>)</r> cooked grain",
+      "<b><r>fewndagol</r></b> be present",
+      "<b><r>futuuɓe</r></b> relatives on one side",
+      "<b><r>feññinoowo</r></b> announcer",
+      "<b><r>hunagol</r></b> explain one’s reason for coming",
+      "<b><r>innitirgol</r></b> name after",
+      "<b><r>sendugol</r></b> divide up",
+      "<b><r>goro</r></b> kola nuts",
+      "<r>wudere (</r>pl. <b><r>gude</r></b><r>)</r> sheet of cloth",
+      "<b><r>teddingol</r></b> respect, honor"
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Jooni saa’i on <def>fewndike</def>. <def>Futuuɓe</def> ɓen e musiɓɓe ɓen fow hewti. Almaami juulirde nden ari."
+    },
+    {
+     "type": "story",
+     "text": "Ko baalii maa mbeewa hirsetee fii innugol boobo on. <def>Feññinoowo</def> on immoo, salmina, <def>hunoo</def>: “Ko hewtini en ɗoo ko innugol boobo. Awa boobo on innaama Salimatu. Ko yaaye makko o <def>innitiraa</def>.”"
+    },
+    {
+     "type": "story",
+     "text": "Si boobo on innaama, ñi’e ɗen <def>sendee</def> ñaamee, <def>goro</def> on e cobbal ngal senndee."
+    },
+    {
+     "type": "story",
+     "text": "Arooɓe dennaboo ɓen adda <def>gude</def> maa kaalisi maa saabunde. Ɗun ɗoo fow ko fii yumma boobo on e ben boobo on."
+    },
+    {
+     "type": "story",
+     "text": "Si fow lannii, futuuɓe gorko on yaha ka musiɓɓe debbo on naɓugol innde boobo on. Ɓe adda teewu e kaalisi e goro, ɓe <def>teddinira</def> ɓe innde nden."
+    },
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Dewgal"
+      }
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Ko adii kon ko fii <def>ƴamal</def>. Fii ƴamal, ko musiɓɓe gorko on <def>torotoo</def> musiɓɓe debbo on. Si ɓe jaɓii goro e <def>ɓoggi</def> e lanɗan naɓee. <def>Si neeɓii seeɗa</def>, ɓe <def>humpitoo</def> fii makko. Ontuma <def>dewgal</def> ngal <def>haɓɓee</def> hakkunde maɓɓe.",
+     "dropCap": true
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>ƴamugol</r></b> ask for a woman’s hand",
+      "<b><r>toragol</r></b> beg",
+      "<r>boggol (</r>pl. <b><r>boggi</r></b><r>)</r> rope",
+      "<b><r>si neeɓi seeɗa...</r></b> after a while...",
+      "<b><r>humpitagol</r></b> find out about",
+      "<b><r>dewgal</r></b> marriage",
+      "<b><r>haɓɓugol</r></b> tie",
+      "<b><r>tiggugol</r></b> marry",
+      "<b><r>haddugol</r></b> tie skirt",
+      "<b><r>daneejo</r></b> white (<b>on</b> class)",
+      "<b><r>raneere</r></b> white (<b>nden</b> class)",
+      "<b><r>dadorgol</r></b> belt",
+      "<b><r>jomba</r></b> <r>(</r>sing. <b><r>jombaajo</r></b><r>)</r> bride",
+      "<b><r>fawugol</r></b> put on top of",
+      "<b><r>dambugal</r></b> entrance",
+      "<b><r>bambugol</r></b> carry on back",
+      "<b><r>ɗowtugol</r></b> guide",
+      "<b><r>fellugol loowande</r></b> fire off a shot",
+      "<b><r>jiwo</r></b> virgin",
+      "<b><r>hersingol</r></b> embarass, shame",
+      "<b><r>kaŋŋe</r></b> gold"
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Si tawi <def>tiggugol</def> ngol hewtii, futuuɓe ɓen addora wudere haddeteende e dolokke <def>daneejo</def> e tigaare <def>raneere</def> e <def>dadorgol</def>. Fow aray ka suudu yaye maa ka suudu yumma <def>jombaajo</def> on."
+    },
+    {
+     "type": "story",
+     "text": "Ɓe loota <def>jomba</def> on, ɓe ɓorna mo, ɓe <def>fawa</def> tigaare nden ka hoore makko. Tuma jombaajo on addaa haa ka <def>dambugal</def>, musiɓɓe gorko on ƴetta jombaajo on, <def>bamba</def> mo."
+    },
+    {
+     "type": "story",
+     "text": "Tuma jombaajo on yaltinaa, ɓe <def>ɗowta</def> mo ka galle gorko makko on. Si ɓe hewtii ton, ɓe fija, ɓe ñaama."
+    },
+    {
+     "type": "story",
+     "text": "Si jombajo on naatii ka suudu moodi makko, ɓe <def>fella loowande</def>. Bimbi, si ko o <def>jiwo</def>, futuuɓe ɓen ama ɓe weltoo. Ɓe inna, “O <def>hersinaali</def> mawɓe ɓen.”"
+    },
+    {
+     "type": "story",
+     "text": "Ɓe addida jombaajo on e conci e <def>kaŋŋe</def> e kaalisi e miranji e piiji buy. Si ɗun feƴƴi, ɓe ɗowtita mo ka galle moodi makko."
+    },
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Faatunde"
+      }
+     ]
+    },
+    {
+     "type": "gloss",
+     "entries": [
+      "<b><r>haaju</r></b> affair",
+      "<r>nokku (</r>pl. <b><r>nokkeeli</r></b><r>)</r> place",
+      "<b><r>furee</r></b> corpse",
+      "<b><r>jasugol</r></b> dig",
+      "<b><r>qaburu</r></b> grave",
+      "<b><r>berɗe</r></b> cemetery",
+      "<b><r>juulugol</r></b> pray",
+      "<b><r>surrugol</r></b> bury"
+     ]
+    },
+    {
+     "type": "story",
+     "text": "Si mayde waɗii e galle, ko ko yimɓe ɓen wullata kon noddata kawtal ngal. Si mayde waɗi wanaa haaju ɓeynguure nden tun, ko <def>haaju</def> hoddiiɓe ɓen e saare nden fow. Yimɓe ɓen iwray <def>nokkeeli</def> ɗin fow. Si yimɓe ɓen arii, ko mawɓe ɓen lootata <def>furee</def> on. Si ko debbo maayi ko rewɓe ɓen lootata. Ko worɓe ɓen <def>jasata qaburu</def> on ka <def>berɗe</def>. Si qaburu on gaynama jaseede, furee on <def>juule</def> ɗoo yo o <def>surre</def>.",
+     "dropCap": true
+    }
+   ]
+  },
+  {
+   "kind": "vocabulary",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Caɗi ɗiɗi nagodotaako.",
+       "english": "You can’t catch two rabbits at once."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-naming-ceremonies",
+     "text": "Phrasebook: Naming ceremonies"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Yo Alla wurnu boobo on barkina.<fn id=\"1\"/>",
+       "May the baby live long and be blessed."
+      ],
+      [
+       "Yo Alla waɗumo mawɗo.",
+       "May (s)he grow to be old."
+      ],
+      [
+       "Yo Alla waɗumo nafoowo.",
+       "May (s)he be useful."
+      ],
+      [
+       "Yo Alla fewnumo.",
+       "May (s)he be upright."
+      ],
+      [
+       "Kori a hettike e jam?",
+       "Did you deliver without difficulty?"
+      ],
+      [
+       "Kori a tampaali fota?",
+       "I hope you didn’t suffer much?"
+      ],
+      [
+       "Kori boobo on no e jam?",
+       "I hope the baby is well?"
+      ],
+      [
+       "Kori neene boobo on no e jam?",
+       "I hope the mother is well?"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-weddings",
+     "text": "Phrasebook: Weddings"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Yo Alla tawu ko jom balɗe torii jom balɗe.",
+       "May God make us witness for years to come."
+      ],
+      [
+       "Yo Alla joɗɗinirɓe jiidi e jawdi.",
+       "May God provide children and wealth."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-funerals",
+     "text": "Phrasebook: Funerals"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Men torike on muññagol.",
+       "We beg you to hold up."
+      ],
+      [
+       "Kori on muññike?",
+       "Are you holding up?"
+      ],
+      [
+       "No yurmi!",
+       "It’s sad!"
+      ],
+      [
+       "Yo Alla hinno mo yaafoo.",
+       "May God forgive her/him."
+      ],
+      [
+       "Yo Alla okku mo aljanna.",
+       "May (s)he be accepted into heaven."
+      ],
+      [
+       "Yo on ɓooyu mo sakkanaade.",
+       "May you live long to offer sacrifices for her/him."
+      ],
+      [
+       "Yo Alla dandu en wano mun.",
+       "May God protect us from such a thing."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-holidays",
+     "text": "Phrasebook: Holidays"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Kori on juuli e jam?<br/>Kori juulaama e jam?",
+       "Did you pray in peace?"
+      ],
+      [
+       "Alla tawnii en hikka, yo Alla tawnu en ko arata.",
+       "God saw us through to this year, may he see us through to the next."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-benefactive-infix-an",
+     "text": "The benefactive infix <n>-an-</n>"
+    },
+    {
+     "type": "p",
+     "text": "This infix often takes the place of the word “for” in English."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Mi yoɓay mo.<br/>Mi yoɓ<b>an</b>ay mo.",
+       "I will pay him.<br/>I will pay <b>for</b> him."
+      ],
+      [
+       "Mi yahay ton.<br/>Mi yah<b>an</b>ay mo ton.",
+       "I’ll go there.<br/>I’ll go <b>for</b> him there. (I’ll go get him)."
+      ],
+      [
+       "Miɗo gollude.<br/>Miɗo goll<b>an</b>de mo.",
+       "I am working.<br/>I am working <b>for</b> him."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The object is usually, but not always, human."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ar<b>an</b>u deftere maa.",
+       "Come get your book."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is often used with verbs of communication."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "haalugol",
+       "talk",
+       "haal<b>an</b>gol goɗɗo",
+       "talk to someone"
+      ],
+      [
+       "windugol",
+       "write",
+       "wind<b>an</b>agol goɗɗo",
+       "write to someone"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "culture",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Gifts at ceremonies",
+       "id": "gifts-at-ceremonies"
+      },
+      {
+       "type": "p",
+       "text": "You should bring a gift to naming ceremonies, weddings, funerals, etc. Cash is usually your best bet: it’s easy to carry, it’s always welcome, and you don’t have to worry about unintended symbolism. A thousand francs or two is usually appropriate."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-causative-infix-in",
+     "text": "The causative infix <n>-in-</n>"
+    },
+    {
+     "type": "p",
+     "text": "This infix is very widely used. It turns an idle, intransitive verb into a <i>causative</i> one."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "andugol",
+       "to know",
+       "and<b>in</b>gol",
+       "to inform someone (to cause someone to know)"
+      ],
+      [
+       "wulugol",
+       "to be hot",
+       "wul<b>n</b>ugol",
+       "to heat something (to cause something to be hot)"
+      ],
+      [
+       "huɓɓugol",
+       "to be on fire",
+       "huɓɓ<b>in</b>gol",
+       "to light something on fire"
+      ],
+      [
+       "waalagol",
+       "to lie down",
+       "wall<b>in</b>gol",
+       "to lay something down"
+      ],
+      [
+       "hersugol",
+       "to be ashamed",
+       "hers<b>in</b>gol",
+       "to shame or embarrass someone"
+      ],
+      [
+       "yoɓugol",
+       "to pay",
+       "yoɓ<b>in</b>gol",
+       "to charge someone money"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is often used figuratively."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "feeñugol",
+       "to appear",
+       "feññ<b>in</b>gol",
+       "to announce"
+      ],
+      [
+       "teddugol",
+       "to be happy",
+       "tedd<b>in</b>gol",
+       "to accord respect"
+      ],
+      [
+       "feewugol",
+       "to be straight",
+       "few<b>n</b>ugol",
+       "to bring up correctly"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is not always easy to recognize the causative infix, as it often messes with the verb root:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "hulugol",
+       "to fear",
+       "hulɓ<b>in</b>gol",
+       "to frighten"
+      ],
+      [
+       "jangugol",
+       "to study",
+       "jan<b>n</b>ugol",
+       "to teach"
+      ],
+      [
+       "heewugol",
+       "to be full",
+       "hebb<b>in</b>gol",
+       "to fill"
+      ],
+      [
+       "sumugol",
+       "to burn (oneself)",
+       "sun<b>n</b>ugol",
+       "to burn something"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In can also create a stative verb from an active one."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "jalugol",
+       "to laugh",
+       "Himo jal<b>n</b>i.",
+       "He is funny."
+      ],
+      [
+       "aanugol",
+       "to worry",
+       "No aan<b>in</b>i.",
+       "It’s worrying."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "participles",
+     "text": "Participles"
+    },
+    {
+     "type": "p",
+     "text": "A participle is a noun or adjective made by tacking a noun class ending onto a verb form. Consider the word <term>juutuɗo</term>, “one who is tall” (from <term>juutugol</term>, “to be tall”). As an adjective, it can modify a noun:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Ko o debbo juutuɗo.</b>",
+       "She is a tall woman."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Or it can stand alone as a noun:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Ko o juutuɗo.</b>",
+       "She is a tall (person)."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "participle forms",
+     "rows": [
+      [
+       {
+        "text": "",
+        "kind": "head"
+       },
+       {
+        "text": "<n>perfect</n>",
+        "kind": "head"
+       },
+       {
+        "text": "<n>imperfective</n>",
+        "kind": "head"
+       }
+      ],
+      [
+       {
+        "text": "-ugol",
+        "kind": "pular"
+       },
+       {
+        "text": "-uɗo",
+        "kind": "text"
+       },
+       {
+        "text": "-oowo<br/>-ayɗo",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "-agol",
+        "kind": "pular"
+       },
+       {
+        "text": "-iiɗo",
+        "kind": "text"
+       },
+       {
+        "text": "-otooɗo",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "-egol",
+        "kind": "pular"
+       },
+       {
+        "text": "-aaɗo",
+        "kind": "text"
+       },
+       {
+        "text": "-eteeɗo",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "These forms are for the <b>on</b> class.",
+        "kind": "text",
+        "colspan": 3
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The form of the participle depends on the <i>type</i> of the verb (<term>-ugol</term>, <term>-agol</term>, <term>-egol</term>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "english"
+     ],
+     "rows": [
+      [
+       "semb<b>u</b>ɗo",
+       "fat",
+       "from <r>semb</r><b><r>ugol</r></b>, to be fat"
+      ],
+      [
+       "welt<b>ii</b>ɗo",
+       "happy",
+       "from <r>welt</r><b><r>agol</r></b>, to be happy"
+      ],
+      [
+       "arsik<b>aa</b>ɗo",
+       "lucky",
+       "from <r>arsik</r><b><r>egol</r></b>, to be lucky"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It also depends on the <i>aspect</i> of the verb: perfective (past actions) or imperfective (ongoing, habitual, or future actions)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "gertogal hirs<b>aa</b>ngal",
+       "a chicken that <b>was</b> slaughtered"
+      ],
+      [
+       "gertogal hirs<b>etee</b>ngal",
+       "a chicken that <b>will be</b> slaughtered"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The <term>no</term> particle (preterite marker) can also be in there (see page <page to=\"fable/talking-about-the-past\"/>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "gertogal hirsete<b>noo</b>ngal",
+       "a chicken that <b>was going to be</b> slaughtered"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And the class marker, or course, depends on the noun in question:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "sukaajo kaanu<b>ɗo</b>",
+       "ugly youngster"
+      ],
+      [
+       "fayɓe kaanu<b>ɓe</b>",
+       "ugly children"
+      ],
+      [
+       "paɗe kaanu<b>ɗe</b>",
+       "ugly shoes"
+      ],
+      [
+       "dolokaaji kaanu<b>ɗi</b>",
+       "ugly shirts"
+      ],
+      [
+       "gertogal kaanu<b>ngal</b>",
+       "ugly chicken"
+      ],
+      [
+       "bareeru kaanu<b>ndu</b>",
+       "ugly dog"
+      ],
+      [
+       "paykun kaanu<b>kun</b>",
+       "ugly kid"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The words for many occupations are participles:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>jangugol</b>",
+       "to read",
+       "<b>jangoowo</b>",
+       "student (one who reads)"
+      ],
+      [
+       "<b>yeeyugol</b>",
+       "to sell",
+       "<b>yeeyoowo</b>",
+       "shopkeeper (one who sells)"
+      ],
+      [
+       "<b>ño’ugol</b>",
+       "to sew",
+       "<b>ño’oowo</b>",
+       "tailor (one who sews)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-true-adjectives",
+     "text": "The true adjectives"
+    },
+    {
+     "type": "table",
+     "title": "Some common adjectives",
+     "rows": [
+      [
+       {
+        "text": "adjective<br/><n>(</n>on <n>class)</n>",
+        "kind": "head"
+       },
+       {
+        "text": "meaning",
+        "kind": "head"
+       },
+       {
+        "text": "Related<br/>verb",
+        "kind": "head"
+       }
+      ],
+      [
+       {
+        "text": "moƴƴo",
+        "kind": "pular"
+       },
+       {
+        "text": "good",
+        "kind": "english"
+       },
+       {
+        "text": "moƴƴugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "njano",
+        "kind": "pular"
+       },
+       {
+        "text": "big",
+        "kind": "english"
+       },
+       {
+        "text": "njandugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "daɓɓo",
+        "kind": "pular"
+       },
+       {
+        "text": "short",
+        "kind": "english"
+       },
+       {
+        "text": "raɓɓiɗugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "keso",
+        "kind": "pular"
+       },
+       {
+        "text": "new",
+        "kind": "english"
+       },
+       {
+        "text": "hesiɗugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "kiɗɗo",
+        "kind": "pular"
+       },
+       {
+        "text": "old",
+        "kind": "english"
+       },
+       {
+        "text": "hiɗɗugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "baleejo",
+        "kind": "pular"
+       },
+       {
+        "text": "black",
+        "kind": "english"
+       },
+       {
+        "text": "ɓawlugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "daneejo",
+        "kind": "pular"
+       },
+       {
+        "text": "white",
+        "kind": "english"
+       },
+       {
+        "text": "rawnegol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "boɗeejo",
+        "kind": "pular"
+       },
+       {
+        "text": "red",
+        "kind": "english"
+       },
+       {
+        "text": "wojjugol",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "debbo",
+        "kind": "pular"
+       },
+       {
+        "text": "female",
+        "kind": "english"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "arano",
+        "kind": "pular"
+       },
+       {
+        "text": "first",
+        "kind": "english"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "tosooko",
+        "kind": "pular"
+       },
+       {
+        "text": "small",
+        "kind": "english"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "gooto",
+        "kind": "pular"
+       },
+       {
+        "text": "one",
+        "kind": "english"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       }
+      ],
+      [
+       {
+        "text": "goɗɗo",
+        "kind": "pular"
+       },
+       {
+        "text": "someone",
+        "kind": "english"
+       },
+       {
+        "text": "",
+        "kind": "pular"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Most adjectives in Pular are participles of a verb (<term>juutuɗo</term>, etc.) as we have just seen. There are a handful of adjectives, however, that do not come from any verb; rather, the associated verb—if there is one—seems to be derived from the adjective. Some common ones are listed <print>to the right</print><web>below</web>."
+    },
+    {
+     "type": "p",
+     "text": "Unlike participles, which are regular and predictable in form, adjectives vary unpredictably from class to class: not only does the ending change, but the initial consonant as well. Let’s look at the adjective <term>gooto</term> (“one”)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "golloowo <b>gooto</b>",
+       "<b>one</b> worker"
+      ],
+      [
+       "bareeru <b>wooturu</b>",
+       "<b>one</b> dog"
+      ],
+      [
+       "gertogal <b>gootal</b>",
+       "<b>one</b> chicken"
+      ],
+      [
+       "danki <b>wooti</b>",
+       "<b>one</b> bed"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And here’s the adjective <term>keso</term> (“new”)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "jannoowo <b>keso</b>",
+       "<b>new</b> teacher"
+      ],
+      [
+       "deftere <b>heyre</b>",
+       "<b>new</b> book"
+      ],
+      [
+       "karambol <b>kesol</b>",
+       "<b>new</b> pen"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No problem, right? This is what they mean when they say “<i>Le Pular est très riche.</i>” Maybe after you’ve spent ten years or so in the Fuuta you’ll have them all figured out. If you’re interested there’s en exhaustive table, with all forms for several common adjectives, on page <page to=\"reference-tables/table-6-some-common-irregular-adjectives\"/>."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "subordination",
+     "text": "Subordination"
+    },
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Fenaande ñappay kono ɗuwataa.",
+       "english": "A lie builds a roof that gives no shade."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "As we’ve just seen, a <i>participle</i> in Pular can stand in for a whole <i>subordinate clause</i> in English."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "bareeru <b>humaandu</b> ndun",
+       "the dog <b>that was tied up</b>"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In a more complex clause, the participle and the article (e.g. <term>humaandu</term> … <term>ndun</term>) can  bracket additional information."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "bareeru humaandu <b>gaa</b> ndun",
+       "the dog that was tied up <b>here</b>"
+      ],
+      [
+       "bareeru humaandu <b>gaa hanki</b> ndun",
+       "the dog that was tied up <b>here yesterday</b>"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "There is no such thing as a negative participle. We use a pronoun and the article (<term>ndu</term> … <term>ndun</term>) to bracket the clause."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "bareeru <b>ndu</b> humaaka <b>ndun</b>",
+       "the dog that wasn’t tied up"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "For nouns in the <term>on</term> class, the form is <term>mo</term> … <term>on</term>."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "debbo <b>mo</b> yahaali <b>on</b>",
+       "the woman who didn’t go"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "For some classes the pronoun and the article bracketing the phrase are identical (see page <page to=\"shopping/demonstratives\"/>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "gertogal <b>ngal</b> hirsaaka <b>ngal</b>",
+       "the chicken that wasn’t slaughtered"
+      ],
+      [
+       "ndiyan <b>ɗan</b> hiɓɓaali <b>ɗan</b>",
+       "the water that didn’t spill"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The same structure is used when the clause has its own subject (notice that in this case the verb is in focus form)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "bareeru <b>ndu</b> Yaya humi <b>ndun</b>",
+       "the dog that Yaya tied up"
+      ],
+      [
+       "gerto <b>ngal</b> ɓe hirsata jango <b>ngal</b>",
+       "the chicken that they will slaughter tomorrow"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "If the clause refers to something that is not specified, we don’t know its class so we use <term>ko</term> … <term>kon</term> as brackets."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Ko</b> o soodi <b>kon</b> moƴƴaa.",
+       "What he bought is no good."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "If the clause refers to a place or a time, we use <term>ka</term> … <term>ɗon</term> or <term>ka</term> … <term>ton</term>."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Ka</b> o yahi <b>ton</b> no woɗɗi.",
+       "Where he went to is far away."
+      ],
+      [
+       "Mi andaa saa’i <b>ka</b> o hewti <b>ɗon</b>.",
+       "I don’t know the time he arrived."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "gooto",
+       "id": "gooto"
+      },
+      {
+       "type": "p",
+       "text": "The word <b>gooto</b> means ”one.” It is an <i>adjective</i>."
+      },
+      {
+       "type": "phrase",
+       "pular": "Himo mari debbo <def>gooto</def> tun.",
+       "english": "He only has <def>one</def> wife."
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi yahaali ton hay nde <def>wootere</def>.",
+       "english": "I haven’t gone there even <def>one</def> time."
+      },
+      {
+       "type": "p",
+       "text": "It also means “the same.”"
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko ɓe neene <def>gooto</def>.",
+       "english": "They have the <def>same</def> mother."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko e galle <def>goote</def> ɓe hoɗi.",
+       "english": "They live in the <def>same</def> compound."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko <def>gootun</def>.",
+       "english": "It’s the <def>same</def> thing."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The end bracket (or definite article) is left off if the sentence is indefinite."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Bareeru <b>humaandu</b> nagataa waandu.",
+       "A tied-up dog catches no monkeys."
+      ],
+      [
+       "Wata a ñaamu teew <b>ngu</b> defaaka.",
+       "Don’t eat meat that hasn’t been cooked"
+      ],
+      [
+       "Wata gerto yaw <b>ko</b> hocata.",
+       "A chicken shouldn’t sneer at what it gathers."
+      ],
+      [
+       "Mi andaa <b>ka</b> ɓe woni.",
+       "I don’t know where they are."
+      ],
+      [
+       "Neeɓii <b>ka</b> mi fini.",
+       "It’s been a while since I woke up."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercises",
+   "blocks": [
+    {
+     "type": "exercise",
+     "id": "matching-part-1",
+     "title": "Matching, part 1",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "Yo Alla hinno mo yaafoo.",
+         "F"
+        ],
+        [
+         "Kori boobo on no e jam?",
+         ""
+        ],
+        [
+         "Kori neene boobo on no e jam?",
+         ""
+        ],
+        [
+         "Yo Alla joɗɗinirɓe jiidi e jawdi.",
+         ""
+        ],
+        [
+         "Kori a tampaali fota?",
+         ""
+        ],
+        [
+         "Yo Alla okku mo aljanna.",
+         ""
+        ],
+        [
+         "Kori on muññike?",
+         ""
+        ],
+        [
+         "Yo on ɓooyu mo sakkanaade.",
+         ""
+        ],
+        [
+         "Men torike on muññagol.",
+         ""
+        ],
+        [
+         "Yo Alla tawu ko jom balɗe torii jom balɗe.",
+         ""
+        ],
+        [
+         "Yo Alla waɗumo nafoowo.",
+         ""
+        ],
+        [
+         "No yurmi!",
+         ""
+        ],
+        [
+         "Yo Alla dandu en wano mun.",
+         ""
+        ],
+        [
+         "Yo Alla wurnu boobo on barkina.",
+         ""
+        ],
+        [
+         "Kori a hettike e jam?",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Next to each of the following expressions, write <term>F</term> for <term>faatunde</term> (funeral), <term>D</term> for <term>dennaboo</term> (naming ceremony), or <term>P</term> for <term>peera</term> (wedding), according to the ceremony to which it is appropriate."
+    },
+    {
+     "type": "exercise",
+     "id": "participles-and-adjectives",
+     "title": "Participles and adjectives",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "happy man",
+         "gorko weltiiɗo"
+        ],
+        [
+         "fat woman",
+         ""
+        ],
+        [
+         "ugly dog",
+         ""
+        ],
+        [
+         "tall Portos",
+         ""
+        ],
+        [
+         "solid car",
+         ""
+        ],
+        [
+         "good driver",
+         ""
+        ],
+        [
+         "black dog",
+         ""
+        ],
+        [
+         "new teacher",
+         ""
+        ],
+        [
+         "big candle",
+         ""
+        ],
+        [
+         "short woman",
+         ""
+        ],
+        [
+         "white kitten",
+         ""
+        ],
+        [
+         "little jar",
+         ""
+        ],
+        [
+         "hungry girl",
+         ""
+        ],
+        [
+         "old clothes",
+         ""
+        ],
+        [
+         "skinny child",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "key",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "goɗɗo – goo",
+         "id": "goddo-goo"
+        },
+        {
+         "type": "p",
+         "text": "The word <b>goɗɗo</b> shouldn’t be confused with <b>gooto</b>. It is a <i>noun</i> meaning “someone” or “something.”"
+        },
+        {
+         "type": "phrase",
+         "pular": "<def>Goɗɗo</def> arii, lutti maa.",
+         "english": "<def>Someone</def> came by while you were gone."
+        },
+        {
+         "type": "phrase",
+         "pular": "<def>Woɓɓe</def> susataa mafe haako.",
+         "english": "<def>Some people</def> can’t stand leaf sauce."
+        },
+        {
+         "type": "p",
+         "text": "The form <b>goɗɗo e</b> means “out of” or “some of.”"
+        },
+        {
+         "type": "phrase",
+         "pular": "Bee <def>goɗɗo e men</def> yaha.",
+         "english": "<def>One of us</def> should go."
+        },
+        {
+         "type": "phrase",
+         "pular": "<def>Woɓɓe e maɓɓe</def> no kaani kas.",
+         "english": "<def>Some of them</def> are extremely ugly."
+        },
+        {
+         "type": "phrase",
+         "pular": "Mi hirsay <def>wonnge e ɗii na’i</def>.",
+         "english": "I’ll slaughter <def>one of those cows</def>."
+        },
+        {
+         "type": "p",
+         "text": "The corresponding adjective is <b>goo</b>, which could be translated as “some.” It does not vary from class to class."
+        },
+        {
+         "type": "phrase",
+         "pular": "Portooɓe goo no kaani.",
+         "english": "Some white people are ugly."
+        },
+        {
+         "type": "phrase",
+         "pular": "Bareeji goo ƴakataa be’i.",
+         "english": "Some dogs don’t eat goats."
+        },
+        {
+         "type": "p",
+         "text": "It can also mean “another” or “a different…”"
+        },
+        {
+         "type": "phrase",
+         "pular": "O yahi nookun goo.",
+         "english": "He went somewhere (else)."
+        },
+        {
+         "type": "phrase",
+         "pular": "Lekkoljo goo ari.",
+         "english": "A different student came."
+        },
+        {
+         "type": "phrase",
+         "pular": "Mi yahay ñande goo.",
+         "english": "I’ll go another day."
+        }
+       ]
+      }
+     ],
+     "instructions": "Write the following in Pular."
+    },
+    {
+     "type": "exercise",
+     "id": "matching-part-2",
+     "title": "Matching, part 2",
+     "blocks": [
+      {
+       "type": "matching",
+       "columns": [
+        "mark",
+        "prompt",
+        "match"
+       ],
+       "rows": [
+        [
+         "<caps>c</caps>",
+         "coonci wonnɗi ka siyon ɗin",
+         "the children who were going to town"
+        ],
+        [
+         "",
+         "cuuɗi ñappiraaɗi huɗo ɗin",
+         "the child who was beaten at school"
+        ],
+        [
+         "",
+         "debbo arnoodo gaa on",
+         "the clothes in the bucket"
+        ],
+        [
+         "",
+         "galle dariiɗe ka tumbo saare ɗen",
+         "the cow to be slaughtered tomorrow"
+        ],
+        [
+         "",
+         "laawol yahangol Labe ngol",
+         "the goat tied up outside"
+        ],
+        [
+         "",
+         "mbeewa humaamba ka yaasi mban",
+         "the house built in the middle of town"
+        ],
+        [
+         "",
+         "nagge hirseteenge jango ngen",
+         "the huts with thatch roofs"
+        ],
+        [
+         "",
+         "ndiyan wonnɗan ka woyndu ɗan",
+         "the kid who stole my money"
+        ],
+        [
+         "",
+         "ñiiri wonnɗi ka nder fayande ɗin",
+         "the people who are going to Dalaba"
+        ],
+        [
+         "",
+         "payane waɗorɗe naseele ɗen",
+         "the pots filled with medecine"
+        ],
+        [
+         "",
+         "paykoy yahaynookoy ka saare koy",
+         "the rice in the pot"
+        ],
+        [
+         "",
+         "paykun piyaakun ka lekkol kun",
+         "the road to Labe"
+        ],
+        [
+         "",
+         "suka wujjuɗo kaalisi an on",
+         "the water in the well"
+        ],
+        [
+         "",
+         "yimɓe yahayɓe Dalaba ɓen",
+         "the women who had come here"
+        ]
+       ]
+      }
+     ],
+     "instructions": "Match the Pular phrase with its English equivalent."
+    },
+    {
+     "type": "exercise",
+     "id": "translation-drill-part-1",
+     "title": "Translation drill, part 1",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "the dog that bit me",
+         "bareeru ƴakkunoondu lan ndun"
+        ],
+        [
+         "the teacher who will come next year",
+         ""
+        ],
+        [
+         "the trail to Somba",
+         ""
+        ],
+        [
+         "the children playing under the tree",
+         ""
+        ],
+        [
+         "the oil in the bottle",
+         ""
+        ],
+        [
+         "the sauce in the kitchen",
+         ""
+        ],
+        [
+         "the men sitting outside",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Now follow the same pattern to translate the following into Pular."
+    },
+    {
+     "type": "exercise",
+     "id": "matching-part-3",
+     "title": "Matching, part 3",
+     "blocks": [
+      {
+       "type": "matching",
+       "columns": [
+        "mark",
+        "prompt",
+        "match"
+       ],
+       "rows": [
+        [
+         "",
+         "ɓoggol ngol mi humirno mbeewa mban ngol",
+         "the kid I kicked out of class"
+        ],
+        [
+         "",
+         "debbo mo araali hanki on",
+         "the book I gave you"
+        ],
+        [
+         "",
+         "debbo mo mi jaɓɓoytoono Conakry on",
+         "the story I heard on the radio"
+        ],
+        [
+         "",
+         "deftere nde hoolunoɗammi nden",
+         "the student that didn’t get up"
+        ],
+        [
+         "",
+         "deftere nde mi jonnuma nden",
+         "the water you washed the house with"
+        ],
+        [
+         "",
+         "dontonal ngal hirsaaka ngal",
+         "The woman I was to meet in Conakry"
+        ],
+        [
+         "",
+         "goreeɓe an ɓe mi wonduno ka lycée ɓen",
+         "the book you showed me"
+        ],
+        [
+         "",
+         "jiwo mo jonnunoomi deftere on",
+         "the cow you brought us"
+        ],
+        [
+         "",
+         "kaalisi mo mi ñawlunoma on",
+         "the friends I went to lycée with"
+        ],
+        [
+         "",
+         "kaydi ndi jonnuɗammi ndin",
+         "the stick I beat the dog with"
+        ],
+        [
+         "",
+         "labarki ki mi fembortono kin",
+         "the girl I gave the book to"
+        ],
+        [
+         "",
+         "lekkoljo mo immaaki on",
+         "the money I lent you"
+        ],
+        [
+         "",
+         "nagge nge addannoɗon men ngen",
+         "the monkey that didn’t die"
+        ],
+        [
+         "",
+         "ndiyan ɗan lootirɗa suuɗu ndun ɗan",
+         "the paper you gave me"
+        ],
+        [
+         "",
+         "paykun kun mi yaltini ka klaas kun",
+         "the razor I used to shave with"
+        ],
+        [
+         "",
+         "sawru ndu mi piiruno bareeru ndun ndun",
+         "the rooster that wasn’t slaughtered"
+        ],
+        [
+         "",
+         "taalol ngol mi heɗino ka radio ngol",
+         "the rope I had tied the goat up with"
+        ],
+        [
+         "",
+         "waandu ndu mayaali ndun",
+         "the woman that didn’t come yesterday"
+        ]
+       ]
+      }
+     ],
+     "instructions": "Match the Pular phrase with its English equivalent."
+    },
+    {
+     "type": "exercise",
+     "id": "substitution-drill",
+     "title": "Substitution drill",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "deftere",
+         "deftere nde mi jonnuma nden"
+        ],
+        [
+         "gertogal",
+         "gertogal ngal mi jonnuma ngal"
+        ],
+        [
+         "dolokke",
+         ""
+        ],
+        [
+         "kaalisi",
+         ""
+        ],
+        [
+         "barehun",
+         ""
+        ],
+        [
+         "mangoore",
+         ""
+        ],
+        [
+         "lekki",
+         ""
+        ],
+        [
+         "neɓɓan",
+         ""
+        ],
+        [
+         "karambol",
+         ""
+        ],
+        [
+         "tiga",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "instructions",
+       "text": "Again."
+      },
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "leemuneere",
+         "leemuneere nde okkuɗammi nden"
+        ],
+        [
+         "laɓi",
+         "laɓi ki okkuɗammi kin"
+        ],
+        [
+         "jiwo",
+         ""
+        ],
+        [
+         "ñaariiru",
+         ""
+        ],
+        [
+         "ñiiri",
+         ""
+        ],
+        [
+         "bagi",
+         ""
+        ],
+        [
+         "paɗe",
+         ""
+        ],
+        [
+         "basalle",
+         ""
+        ],
+        [
+         "nagge",
+         ""
+        ],
+        [
+         "maaro",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write new sentences based on the model, changing only the noun given (and its class markers)."
+    },
+    {
+     "type": "exercise",
+     "id": "my-one-and-only",
+     "title": "My one and only",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer",
+        "answer"
+       ],
+       "rows": [
+        [
+         "bareeru",
+         "wooturu",
+         "one dog"
+        ],
+        [
+         "ndiyan",
+         "gootan",
+         "the same water"
+        ],
+        [
+         "coggu",
+         "",
+         ""
+        ],
+        [
+         "ñande",
+         "",
+         ""
+        ],
+        [
+         "woofonde",
+         "",
+         ""
+        ],
+        [
+         "gertogal",
+         "",
+         ""
+        ],
+        [
+         "fayɓe",
+         "",
+         ""
+        ],
+        [
+         "sariya",
+         "",
+         ""
+        ],
+        [
+         "paykun",
+         "",
+         ""
+        ],
+        [
+         "golle",
+         "",
+         ""
+        ],
+        [
+         "bireediwal",
+         "",
+         ""
+        ],
+        [
+         "deftere",
+         "",
+         ""
+        ],
+        [
+         "neene",
+         "",
+         ""
+        ],
+        [
+         "lekkol",
+         "",
+         ""
+        ],
+        [
+         "jiwo",
+         "",
+         ""
+        ],
+        [
+         "nebban",
+         "",
+         ""
+        ],
+        [
+         "yontere",
+         "",
+         ""
+        ],
+        [
+         "laɓi",
+         "",
+         ""
+        ],
+        [
+         "nagge",
+         "",
+         ""
+        ],
+        [
+         "rewɓe",
+         "",
+         ""
+        ],
+        [
+         "barehoy",
+         "",
+         ""
+        ],
+        [
+         "caangol",
+         "",
+         ""
+        ],
+        [
+         "ñariiru",
+         "",
+         ""
+        ],
+        [
+         "fello",
+         "",
+         ""
+        ],
+        [
+         "ɓeyngu",
+         "",
+         ""
+        ],
+        [
+         "cuurun",
+         "",
+         ""
+        ],
+        [
+         "jullere",
+         "",
+         ""
+        ],
+        [
+         "feetuɗo",
+         "",
+         ""
+        ],
+        [
+         "suudu",
+         "",
+         ""
+        ],
+        [
+         "naange",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write the correct form of <term>gooto</term> (“one” or “the same”) for each noun and then write a possible English meaning."
+    },
+    {
+     "type": "exercise",
+     "id": "translation-drill-part-2",
+     "title": "Translation drill, part 2",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "They don’t speak the same language.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "The same dogs killed both of these goats.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I caught one rooster.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "There’s not a single stream between Maali and Larewel.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "They come from the same village.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I only have one mouth.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "We drink the same water as you.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "They slept in the same bed.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "We dreamt the same dream last night.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "We all live in the same house.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Translate the following into Pular."
+    }
+   ]
+  }
+ ],
+ "title": "Dennaboo, dewgal, faatunde.",
+ "contents": [
+  {
+   "head": "Vocabulary",
+   "items": [
+    {
+     "text": "Phrasebook: Naming ceremonies",
+     "to": "phrasebook-naming-ceremonies"
+    },
+    {
+     "text": "Phrasebook: Weddings",
+     "to": "phrasebook-weddings"
+    },
+    {
+     "text": "Phrasebook: Funerals",
+     "to": "phrasebook-funerals"
+    },
+    {
+     "text": "Phrasebook: Holidays",
+     "to": "phrasebook-holidays"
+    }
+   ]
+  },
+  {
+   "head": "Grammar",
+   "items": [
+    {
+     "text": "The benefactive infix <b>-an-</b>",
+     "to": "the-benefactive-infix-an"
+    },
+    {
+     "text": "The causative infix <b>-in-</b>",
+     "to": "the-causative-infix-in"
+    },
+    {
+     "text": "Participles",
+     "to": "participles"
+    },
+    {
+     "text": "The true adjectives",
+     "to": "the-true-adjectives"
+    },
+    {
+     "text": "Subordination",
+     "to": "subordination"
+    }
+   ]
+  },
+  {
+   "head": "Cultural Notes",
+   "items": [
+    {
+     "text": "Gifts at ceremonies",
+     "to": "gifts-at-ceremonies"
+    }
+   ]
+  },
+  {
+   "head": "Key Words",
+   "items": [
+    {
+     "text": "goɗɗo – goo",
+     "to": "goddo-goo"
+    },
+    {
+     "text": "gooto",
+     "to": "gooto"
+    }
+   ]
+  }
+ ],
+ "english": "Naming ceremonies, weddings, and funerals.",
+ "footnotes": [
+  "Blessings (<b>du’aa</b>) all begin with <b>Yo Alla…</b> The appropriate response is always <b>Amina</b> (so be it)."
+ ]
+}

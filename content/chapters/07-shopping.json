@@ -1,0 +1,2556 @@
+{
+ "id": "shopping",
+ "kind": "competence",
+ "number": 7,
+ "topic": "Shopping",
+ "sections": [
+  {
+   "kind": "opening",
+   "blocks": [
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Soodugol bagi",
+       "english": "Buying cloth"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "cloth-1"
+    },
+    {
+     "type": "art",
+     "art": "cloth-2"
+    },
+    {
+     "type": "cartoon-title",
+     "parts": [
+      {
+       "pular": "Soodugol siyo",
+       "english": "Buying a bucket"
+      }
+     ]
+    },
+    {
+     "type": "art",
+     "art": "buckets"
+    }
+   ]
+  },
+  {
+   "kind": "vocabulary",
+   "blocks": [
+    {
+     "type": "note",
+     "icon": "wisdom",
+     "blocks": [
+      {
+       "type": "proverb",
+       "pular": "Baasal warataa kono no tampina.",
+       "english": "Poverty doesn’t kill, but it is rather unpleasant."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "merchandise",
+     "text": "Merchandise"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "almeeti <n>on</n>",
+       "box of matches"
+      ],
+      [
+       "buusii <n>on</n>",
+       "candle"
+      ],
+      [
+       "wureere <n>nden</n>",
+       "sheet"
+      ],
+      [
+       "loonde <n>nden</n>",
+       "water jar"
+      ],
+      [
+       "fayande <n>nden</n>",
+       "cooking pot"
+      ],
+      [
+       "bagi <n>on</n>",
+       "cloth"
+      ],
+      [
+       "leppi <n>ɗin</n>",
+       "hand-woven cotton cloth"
+      ],
+      [
+       "mbasan <n>on</n>",
+       "imported white cotton cloth (may be locally dyed)"
+      ],
+      [
+       "waksi <n>on</n>",
+       "imported printed cloth"
+      ],
+      [
+       "sudaare <n>nden</n>",
+       "blanket"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "verbs",
+     "text": "Verbs"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       {
+        "text": "soodugol",
+        "kind": "pular"
+       },
+       {
+        "text": "buy",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "yeeyugol",
+        "kind": "pular"
+       },
+       {
+        "text": "sell",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "ndaarugol",
+        "kind": "pular"
+       },
+       {
+        "text": "look",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "sattugol",
+        "kind": "pular"
+       },
+       {
+        "text": "be difficult, expensive",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "ɗuytugol",
+        "kind": "pular"
+       },
+       {
+        "text": "come down, reduce",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "fanɗugol",
+        "kind": "pular"
+       },
+       {
+        "text": "be small",
+        "kind": "english",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "text": "suɓagol",
+        "kind": "pular"
+       },
+       {
+        "text": "choose",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "marugol",
+        "kind": "pular"
+       },
+       {
+        "text": "have, save",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "jogagol",
+        "kind": "pular"
+       },
+       {
+        "text": "have, hold",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "ñawlagol",
+        "kind": "pular"
+       },
+       {
+        "text": "lend",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "yoɓugol",
+        "kind": "pular"
+       },
+       {
+        "text": "pay",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "sensugol",
+        "kind": "pular"
+       },
+       {
+        "text": "change",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "landagol",
+        "kind": "pular"
+       },
+       {
+        "text": "ask",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "haldugol",
+        "kind": "pular"
+       },
+       {
+        "text": "negotiate",
+        "kind": "english"
+       }
+      ],
+      [
+       {
+        "text": "termugol",
+        "kind": "pular"
+       },
+       {
+        "text": "bargain",
+        "kind": "english"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "kaa – maa",
+       "id": "kaa-maa"
+      },
+      {
+       "type": "p",
+       "text": "There are two ways to say “or” in Pular. <b>kaa</b> is used in questions; <b>maa</b> is used in statements."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko kosan faalaɗaa, kaa ko biraaɗan?",
+       "english": "Do you want sour milk, or do you want fresh milk?"
+      },
+      {
+       "type": "phrase",
+       "pular": "Miɗo faala nebban tiga maa nebban ture.",
+       "english": "I want either peanut oil or palm oil."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "nouns",
+     "text": "Nouns"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "yeeyoowo <n>on</n>",
+       "seller"
+      ],
+      [
+       "soodoowo <n>on</n>",
+       "buyer"
+      ],
+      [
+       "maakiti <n>on</n>",
+       "market"
+      ],
+      [
+       "luumo <n>ngon</n>",
+       "weekly market"
+      ],
+      [
+       "bitiki <n>on</n>",
+       "store"
+      ],
+      [
+       "coggu <n>ngun</n>",
+       "price"
+      ],
+      [
+       "mbuuɗi <n>ndin</n>",
+       "money"
+      ],
+      [
+       "kaalisi <n>on</n>",
+       "money"
+      ],
+      [
+       "cewɗi <n>ɗin</n>",
+       "change"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "numbers-over-100",
+     "text": "Numbers over 100"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "teemedere",
+       "one hundred"
+      ],
+      [
+       "teemeɗɗe jowi",
+       "five hundred"
+      ],
+      [
+       "wuluure",
+       "one thousand"
+      ],
+      [
+       "guluuji jowi",
+       "five thousand"
+      ],
+      [
+       "guluuji ɗiɗi e temeɗɗe jeeɗiɗi e cappande jowi",
+       "two thousand seven<br/>hundred and fifty"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "measures",
+     "text": "Measures"
+    },
+    {
+     "type": "vocab",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "horɗe <n>nden</n>",
+       "calabash"
+      ],
+      [
+       "korun <n>kun</n>",
+       "small calabash"
+      ],
+      [
+       "pooti <n>on</n>",
+       "can, jar"
+      ],
+      [
+       "kilo <n>on</n>",
+       "kilogram"
+      ],
+      [
+       "meeter <n>on</n>",
+       "meter"
+      ],
+      [
+       "liitar <n>on</n>",
+       "liter"
+      ],
+      [
+       "sariyaare <n>nden</n>",
+       "measure"
+      ],
+      [
+       "haɓɓere <n>nden</n>",
+       "bundle"
+      ],
+      [
+       "sadaare <n>nden</n>",
+       "pile"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "phrasebook-food-drink-basic-needs",
+     "text": "Phrasebook: Food, drink,<br/>&amp; basic needs"
+    },
+    {
+     "type": "phrases",
+     "rows": [
+      [
+       "Tamaati on ko jelu?",
+       "How much are the tomatoes?"
+      ],
+      [
+       "Miɗo faala soodude tamaati.",
+       "I want to buy tomatoes."
+      ],
+      [
+       "Ko basaale mi faala.",
+       "It’s onions that I want."
+      ],
+      [
+       "No satti.",
+       "That’s expensive."
+      ],
+      [
+       "Fii sooɗugol ko jelu?",
+       "How much is it really?"
+      ],
+      [
+       "Ɗuytanan seeɗa.",
+       "Come down a bit for me."
+      ],
+      [
+       "On ɗuytataa seeɗa?",
+       "Won’t you come down a little?"
+      ],
+      [
+       "Ɓeydu seeɗa.",
+       "Give me a little more."
+      ],
+      [
+       "No moƴƴi.",
+       "That’s good."
+      ],
+      [
+       "Miɗo yiiɗi ɗun.",
+       "I like that."
+      ],
+      [
+       "A maraa cewdi wuluure?",
+       "Don’t you have change for a thousand?"
+      ],
+      [
+       "Maaro no woodi?",
+       "Is there rice?"
+      ],
+      [
+       "Maaro alaa.",
+       "There is no rice."
+      ],
+      [
+       "Maaro no woodi.",
+       "There is rice."
+      ],
+      [
+       "Hiɗon jogii saabunde?",
+       "Do you have soap?"
+      ],
+      [
+       "Mi jogaaki saabunde.",
+       "I don’t have soap."
+      ],
+      [
+       "Miɗo jogii saabunde.",
+       "I do have soap."
+      ],
+      [
+       "Hiɗon mari pompiteeri?",
+       "Do you have potatoes?"
+      ],
+      [
+       "Mi maraa pompiteeri.",
+       "I don’t have potatoes."
+      ],
+      [
+       "Miɗo mari pompiteeri.",
+       "I do have potatoes."
+      ],
+      [
+       "Ko honto mi heɓoto farin?",
+       "Where could I get flour?"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "marugol – jogagol<br/>heɓugol",
+       "id": "marugol-jogagol-hebugol"
+      },
+      {
+       "type": "p",
+       "text": "The English verb “to have” is expressed by three different words in Pular, each with its own distinct usage."
+      },
+      {
+       "type": "p",
+       "text": "<b>Marugol</b> means to possess, keep, save, or have stored away."
+      },
+      {
+       "type": "phrase",
+       "pular": "Hiɗa mari ñiiri?",
+       "english": "Do you have rice?"
+      },
+      {
+       "type": "phrase",
+       "pular": "Himo mari ɓiɓɓe buy.",
+       "english": "He has many children."
+      },
+      {
+       "type": "phrase",
+       "pular": "Maranan seeɗa!",
+       "english": "Save me some! <r><sup>1</sup></r>"
+      },
+      {
+       "type": "p",
+       "text": "<b>Jogagol</b> means to have on one’s person or to hold."
+      },
+      {
+       "type": "phrase",
+       "pular": "Himo jogii laɓi.",
+       "english": "He has a knife (on him)."
+      },
+      {
+       "type": "phrase",
+       "pular": "Joganolan nden deftere.",
+       "english": "Hold this book for me."
+      },
+      {
+       "type": "p",
+       "text": "The most common way to negate <b>marugol</b> and <b>jogagol</b> is <b>alaa</b>."
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi alaa kaalisi.",
+       "english": "I don’t have any money."
+      },
+      {
+       "type": "phrase",
+       "pular": "O alaa laɓi.",
+       "english": "He doesn’t have a knife."
+      },
+      {
+       "type": "p",
+       "text": "But you can also use the verb’s own stative negative form:"
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi maraa kaalisi.",
+       "english": "I don’t have any money."
+      },
+      {
+       "type": "phrase",
+       "pular": "O jogaaki laɓi.",
+       "english": "He doesn’t have a knife (on him)."
+      },
+      {
+       "type": "p",
+       "text": "<b>Heɓugol</b> means to obtain or to get. It also means to have as in to have a child. Unlike <b>marugol</b> and <b>jogagol</b>, it is not a stative verb (see page <page to=\"food/the-stative\"/>)."
+      },
+      {
+       "type": "phrase",
+       "pular": "Mi heɓaali teew.",
+       "english": "I didn’t get any meat."
+      },
+      {
+       "type": "phrase",
+       "pular": "O heɓii boobo gorko.",
+       "english": "She had a boy."
+      },
+      {
+       "type": "p",
+       "text": "<i><sup>____________</sup></i><br/><sup>1</sup> This uses the benefactive infix <b>-an-</b>. See page <page to=\"ceremonies/the-benefactive-infix-an\"/>."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "the-asserted-perfective-and-imperfective",
+     "text": "The asserted perfective and imperfective"
+    },
+    {
+     "type": "p",
+     "text": "We have seen how to use the <i>focused</i> verb forms to emphasize various parts of a sentence. If the action itself is what is being emphasized, we use the <i>asserted</i> verb endings. These new endings are in the shaded columns in the following table:"
+    },
+    {
+     "type": "table",
+     "title": "asserted verb endings",
+     "rows": [
+      [
+       {
+        "text": "",
+        "kind": "head"
+       },
+       {
+        "text": "perfective",
+        "kind": "head2",
+        "colspan": 3
+       },
+       {
+        "text": "imperfective",
+        "kind": "head2",
+        "colspan": 5
+       }
+      ],
+      [
+       {
+        "text": "infinitive",
+        "kind": "head"
+       },
+       {
+        "text": "asserted (past)",
+        "kind": "head",
+        "shade": true
+       },
+       {
+        "text": "FOCUS/<br/>stative",
+        "kind": "head"
+       },
+       {
+        "text": "negative",
+        "kind": "head",
+        "shade": true
+       },
+       {
+        "text": "progressive",
+        "kind": "head"
+       },
+       {
+        "text": "asserted (FUTURE)",
+        "kind": "head",
+        "shade": true
+       },
+       {
+        "text": "negative",
+        "kind": "head",
+        "shade": true
+       },
+       {
+        "text": "focus",
+        "kind": "head"
+       },
+       {
+        "text": "imPerative",
+        "kind": "head"
+       }
+      ],
+      [
+       {
+        "text": "-ugol",
+        "kind": "form",
+        "rowspan": 2
+       },
+       {
+        "text": "-ii",
+        "kind": "text",
+        "shade": true,
+        "rowspan": 2
+       },
+       {
+        "text": "-i",
+        "kind": "text",
+        "rowspan": 2
+       },
+       {
+        "text": "-aa",
+        "kind": "text"
+       },
+       {
+        "text": "-ude",
+        "kind": "text",
+        "rowspan": 2
+       },
+       {
+        "text": "-ay",
+        "kind": "text",
+        "shade": true,
+        "rowspan": 2
+       },
+       {
+        "text": "-ataa",
+        "kind": "text",
+        "shade": true,
+        "rowspan": 2
+       },
+       {
+        "text": "-ata",
+        "kind": "text",
+        "rowspan": 2
+       },
+       {
+        "text": "-u<br/>-en<br/>-ee",
+        "kind": "text",
+        "rowspan": 2
+       }
+      ],
+      [
+       {
+        "text": "-aali",
+        "kind": "text",
+        "shade": true
+       }
+      ],
+      [
+       {
+        "text": "-agol",
+        "kind": "form"
+       },
+       {
+        "text": "-ike",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-ii",
+        "kind": "text"
+       },
+       {
+        "text": "-aaki",
+        "kind": "text"
+       },
+       {
+        "text": "-aade",
+        "kind": "text"
+       },
+       {
+        "text": "-oto",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-otaako",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-oto",
+        "kind": "text"
+       },
+       {
+        "text": "-o<br/>-oɗen<br/>-oɗee",
+        "kind": "text"
+       }
+      ],
+      [
+       {
+        "text": "-egol",
+        "kind": "form"
+       },
+       {
+        "text": "-aama",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-aa",
+        "kind": "text"
+       },
+       {
+        "text": "-aaka",
+        "kind": "text"
+       },
+       {
+        "text": "-eede",
+        "kind": "text"
+       },
+       {
+        "text": "-ete",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-etaake",
+        "kind": "text",
+        "shade": true
+       },
+       {
+        "text": "-ete",
+        "kind": "text"
+       },
+       {
+        "text": "✖",
+        "kind": "text"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "These are all <i>active</i> verb forms, as opposed to <i>stative</i>; so they always take the short pronoun (<term>mi</term>, <term>a</term>, <term>o</term>, etc.) and never the long pronoun (<term>miɗo</term>, <term>hiɗa</term>, <term>himo</term>, etc.) Some examples:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "O sood<b>ii</b> bireedi.<br/>O sood<b>ay</b> bireedi",
+       "He did buy bread.<br/>He will buy bread."
+      ],
+      [
+       "Mi suɓ<b>ike</b> oo bagi ɗoo.<br/>Mi suɓ<b>oto</b> oo bagi ɗoo.",
+       "I chose that cloth there.<br/>I will choose that cloth there."
+      ],
+      [
+       "Ɓe loot<b>aama</b>.<br/>Ɓe loot<b>ete</b>.",
+       "They were washed.<br/>They will be washed."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Let’s see the negation of each of the above examples:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "O sood<b>aali</b> bireedi.<br/>O sod<b>ataa</b> bireedi.",
+       "He didn’t buy bread.<br/>He won’t buy bread."
+      ],
+      [
+       "Mi suɓ<b>aaki</b> oo bagi ɗoo.<br/>Mi suɓ<b>otaako</b> oo bagi ɗoo.",
+       "I didn’t choose that cloth there.<br/>I won’t choose that cloth there."
+      ],
+      [
+       "Ɓe loot<b>aaka</b>.<br/>Ɓe loot<b>etaake</b>.",
+       "They weren’t washed.<br/>They won’t be washed."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "We’ve already seen most of the negative endings in the perfective: The negative <i>past</i> (active) endings are the same as the negative <i>stative</i> endings (see page <page to=\"food/the-stative\"/>), except for <term>–ugol</term> verbs, which take <term>–aali</term> for the <i>past negative</i> and <term>–aa</term> for the <i>stative negative</i>."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "pular",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>stative</b>",
+       "{",
+       "Himo and<b>i</b>.<br/>O and<b>aa</b>.",
+       "He knows<br/>He doesn’t know."
+      ],
+      [
+       "<b>past (active)</b>",
+       "{",
+       "O yah<b>ii</b>.<br/>O yah<b>aali</b>.",
+       "He went<br/>He didn’t go."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The asserted imperfective endings (<term>ay</term>, <term>oto</term>, <term>ete</term>) are also used with <term>woni</term> to form a sort of progressive:"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Mi yah<b>ay woni</b> ka saare.",
+       "I am going to town."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "This is equivalent to"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Miɗo yahude ka saare.",
+       "I am going to town."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "active-verbs-stative-verbs",
+     "text": "Active verbs, stative verbs"
+    },
+    {
+     "type": "note",
+     "icon": "key",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "jeyugol – jon",
+       "id": "jeyugol-jon"
+      },
+      {
+       "type": "p",
+       "text": "<b>Jeyugol</b> means “to own”."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko min jey ɗee gese.",
+       "english": "Those fields are mine."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko hombo jey ndee deftere?",
+       "english": "Whose book is this?"
+      },
+      {
+       "type": "phrase",
+       "pular": "Wata mo ƴettu ko o jeyaa.",
+       "english": "One shouldn’t take what doesn’t belong to one."
+      },
+      {
+       "type": "p",
+       "text": "The participle is <b>jon</b>, meaning “owner” (see participles, page <page to=\"ceremonies/participles\"/>). <b>Jeyɗo</b> is also heard."
+      },
+      {
+       "type": "phrase",
+       "pular": "Ko honto jon oto on woni?",
+       "english": "Where’s the owner of the car?"
+      },
+      {
+       "type": "phrase",
+       "pular": "Jon leemune, arii!",
+       "english": "You with the oranges, come over here!"
+      },
+      {
+       "type": "p",
+       "text": "<b>Jon</b> is a common way of identifying people with specific attributes."
+      },
+      {
+       "type": "phrase",
+       "pular": "jon hakkil",
+       "english": "smart person"
+      },
+      {
+       "type": "phrase",
+       "pular": "jon goɗɗun",
+       "english": "wealthy person"
+      },
+      {
+       "type": "p",
+       "text": "We also have:"
+      },
+      {
+       "type": "phrase",
+       "pular": "jon bitiki",
+       "english": "shopkeeper"
+      },
+      {
+       "type": "phrase",
+       "pular": "jon galle",
+       "english": "husband"
+      },
+      {
+       "type": "phrase",
+       "pular": "jon suudu",
+       "english": "wife"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "We’ve discussed stative verb endings, and we’ve just seen the active past endings. Some verbs are naturally <i>stative</i>, which means that they describe the <i>nature</i> or <i>current condition</i> of a person or thing."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Himo</b> kaan<b>i</b>.",
+       "He <b>is ugly</b>."
+      ],
+      [
+       "<b>Miɗo</b> weel<b>a</b>.",
+       "I <b>am hungry</b>."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "These take the long (stative) pronoun and the stative verb endings (see page <page to=\"food/the-stative\"/>)."
+    },
+    {
+     "type": "p",
+     "text": "Other verbs are naturally <i>active</i>, which means that they describe an <i>action</i>, something that <i>happens</i>."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>O</b> yah<b>ii</b> ka saare.",
+       "He <b>went</b> to town."
+      ],
+      [
+       "<b>Mi</b> jang<b>ii</b>.",
+       "I <b>studied</b>."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "These take the short (active) pronoun and the asserted verb endings (see page <page to=\"shopping/the-asserted-perfective-and-imperfective\"/>)."
+    },
+    {
+     "type": "p",
+     "text": "Now, an active verb can be used <i>statively</i>, indicating someone/something’s <i>current condition:</i>"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Himo</b> yah<b>i</b> ka saare.",
+       "He <b>is gone</b> to town."
+      ],
+      [
+       "<b>Miɗo</b> jang<b>i</b>.",
+       "I <b>am educated</b>."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And a stative verb can be used actively, indicating that something/someone <i>became a certain way:</i>"
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>O</b> kaan<b>ii.</b>",
+       "She <b>became ugly</b>."
+      ],
+      [
+       "<b>Mi</b> weel<b>aama.</b>",
+       "I’ve <b>become hungry</b>."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "id": "demonstratives",
+     "text": "Demonstratives"
+    },
+    {
+     "type": "p",
+     "text": "The English words <term>this</term>, <term>that</term>, and <term>those</term> are <i>demonstratives</i>. In Pular, each noun class has its own demonstrative."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "deftere <b>nden</b>",
+       "<b>the</b> book"
+      ],
+      [
+       "<b>ndee</b> deftere",
+       "<b>this</b> book"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Here are the rules for forming the demonstrative:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "It goes before the noun, instead of after, as the article does",
+      "If the article ends in <term>n</term> (<term>nden</term>, <term>kin</term>) drop the <term>n</term> and double the vowel (<term>ndee</term>, <term>kii</term>).",
+      "If the article doesn’t end in <term>n</term> (<term>ngal</term>, <term>koy</term>) then the demonstrative is identical (<term>ngal</term>, <term>koy</term>)."
+     ]
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "sukkar <b>on</b>",
+       "<b>the</b> sugar",
+       "<b>oo</b> sukkar",
+       "<b>this</b> sugar"
+      ],
+      [
+       "yeeyooɓe <b>ɓen</b>",
+       "<b>the</b> sellers",
+       "<b>ɓee</b> yeeyooɓe",
+       "<b>these</b> sellers"
+      ],
+      [
+       "leppi <b>ɗin</b>",
+       "<b>the</b> cloth",
+       "<b>ɗii</b> leppi",
+       "<b>this</b> cloth"
+      ],
+      [
+       "paɗe <b>ɗen</b>",
+       "<b>the</b> shoes",
+       "<b>ɗee</b> paɗe",
+       "<b>these</b> shoes"
+      ],
+      [
+       "horɗe <b>nden</b>",
+       "<b>the</b> calabash",
+       "<b>ndee</b> horɗe",
+       "<b>this</b> calabash"
+      ],
+      [
+       "buudi <b>ndin</b>",
+       "<b>the</b> papaya",
+       "<b>ndii</b> buudi",
+       "<b>this</b> papaya"
+      ],
+      [
+       "suudu <b>ndun</b>",
+       "<b>the</b> hut",
+       "<b>nduu</b> suudu",
+       "<b>this</b> hut"
+      ],
+      [
+       "nagge <b>ngen</b>",
+       "<b>the</b> cow",
+       "<b>ngee</b> nagge",
+       "<b>this</b> cow"
+      ],
+      [
+       "luumo <b>ngon</b>",
+       "<b>the</b> market",
+       "<b>ngoo</b> luumo",
+       "<b>this</b> market"
+      ],
+      [
+       "coggu <b>ngun</b>",
+       "<b>the</b> price",
+       "<b>nguu</b> coggu",
+       "<b>this</b> price"
+      ],
+      [
+       "gertogal <b>ngal</b>",
+       "<b>the</b> chicken",
+       "<b>ngal</b> gertogal",
+       "<b>this</b> chicken"
+      ],
+      [
+       "baafal <b>ngal</b>",
+       "<b>the</b> door",
+       "<b>ngal</b> baafal",
+       "<b>this</b> door"
+      ],
+      [
+       "linngii <b>ngii</b>",
+       "<b>the</b> fish",
+       "<b>ngii</b> linngii",
+       "<b>this</b> fish"
+      ],
+      [
+       "caangol <b>ngol</b>",
+       "<b>the</b> river",
+       "<b>ngol</b> caangol",
+       "<b>this</b> river"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The <term>ɗan</term> class is the only exception to this rule."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english",
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "nebban <b>ɗan</b>",
+       "<b>the</b> oil",
+       "<b>ɗan</b> nebban",
+       "<b>this</b> oil"
+      ],
+      [
+       "ndiyan <b>ɗan</b>",
+       "<b>the</b> water",
+       "<b>ɗan</b> ndiyan",
+       "<b>this</b> water"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A complete list of demonstrative forms is in the table on page <page to=\"reference-tables/table-5-class-pronouns\"/>."
+    },
+    {
+     "type": "p",
+     "text": "To distinguish between two things being pointed to, use the prolocatives <term>ɗoo</term> and <term>ɗaa</term> (more about prolocatives on page <page to=\"places-things/prolocatives\"/>)."
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "Ko <b>ngal</b> bireediwal <b>ɗoo</b> faalaɗaa, kaa ko <b>ngal ɗaa</b>?",
+       "Do you want <b>that</b> loaf of bread, or <b>that one</b>?"
+      ]
+     ]
+    },
+    {
+     "type": "examples",
+     "columns": [
+      "pular",
+      "english"
+     ],
+     "rows": [
+      [
+       "<b>Oo ɗoo</b> ko Cerno innetee; <b>oo ɗaa</b>, ko Sellu.",
+       "<b>This one</b> is named Cerno; <b>this other one</b> is Sellu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercises",
+   "blocks": [
+    {
+     "type": "exercise",
+     "id": "numbers-over-100-2",
+     "title": "Numbers over 100",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "given",
+        "answer"
+       ],
+       "rows": [
+        [
+         "123",
+         "temmedere e nogay e tati"
+        ],
+        [
+         "220",
+         ""
+        ],
+        [
+         "750",
+         ""
+        ],
+        [
+         "1,200",
+         ""
+        ],
+        [
+         "7,000",
+         ""
+        ],
+        [
+         "500",
+         ""
+        ],
+        [
+         "1,350",
+         ""
+        ],
+        [
+         "15,000",
+         ""
+        ],
+        [
+         "25",
+         ""
+        ],
+        [
+         "4,300",
+         ""
+        ],
+        [
+         "6,150",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write out the following numbers."
+    },
+    {
+     "type": "exercise",
+     "id": "plural-demonstratives",
+     "title": "Plural demonstratives",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "answer",
+        "given",
+        "answer"
+       ],
+       "rows": [
+        [
+         "dii",
+         "dolokkeeji",
+         "<caps>these shirts</caps>"
+        ],
+        [
+         "",
+         "mawɓe",
+         ""
+        ],
+        [
+         "",
+         "pelle",
+         ""
+        ],
+        [
+         "",
+         "ca’e",
+         ""
+        ],
+        [
+         "",
+         "pootihoy",
+         ""
+        ],
+        [
+         "",
+         "paɗe",
+         ""
+        ],
+        [
+         "",
+         "maafeeji",
+         ""
+        ],
+        [
+         "",
+         "bagiiji",
+         ""
+        ],
+        [
+         "",
+         "gertooɗe",
+         ""
+        ],
+        [
+         "",
+         "yimɓe",
+         ""
+        ],
+        [
+         "",
+         "cuuɗi",
+         ""
+        ],
+        [
+         "",
+         "paykoy",
+         ""
+        ],
+        [
+         "",
+         "lekkolɓe",
+         ""
+        ],
+        [
+         "",
+         "bolle",
+         ""
+        ],
+        [
+         "",
+         "leemuneeje",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Put the appropriate demonstrative in front of each of the following, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "complete-the-dialogue",
+     "title": "Complete the dialogue",
+     "blocks": [
+      {
+       "type": "art",
+       "art": "jeans"
+      }
+     ],
+     "instructions": "Fill in the blanks in the following conversation."
+    },
+    {
+     "type": "exercise",
+     "id": "ownership",
+     "title": "Ownership",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Where’s the peanut vendor?",
+         "answers": [
+          "Ko honto jon tiga on woni?"
+         ]
+        },
+        {
+         "prompt": "Whose keys are these?",
+         "answers": [
+          "Ko hombo jey ɗee saabiije?"
+         ]
+        },
+        {
+         "prompt": "He’s a rich man.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Where’s the shopkeeper?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "That car is mine.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Those are Amadu’s fields.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Whose chicken is this?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Saliu is a smart guy.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Who owns that cloth there?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Moodi Bubakar is my landlord.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "culture",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "Cewɗi alaa!",
+         "id": "cewdi-alaa"
+        },
+        {
+         "type": "p",
+         "text": "There are not enough small bills to go around. No one ever has change. Even a <i>commerçant</i> in his store may well be unable to take a 5000F bill for a 1000F item. It’s worse in the market, where even a 1000F or 500F bill can be hard to break."
+        }
+       ]
+      }
+     ],
+     "instructions": "Translate the following using <b>jon</b> or <b>jeyugol</b>."
+    },
+    {
+     "type": "exercise",
+     "id": "possession",
+     "title": "Possession",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "She says she has no onions.",
+         "answers": [
+          "Woo o jogaaki basalle."
+         ]
+        },
+        {
+         "prompt": "I only have 500 francs on me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Do you have any sons?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I don’t have a pen on me.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Were you able to get water?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "He has no brain.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "I don’t have change.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Where could I get tomatoes?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Do you have the key with you?",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "She had a girl.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Translate the following using <b>marugol</b>, <b>heɓugol</b>, <b>jogagol</b>, or <b>alaa</b>."
+    },
+    {
+     "type": "exercise",
+     "id": "assert-yourself",
+     "title": "Assert yourself",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Ko min soodata nden fayande.",
+         "answers": [
+          "Mi sooday nden fayande. <caps>(I will buy that pot.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Ko ka maakiti mi yahi.",
+         "answers": [
+          "Mi yahii ka maakiti. <caps>(I went to the market.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Ko jango mi yeeyata mban mbeewa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko kanɓe jooɗoto e ɗee julle.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko ka luumo mi soodata basalle.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko Aamadu ñawloto lan kaalisi seeɗa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko min subii oo dolokke.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko ɓee ɗoo sensi mbuddi wuluure an.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko Aamadu yahata Labe jango.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ko guluuji jowi mi yobi.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Rewrite the following sentences using the asserted (perfective or imperfective) forms; then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "make-up-your-mind",
+     "title": "Make up your mind",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "prompt",
+        "answer"
+       ],
+       "rows": [
+        [
+         "deftere",
+         "Ko ndee deftere ɗoo falaɗaa, kaa ko ndee ɗaa?"
+        ],
+        [
+         "gertogal",
+         ""
+        ],
+        [
+         "suudu",
+         ""
+        ],
+        [
+         "leemuneere",
+         ""
+        ],
+        [
+         "laɓi",
+         ""
+        ],
+        [
+         "gorko",
+         ""
+        ],
+        [
+         "pootihun",
+         ""
+        ],
+        [
+         "buuɗi",
+         ""
+        ],
+        [
+         "maaro",
+         ""
+        ],
+        [
+         "mbeewa",
+         ""
+        ],
+        [
+         "paɗe",
+         ""
+        ],
+        [
+         "oto",
+         ""
+        ],
+        [
+         "jullere",
+         ""
+        ],
+        [
+         "bireediwal",
+         ""
+        ],
+        [
+         "ñaarihoy",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write sentences based on the following model."
+    },
+    {
+     "type": "exercise",
+     "id": "blast-from-the-past",
+     "title": "Blast from the past",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Kun paykun cippotaako ka leggal.",
+         "answers": [
+          "Kun paykun cippaaki ka leggal. <caps>(that kid didn’t come down from the tree.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Mi yaray ɓiraaɗan.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe yahay ka esiraaɓe maɓɓe.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O ñawloto lan kaalisi.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe naɓataa ñiiri.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi suɓoto jiwo.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Put into the past, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "back-to-the-future",
+     "title": "Back to the future",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Mi soodii gerto.",
+         "answers": [
+          "Mi sooday gerto. <caps>(I will buy a chicken.)</caps>"
+         ]
+        },
+        {
+         "prompt": "On yi’ii Portooɓe ka maakiti.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yahii Mamou.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi ittii kooje ka gaar watiir.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Men hiwraaki ɓe.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi piyaama ka laawol.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe faamii leson on.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi heɓaali basalle.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yoɓii guluuji sappo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "En haraali.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Put the following into the future, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "mixed-demonstratives",
+     "title": "Mixed demonstratives",
+     "blocks": [
+      {
+       "type": "grid",
+       "columns": [
+        "answer",
+        "given",
+        "answer"
+       ],
+       "rows": [
+        [
+         "ngal",
+         "gatal",
+         "no njandi"
+        ],
+        [
+         "",
+         "leemuneere",
+         ""
+        ],
+        [
+         "",
+         "rewɓe",
+         ""
+        ],
+        [
+         "",
+         "paykun",
+         ""
+        ],
+        [
+         "",
+         "kosan",
+         ""
+        ],
+        [
+         "",
+         "bagi",
+         ""
+        ],
+        [
+         "",
+         "yeeyoowo",
+         ""
+        ],
+        [
+         "",
+         "wureere",
+         ""
+        ],
+        [
+         "",
+         "siyooru",
+         ""
+        ],
+        [
+         "",
+         "gertogal",
+         ""
+        ],
+        [
+         "",
+         "leppi",
+         ""
+        ],
+        [
+         "",
+         "gatal",
+         ""
+        ]
+       ]
+      }
+     ],
+     "instructions": "Write a simple sentence with each of the following words and the appropriate demonstrative."
+    },
+    {
+     "type": "exercise",
+     "id": "no-you-didnt",
+     "title": "No, you didn’t",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Mi yahay Labe jango.",
+         "answers": [
+          "Mi yahataa Labe jango. <caps>(I won’t go to labé tomorrow.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Mi yahii hanki jemma.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O lootike ka caangol.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "En habbaama hanki.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "On luɓike mo laɓi kin.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo faalaa taamaati.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi haarii.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Kun paykun lootete.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Buubakar no waawi Angele.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe waynike.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi sooday leppi ka luumo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Paɗe maa no foti.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe jooɗoto ka suudu.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɗee leemuneeje no weli.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi hirtoto ka makko.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yaray ndiyan ka fulawa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ndiyan soodete ka saare.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "culture",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "How to bargain",
+         "id": "how-to-bargain"
+        },
+        {
+         "type": "p",
+         "text": "When you are quoted a starting price that is two or three times the normal price for the item, don’t get angry and assume the vendor is trying to rip you off. The first price is usually high."
+        },
+        {
+         "type": "p",
+         "text": "Before the bargaining starts it helps if you know ❶ what the item is supposed to cost (ask around) and ❷ what it’s worth to you."
+        },
+        {
+         "type": "p",
+         "text": "Take into account what your time and energy is worth to you. Is it really worth a half hour of arguing to get from 11,000F to 10,500F?"
+        },
+        {
+         "type": "p",
+         "text": "Walking away is the surest way to find out if the vendor really can’t come down any further."
+        },
+        {
+         "type": "p",
+         "text": "Don’t start bargaining unless you’re serious about buying the item."
+        },
+        {
+         "type": "p",
+         "text": "Go shopping with a Pullo and see how it’s done."
+        },
+        {
+         "type": "p",
+         "text": "Take it easy. Keep it friendly and fun. It doesn’t have to be adversarial."
+        }
+       ]
+      }
+     ],
+     "instructions": "Negate the following sentences, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "yes-you-did",
+     "title": "Yes, you did",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Mi weelaaka.",
+         "answers": [
+          "Miɗo weelaa. <caps>(I am hungry.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Mi faalaaka yahugol ka maakiti.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɗun moƴƴaa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi ñamataa teew.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O ñawlaaki lan mbuddi.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Men yahaali.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yiɗaa kobo-kobo.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Coggu maa ngun sattaa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Ɓe cippotaako ka oto.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yeeyataa mban ngesa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi faamaali.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi soodataa ɗii liƴƴi.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi jooɗaaki takko makko.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi waawataa defude.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi yoɓataa wuluure.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Put the following sentences into the affirmative, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "alternate-progressive-form",
+     "title": "Alternate progressive form",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Miɗo ñaamude.",
+         "answers": [
+          "Mi ñaamay woni. <caps>(i am eating.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Hiɓe fijude.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo ndaarude tun.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hiɓe yahude Kankalabe.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo landaade maa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Meɗen jannude ka lekkol.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Himo piyeede.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo haylaade tun.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hiɓe yeeyude mbeewa maɓɓe mban.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hiɓe cippaade ka oto.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Miɗo suɓaade bagi.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "icon": "culture",
+       "blocks": [
+        {
+         "type": "heading",
+         "text": "When not to bargain",
+         "id": "when-not-to-bargain"
+        },
+        {
+         "type": "p",
+         "text": "You must bargain for some things, but not for everything. You <b>don’t</b> bargain for"
+        },
+        {
+         "type": "list",
+         "items": [
+          "anything costing 500F or less",
+          "items already grouped into little piles",
+          "most items in a store (mayonnaise, sardines, Coca-Cola)",
+          "cooked food",
+          "Other items that have generally agreed-upon prices (rice, salt, sugar, powdered milk, meat, bread, etc.)"
+         ]
+        },
+        {
+         "type": "p",
+         "text": "It is generally appropriate to bargain for"
+        },
+        {
+         "type": "list",
+         "items": [
+          "tourist items and handicrafts",
+          "large quantities of anything",
+          "big, expensive things (buckets, pots, other housewares)",
+          "someone’s services"
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Rewrite the following progressive sentences using the <b>–ay woni</b> construction, then translate."
+    },
+    {
+     "type": "exercise",
+     "id": "passive-sentences",
+     "title": "Passive sentences",
+     "blocks": [
+      {
+       "type": "items",
+       "items": [
+        {
+         "prompt": "Ɓe wujjii siyo men.",
+         "answers": [
+          "Siyo men wujjaama. <caps>(our bucket was stolen.)</caps>"
+         ]
+        },
+        {
+         "prompt": "Goɗɗo piyiimo ka saare.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O wuppay conci ɗin.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Baaba an yeeyay ngee nagge.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Hay gooto wujjaali deftere maa.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O lootay boobo makko.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Polisiijo on nangii gujjo on.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi ƴoogaali ndiyan ɗan taho.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "Mi defataa ñiiri ndin.",
+         "answers": [
+          ""
+         ]
+        },
+        {
+         "prompt": "O taƴay bagi on.",
+         "answers": [
+          ""
+         ]
+        }
+       ]
+      }
+     ],
+     "instructions": "Rewrite the following sentences in the passive, then translate the result."
+    },
+    {
+     "type": "exercise",
+     "id": "write-your-own",
+     "title": "Write your own",
+     "blocks": [
+      {
+       "type": "art-lines",
+       "art": "market-vendor",
+       "lines": 11
+      }
+     ],
+     "instructions": "Imagine a dialogue between the volunteer and the vendor."
+    }
+   ]
+  }
+ ],
+ "title": "Ɗuytu seeɗa!",
+ "english": "Come down a little!",
+ "contents": [
+  {
+   "head": "Vocabulary",
+   "items": [
+    {
+     "text": "Merchandise",
+     "to": "merchandise"
+    },
+    {
+     "text": "Verbs",
+     "to": "verbs"
+    },
+    {
+     "text": "Nouns",
+     "to": "nouns"
+    },
+    {
+     "text": "Numbers over 100",
+     "to": "numbers-over-100"
+    },
+    {
+     "text": "Measures",
+     "to": "measures"
+    },
+    {
+     "text": "Phrasebook: Food, drink, &amp; basic needs",
+     "to": "phrasebook-food-drink-basic-needs"
+    }
+   ]
+  },
+  {
+   "head": "Grammar",
+   "items": [
+    {
+     "text": "The asserted perfective and imperfective",
+     "to": "the-asserted-perfective-and-imperfective"
+    },
+    {
+     "text": "Active verbs, stative verbs",
+     "to": "active-verbs-stative-verbs"
+    },
+    {
+     "text": "Demonstratives",
+     "to": "demonstratives"
+    }
+   ]
+  },
+  {
+   "head": "Cultural Notes",
+   "items": [
+    {
+     "text": "Cewɗi alaa!",
+     "to": "cewdi-alaa"
+    },
+    {
+     "text": "How to bargain",
+     "to": "how-to-bargain"
+    },
+    {
+     "text": "When not to bargain",
+     "to": "when-not-to-bargain"
+    }
+   ]
+  },
+  {
+   "head": "Key Words",
+   "items": [
+    {
+     "text": "kaa – maa",
+     "to": "kaa-maa"
+    },
+    {
+     "text": "marugol – jogagol – heɓugol",
+     "to": "marugol-jogagol-hebugol"
+    },
+    {
+     "text": "jeyugol – jon",
+     "to": "jeyugol-jon"
+    }
+   ]
+  }
+ ]
+}
