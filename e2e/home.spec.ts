@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test"
+import drawings from "../content/drawings.json" with { type: "json" }
 
 for (const width of [1440, 768, 320])
   test(`fills the page with the cover at ${width} pixels wide`, async ({ page }) => {
@@ -16,7 +17,10 @@ for (const width of [1440, 768, 320])
       const cover = (await main.locator("[data-drawing=cover]").boundingBox())!
       expect(cover.x).toBeCloseTo(chapter.left + chapter.padding, 0)
       expect(cover.width).toBeCloseTo(chapter.width - 2 * chapter.padding, 0)
-      expect(cover.width / cover.height).toBeCloseTo(6200 / 5962, 2)
+      expect(cover.width / cover.height).toBeCloseTo(
+        drawings.cover.width / drawings.cover.height,
+        2,
+      )
       expect(await main.evaluate(node => node.scrollWidth - node.clientWidth)).toBe(0)
     }).toPass({ timeout: 15_000 })
   })
