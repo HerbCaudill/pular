@@ -145,6 +145,14 @@
     letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
     text-transform: uppercase;
   }
+  /*
+    An ordinal's ending stays in small letters, as in "1st", and rises only until its tallest
+    letters are level with the numeral.
+  */
+  .book-label sup:not(.book-footnote-mark) {
+    top: -0.25em;
+    text-transform: none;
+  }
 
   /* Column headings sit at the foot of their row, so long ones and short ones share a line. */
   .book th {
