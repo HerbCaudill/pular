@@ -19,3 +19,7 @@ The text of the book: `cover.json` for the cover and one JSON file per chapter. 
 | `<print>`, `<web>`                    | Wording for one edition only                              |
 
 Write `&amp;`, `&lt;` and `&gt;` for those characters.
+
+## Lines in tables
+
+Lines in a table are hairlines unless its `rules` say otherwise. They follow the 2001 book, table by table. A line is numbered by how many columns or rows come before it, so `"rows": { "double": [1] }` draws a double line under the first row. A line can be `dashed`, `heavy`, `double` or `none`; where `none` parts two columns, their headings still have a hairline between them. A table with no lines at all has `"rules": "none"`. No line is drawn through a cell that covers several columns or rows.

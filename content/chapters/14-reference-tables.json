@@ -22,6 +22,17 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3],
+              "none": [5, 11]
+            },
+            "rows": {
+              "heavy": [2, 7],
+              "double": [4],
+              "dashed": [3, 5, 6, 8, 9]
+            }
+          },
           "rows": [
             [
               {
@@ -565,16 +576,28 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [3, 8],
+              "dashed": [5, 6, 9, 11, 12, 14, 15, 19]
+            }
+          },
           "rows": [
             [
               {
-                "text": "",
+                "text": "Form",
                 "kind": "head2",
-                "colspan": 2
+                "colspan": 2,
+                "rowspan": 2
               },
               {
-                "text": "",
-                "kind": "head2"
+                "text": "Use",
+                "kind": "head2",
+                "rowspan": 2
               },
               {
                 "text": "Active",
@@ -593,15 +616,6 @@
               }
             ],
             [
-              {
-                "text": "Form",
-                "kind": "head2",
-                "colspan": 2
-              },
-              {
-                "text": "Use",
-                "kind": "head2"
-              },
               {
                 "text": "-ugol",
                 "kind": "form"
@@ -1057,16 +1071,28 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [3, 7],
+              "dashed": [5, 8, 9]
+            }
+          },
           "rows": [
             [
               {
-                "text": "",
+                "text": "Form",
                 "kind": "head2",
-                "colspan": 2
+                "colspan": 2,
+                "rowspan": 2
               },
               {
-                "text": "",
-                "kind": "head2"
+                "text": "Use",
+                "kind": "head2",
+                "rowspan": 2
               },
               {
                 "text": "Active",
@@ -1085,15 +1111,6 @@
               }
             ],
             [
-              {
-                "text": "Form",
-                "kind": "head2",
-                "colspan": 2
-              },
-              {
-                "text": "Use",
-                "kind": "head2"
-              },
               {
                 "text": "-ugol",
                 "kind": "form"
@@ -1376,16 +1393,28 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [3, 7],
+              "dashed": [5]
+            }
+          },
           "rows": [
             [
               {
-                "text": "",
+                "text": "Form",
                 "kind": "head2",
-                "colspan": 2
+                "colspan": 2,
+                "rowspan": 2
               },
               {
-                "text": "",
-                "kind": "head2"
+                "text": "Use",
+                "kind": "head2",
+                "rowspan": 2
               },
               {
                 "text": "Active",
@@ -1404,15 +1433,6 @@
               }
             ],
             [
-              {
-                "text": "Form",
-                "kind": "head2",
-                "colspan": 2
-              },
-              {
-                "text": "Use",
-                "kind": "head2"
-              },
               {
                 "text": "-ugol",
                 "kind": "form"
@@ -1644,16 +1664,28 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [3, 7],
+              "dashed": [5]
+            }
+          },
           "rows": [
             [
               {
-                "text": "",
+                "text": "Form",
                 "kind": "head2",
-                "colspan": 2
+                "colspan": 2,
+                "rowspan": 2
               },
               {
-                "text": "",
-                "kind": "head2"
+                "text": "Use",
+                "kind": "head2",
+                "rowspan": 2
               },
               {
                 "text": "Active",
@@ -1672,15 +1704,6 @@
               }
             ],
             [
-              {
-                "text": "Form",
-                "kind": "head2",
-                "colspan": 2
-              },
-              {
-                "text": "Use",
-                "kind": "head2"
-              },
               {
                 "text": "-ugol",
                 "kind": "form"
@@ -1884,6 +1907,16 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [5],
+              "dashed": [6]
+            }
+          },
           "rows": [
             [
               {
@@ -1914,7 +1947,6 @@
               {
                 "text": "Independent",
                 "kind": "head",
-                "colspan": 2,
                 "rowspan": 2
               },
               {
@@ -1972,7 +2004,6 @@
               {
                 "text": "an",
                 "kind": "text",
-                "colspan": 2,
                 "shade": true
               }
             ],
@@ -2010,7 +2041,6 @@
               {
                 "text": "maa",
                 "kind": "text",
-                "colspan": 2,
                 "shade": true
               }
             ],
@@ -2041,8 +2071,7 @@
               },
               {
                 "text": "makko",
-                "kind": "text",
-                "colspan": 2
+                "kind": "text"
               }
             ],
             [
@@ -2084,7 +2113,6 @@
               {
                 "text": "amen",
                 "kind": "text",
-                "colspan": 2,
                 "shade": true
               }
             ],
@@ -2122,7 +2150,6 @@
               {
                 "text": "men",
                 "kind": "text",
-                "colspan": 2,
                 "shade": true
               }
             ],
@@ -2160,7 +2187,6 @@
               {
                 "text": "mon",
                 "kind": "text",
-                "colspan": 2,
                 "shade": true
               }
             ],
@@ -2191,8 +2217,7 @@
               },
               {
                 "text": "maɓɓe",
-                "kind": "text",
-                "colspan": 2
+                "kind": "text"
               }
             ]
           ]
@@ -2205,6 +2230,12 @@
         },
         {
           "type": "table",
+          "rules": {
+            "rows": {
+              "double": [1],
+              "dashed": [2, 3, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 24, 25, 26]
+            }
+          },
           "rows": [
             [
               {
@@ -2643,6 +2674,12 @@
         },
         {
           "type": "table",
+          "rules": {
+            "rows": {
+              "double": [1],
+              "dashed": [2, 3, 4, 5, 8, 9, 11, 12, 16, 17, 18, 20, 21, 27]
+            }
+          },
           "rows": [
             [
               {
@@ -3142,6 +3179,11 @@
         },
         {
           "type": "table",
+          "rules": {
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -4123,6 +4165,14 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [1]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {

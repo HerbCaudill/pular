@@ -410,6 +410,14 @@
         {
           "type": "table",
           "title": "Participle forms",
+          "rules": {
+            "columns": {
+              "dashed": [1, 2]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -552,6 +560,14 @@
         {
           "type": "table",
           "title": "Some common adjectives",
+          "rules": {
+            "columns": {
+              "dashed": [1, 2]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {

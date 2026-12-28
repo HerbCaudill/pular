@@ -306,6 +306,14 @@
         {
           "type": "table",
           "title": "Stative verb endings",
+          "rules": {
+            "columns": {
+              "dashed": [1, 2, 3]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -449,11 +457,22 @@
         {
           "type": "table",
           "title": "Stative pronouns",
+          "rules": {
+            "columns": {
+              "double": [1],
+              "dashed": [2, 3, 4]
+            },
+            "rows": {
+              "double": [2],
+              "heavy": [5]
+            }
+          },
           "rows": [
             [
               {
                 "text": "",
-                "kind": "head"
+                "kind": "head",
+                "rowspan": 2
               },
               {
                 "text": "<n>Subject</n>",
@@ -472,10 +491,6 @@
               }
             ],
             [
-              {
-                "text": "",
-                "kind": "head"
-              },
               {
                 "text": "<n>Active<br/>(short)</n>",
                 "kind": "head"
@@ -772,6 +787,18 @@
         {
           "type": "table",
           "title": "Focused perfective endings (with inversions)",
+          "rules": {
+            "columns": {
+              "double": [1],
+              "dashed": [3, 5],
+              "none": [2, 4, 6, 8, 9]
+            },
+            "rows": {
+              "double": [1],
+              "heavy": [7],
+              "none": [2, 4, 6, 8, 10, 12, 14]
+            }
+          },
           "rows": [
             [
               {
@@ -1346,6 +1373,11 @@
         {
           "type": "table",
           "title": "Some intensifiers",
+          "rules": {
+            "columns": {
+              "dashed": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -1354,8 +1386,7 @@
               },
               {
                 "text": "<b>very</b> ripe",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1365,8 +1396,7 @@
               },
               {
                 "text": "<b>very</b> clean",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1376,8 +1406,7 @@
               },
               {
                 "text": "<b>very</b> clever",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1387,8 +1416,7 @@
               },
               {
                 "text": "<b>very</b> white",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1398,8 +1426,7 @@
               },
               {
                 "text": "<b>very</b> straight",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1409,8 +1436,7 @@
               },
               {
                 "text": "<b>very</b> hot",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1420,8 +1446,7 @@
               },
               {
                 "text": "<b>very</b> healthy",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1431,8 +1456,7 @@
               },
               {
                 "text": "<b>very</b> dirty",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1442,8 +1466,7 @@
               },
               {
                 "text": "<b>very</b> stinky",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1453,8 +1476,7 @@
               },
               {
                 "text": "<b>very</b> cold",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ],
             [
@@ -1464,8 +1486,7 @@
               },
               {
                 "text": "<b>very</b> black",
-                "kind": "english",
-                "colspan": 2
+                "kind": "english"
               }
             ]
           ],

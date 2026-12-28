@@ -239,11 +239,21 @@
         {
           "type": "table",
           "title": "Asserted verb endings",
+          "rules": {
+            "columns": {
+              "dashed": [2, 3, 5, 6, 7, 8]
+            },
+            "rows": {
+              "double": [2],
+              "none": [3]
+            }
+          },
           "rows": [
             [
               {
-                "text": "",
-                "kind": "head"
+                "text": "Infinitive",
+                "kind": "head",
+                "rowspan": 2
               },
               {
                 "text": "Perfective",
@@ -257,10 +267,6 @@
               }
             ],
             [
-              {
-                "text": "Infinitive",
-                "kind": "head"
-              },
               {
                 "text": "Asserted (past)",
                 "kind": "head",

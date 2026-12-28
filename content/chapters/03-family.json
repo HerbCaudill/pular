@@ -181,6 +181,7 @@
         },
         {
           "type": "table",
+          "rules": "none",
           "rows": [
             [
               {
@@ -696,6 +697,16 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "double": [1],
+              "dashed": [2, 3]
+            },
+            "rows": {
+              "double": [1],
+              "heavy": [4]
+            }
+          },
           "rows": [
             [
               {
@@ -866,6 +877,7 @@
         },
         {
           "type": "table",
+          "rules": "none",
           "rows": [
             [
               {

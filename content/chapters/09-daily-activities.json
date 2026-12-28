@@ -279,6 +279,14 @@
         {
           "type": "table",
           "title": "Simple imperfective verb endings",
+          "rules": {
+            "columns": {
+              "dashed": [2, 3, 5, 6, 7, 8, 9]
+            },
+            "rows": {
+              "double": [1, 2]
+            }
+          },
           "rows": [
             [
               {

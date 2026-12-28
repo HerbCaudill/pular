@@ -82,6 +82,45 @@
     vertical-align: bottom;
   }
 
+  /*
+    A table with the printed book's lines. They are hairlines, apart from the ones that a cell's
+    `data-right` or `data-bottom` makes dashed, heavy or double, or leaves out. Each cell draws only
+    the lines to its right and below it, so that no two cells disagree about the line between them.
+  */
+  .book-table {
+    --hairline: 1px solid var(--rule);
+    border: var(--hairline);
+    border-collapse: collapse;
+  }
+  .book-table :is(th, td) {
+    border-right: var(--hairline);
+    border-bottom: var(--hairline);
+  }
+  .book-table [data-right="dashed"] {
+    border-right-style: dashed;
+  }
+  .book-table [data-bottom="dashed"] {
+    border-bottom-style: dashed;
+  }
+  .book-table [data-right="heavy"] {
+    border-right: 2px solid var(--foreground);
+  }
+  .book-table [data-bottom="heavy"] {
+    border-bottom: 2px solid var(--foreground);
+  }
+  .book-table [data-right="double"] {
+    border-right: 3px double var(--foreground);
+  }
+  .book-table [data-bottom="double"] {
+    border-bottom: 3px double var(--foreground);
+  }
+  .book-table [data-right="none"] {
+    border-right-style: none;
+  }
+  .book-table [data-bottom="none"] {
+    border-bottom-style: none;
+  }
+
   .book-defined {
     border-bottom: 2px dotted var(--line);
   }

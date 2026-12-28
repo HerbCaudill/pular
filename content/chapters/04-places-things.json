@@ -258,6 +258,14 @@
         {
           "type": "table",
           "title": "Some sample plurals",
+          "rules": {
+            "columns": {
+              "dashed": [1]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -463,6 +471,14 @@
         {
           "type": "table",
           "title": "Some generic nouns",
+          "rules": {
+            "columns": {
+              "dashed": [1, 2]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -752,6 +768,11 @@
         {
           "type": "table",
           "title": "All 24 class articles",
+          "rules": {
+            "rows": {
+              "dashed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+            }
+          },
           "rows": [
             [
               {
@@ -895,6 +916,12 @@
         {
           "type": "table",
           "title": "Three types of verbs",
+          "rules": {
+            "rows": {
+              "double": [1],
+              "dashed": [2, 3]
+            }
+          },
           "rows": [
             [
               {
@@ -965,6 +992,7 @@
         },
         {
           "type": "table",
+          "rules": "none",
           "rows": [
             [
               {
@@ -1038,6 +1066,16 @@
         {
           "type": "table",
           "title": "Imperative verb endings",
+          "rules": {
+            "columns": {
+              "double": [1],
+              "dashed": [2, 3]
+            },
+            "rows": {
+              "dashed": [1],
+              "double": [2]
+            }
+          },
           "rows": [
             [
               {

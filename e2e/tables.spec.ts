@@ -18,6 +18,31 @@ for (const { path, heading, neighbor } of [
     expect(neighborBottom).toBeCloseTo(bottom, 0)
   })
 
+test("ranks the lines of a table as the printed book does", async ({ page }) => {
+  await page.goto("/places-things")
+  const table = page.getByRole("table", { name: "Some generic nouns" })
+  const edges = (name: string) =>
+    table.getByRole("cell", { name }).or(table.getByRole("columnheader", { name })).first()
+  await expect(edges("Singular")).toHaveCSS("border-bottom-style", "double")
+  await expect(edges("Singular")).toHaveCSS("border-right-style", "dashed")
+  await expect(edges("Generic")).toHaveCSS("border-right-style", "solid")
+  await expect(edges("bareeru")).toHaveCSS("border-right-style", "dashed")
+  await expect(edges("bareeru")).toHaveCSS("border-bottom-style", "solid")
+  await expect(table).toHaveCSS("border-top-width", "1px")
+  await expect(table).toHaveCSS("border-bottom-width", "1px")
+})
+
+test("draws a line where a cell that covers several rows ends", async ({ page }) => {
+  await page.goto("/introductions")
+  const table = page.getByRole("table", { name: "Subject & independent pronouns" })
+  const singular = table
+    .getByRole("rowheader", { name: "Singular" })
+    .or(table.getByRole("columnheader", { name: "Singular" }))
+  await expect(singular.first()).toHaveCSS("border-bottom-width", "2px")
+  await expect(table.getByText("kanko")).toHaveCSS("border-bottom-width", "2px")
+  await expect(table.getByText("mi", { exact: true })).toHaveCSS("border-bottom-width", "1px")
+})
+
 test("draws no lines around forms joined by braces", async ({ page }) => {
   await page.goto("/family")
   const table = page.getByRole("table").filter({ hasText: "our father" })

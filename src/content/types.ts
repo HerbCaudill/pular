@@ -62,6 +62,15 @@ export type TableCell = {
   shade?: true | "hatch"
 }
 
+/** How a line between two columns or rows is drawn when it isn't a hairline; `none` leaves it out. */
+export type Rule = "dashed" | "heavy" | "double" | "none"
+
+/** Which lines are drawn each way, numbered by how many columns or rows come before them. */
+export type RuledLines = Partial<Record<Rule, number[]>>
+
+/** The lines in a table that aren't hairlines, or `none` for a table with no lines at all. */
+export type TableRules = "none" | { columns?: RuledLines; rows?: RuledLines }
+
 /** What a chapter is made of. */
 export type Block =
   | { type: "heading"; level?: 3 | 4; id: string; text: Markup; only?: "print" }
@@ -73,6 +82,7 @@ export type Block =
   | {
       type: "table"
       title?: Markup
+      rules: TableRules
       rows: TableCell[][]
       beside?: number
       wide?: true

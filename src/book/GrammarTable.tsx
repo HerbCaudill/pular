@@ -1,6 +1,7 @@
 import { blockAnchor } from "@/content/blockAnchor"
 import type { BlockOf, TableCell } from "@/content/types"
 import { cn } from "@/lib/utils"
+import { cellEdges, type CellEdges } from "./cellEdges"
 import { InlineText } from "./InlineText"
 import { useAddress } from "./useAddress"
 
@@ -10,17 +11,11 @@ export function GrammarTable(
   { block, path }: Props,
 ) {
   const address = useAddress()
-  // forms joined by braces are a list, not a grid, so they take no lines
-  const braced =
-    !block.rows.some(row => row.some(isHeading)) && block.rows.some(row => row.some(isBrace))
+  const ruled = block.rules !== "none"
+  const edges = cellEdges(block.rows, block.rules)
   return (
     <div data-sideways className="my-6 overflow-x-auto">
-      <table
-        className={cn(
-          "font-condensed text-base leading-snug",
-          !braced && "border-foreground border-y-2",
-        )}
-      >
+      <table className={cn("font-condensed text-base leading-snug", ruled && "book-table")}>
         {block.title && (
           <caption className="pb-2 text-left font-sans text-sm font-bold">
             <InlineText source={block.title} />
@@ -33,11 +28,12 @@ export function GrammarTable(
                 <Cell
                   key={column}
                   cell={cell}
+                  edges={edges[index][column]}
                   className={cn(
                     isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
-                    braced ? "py-0.5" : "border-border border py-1.5",
+                    ruled ? "py-1.5" : "py-0.5",
                     // a row with a brace of its own starts a new group
-                    braced && index > 0 && row.some(isBrace) && "pt-4",
+                    !ruled && index > 0 && row.some(isBrace) && "pt-4",
                   )}
                 />
               ))}
@@ -52,7 +48,7 @@ export function GrammarTable(
 /** One cell, set according to what it holds. */
 function Cell(
   /** What to show. */
-  { cell, className }: CellProps,
+  { cell, edges, className }: CellProps,
 ) {
   const heading = isHeading(cell)
   const Tag = heading ? "th" : "td"
@@ -60,6 +56,7 @@ function Cell(
     <Tag
       colSpan={cell.colspan}
       rowSpan={cell.rowspan}
+      {...edges}
       className={cn(
         "px-1.5 text-left",
         className,
@@ -117,6 +114,8 @@ const isShort = (
 type CellProps = {
   /** The cell. */
   cell: TableCell
+  /** The lines beside it. */
+  edges: CellEdges
   /** How it sits in its row. */
   className: string
 }

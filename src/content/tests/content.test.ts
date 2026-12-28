@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest"
+import type { RuledLines } from "../types"
 import type { Element, Inline } from "@/markup/types"
 import { parseMarkup } from "@/markup/parseMarkup"
 import drawings from "../../../content/drawings.json"
@@ -61,6 +62,22 @@ describe.each(chapters)("the content of $id", chapter => {
     const mentioned = elements.filter(({ tag }) => tag === "fn").map(e => Number(e.attributes!.id))
     const written = (chapter.footnotes ?? []).map((_, index) => index + 1)
     expect(mentioned.toSorted((a, b) => a - b)).toEqual(written)
+  })
+
+  it("draws every special line inside its table", () => {
+    const outside = chapter.sections
+      .flatMap(({ blocks }) => blocks)
+      .filter(block => block.type === "table")
+      .flatMap(({ rules, rows }) => {
+        if (rules === "none") return []
+        const width = rows[0].reduce((sum, { colspan = 1 }) => sum + colspan, 0)
+        const beyond = (lines: RuledLines = {}, count: number) =>
+          Object.values(lines)
+            .flat()
+            .filter(line => line < 1 || line >= count)
+        return [...beyond(rules.columns, width), ...beyond(rules.rows, rows.length)]
+      })
+    expect(outside).toEqual([])
   })
 
   it("uses only drawings that exist", () => {

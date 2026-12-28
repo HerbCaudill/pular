@@ -297,6 +297,16 @@
         {
           "type": "table",
           "title": "Subject &amp; independent pronouns",
+          "rules": {
+            "columns": {
+              "double": [3]
+            },
+            "rows": {
+              "double": [1],
+              "heavy": [4],
+              "dashed": [5]
+            }
+          },
           "rows": [
             [
               {

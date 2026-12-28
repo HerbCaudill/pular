@@ -201,6 +201,14 @@
         {
           "type": "table",
           "title": "Preterite verb endings",
+          "rules": {
+            "columns": {
+              "dashed": [2, 3, 5]
+            },
+            "rows": {
+              "double": [1, 2]
+            }
+          },
           "rows": [
             [
               {
@@ -383,6 +391,14 @@
         },
         {
           "type": "table",
+          "rules": {
+            "columns": {
+              "dashed": [4]
+            },
+            "rows": {
+              "double": [1]
+            }
+          },
           "rows": [
             [
               {
@@ -401,10 +417,6 @@
                 "text": "<n>Example (</n>ndun <n>class)</n>",
                 "kind": "head",
                 "colspan": 2
-              },
-              {
-                "text": "",
-                "kind": "head"
               }
             ],
             [
@@ -426,8 +438,7 @@
               },
               {
                 "text": "<b><i>It</i></b> <i>bit me.</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ],
             [
@@ -449,8 +460,7 @@
               },
               {
                 "text": "<i>So I kicked</i> <b><i>it</i></b><i>.</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ],
             [
@@ -472,8 +482,7 @@
               },
               {
                 "text": "<b><i>It</i></b> <i>is angry.</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ],
             [
@@ -495,8 +504,7 @@
               },
               {
                 "text": "<b><i>Which</i></b> <i>dog is it?</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ],
             [
@@ -518,8 +526,7 @@
               },
               {
                 "text": "<i>It’s</i> <b><i>that one</i></b><i>.</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ],
             [
@@ -541,8 +548,7 @@
               },
               {
                 "text": "<i>Who is</i> <b><i>its</i></b> <i>owner?</i>",
-                "kind": "pular",
-                "colspan": 2
+                "kind": "pular"
               }
             ]
           ]
