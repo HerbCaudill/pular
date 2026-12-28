@@ -19,6 +19,26 @@ test("reads on from one chapter into the next, through the whole book", async ({
   await expect(page).toHaveURL("about:blank")
 })
 
+test("leaves much more room between chapters than between sections", async ({ page, isMobile }) => {
+  await page.goto("/greetings")
+  await expect(chapter(page, "Reference tables")).toBeAttached({ timeout: 30_000 })
+  const spaces = await page.getByRole("article").evaluateAll(articles =>
+    articles.map(article => ({
+      above:
+        article.querySelector("header")!.getBoundingClientRect().top -
+        article.getBoundingClientRect().top,
+      below:
+        article.getBoundingClientRect().bottom -
+        article.lastElementChild!.getBoundingClientRect().bottom,
+    })),
+  )
+  expect(spaces.length).toBe(names.length)
+  for (const { above, below } of spaces) {
+    expect(above).toBeGreaterThanOrEqual(isMobile ? 64 : 96)
+    expect(below).toBeGreaterThanOrEqual(isMobile ? 96 : 144)
+  }
+})
+
 test("reads on from the cover through the overview into the introduction, and back", async ({
   page,
 }) => {

@@ -380,6 +380,15 @@
       padding-inline: 2.5rem;
     }
   }
+  /* The chapters follow one another in one scroll, so each has plenty of room around it. */
+  article.book-page {
+    padding-block: 4rem 6rem;
+  }
+  @container (min-width: 42rem) {
+    article.book-page {
+      padding-block: 6rem 9rem;
+    }
+  }
 
   .book-with-margin {
     --margin-column: 12.5rem;
