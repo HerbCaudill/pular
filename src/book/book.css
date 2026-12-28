@@ -107,6 +107,16 @@
     font-weight: 300;
   }
 
+  /* A footnote's number looks the same whatever text it follows, so nothing here depends on that text. */
+  .book-footnote-mark {
+    color: var(--link);
+    font-family: var(--font-condensed);
+    font-size: 0.8125rem;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
+  }
+
   .book-caps {
     font-size: 0.85em;
     text-transform: uppercase;

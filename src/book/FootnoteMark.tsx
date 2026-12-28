@@ -16,12 +16,12 @@ export function FootnoteMark(
   if (!note) throw new Error(`No footnote ${number}`)
   const name = `Footnote ${number}`
   return (
-    <sup id={address(`fn-${number}`)}>
+    <sup id={address(`fn-${number}`)} className="book-footnote-mark">
       <Popover open={open} onOpenChange={setOpen}>
         {/* sup has no line height, so padding gives the number its box; the invisible edge makes it big enough to tap */}
         <PopoverTrigger
           aria-label={name}
-          className="text-link aria-expanded:bg-selected relative -my-[0.6em] rounded-sm px-0.5 py-[0.6em] not-italic after:absolute after:-inset-x-2.5 after:-inset-y-2 hover:underline"
+          className="aria-expanded:bg-selected relative -my-[0.6em] rounded-sm px-0.5 py-[0.6em] after:absolute after:-inset-x-2.5 after:-inset-y-2 hover:underline"
         >
           {number}
         </PopoverTrigger>

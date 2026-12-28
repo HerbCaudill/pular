@@ -1,0 +1,16 @@
+import { expect, test } from "@playwright/test"
+
+test("sets every footnote number in one style", async ({ page }) => {
+  await page.goto("/greetings")
+  await expect(page.getByRole("article")).toHaveCount(15)
+  const styles = await page.getByRole("button", { name: /^Footnote \d+$/ }).evaluateAll(marks =>
+    marks.map(mark => {
+      const { fontFamily, fontSize, fontStyle, fontWeight, letterSpacing, color } =
+        getComputedStyle(mark)
+      return [fontFamily, fontSize, fontStyle, fontWeight, letterSpacing, color].join(" ")
+    }),
+  )
+  expect(styles.length).toBeGreaterThan(10)
+  expect([...new Set(styles)]).toHaveLength(1)
+  expect(styles[0]).toMatch(/Fira Sans.* normal 400 /)
+})
