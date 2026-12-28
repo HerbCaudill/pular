@@ -12,7 +12,7 @@ test("sets introductions and grammar smaller and closer than the Pular", async (
     expect(english.size).toBeLessThanOrEqual(pular.size * 0.85)
     expect(english.line).toBeLessThanOrEqual(pular.line * 0.75)
   }
-  expect(introduction.font).toContain("Fira Sans Condensed")
+  expect(introduction.font).toMatch(/^"?Fira Sans"?,/)
   expect(grammar.font).toBe(pular.font)
 })
 

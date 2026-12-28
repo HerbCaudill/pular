@@ -39,23 +39,27 @@
   weights.strong
 } else { text.weight }
 
-/// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
+/// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed, sans at its
+/// regular width, or hand. Bold words and translations are condensed, except within the regular sans.
 /// `plain` is the weight of words marked as not bold.
 #let inline(nodes, voice: "serif", plain: 400) = {
-  let small(body, ..args) = if voice == "serif" { condensed(size: beside-serif, ..args, body) } else { condensed(..args, body) }
+  let small(body, ..args) = if voice == "serif" { condensed(size: beside-serif, ..args, body) } else if voice == "sans" {
+    text(..args, body)
+  } else { condensed(..args, body) }
+  let small-voice = if voice == "sans" { "sans" } else { "condensed" }
   for node in nodes {
     // a line doesn't end between a hyphen and the marked-up ending it belongs to, as in -<term>ugol</term>
     if type(node) == str { node.replace(regex("(^|[\\s(])-$"), it => it.text + sym.wj); continue }
     let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {
-      if voice == "hand" { inside() } else { context small(weight: bold-weight(), hyphenate: false, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { context small(weight: bold-weight(), hyphenate: false, inside(voice: small-voice)) }
     } else if tag == "i" { text(style: "italic", inside()) } else if tag == "r" {
       text(style: "normal", inside())
     } else if tag == "n" { text(weight: plain, inside()) } else if tag == "fr" {
       text(style: "italic", inside())
     } else if tag == "en" {
-      if voice == "hand" { inside() } else { small(weight: 300, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { small(weight: 300, inside(voice: small-voice)) }
     } else if tag == "def" {
       box(stroke: (bottom: dotted(thickness: .8pt)), outset: (bottom: 2pt), inside())
     } else if tag == "hand" { text(font: hand, stretch: 100%, weight: 400, size: 1.35em, inside(voice: "hand")) } else if (

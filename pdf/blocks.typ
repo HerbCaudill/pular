@@ -777,11 +777,11 @@
   body
 }
 
-/// The introduction to a Pular text: the condensed sans, which sets it apart from the text. The web
-/// edition's `.book-text-opening .book-prose` in src/book/book.css is the same.
+/// The introduction to a Pular text: the sans at its regular width, which sets it apart from the text.
+/// The web edition's `.book-text-opening .book-prose` in src/book/book.css is the same.
 #let introduction-text(body) = {
-  set text(font: sans, stretch: 75%, size: 9.1pt)
-  set par(leading: .68em, spacing: 1em)
+  set text(font: sans, stretch: 100%, size: 8.6pt)
+  set par(leading: .78em, spacing: 1.1em)
   body
 }
 
@@ -931,7 +931,7 @@
         show: body => if introduces { introduction-text(body) } else if item.type == "story" or chapter.kind == "reference" { story-text(body) } else { body }
         par({
           for item in notes { item }
-          inline(item.text, voice: if introduces { "condensed" } else { "serif" })
+          inline(item.text, voice: if introduces { "sans" } else { "serif" })
         })
       }
       // an introduction stays with its examples
