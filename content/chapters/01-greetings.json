@@ -206,6 +206,7 @@
         },
         {
           "type": "table",
+          "stickyHead": true,
           "rules": {
             "columns": {
               "none": [1]

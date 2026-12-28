@@ -63,13 +63,16 @@ export function holdPlace(
   }
 }
 
-/** Note where an element is. */
+/** Note where an element is, or where its table is if it is in a heading that stays in view. */
 const hold = (
   /** The element that scrolls. */
   scroller: HTMLElement,
   /** Something in it. */
   element: Element,
-) => ({ element, offset: offsetIn(scroller, element) })
+) => {
+  const steady = element.closest(HELD)?.parentElement ?? element
+  return { element: steady, offset: offsetIn(scroller, steady) }
+}
 
 /** The first thing at the top of the view, looking inside anything too tall to pin down a place. */
 function firstInView(
@@ -81,8 +84,16 @@ function firstInView(
   for (;;) {
     const box = found.getBoundingClientRect()
     if (box.top >= top || box.height < height / 4) return found
-    const inside = [...found.children].find(child => child.getBoundingClientRect().bottom > top)
+    const inside = [...found.children].find(
+      child => !child.matches(HELD) && child.getBoundingClientRect().bottom > top,
+    )
     if (!inside) return found
     found = inside
   }
 }
+
+/**
+ * A table's headings that stay in view as it scrolls. Holding on to them would push the page along
+ * every time the reader scrolled.
+ */
+const HELD = "[data-sticky-head]"

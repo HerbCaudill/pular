@@ -1,9 +1,11 @@
+import { useRef } from "react"
 import { blockAnchor } from "@/content/blockAnchor"
 import type { BlockOf, TableCell } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { cellEdges, type CellEdges } from "./cellEdges"
 import { InlineText } from "./InlineText"
 import { useAddress } from "./useAddress"
+import { useFitsWidth } from "./useFitsWidth"
 
 /** A table of forms or endings. */
 export function GrammarTable(
@@ -13,33 +15,68 @@ export function GrammarTable(
   const address = useAddress()
   const ruled = block.rules !== "none"
   const edges = cellEdges(block.rows, block.rules)
+  const wrapper = useRef<HTMLDivElement>(null)
+  const fits = useFitsWidth(wrapper, block.stickyHead === true)
+  // how many rows at the top stay in view
+  const held = block.stickyHead
+    ? block.rows.findIndex((_, index) => !isColumnHeadings(block.rows, index))
+    : 0
+
+  /** One row, which is part of the held headings or of the rows that scroll under them. */
+  const renderRow = (
+    /** Its cells. */
+    row: TableCell[],
+    /** Which row of the table it is. */
+    index: number,
+  ) => (
+    <tr key={index} id={address(blockAnchor(path, index))}>
+      {row.map((cell, column) => (
+        <Cell
+          key={column}
+          cell={cell}
+          edges={edges[index][column]}
+          className={cn(
+            isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
+            ruled ? "py-1.5" : "py-0.5",
+            // a row with a brace of its own starts a new group
+            !ruled && index > 0 && row.some(isBrace) && "pt-4",
+            // the table's own top line scrolls away, so held headings bring theirs
+            index < held && "bg-background",
+            index === 0 && held > 0 && ruled && "border-t border-t-(--rule)",
+          )}
+        />
+      ))}
+    </tr>
+  )
+
   return (
-    <div data-sideways className="my-6 overflow-x-auto">
-      <table className={cn("font-condensed text-base leading-snug", ruled && "book-table")}>
+    <div
+      ref={wrapper}
+      data-sideways
+      // headings can only stay in view if nothing between them and the page scrolls
+      className={cn("my-6", block.stickyHead && fits ? "flow-root" : "overflow-x-auto")}
+    >
+      <table
+        className={cn(
+          "font-condensed text-base leading-snug",
+          ruled && "book-table",
+          // collapsed lines belong to the table and would be left behind, so each cell keeps its own
+          held > 0 && "border-separate border-spacing-0",
+          held > 0 && ruled && "border-t-0 border-r-0 border-b-0",
+        )}
+      >
         {block.title && (
           <caption className="book-table-caption">
             <InlineText source={block.title} />
           </caption>
         )}
-        <tbody>
-          {block.rows.map((row, index) => (
-            <tr key={index} id={address(blockAnchor(path, index))}>
-              {row.map((cell, column) => (
-                <Cell
-                  key={column}
-                  cell={cell}
-                  edges={edges[index][column]}
-                  className={cn(
-                    isColumnHeadings(block.rows, index) ? "align-bottom" : "align-middle",
-                    ruled ? "py-1.5" : "py-0.5",
-                    // a row with a brace of its own starts a new group
-                    !ruled && index > 0 && row.some(isBrace) && "pt-4",
-                  )}
-                />
-              ))}
-            </tr>
-          ))}
-        </tbody>
+        {held > 0 && (
+          // a pixel up, so that the line above it gives way to the app header's
+          <thead data-sticky-head className="sticky -top-px z-1">
+            {block.rows.slice(0, held).map(renderRow)}
+          </thead>
+        )}
+        <tbody>{block.rows.slice(held).map((row, index) => renderRow(row, held + index))}</tbody>
       </table>
     </div>
   )
