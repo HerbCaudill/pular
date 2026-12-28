@@ -18,6 +18,7 @@ import { MarginNote } from "./MarginNote"
 import { Matching } from "./Matching"
 import { Phrases } from "./Phrases"
 import { Vocabulary } from "./Vocabulary"
+import { WritingLines } from "./WritingLines"
 import { useAddress } from "./useAddress"
 
 /** One block of a chapter. */
@@ -147,34 +148,48 @@ export function BlockView(
       )
     case "art-lines":
       return (
-        <div className="my-5 max-w-full" style={{ width: drawingWidth(block.art) }}>
-          <Drawing name={block.art} />
+        <div className="my-5 flex flex-wrap items-start gap-x-6 gap-y-2">
+          <div className="max-w-full" style={{ width: drawingWidth(block.art) }}>
+            <Drawing name={block.art} />
+          </div>
+          <div className="flex-1 basis-60">
+            <WritingLines count={block.lines} />
+          </div>
         </div>
       )
     case "columns":
       return (
-        <ol className="book-numbered my-4">
+        <ol className="book-numbered my-4 grid grid-cols-[repeat(auto-fit,minmax(15rem,1fr))] gap-x-8 gap-y-4">
           {block.columns.map((column, index) => (
             <li key={index}>
               <InlineText source={column.prompt} />
+              <WritingLines count={column.lines} />
             </li>
           ))}
         </ol>
       )
     case "draw-panels":
       return (
-        <ol lang="ff" className="my-4 space-y-1">
+        <ol
+          lang="ff"
+          className="my-4 grid grid-cols-[repeat(auto-fit,minmax(11rem,1fr))] gap-x-3 gap-y-5"
+        >
           {block.captions.map((caption, index) => (
             <li key={index}>
+              <div className="book-draw-box mb-2 aspect-[4/3]" />
               <InlineText source={caption} />
             </li>
           ))}
         </ol>
       )
-    // room to write or draw, which only paper needs
     case "lines":
+      return (
+        <div className="my-4">
+          <WritingLines count={block.count} />
+        </div>
+      )
     case "draw-box":
-      return null
+      return <div className="book-draw-box my-4 h-80" />
     default:
       throw new Error(`No style for ${block.type}`)
   }

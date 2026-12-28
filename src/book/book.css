@@ -301,6 +301,10 @@
   .book-answer-line {
     border-bottom: 2px dotted var(--line);
   }
+  /* Room to draw in, where the printed book leaves a box. */
+  .book-draw-box {
+    border: 1px solid var(--line);
+  }
   /*
     What is written there stays in one hand, translations included. Capitals set them apart, and
     are written smaller because they look large beside small letters.

@@ -25,33 +25,49 @@ export function AnswerGrid(
           </thead>
         )}
         <tbody>
-          {block.rows.map((row, index) => (
-            <tr key={index}>
-              {!drill && (
-                <td className="weight-strong w-7 align-baseline font-sans text-xs">{index + 1}</td>
-              )}
-              {row.map((cell, column) => (
-                // Printed text shares a baseline with the number; answer lines hang from the top.
-                <td
-                  key={column}
-                  className={cn(
-                    "pr-4 pb-1",
-                    block.columns[column] === "answer" ? "align-top" : "align-baseline",
-                  )}
-                >
-                  {toLines(cell).map((line, index) =>
-                    block.columns[column] === "answer" ? (
-                      <Written key={index} source={line} />
-                    ) : (
-                      <span key={index} className="block pt-1.5 leading-snug">
-                        <InlineText source={line} />
-                      </span>
-                    ),
-                  )}
-                </td>
-              ))}
-            </tr>
-          ))}
+          {block.rows.map((row, index) => {
+            // is there a line to answer on under any question in this row?
+            const ruled = row.some(
+              (cell, column) => block.columns[column] !== "answer" && toLines(cell).length > 1,
+            )
+            return (
+              <tr key={index}>
+                {!drill && (
+                  <td className="weight-strong w-7 align-baseline font-sans text-xs">
+                    {index + 1}
+                  </td>
+                )}
+                {row.map((cell, column) => (
+                  // Printed text shares a baseline with the number; answer lines hang from the top.
+                  <td
+                    key={column}
+                    className={cn(
+                      "pr-4 pb-1",
+                      block.columns[column] === "answer" ? "align-top" : "align-baseline",
+                    )}
+                  >
+                    {toLines(cell).map((line, index) =>
+                      // under a question, any further line is one to answer on
+                      block.columns[column] === "answer" || index > 0 ? (
+                        <Written key={index} source={line} />
+                      ) : (
+                        <span
+                          key={index}
+                          className={cn(
+                            "block pt-1.5 leading-snug",
+                            // a question with no line of its own is spread to stand level with one
+                            ruled && (toLines(cell).length > 1 ? "min-h-9" : "leading-9"),
+                          )}
+                        >
+                          <InlineText source={line} />
+                        </span>
+                      ),
+                    )}
+                  </td>
+                ))}
+              </tr>
+            )
+          })}
         </tbody>
       </table>
     </div>

@@ -58,7 +58,10 @@ export type Section = {
 /** The language a column is in. */
 export type Language = "pular" | "english"
 
-/** A cell of an exercise grid: one string, or several lines. */
+/**
+ * A cell of an exercise grid: one string, or several lines. In an `answer` column every line is one
+ * to write on; in any other, only the lines after the first are.
+ */
 export type GridCell = Markup | Markup[]
 
 /** An answer to write in, which may hold an example. */

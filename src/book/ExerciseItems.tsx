@@ -1,15 +1,18 @@
-import type { Answer, BlockOf } from "@/content/types"
+import type { BlockOf } from "@/content/types"
 import { cn } from "@/lib/utils"
 import { markupText } from "@/markup/markupText"
 import { InlineText } from "./InlineText"
 import { Written } from "./Written"
 
-/** Numbered questions, with the example answers the book fills in. */
+/** Numbered questions, each with its lines to write on, some filled in as examples. */
 export function ExerciseItems(
   /** What to show. */
   { block }: Props,
 ) {
-  const short = block.items.every(item => markupText(item.prompt).length < 60)
+  // columns are only for bare lists, since lines to write on read better one under another
+  const short = block.items.every(
+    item => item.answers.length === 0 && markupText(item.prompt).length < 60,
+  )
   return (
     <ol
       start={block.start}
@@ -21,7 +24,7 @@ export function ExerciseItems(
       {block.items.map((item, index) => (
         <li key={index} className="mb-2 break-inside-avoid">
           <InlineText source={item.prompt} />
-          {item.answers.filter(isFilled).map((answer, index) =>
+          {item.answers.map((answer, index) =>
             typeof answer === "string" ? (
               <Written key={index} source={answer} />
             ) : (
@@ -40,12 +43,6 @@ export function ExerciseItems(
     </ol>
   )
 }
-
-/** Does the book give this answer as an example? */
-const isFilled = (
-  /** An answer, usually left empty for the reader. */
-  answer: Answer,
-) => (typeof answer === "string" ? answer : answer.text) !== ""
 
 type Props = {
   /** The questions. */

@@ -655,12 +655,19 @@
 #let answer-grid(item) = {
   let drills = item.columns.all(name => name == "answer")
   let numbered-rows = not drills
-  let styled(name, cell, number: none) = if name == "answer" {
+  let styled(name, cell, number: none, ruled: false) = if name == "answer" {
     if is-lines(cell) { stack(..cell.map(answer-line)) } else { answer-line(cell) }
   } else {
-    let lines = if is-lines(cell) { cell } else { (cell,) }
-    let prompt = lines.map(part => inline(part)).join(linebreak())
-    block(inset: (bottom: 1.5pt), if number == none { par(leading: .5em, prompt) } else { numbered(number, prompt, leading: .5em) })
+    // under a question, any further line is one to answer on
+    let (question, ..written) = if is-lines(cell) { cell } else { (cell,) }
+    let prompt = inline(question)
+    // beside a line to write on, printed lines are spread to stand level with it and what is above it
+    let spread = ruled and written.len() == 0
+    let leading = if spread { line-height - 9pt } else { .5em }
+    let asked = block(inset: (bottom: if spread { 4pt } else { 1.5pt }), if number == none { par(leading: leading, prompt) } else { numbered(number, prompt, leading: leading) })
+    if written.len() == 0 { asked } else {
+      stack(asked, ..written.map(line => pad(left: if number == none { 0pt } else { 14pt }, answer-line(line))))
+    }
   }
   let narrow = item.columns.len() == 2 and item.columns.at(0) != "answer"
   let shares = item.columns.map(name => if name == "answer" { if narrow { 1.25fr } else { 1fr } } else if narrow { 1fr } else { .62fr })
@@ -670,14 +677,14 @@
     .enumerate()
     .map(((index, row)) => {
       let tall = row.enumerate().any(((column, cell)) => item.columns.at(column) == "answer" and is-lines(cell) and cell.len() > 1)
+      let ruled = row.enumerate().any(((column, cell)) => item.columns.at(column) != "answer" and is-lines(cell) and cell.len() > 1)
       row.enumerate().map(((column, cell)) => {
         let name = item.columns.at(column)
         let first = numbered-rows and column == 0
-        let body = styled(name, cell, number: if first { index })
+        let body = styled(name, cell, number: if first { index }, ruled: ruled)
         if first and name == "answer" {
           body = grid(columns: (14pt, 1fr), align: bottom, pad(bottom: 3.5pt, number-mark(index)), body)
         }
-        if is-lines(cell) and name != "answer" { body = pad(bottom: 5pt, body) }
         grid.cell(breakable: false, align: if tall { top } else { bottom }, if tall and name != "answer" { pad(top: 5pt, body) } else { body })
       })
     })
