@@ -773,7 +773,7 @@
 /// The larger, looser type of the stories and of the reference tables' introductions.
 #let story-text(body) = {
   set text(size: 11.4pt)
-  set par(leading: .78em, spacing: 1em)
+  set par(leading: .78em, spacing: 1.8em)
   body
 }
 
@@ -781,7 +781,7 @@
 /// The web edition's `.book-text-opening .book-prose` in src/book/book.css is the same.
 #let introduction-text(body) = {
   set text(font: sans, stretch: 100%, size: 8.6pt)
-  set par(leading: .78em, spacing: 1.1em)
+  set par(leading: .78em, spacing: 1.48em)
   body
 }
 
@@ -923,7 +923,7 @@
       // notes wait for the text under the heading
       render(item, chapter)
     } else if item.type == "story" and "dropCap" in item {
-      story-text(block(above: 1.1em, below: 1.1em, drop-cap(item.text, notes: notes)))
+      story-text(block(above: 1.8em, below: 1.8em, drop-cap(item.text, notes: notes)))
       notes = ()
     } else if item.type in ("p", "story") and "dropCap" not in item {
       let introduces = introducing and item.type == "p"

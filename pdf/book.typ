@@ -18,7 +18,7 @@
 )
 #set page(width: size.width, height: size.height)
 #set text(font: serif, size: 10pt, fill: ink, lang: "en", region: "US", hyphenate: false, fallback: false)
-#set par(leading: 0.62em, spacing: 0.95em, justify: false)
+#set par(leading: 0.62em, spacing: 1.1em, justify: false)
 #set smartquote(enabled: false)
 // Gentium's own superscripts are too small to read at this size
 #set super(typographic: false, size: .66em, baseline: -.42em)
