@@ -9,7 +9,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "This text is from the Pular version of <i>Savoir pour Sauver</i>, a basic health manual that has been translated into several local languages. <i>Andugol fii Dandugol</i> (trans. Aliou Diallo and Abdourahmane Diallo. Conakry: Service National d’Alphabetisation, 1995)"
+          "text": "This text is from the Pular version of <i>Savoir pour Sauver</i>, a basic health manual that has been translated into several local languages. <i>Andugol fii Dandugol</i> (trans. Aliou Diallo and Abdourahmane Diallo. Conakry: Service National d’Alphabétisation, 1995)"
         },
         {
           "type": "story",
@@ -33,7 +33,7 @@
             "<r>woyndu (</r>pl. <b><r>ɓoyli</r></b><r>)</r> well",
             "<b><r>ko hasii kon</r></b> usually",
             "<b><r>fatingol</r></b> bring to a boil",
-            "<b><r>ɓuttingol</r></b> allow to cóöl",
+            "<b><r>ɓuttingol</r></b> allow to cool",
             "<b><r>layugol</r></b> spread",
             "<b><r>ko ɗun waɗi si...</r></b> that is why..."
           ]
@@ -166,7 +166,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Haray mi artaali.</b>", "I probably won’t have returned"],
+            ["<b>Haray mi artaali.</b>", "I probably won’t have returned."],
             ["<b>Haray himo ton.</b>", "He is probably there."],
             ["<b>Haray himo jangude.</b>", "He is probably studying."]
           ]
@@ -472,7 +472,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "When ou get back I’ll be gone.",
+                  "prompt": "When you get back I’ll be gone.",
                   "answers": [""]
                 },
                 {

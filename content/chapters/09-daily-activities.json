@@ -346,7 +346,7 @@
                 "kind": "text"
               },
               {
-                "text": "-I",
+                "text": "-i",
                 "kind": "text"
               },
               {
@@ -469,7 +469,7 @@
         },
         {
           "type": "p",
-          "text": "❶ First of all, it is used to express <i>habitual</i> actions. In this role it takes the long (stative) subject pronoun (<term>miɗo</term>, <term>hiɗa</term>, etc)."
+          "text": "❶ First of all, it is used to express <i>habitual</i> actions. In this role it takes the long (stative) subject pronoun (<term>miɗo</term>, <term>hiɗa</term>, etc.)."
         },
         {
           "type": "examples",
@@ -481,7 +481,7 @@
         },
         {
           "type": "p",
-          "text": "Note that the asserted imperfective (“future”) verb form (<term>-ay</term>, <term>-oto</term>, <term>-ete</term>; see page <page to=\"shopping/the-asserted-perfective-and-imperfective\"/>) can also be used to express habitual actions. In this case short pronouns are used (<term>mi</term>, <term>a</term>, etc)."
+          "text": "Note that the asserted imperfective (“future”) verb form (<term>-ay</term>, <term>-oto</term>, <term>-ete</term>; see page <page to=\"shopping/the-asserted-perfective-and-imperfective\"/>) can also be used to express habitual actions. In this case short pronouns are used (<term>mi</term>, <term>a</term>, etc.)."
         },
         {
           "type": "examples",
@@ -588,7 +588,7 @@
         },
         {
           "type": "p",
-          "text": "The word “when” is not simple to render in Pular. There is a different set of words for talking about past (perfective) events (“When I arrived…”) and future or habitual (imperfective) events (“When I get home…”).We will look at the imperfective forms now; the perfective forms can wait until the next chapter."
+          "text": "The word “when” is not simple to render in Pular. There is a different set of words for talking about past (perfective) events (“When I arrived…”) and future or habitual (imperfective) events (“When I get home…”). We will look at the imperfective forms now; the perfective forms can wait until the next chapter."
         },
         {
           "type": "p",
@@ -769,7 +769,7 @@
         {
           "type": "exercise",
           "id": "name-that-prayertime",
-          "title": "Name that prayertime.",
+          "title": "Name that prayertime",
           "blocks": [
             {
               "type": "art",
@@ -836,7 +836,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Tuma faalaɗaa",
+                  "prompt": "Tuma faalaɗaa.",
                   "answers": [""]
                 },
                 {
@@ -1047,7 +1047,7 @@
               ]
             }
           ],
-          "instructions": "Rewrite the following sentences using a plural pronoun and the associative infix <term>-id-</term> ; then translate."
+          "instructions": "Rewrite the following sentences using a plural pronoun and the associative infix <term>-id-</term>; then translate."
         },
         {
           "type": "exercise",
@@ -1059,7 +1059,7 @@
               "items": [
                 {
                   "prompt": "Let me in!",
-                  "answers": ["Accu mi naata!."]
+                  "answers": ["Accu mi naata!"]
                 },
                 {
                   "prompt": "She won’t let him go.",

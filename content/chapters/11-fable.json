@@ -33,7 +33,7 @@
             "<b><r>kural</r></b> (pl. <b><r>kure</r></b>) bullet",
             "<b><r>ɓantugol</r></b> raise",
             "<b><r>haynagol</r></b> see from a distance",
-            "<b><r>falagol</r></b> carry on sholder",
+            "<b><r>falagol</r></b> carry on shoulder",
             "<b><r>finkaari</r></b> rifle",
             "<b><r>nafa</r></b> benefit, advantage"
           ]
@@ -73,7 +73,7 @@
             },
             {
               "type": "p",
-              "text": "Sikkugol means “to think” or “to believe.”"
+              "text": "<b>Sikkugol</b> means “to think” or “to believe.”"
             },
             {
               "type": "phrase",
@@ -160,7 +160,7 @@
         },
         {
           "type": "p",
-          "text": "<term>Hari</term> can be used with other verbs forms to indicate that the action takes place prior to a subsequent event, or has been superseded by a later event, or has no connection to the present."
+          "text": "<term>Hari</term> can be used with other verb forms to indicate that the action takes place prior to a subsequent event, or has been superseded by a later event, or has no connection to the present."
         },
         {
           "type": "examples",
@@ -540,7 +540,7 @@
                 "kind": "pular"
               },
               {
-                "text": "<b><i>Who</i></b> <i>is it’s owner?</i>",
+                "text": "<i>Who is</i> <b><i>its</i></b> <i>owner?</i>",
                 "kind": "pular",
                 "colspan": 2
               }
@@ -723,7 +723,7 @@
               ]
             }
           ],
-          "instructions": "Write the correct aliative pronoun (<b>oya</b>, etc.) before each word. If you’re really into it, give a simple Pular sentence for each word and give its meaning.."
+          "instructions": "Write the correct aliative pronoun (<b>oya</b>, etc.) before each word. If you’re really into it, give a simple Pular sentence for each word and give its meaning."
         },
         {
           "type": "exercise",
@@ -776,8 +776,8 @@
         },
         {
           "type": "exercise",
-          "id": "passive-sentences",
-          "title": "Passive sentences",
+          "id": "past-sentences",
+          "title": "Past sentences",
           "blocks": [
             {
               "type": "grid",
@@ -794,7 +794,7 @@
                   ["O sikkaa si o yahay.", "O sikkaano si o yahay."],
                   [
                     "<caps>He’s not sure he’ll go.</caps>",
-                    "<caps>He’s wasn’t sure he would go.</caps>"
+                    "<caps>He wasn’t sure he would go.</caps>"
                   ]
                 ],
                 [
@@ -840,7 +840,7 @@
               ]
             }
           ],
-          "instructions": "Remove the following sentence to the past using either <b>hari</b> or the <b>-no-</b> marker. Give the English for both sentences.."
+          "instructions": "Move the following sentences to the past using either <b>hari</b> or the <b>-no-</b> marker. Give the English for both sentences."
         }
       ]
     }

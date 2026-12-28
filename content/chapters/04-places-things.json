@@ -556,24 +556,6 @@
             ],
             [
               {
-                "text": "bareeru <n>ndun</n>",
-                "kind": "word"
-              },
-              {
-                "text": "bareeji <n>ɗin</n>",
-                "kind": "word"
-              },
-              {
-                "text": "bare <n>on</n>",
-                "kind": "word"
-              },
-              {
-                "text": "dog",
-                "kind": "english"
-              }
-            ],
-            [
-              {
                 "text": "saabiwal <n>ngal</n>",
                 "kind": "word"
               },
@@ -1045,7 +1027,7 @@
             {
               "type": "proverb",
               "pular": "Leggal, ko waalii ka ndiyan woo, wontataa noora.",
-              "english": "No mater how long it sits in the water, a log doesn’t turn into a crocodile."
+              "english": "No matter how long it sits in the water, a log doesn’t turn into a crocodile."
             }
           ]
         },
@@ -1354,7 +1336,7 @@
                   ]
                 },
                 {
-                  "prompt": "Mbeeawa mban no ka ngesa",
+                  "prompt": "Mbeeawa mban no ka ngesa.",
                   "answers": ["", ""]
                 },
                 {
@@ -1480,7 +1462,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "‘How do you say “go away” in Pular?",
+                  "prompt": "How do you say “go away” in Pular?",
                   "answers": [""]
                 },
                 {

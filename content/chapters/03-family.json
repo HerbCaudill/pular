@@ -85,7 +85,7 @@
           "type": "heading",
           "level": 3,
           "id": "family-members",
-          "text": "Family Members"
+          "text": "Family members"
         },
         {
           "type": "vocab",
@@ -112,7 +112,7 @@
             ["baabagooto", "half sibling<br/>(same father, different mothers)"],
             ["siinaa", "co-wife"],
             ["taanira", "grandchild"],
-            ["mawɓe", "parents, older relatives<br/>(literally,. old ones)"],
+            ["mawɓe", "parents, older relatives<br/>(literally, old ones)"],
             ["biɗɗo", "child (son, daughter, nephew, etc.)"],
             ["goreejo", "age-mate"],
             ["ɓeynguure <n>nden</n>", "nuclear family (wives &amp; children)"],
@@ -1266,7 +1266,7 @@
               ]
             }
           ],
-          "instructions": "Use the vocabulary on page <page to=\"family/family-members\"/> to fill in the blanks.."
+          "instructions": "Use the vocabulary on page <page to=\"family/family-members\"/> to fill in the blanks."
         },
         {
           "type": "exercise",
@@ -1352,7 +1352,7 @@
               ]
             }
           ],
-          "instructions": "Write the following numbers in ciphers.."
+          "instructions": "Write the following numbers in ciphers."
         },
         {
           "type": "exercise",
@@ -1435,7 +1435,7 @@
                 "Mamudu ko soro Alfa e Sellu.",
                 "Kajatu e Baata ko miñiraaɓe Jan.",
                 "Samba ko baaba Sori.",
-                "Alfa e Idrissa ko baabagotooɓe",
+                "Alfa e Idrissa ko baabagotooɓe.",
                 "Idrissa ko taanira Assiatu.",
                 "Sori ko denɗan Sellu.",
                 "Añaa e Bataa ko siinaaɓe.",
@@ -1511,7 +1511,7 @@
       "head": "Vocabulary",
       "items": [
         {
-          "text": "Family Members",
+          "text": "Family members",
           "to": "family-members"
         },
         {

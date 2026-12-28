@@ -74,7 +74,7 @@
             {
               "type": "proverb",
               "pular": "Unidooɓe ɗiɗo wata suuɗondir ley nolki.",
-              "english": "Two women pounding at the same pestle shouldn’t try to hide their armpits frm each other."
+              "english": "Two women pounding at the same pestle shouldn’t try to hide their armpits from each other."
             }
           ]
         },
@@ -557,7 +557,7 @@
             },
             {
               "type": "p",
-              "text": "The English word “can” (as in “I can”) and the verb “to be able to” is translated in Pular by the verb <b>waawugol</b>."
+              "text": "The English word “can” (as in “I can”) and the verb “to be able to” are translated in Pular by the verb <b>waawugol</b>."
             },
             {
               "type": "phrase",
@@ -638,7 +638,7 @@
           "columns": ["pular", "english", "english"],
           "rows": [
             ["<b>Himo</b> yah<b>i</b> ka saare.", "He <b>is gone</b> to town.", "(stative)"],
-            ["<b>O</b> yah<b>i</b> ka saare", "He <b>went</b> to town.", "(narrative)"],
+            ["<b>O</b> yah<b>i</b> ka saare.", "He <b>went</b> to town.", "(narrative)"],
             ["<b>O</b> yah<b>ii</b> ka saare.", "He <b>did go</b> to town.", "(asserted)"],
             ["<b>O</b> yah<b>aali</b> ka saare.", "He <b>didn’t go</b> to town.", "(negative)"],
             ["Ko ka saare <b>o</b> yah<b>i</b>.", "It’s to town that he <b>went</b>.", "(focused)"]
@@ -1562,7 +1562,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "The Fulɓe, like most people, like to be visited when they are sick. It is nice to bring food or other gifts. In case of an extended illness involving an hospital stay and/or the purchase of medicine, a gift of money is appropriate."
+                  "text": "The Fulɓe, like most people, like to be visited when they are sick. It is nice to bring food or other gifts. In case of an extended illness involving a hospital stay and/or the purchase of medicine, a gift of money is appropriate."
                 }
               ]
             },
@@ -1623,7 +1623,7 @@
               ]
             }
           ],
-          "instructions": "Give a reasonable response to teach of the following questions."
+          "instructions": "Give a reasonable response to each of the following questions."
         },
         {
           "type": "exercise",
@@ -1641,7 +1641,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?”(<b>No ɓuuti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
+                  "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?” (<b>No ɓuuti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
                 },
                 {
                   "type": "p",
@@ -1947,8 +1947,8 @@
         },
         {
           "type": "exercise",
-          "id": "boring-grammar-drill-part-3",
-          "title": "Boring grammar drill, part 3",
+          "id": "boring-grammar-drill-part-three",
+          "title": "Boring grammar drill, part three",
           "blocks": [
             {
               "type": "items",
@@ -2052,7 +2052,7 @@
               ]
             }
           ],
-          "instructions": "Write a sentence or two describing each of the following individuals.."
+          "instructions": "Write a sentence or two describing each of the following individuals."
         },
         {
           "type": "exercise",
@@ -2067,11 +2067,11 @@
                   "answers": []
                 },
                 {
-                  "prompt": "Amadu no dolni; Ali <blank w=\"18\"/>",
+                  "prompt": "Amadu no dolni; Ali <blank w=\"18\"/>.",
                   "answers": []
                 },
                 {
-                  "prompt": "Umar no sembi; goreejo makko on <blank w=\"18\"/>",
+                  "prompt": "Umar no sembi; goreejo makko on <blank w=\"18\"/>.",
                   "answers": []
                 },
                 {

@@ -945,7 +945,7 @@
         },
         {
           "type": "p",
-          "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>mg</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
+          "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>ng</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
         },
         {
           "type": "p",
@@ -961,7 +961,7 @@
         },
         {
           "type": "p",
-          "text": "We suggest here a somewhat unorthodox handwritten form of the harmonized alphabet, which we find easier to write and highlights the differences between “regular” and “funky” consonants."
+          "text": "We suggest here a somewhat unorthodox handwritten form of the harmonized alphabet, which we find easier to write and which highlights the differences between “regular” and “funky” consonants."
         },
         {
           "type": "p",
@@ -1115,7 +1115,7 @@
               ]
             }
           ],
-          "instructions": "Have someone pronounce the following sets of words; notice the stressed/non-stressed consonants (b/bb, etc.) long/short vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
+          "instructions": "Have someone pronounce the following sets of words; notice the stressed/non-stressed consonants (b/bb, etc.), long/short vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
         },
         {
           "type": "exercise",
@@ -1337,6 +1337,6 @@
     "Said upon arriving at s/o’s home or place of work.",
     "Have a native speaker say <b>o’o</b> (no) and then <b>oo-o</b> (goodbye) to see the difference in intonation.",
     "Northern Fuuta Jallon; Senegal.",
-    "The palatal <b>ñ</b> is usually written <b>ɲ</b>; this is the glyph adopted by the Bamako conference. We have chosen to go against convention here for three reasons: ❶ because American learners are more likely to be familiar with the <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ɲ</b> mixed up with <b>ŋ</b> ."
+    "The palatal <b>ñ</b> is usually written <b>ɲ</b>; this is the glyph adopted by the Bamako conference. We have chosen to go against convention here for three reasons: ❶ because American learners are more likely to be familiar with the <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ɲ</b> mixed up with <b>ŋ</b>."
   ]
 }

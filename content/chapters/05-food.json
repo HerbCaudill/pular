@@ -91,7 +91,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "For many of the these food items, we give the generic form, which takes the <b>on</b> class (<b>tiga on</b>); these words often have separate singular (<b>tigaare nden</b>) and plural (<b>tigaaje ɗen</b>) forms. See page <page to=\"places-things/generic-noun-forms\"/> for more details."
+              "text": "For many of these food items, we give the generic form, which takes the <b>on</b> class (<b>tiga on</b>); these words often have separate singular (<b>tigaare nden</b>) and plural (<b>tigaaje ɗen</b>) forms. See page <page to=\"places-things/generic-noun-forms\"/> for more details."
             }
           ]
         },
@@ -199,8 +199,8 @@
             ["pileeti <n>on</n>", "plate"],
             ["kuyer <n>on</n>", "spoon"],
             ["furseeti <n>on</n>", "fork"],
-            ["laɓi kin", "knife"],
-            ["taasi on", "cup"],
+            ["laɓi <n>kin</n>", "knife"],
+            ["taasi <n>on</n>", "cup"],
             ["hurgo <n>ngon</n>", "latrine"],
             ["kuri <n>on</n>", "kitchen hut"],
             ["tande <n>on</n>", "gravel yard"],
@@ -398,7 +398,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["Hiɓe yiiɗi maafe tiga.", "They <b>like</b> peanut sauce."],
+            ["Hiɓe yiiɗ<b>i</b> maafe tiga.", "They <b>like</b> peanut sauce."],
             ["Baafal ngal no uddit<b>ii</b>.", "The door is <b>open</b>."],
             ["Hiɗa faal<b>aa</b> ñaamugol?", "Do you <b>want</b> to eat?"]
           ]
@@ -412,7 +412,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Mi and<b>aa</b> Bubakar.", "I <b>don’t know</b> Bubakar."],
-            ["Baafal ngal omb<b>aaki</b>", "The door <b>is not shut</b>."],
+            ["Baafal ngal omb<b>aaki</b>.", "The door <b>is not shut</b>."],
             ["O faal<b>aaka</b> teew.", "He <b>doesn’t want</b> meat."]
           ]
         },
@@ -662,7 +662,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Himo</b> waawi Pular", "<b>He</b> can speak Pular."],
+            ["<b>Himo</b> waawi Pular.", "<b>He</b> can speak Pular."],
             ["<b>Bubakar no</b> waawi Pular.", "<b>Bubakar</b> can speak Pular."],
             ["<b>Miɗo</b> weelaa.", "<b>I</b> am hungry."],
             ["<b>Portojo on no</b> weelaa.", "<b>The Porto</b> is hungry."]
@@ -719,7 +719,7 @@
           "rows": [
             [
               "Ko <b>hombo</b> yahi ka maakiti hande?",
-              "Ko <b>min</b> yahi ka maakiti hande.<br/>It is <b>I</b> who went to the market today"
+              "Ko <b>min</b> yahi ka maakiti hande.<br/>It is <b>I</b> who went to the market today."
             ],
             [
               "Ko <b>honto</b> yahuɗa hande?",
@@ -746,7 +746,7 @@
             },
             {
               "type": "p",
-              "text": "Some Portos choose to fast for one or several days, as a gesture of solidarity. If you’re not fasting, be as discrete as possible about eating or drinking during the day. If you can’t help eating in front of others, here are a few responses to the inevitable <b>Enee, Porto, a hoorataa?</b> (“Hey, Porto, aren’t you fasting?”):"
+              "text": "Some Portos choose to fast for one or several days, as a gesture of solidarity. If you’re not fasting, be as discreet as possible about eating or drinking during the day. If you can’t help eating in front of others, here are a few responses to the inevitable <b>Enee, Porto, a hoorataa?</b> (“Hey, Porto, aren’t you fasting?”):"
             },
             {
               "type": "phrase",
@@ -1537,7 +1537,7 @@
             },
             {
               "type": "p",
-              "text": "The construction <b>yo</b> + imperative is called the <i>desiderative</i> and has no direct equivalent in English. It extends the imperative so that it can be used with any person (me, you, them, us, him, etc.)"
+              "text": "The construction <b>yo</b> + imperative is called the <i>desiderative</i> and has no direct equivalent in English. It extends the imperative so that it can be used with any person (me, you, them, us, him, etc.)."
             },
             {
               "type": "p",

@@ -144,7 +144,7 @@
           "rows": [
             ["buruure <n>nden</n>", "bush"],
             ["fulawa <n>on</n>", "countryside"],
-            ["traawo <n>on</n>", "public road (from “travaux publiques”)"],
+            ["traawo <n>on</n>", "public road (from “travaux publics”)"],
             ["laawol <n>ngol</n>", "road, path"],
             ["ɗatal <n>ngal</n>", "path"],
             ["hoɗo <n>ngon</n>", "village"],
@@ -264,7 +264,7 @@
             ["Mi yobay pilaasi ɗiɗi.", "I’ll pay for two seats."],
             ["Oto on heewi?", "Is the car full?"],
             ["On siwaa yahude?", "Will it be a while before you leave?"],
-            ["Ko kilyanɓe njelo manki?", "How many more pasengers do you need?"],
+            ["Ko kilyanɓe njelo manki?", "How many more passengers do you need?"],
             ["En yahay kisan?", "Will we leave immediately?"],
             ["Mi hoolaaki ɗun.", "Yeah, right."],
             ["Paasi on ko jelu?", "How much is the fare?"],
@@ -554,7 +554,7 @@
           "rows": [
             ["<b>moƴƴa</b>", "well", "<b>Oo ɗoo defay moƴƴa.</b>", "He cooks well."],
             ["<b>tinna</b>", "quickly", "<b>Yahu tinna!</b>", "Go quickly!"],
-            ["<b>kisan</b>", "immediately", "<b>O yalti kisan</b>", "He left immediately."],
+            ["<b>kisan</b>", "immediately", "<b>O yalti kisan.</b>", "He left immediately."],
             [
               "<b>karahan</b>",
               "with difficulty",
@@ -819,7 +819,7 @@
               ]
             }
           ],
-          "instructions": "Write a comparative sentence using <b>burugol</b> or <b>fotugol</b> with each of the following set of words, then translate."
+          "instructions": "Write a comparative sentence using <b>burugol</b> or <b>fotugol</b> with each of the following sets of words, then translate."
         },
         {
           "type": "exercise",
@@ -911,7 +911,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "<b>Suusugol</b> means the opposite of “to be afraid,” and so could be translated “to dare” or “to be brave with regards to.”"
+                  "text": "<b>Suusugol</b> means the opposite of “to be afraid,” and so could be translated “to dare” or “to be brave with regard to.”"
                 },
                 {
                   "type": "phrase",
@@ -1165,7 +1165,7 @@
               "items": [
                 {
                   "prompt": "There are too many people at the well.",
-                  "answers": ["Yimɓe no ɗuuɗi ka woynɗu"]
+                  "answers": ["Yimɓe no ɗuuɗi ka woynɗu."]
                 },
                 {
                   "prompt": "You have a lot of work.",
@@ -1196,7 +1196,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandugol</b>; the gift is <b>fandaare nden</b>)"
+                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandugol</b>; the gift is <b>fandaare nden</b>)."
                 },
                 {
                   "type": "phrase",
@@ -1372,7 +1372,7 @@
                 {
                   "type": "proverb",
                   "pular": "Wayno waynito ko daɓɓere fannda.",
-                  "english": "Two many goodbyes mean you’re waiting for a gift."
+                  "english": "Too many goodbyes mean you’re waiting for a gift."
                 }
               ]
             }

@@ -105,7 +105,7 @@
             "<b><r>ɗowtugol</r></b> guide",
             "<b><r>fellugol loowande</r></b> fire off a shot",
             "<b><r>jiwo</r></b> virgin",
-            "<b><r>hersingol</r></b> embarass, shame",
+            "<b><r>hersingol</r></b> embarrass, shame",
             "<b><r>kaŋŋe</r></b> gold"
           ]
         },
@@ -353,7 +353,7 @@
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
             ["feeñugol", "to appear", "feññ<b>in</b>gol", "to announce"],
-            ["teddugol", "to be happy", "tedd<b>in</b>gol", "to accord respect"],
+            ["teddugol", "to be heavy", "tedd<b>in</b>gol", "to accord respect"],
             ["feewugol", "to be straight", "few<b>n</b>ugol", "to bring up correctly"]
           ]
         },
@@ -373,7 +373,7 @@
         },
         {
           "type": "p",
-          "text": "In can also create a stative verb from an active one."
+          "text": "It can also create a stative verb from an active one."
         },
         {
           "type": "examples",
@@ -417,7 +417,7 @@
                 "kind": "head"
               },
               {
-                "text": "<n>Perfect</n>",
+                "text": "<n>Perfective</n>",
                 "kind": "head"
               },
               {
@@ -515,7 +515,7 @@
         },
         {
           "type": "p",
-          "text": "And the class marker, or course, depends on the noun in question:"
+          "text": "And the class marker, of course, depends on the noun in question:"
         },
         {
           "type": "examples",
@@ -785,7 +785,7 @@
         },
         {
           "type": "p",
-          "text": "No problem, right? This is what they mean when they say “<i>Le Pular est très riche.</i>” Maybe after you’ve spent ten years or so in the Fuuta you’ll have them all figured out. If you’re interested there’s en exhaustive table, with all forms for several common adjectives, on page <page to=\"reference-tables/table-6-some-common-irregular-adjectives\"/>."
+          "text": "No problem, right? This is what they mean when they say “<i>Le Pular est très riche.</i>” Maybe after you’ve spent ten years or so in the Fuuta you’ll have them all figured out. If you’re interested there’s an exhaustive table, with all forms for several common adjectives, on page <page to=\"reference-tables/table-6-some-common-irregular-adjectives\"/>."
         },
         {
           "type": "heading",
@@ -905,7 +905,7 @@
             },
             {
               "type": "p",
-              "text": "The word <b>gooto</b> means ”one.” It is an <i>adjective</i>."
+              "text": "The word <b>gooto</b> means “one.” It is an <i>adjective</i>."
             },
             {
               "type": "phrase",
@@ -947,7 +947,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Bareeru <b>humaandu</b> nagataa waandu.", "A tied-up dog catches no monkeys."],
-            ["Wata a ñaamu teew <b>ngu</b> defaaka.", "Don’t eat meat that hasn’t been cooked"],
+            ["Wata a ñaamu teew <b>ngu</b> defaaka.", "Don’t eat meat that hasn’t been cooked."],
             ["Wata gerto yaw <b>ko</b> hocata.", "A chicken shouldn’t sneer at what it gathers."],
             ["Mi andaa <b>ka</b> ɓe woni.", "I don’t know where they are."],
             ["Neeɓii <b>ka</b> mi fini.", "It’s been a while since I woke up."]
@@ -1115,7 +1115,7 @@
                 ["", "nagge hirseteenge jango ngen", "the huts with thatch roofs"],
                 ["", "ndiyan wonnɗan ka woyndu ɗan", "the kid who stole my money"],
                 ["", "ñiiri wonnɗi ka nder fayande ɗin", "the people who are going to Dalaba"],
-                ["", "payane waɗorɗe naseele ɗen", "the pots filled with medecine"],
+                ["", "payane waɗorɗe naseele ɗen", "the pots filled with medicine"],
                 ["", "paykoy yahaynookoy ka saare koy", "the rice in the pot"],
                 ["", "paykun piyaakun ka lekkol kun", "the road to Labe"],
                 ["", "suka wujjuɗo kaalisi an on", "the water in the well"],
@@ -1160,7 +1160,7 @@
                 ["", "debbo mo mi jaɓɓoytoono Conakry on", "the story I heard on the radio"],
                 ["", "deftere nde hoolunoɗammi nden", "the student that didn’t get up"],
                 ["", "deftere nde mi jonnuma nden", "the water you washed the house with"],
-                ["", "dontonal ngal hirsaaka ngal", "The woman I was to meet in Conakry"],
+                ["", "dontonal ngal hirsaaka ngal", "the woman I was to meet in Conakry"],
                 ["", "goreeɓe an ɓe mi wonduno ka lycée ɓen", "the book you showed me"],
                 ["", "jiwo mo jonnunoomi deftere on", "the cow you brought us"],
                 ["", "kaalisi mo mi ñawlunoma on", "the friends I went to lycée with"],

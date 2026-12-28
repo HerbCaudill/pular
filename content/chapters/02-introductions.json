@@ -126,7 +126,7 @@
             },
             {
               "type": "p",
-              "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>)"
+              "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>)."
             }
           ]
         },
@@ -141,8 +141,8 @@
           "columns": ["pular", "pular", "english"],
           "head": ["Singular", "Plural", ""],
           "rows": [
-            ["pullo", "fulɓe", "Peuhl"],
-            ["pullo-fuuta", "fulɓe-fuuta", "Guinean Peuhl"],
+            ["pullo", "fulɓe", "Peulh"],
+            ["pullo-fuuta", "fulɓe-fuuta", "Guinean Peulh"],
             ["maninkaajo", "maninkaaɓe", "Malinké"],
             ["sosoojo", "sosooɓe", "Soussou"],
             ["forestieejo", "forestieeɓe", "Forestier"],
@@ -494,7 +494,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>A</b> jaraama.", "Hello (familiar)"],
+            ["<b>A</b> jaraama.", "Hello. (familiar)"],
             ["<b>On</b> jaraama.", "Hello. (respectful)"],
             ["<b>On</b> jaraama.", "Hello. (to two or more people)"]
           ]
@@ -524,7 +524,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Female volunteers will likely deal with marriage proposals on a nearly daily basis. This is almost always done in a joking manner, and the best response is to not take things to seriously; play along with the joke. If someone really wants to propose, they will do it privately or through someone else."
+                  "text": "Female volunteers will likely deal with marriage proposals on a nearly daily basis. This is almost always done in a joking manner, and the best response is to not take things too seriously; play along with the joke. If someone really wants to propose, they will do it privately or through someone else."
                 },
                 {
                   "type": "p",

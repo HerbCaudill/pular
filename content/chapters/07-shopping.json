@@ -440,14 +440,14 @@
         },
         {
           "type": "p",
-          "text": "These are all <i>active</i> verb forms, as opposed to <i>stative</i>; so they always take the short pronoun (<term>mi</term>, <term>a</term>, <term>o</term>, etc.) and never the long pronoun (<term>miɗo</term>, <term>hiɗa</term>, <term>himo</term>, etc.) Some examples:"
+          "text": "These are all <i>active</i> verb forms, as opposed to <i>stative</i>; so they always take the short pronoun (<term>mi</term>, <term>a</term>, <term>o</term>, etc.) and never the long pronoun (<term>miɗo</term>, <term>hiɗa</term>, <term>himo</term>, etc.). Some examples:"
         },
         {
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
             [
-              "O sood<b>ii</b> bireedi.<br/>O sood<b>ay</b> bireedi",
+              "O sood<b>ii</b> bireedi.<br/>O sood<b>ay</b> bireedi.",
               "He did buy bread.<br/>He will buy bread."
             ],
             [
@@ -494,13 +494,13 @@
               "<b>stative</b>",
               "{",
               "Himo and<b>i</b>.<br/>O and<b>aa</b>.",
-              "He knows<br/>He doesn’t know."
+              "He knows.<br/>He doesn’t know."
             ],
             [
               "<b>past (active)</b>",
               "{",
               "O yah<b>ii</b>.<br/>O yah<b>aali</b>.",
-              "He went<br/>He didn’t go."
+              "He went.<br/>He didn’t go."
             ]
           ]
         },
@@ -686,7 +686,7 @@
         {
           "type": "list",
           "items": [
-            "It goes before the noun, instead of after, as the article does",
+            "It goes before the noun, instead of after, as the article does.",
             "If the article ends in <term>n</term> (<term>nden</term>, <term>kin</term>) drop the <term>n</term> and double the vowel (<term>ndee</term>, <term>kii</term>).",
             "If the article doesn’t end in <term>n</term> (<term>ngal</term>, <term>koy</term>) then the demonstrative is identical (<term>ngal</term>, <term>koy</term>)."
           ]
@@ -1349,7 +1349,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "Take into account what your time and energy is worth to you. Is it really worth a half hour of arguing to get from 11,000F to 10,500F?"
+                  "text": "Take into account what your time and energy are worth to you. Is it really worth a half hour of arguing to get from 11,000F to 10,500F?"
                 },
                 {
                   "type": "p",
@@ -1519,7 +1519,7 @@
                     "items already grouped into little piles",
                     "most items in a store (mayonnaise, sardines, Coca-Cola)",
                     "cooked food",
-                    "Other items that have generally agreed-upon prices (rice, salt, sugar, powdered milk, meat, bread, etc.)"
+                    "other items that have generally agreed-upon prices (rice, salt, sugar, powdered milk, meat, bread, etc.)"
                   ]
                 },
                 {

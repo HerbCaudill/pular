@@ -984,7 +984,7 @@
                 "shade": true
               },
               {
-                "text": "<b>o</b> yahat<b>aa</b><br/><i>she won’t go</i>",
+                "text": "<b>o</b> yah<b>ataa</b><br/><i>she won’t go</i>",
                 "kind": "example",
                 "shade": true
               },
@@ -1521,12 +1521,12 @@
                 "shade": true
               },
               {
-                "text": "ko hombo ɗaan<b>II</b>?<br/><i>who is asleep?</i>",
+                "text": "ko hombo ɗaan<b>ii</b>?<br/><i>who is asleep?</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "ko hombo weel<b>aa</b>/<br/><i>who is hungry?</i>",
+                "text": "ko hombo weel<b>aa</b>?<br/><i>who is hungry?</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -1771,7 +1771,7 @@
                 "shade": true
               },
               {
-                "text": "himo weel<b>anoo</b><br/><i>he had become hungry</i>",
+                "text": "himo weel<b>anoo</b><br/><i>he was hungry</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -1880,7 +1880,7 @@
           "type": "heading",
           "level": 3,
           "id": "table-3-personal-pronouns",
-          "text": "Table 3. Personal Pronouns"
+          "text": "Table 3. Personal pronouns"
         },
         {
           "type": "table",
@@ -2923,7 +2923,7 @@
                 "shade": true
               },
               {
-                "text": "medecine",
+                "text": "medicine",
                 "kind": "thin",
                 "shade": true
               }
