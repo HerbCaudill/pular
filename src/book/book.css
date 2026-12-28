@@ -3,7 +3,8 @@
 
   Each weight has one job, as in the printed book. index.css loads a font file for each.
     900 (font-black)      chapter numbers
-    800 (font-extrabold)  headings and the first words of black captions, in the normal-width sans
+    800 (font-extrabold)  headings, the first words of black captions and “Includes” on the cover, in the
+                          normal-width sans
     700 (font-bold)       Pular words and phrases, and small labels
     400                   text to read at length
     300 (font-light)      translations and hints beside Pular, and the text of margin notes, in the

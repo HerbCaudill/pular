@@ -22,10 +22,15 @@
 }
 
 /// What the book holds: one centered run of text with a little drawing before each thing. The
-/// drawings share one scale; src/book/CoverIncludes.tsx has the same.
+/// drawings share one scale; src/book/CoverIncludes.tsx has the same. Bold is the headings' sans, not
+/// the condensed one of running text.
 #let cover-includes(book) = {
-  set text(size: 12.5pt)
-  set par(leading: 1em)
+  let words(nodes) = for node in nodes {
+    if type(node) != str and node.tag == "b" {
+      text(font: sans, weight: 800, size: beside-serif, inline(node.children, voice: "sans"))
+    } else { inline((node,)) }
+  }
+  set par(leading: .4em)
   let items = book.cover.includes.map(item => box({
     if "icon" in item {
       let name = "icon-" + item.icon
@@ -33,20 +38,25 @@
       box(height: height, baseline: height / 2 - .3em, image(art-path(name), height: height))
       h(.35em)
     }
-    inline(item.text)
+    words(item.text)
   }))
-  items.join([ #h(.9em) ])
+  items.join([ #h(.5em) ])
 }
 
 #let front-matter(book, size, running-foot) = {
+  // the words keep the proportions to the picture that they have in the 2001 cover, as in src/book/Cover.tsx
+  let picture-width = size.width * .94
   page(margin: 0pt, footer: none, {
     set align(center)
     v(size.height * .035)
-    image(art-path("cover"), width: 94%)
+    image(art-path("cover"), width: picture-width)
     v(1fr)
-    text(font: sans, weight: 700, size: 19pt, upper(inline(book.cover.subtitle)))
+    text(font: sans, weight: 800, size: picture-width * .037, tracking: .025em, upper(inline(book.cover.subtitle)))
     v(12pt, weak: true)
-    block(width: 82%, cover-includes(book))
+    block(width: 72%, {
+      set text(size: picture-width * .027)
+      cover-includes(book)
+    })
     v(size.height * .06)
   })
   page(footer: none, align(bottom, {

@@ -1,7 +1,5 @@
 import { IconDownload } from "@tabler/icons-react"
-import cover from "../../content/cover.json"
-import { CoverIncludes } from "@/book/CoverIncludes"
-import { Drawing } from "@/book/Drawing"
+import { Cover } from "@/book/Cover"
 import { InlineText } from "@/book/InlineText"
 import { OverviewTable } from "@/book/OverviewTable"
 import { pdfs } from "@/content/pdfs"
@@ -18,13 +16,7 @@ export function HomePage(
         <h1 lang="ff" className="sr-only">
           Miɗo waawi Pular!
         </h1>
-        <div aria-hidden>
-          <Drawing name="cover" />
-        </div>
-        <p className="mt-6 text-center text-lg font-bold tracking-wide text-balance uppercase">
-          <InlineText source={cover.subtitle} />
-        </p>
-        <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />
+        <Cover />
         <nav aria-label="Contents" className="mt-14">
           <h2 id="overview" className="mb-4 font-serif text-4xl">
             Overview
