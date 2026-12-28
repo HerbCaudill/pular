@@ -61,6 +61,9 @@ test("shows a footnote beside its marker, without moving the page", async ({ pag
   await page.goto("/greetings")
   const marker = page.getByRole("button", { name: "Footnote 5" })
   const note = page.getByRole("dialog", { name: "Footnote 5" })
+  await marker.waitFor()
+  // The text moves as its fonts arrive, and the page scrolls to keep its place.
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
   await marker.evaluate(element => element.scrollIntoView({ block: "center" }))
   /** How far down the page is. */
   const scrolled = () => page.getByRole("main").evaluate(element => element.scrollTop)
