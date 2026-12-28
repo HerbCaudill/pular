@@ -35,7 +35,7 @@ export function Drawing(
     <div
       ref={box}
       data-drawing={name}
-      className={cn("font-sans [&>svg]:block [&>svg]:size-full", className)}
+      className={cn("font-sans font-normal [&>svg]:block [&>svg]:size-full", className)}
       style={{ aspectRatio: `${width} / ${height}` }}
       dangerouslySetInnerHTML={{ __html: (drawing.name === name && drawing.svg) || "" }}
     />

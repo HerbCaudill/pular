@@ -19,7 +19,7 @@ export function MarginNote(
           <InlineText source={note.title} />
         </p>
       )}
-      <p className="font-condensed mb-3 flex items-center gap-2.5 text-2xl leading-tight font-light">
+      <p className="mb-3 flex items-center gap-2.5 font-sans text-xs leading-tight font-extrabold tracking-wider uppercase">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
         <span className="max-w-[9em]">{label}</span>
       </p>
@@ -28,7 +28,11 @@ export function MarginNote(
         switch (block.type) {
           case "heading":
             return (
-              <h4 key={index} id={address(block.id)} className="book-ruled mt-4 mb-2 text-sm">
+              <h4
+                key={index}
+                id={address(block.id)}
+                className="book-ruled mt-4 mb-2 text-base tracking-wide uppercase"
+              >
                 <InlineText source={block.text} />
               </h4>
             )
@@ -41,7 +45,7 @@ export function MarginNote(
           case "proverb":
             return (
               <div key={index} id={id} className="my-4">
-                <p lang="ff" className="font-hand text-3xl leading-[0.95]">
+                <p lang="ff" className="font-hand text-3xl leading-[0.95] font-normal">
                   <InlineText source={block.pular} />
                 </p>
                 <p className="mt-3 font-bold">
@@ -74,7 +78,7 @@ export function MarginNote(
             return (
               <p
                 key={index}
-                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-extrabold"
+                className="bg-foreground text-background mt-3 mb-2 px-2 py-0.5 font-sans text-xs font-extrabold uppercase"
               >
                 <InlineText source={block.text} />
               </p>
