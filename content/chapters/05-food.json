@@ -12,7 +12,7 @@
           "parts": [
             {
               "pular": "Ka Bappa Abdul",
-              "english": "At Uncle Abdul’s Place"
+              "english": "At Uncle Abdul’s place"
             }
           ]
         },
@@ -29,7 +29,7 @@
           "parts": [
             {
               "pular": "Ka Otel",
-              "english": "At the Restaurant"
+              "english": "At the restaurant"
             }
           ]
         },
@@ -794,7 +794,7 @@
                 "colspan": 2
               },
               {
-                "text": "<caps>Example</caps> (<b>yahugol</b>)",
+                "text": "Example (<b>yahugol</b>)",
                 "kind": "pular",
                 "colspan": 3
               }
@@ -2120,7 +2120,7 @@
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "yo – wata",
@@ -2129,7 +2129,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Fasting and Ramadan",

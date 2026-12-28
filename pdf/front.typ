@@ -60,7 +60,7 @@
 
 /// Two tables that show the whole book at a glance.
 #let overview(book, size, running-foot) = {
-  let foot = running-foot(text(font: sans, weight: 700, size: 7.6pt)[OVERVIEW], numbering: "i")
+  let foot = running-foot(text(font: sans, weight: 700, size: 7.6pt)[Overview], numbering: "i")
   set page(background: none, footer: foot)
   pagebreak(weak: true)
   let chapters = book.chapters.filter(chapter => "number" in chapter)
@@ -75,8 +75,7 @@
   }
   let side(body, count) = table.cell(rowspan: count, align: center + horizon, rotate(-90deg, reflow: true, text(
     size: 8pt,
-    tracking: .5em,
-    upper(body),
+    body,
   )))
   let rows(cells) = {
     let result = ()

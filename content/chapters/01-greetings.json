@@ -987,7 +987,7 @@
             },
             {
               "type": "art-title",
-              "text": "WRONG"
+              "text": "Wrong"
             },
             {
               "type": "art",
@@ -995,7 +995,7 @@
             },
             {
               "type": "art-title",
-              "text": "RIGHT"
+              "text": "Right"
             },
             {
               "type": "art",
@@ -1168,7 +1168,7 @@
               "blocks": [
                 {
                   "type": "heading",
-                  "text": "The Will of God",
+                  "text": "The will of God",
                   "id": "the-will-of-god"
                 },
                 {
@@ -1303,7 +1303,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Respect",
@@ -1322,7 +1322,7 @@
           "to": "greetings-during-prayertime"
         },
         {
-          "text": "The Will of God",
+          "text": "The will of God",
           "to": "the-will-of-god"
         },
         {

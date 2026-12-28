@@ -72,7 +72,7 @@
   let label = if "number" in chapter {
     running-label(chapter)
   } else {
-    text(font: sans, weight: 700, size: 7.6pt, upper(inline(chapter.topic)))
+    text(font: sans, weight: 700, size: 7.6pt, inline(chapter.topic))
   }
   pagebreak(weak: true, to: "odd")
   set page(

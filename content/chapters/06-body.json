@@ -722,7 +722,7 @@
                 "colspan": 2
               },
               {
-                "text": "<caps>Example</caps> (<b>yahugol</b>)",
+                "text": "Example (<b>yahugol</b>)",
                 "kind": "pular",
                 "colspan": 3
               }
@@ -2172,7 +2172,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Visiting the sick",
@@ -2189,7 +2189,7 @@
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "waawugol",

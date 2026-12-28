@@ -153,7 +153,7 @@
           "type": "heading",
           "level": 3,
           "id": "numbers-up-to-99",
-          "text": "Numbers (Up to 99)"
+          "text": "Numbers (up to 99)"
         },
         {
           "type": "p",
@@ -703,15 +703,15 @@
                 "kind": "head"
               },
               {
-                "text": "<caps><n>Subject</n></caps>",
+                "text": "<n>Subject</n>",
                 "kind": "head"
               },
               {
-                "text": "<caps><n>Independent</n></caps>",
+                "text": "<n>Independent</n>",
                 "kind": "head"
               },
               {
-                "text": "<caps>Possessive</caps>",
+                "text": "Possessive",
                 "kind": "head",
                 "shade": true
               }
@@ -1519,7 +1519,7 @@
           "to": "phrasebook-introductions"
         },
         {
-          "text": "Numbers (Up to 99)",
+          "text": "Numbers (up to 99)",
           "to": "numbers-up-to-99"
         }
       ]
@@ -1534,7 +1534,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Family terminology",
@@ -1551,7 +1551,7 @@
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "woo",

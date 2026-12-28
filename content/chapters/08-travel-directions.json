@@ -2,7 +2,7 @@
   "id": "travel-directions",
   "kind": "competence",
   "number": 8,
-  "topic": "Travel & Directions",
+  "topic": "Travel & directions",
   "sections": [
     {
       "kind": "opening",
@@ -718,7 +718,7 @@
         {
           "type": "exercise",
           "id": "comparisons-part-1",
-          "title": "Comparisons, Part 1",
+          "title": "Comparisons, part 1",
           "blocks": [
             {
               "type": "items",
@@ -824,7 +824,7 @@
         {
           "type": "exercise",
           "id": "comparisons-part-2",
-          "title": "Comparisons, Part 2",
+          "title": "Comparisons, part 2",
           "blocks": [
             {
               "type": "items",
@@ -1486,7 +1486,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Gifts and village hospitality",
@@ -1503,7 +1503,7 @@
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "ɗuuɗugol",

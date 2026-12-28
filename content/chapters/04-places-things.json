@@ -2,7 +2,7 @@
   "id": "places-things",
   "kind": "competence",
   "number": 4,
-  "topic": "Places & Things",
+  "topic": "Places & things",
   "sections": [
     {
       "kind": "opening",
@@ -216,7 +216,7 @@
           "type": "heading",
           "level": 3,
           "id": "phrasebook-places-things",
-          "text": "Phrasebook: Places &amp; Things"
+          "text": "Phrasebook: Places &amp; things"
         },
         {
           "type": "phrases",
@@ -1612,7 +1612,7 @@
           "to": "prepositions"
         },
         {
-          "text": "Phrasebook: Places &amp; Things",
+          "text": "Phrasebook: Places &amp; things",
           "to": "phrasebook-places-things"
         },
         {

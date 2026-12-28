@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 
 test("reads on from one chapter into the next, through the whole book", async ({ page }) => {
   await page.goto("/introduction")
-  await expect(chapter(page, "Reference Tables")).toBeAttached()
+  await expect(chapter(page, "Reference tables")).toBeAttached()
   const visited: string[] = []
   for (const name of names) {
     // a screen at a time from the heading, as a reader's scrolling would arrive there
@@ -81,7 +81,7 @@ test("tells apart the notes of different chapters", async ({ page }) => {
 
 test("comes back to the chapter being read, not the one first opened", async ({ page }) => {
   await page.goto("/greetings")
-  await expect(chapter(page, "Reference Tables")).toBeAttached()
+  await expect(chapter(page, "Reference tables")).toBeAttached()
   await chapter(page, "Family").evaluate(element => {
     const main = element.closest("main")!
     main.scrollTop += element.getBoundingClientRect().top - main.getBoundingClientRect().top + 900
@@ -117,9 +117,9 @@ test.describe("beside the chapter list", () => {
       await page.mouse.wheel(0, 3000)
       await expect(current).toHaveText(/Body/, { timeout: 100 })
     }).toPass()
-    await list.getByRole("link", { name: /Oral History/ }).click()
-    await expect(chapter(page, "Oral History").getByRole("heading", { level: 1 })).toBeInViewport()
-    await expect(current).toHaveText(/Oral History/)
+    await list.getByRole("link", { name: /Oral history/ }).click()
+    await expect(chapter(page, "Oral history").getByRole("heading", { level: 1 })).toBeInViewport()
+    await expect(current).toHaveText(/Oral history/)
     await expect(current).toBeInViewport()
   })
 })
@@ -140,15 +140,15 @@ const names = [
   "Greetings",
   "Introductions",
   "Family",
-  "Places & Things",
+  "Places & things",
   "Food",
   "Body",
   "Shopping",
-  "Travel & Directions",
-  "Daily Activities",
+  "Travel & directions",
+  "Daily activities",
   "Ceremonies",
   "Fable",
-  "Useful Advice",
-  "Oral History",
-  "Reference Tables",
+  "Useful advice",
+  "Oral history",
+  "Reference tables",
 ]

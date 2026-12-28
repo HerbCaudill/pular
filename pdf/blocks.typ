@@ -40,7 +40,7 @@
   text(font: sans, stretch: 100%, weight: 700, size: size, body),
 )
 
-/// "Competence 5 [ FOOD ]"
+/// "Competence 5 [ Food ]"
 #let running-label(chapter, scale: 1) = {
   set text(font: sans, stretch: 100%, weight: 700, size: 7.6pt * scale)
   if chapter.kind == "text" [Text] else [Competence]
@@ -48,7 +48,7 @@
   text(size: 2em, style: if chapter.number == 1 { "normal" } else { "italic" }, str(chapter.number))
   h(.5em)
   [\[ ]
-  upper(inline(chapter.topic))
+  inline(chapter.topic)
   [ \]]
 }
 
@@ -118,7 +118,7 @@
       fill: white,
       size: 6.6pt,
       weight: 700,
-      upper(inline(item.text)),
+      inline(item.text),
     ))
   } else if kind == "art" { image(art-path(item.art), width: 100%) } else { panic("No margin style for " + kind) }
 }
@@ -186,7 +186,7 @@
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
       condensed(size: 8.6pt * scale, weight: if small { 700 } else { 500 }, body)
     } else if kind == "vert" {
-      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, tracking: .12em, upper(body)))
+      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, body))
     } else if kind in ("form", "strong", "word") { condensed(size: 9.2pt * scale, weight: 700, body) } else if (
       kind in ("thin", "english")
     ) { condensed(size: 9pt * scale, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (

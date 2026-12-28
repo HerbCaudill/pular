@@ -2,7 +2,7 @@
   "id": "daily-activities",
   "kind": "competence",
   "number": 9,
-  "topic": "Daily Activities",
+  "topic": "Daily activities",
   "sections": [
     {
       "kind": "opening",
@@ -1147,7 +1147,7 @@
       ]
     },
     {
-      "head": "Cultural Notes",
+      "head": "Cultural notes",
       "items": [
         {
           "text": "Clock time",

@@ -66,13 +66,11 @@
     text-transform: uppercase;
   }
 
-  /* The small spaced capitals that label a column or a group of rows. */
+  /* The small bold type that labels a column or a group of rows. */
   .book-label {
     font-family: var(--font-condensed);
     font-size: 0.875rem;
     font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
   }
 
   /* Column headings sit at the foot of their row, so long ones and short ones share a line. */

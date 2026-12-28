@@ -409,7 +409,7 @@
             ],
             [
               {
-                "text": "<caps>active subject pronoun</caps>",
+                "text": "Active subject pronoun",
                 "kind": "pular"
               },
               {
@@ -432,7 +432,7 @@
             ],
             [
               {
-                "text": "<caps>object pronoun</caps>",
+                "text": "Object pronoun",
                 "kind": "pular"
               },
               {
@@ -455,7 +455,7 @@
             ],
             [
               {
-                "text": "<caps>stative subject pronoun</caps>",
+                "text": "Stative subject pronoun",
                 "kind": "pular"
               },
               {
@@ -478,7 +478,7 @@
             ],
             [
               {
-                "text": "<caps>interrogative</caps>",
+                "text": "Interrogative",
                 "kind": "pular"
               },
               {
@@ -501,7 +501,7 @@
             ],
             [
               {
-                "text": "<caps>independent</caps>",
+                "text": "Independent",
                 "kind": "pular"
               },
               {
@@ -524,7 +524,7 @@
             ],
             [
               {
-                "text": "<caps>possessive</caps>",
+                "text": "Possessive",
                 "kind": "pular"
               },
               {
@@ -870,7 +870,7 @@
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "sikkugol",

@@ -2,7 +2,7 @@
   "id": "useful-advice",
   "kind": "text",
   "number": 3,
-  "topic": "Useful Advice",
+  "topic": "Useful advice",
   "sections": [
     {
       "kind": "opening",
@@ -156,7 +156,7 @@
           "type": "heading",
           "level": 3,
           "id": "haray-and-hara",
-          "text": "Haray and Hara"
+          "text": "Haray and hara"
         },
         {
           "type": "p",
@@ -526,13 +526,13 @@
           "to": "the-short-question-form"
         },
         {
-          "text": "Haray and Hara",
+          "text": "Haray and hara",
           "to": "haray-and-hara"
         }
       ]
     },
     {
-      "head": "Key Words",
+      "head": "Key words",
       "items": [
         {
           "text": "tawugol",
