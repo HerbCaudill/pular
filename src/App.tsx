@@ -1,7 +1,8 @@
-import { IconFileTypePdf, IconKeyboard, IconMenu2 } from "@tabler/icons-react"
+import { IconBrandGithub, IconFileTypePdf, IconKeyboard, IconMenu2 } from "@tabler/icons-react"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { findChapter } from "@/content/findChapter"
 import { pdfs } from "@/content/pdfs"
+import { repository } from "@/content/repository"
 import { ChapterDrawer } from "@/layout/ChapterDrawer"
 import { ChapterList } from "@/layout/ChapterList"
 import { SearchField } from "@/layout/SearchField"
@@ -64,6 +65,14 @@ export function App(
               <IconFileTypePdf className="size-5" /> {paper}
             </a>
           ))}
+          <a
+            href={repository}
+            aria-label="Source on GitHub"
+            title="Source on GitHub"
+            className="hover:bg-muted flex size-10 items-center justify-center rounded-md"
+          >
+            <IconBrandGithub className="size-5" />
+          </a>
           <button
             type="button"
             aria-label="Keyboard shortcuts"

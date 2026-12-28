@@ -2,6 +2,7 @@ import { IconDownload } from "@tabler/icons-react"
 import { Cover } from "@/book/Cover"
 import { OverviewTable } from "@/book/OverviewTable"
 import { pdfs } from "@/content/pdfs"
+import { repository } from "@/content/repository"
 
 /** The cover and the overview, which open the book. */
 export function HomePage(
@@ -40,6 +41,13 @@ export function HomePage(
           © 2001 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to
           reproduce this book in whole or in part, as long as this notice is included in all
           subsequent copies. U.S. Peace Corps, Conakry, Guinea.
+        </p>
+        <p className="font-condensed text-muted-foreground mt-2 text-sm">
+          The book’s text, drawings and code are{" "}
+          <a href={repository} className="underline">
+            on GitHub
+          </a>
+          .
         </p>
       </div>
     </div>
