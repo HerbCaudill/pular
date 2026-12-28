@@ -730,9 +730,10 @@
 #let dialogue(item) = {
   let side(lines) = for line in lines { block(spacing: 5pt, condensed(size: 10.4pt, inline(line, voice: "condensed"))) }
   block(breakable: false, above: 10pt, below: 12pt, if "right" in item {
-    grid(columns: (1fr, auto, 1fr), column-gutter: 14pt, align: (right + horizon, center, left + horizon), side(item.lines), image(
+    // the picture is a third of the column, as in the 2001 book, which leaves room for the lines beside it
+    grid(columns: (1fr, 33%, 1fr), column-gutter: 14pt, align: (right + horizon, center, left + horizon), side(item.lines), image(
       art-path(item.art),
-      width: 190pt,
+      width: 100%,
     ), side(item.right))
   } else {
     grid(columns: (auto, 1fr), column-gutter: 18pt, align: horizon, image(art-path(item.art), width: 165pt), side(item.lines))
@@ -995,11 +996,16 @@
   }
 })
 
-#let chapter-opening(chapter) = {
+/// The space between a chapter's title and what follows it.
+#let title-gap = 18pt
+
+/// A chapter's number, title and translation. `measuring` leaves out the list beside them.
+#let chapter-opening(chapter, measuring: false) = {
   let contents = if "contents" in chapter and chapter.contents.len() > 0 { chapter-contents(chapter) }
   if "number" in chapter {
     block(below: 10pt, {
-      contents
+      // margin notes can't be measured
+      if not measuring { contents }
       running-label(chapter, scale: 1.35)
     })
   } else { contents }
@@ -1007,8 +1013,40 @@
   let title = inline(chapter.at("title", default: chapter.topic))
   [#block(below: 10pt)[#heading(level: 1, title)]#label(chapter.id)]
   if "english" in chapter {
-    block(below: 18pt, text(style: "italic", size: 14pt)[(#inline(chapter.english))])
+    block(below: title-gap, text(style: "italic", size: 14pt)[(#inline(chapter.english))])
   }
+}
+
+/// Does this chapter open with cartoons, rather than with a text to read?
+#let opens-with-cartoons(chapter) = chapter.kind == "competence"
+
+/// How far cartoons may shrink to fit on their chapter's first page, as a share of the column. Any
+/// smaller and their lettering would be hard to read.
+#let smallest-cartoons = 85%
+
+/// A chapter's title with its cartoons, all on one page. If they are a little too tall for it, they are
+/// set narrower, together with the bars over them, by no more than it takes. If that isn't enough, as
+/// with the two family trees, they keep their size and run on to a second page, as in the 2001 book.
+#let cartoon-opening(chapter) = {
+  let blocks = chapter.sections.filter(section => section.kind == "opening").map(section => section.blocks).flatten()
+  chapter-opening(chapter)
+  layout(size => {
+    let title = measure(width: size.width, chapter-opening(chapter, measuring: true)).height
+    let room = size.height - title - title-gap
+    let drawn = render-all(blocks.filter(item => item.type != "note"), chapter)
+    let fits(share) = measure(width: size.width * share, drawn).height <= room
+    let share = 100%
+    if not fits(share) and fits(smallest-cartoons) {
+      // each measurement is slow, so there are only a few
+      let (low, high) = (smallest-cartoons, share)
+      for _ in range(5) {
+        let middle = (low + high) / 2
+        if fits(middle) { low = middle } else { high = middle }
+      }
+      share = low
+    }
+    block(width: share, spacing: 0pt, render-all(blocks, chapter))
+  })
 }
 
 /// A large drawing that runs across the margin beside its column, with its caption below it in the

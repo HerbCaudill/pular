@@ -93,7 +93,10 @@
     in-two-columns(chapter, size.width - size.inner - reach - size.edge, reach)
     overview(book, size, running-foot)
   } else {
-    chapter-opening(chapter)
-    for section in chapter.sections { render-section(section, chapter) }
+    let with-cartoons = opens-with-cartoons(chapter)
+    if with-cartoons { cartoon-opening(chapter) } else { chapter-opening(chapter) }
+    for section in chapter.sections {
+      if not (with-cartoons and section.kind == "opening") { render-section(section, chapter) }
+    }
   }
 }
