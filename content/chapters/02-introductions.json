@@ -283,12 +283,12 @@
           "columns": ["pular", "english", "english"],
           "rows": [
             [
-              "<b>Min,</b> ko <b>mi</b> jannoowo<b>.</b>",
+              "<b>Min</b>, ko <b>mi</b> jannoowo.",
               "<b>Moi</b>, <b>je</b> suis professeur.",
               "<b>Me</b>, <b>I</b> am a teacher."
             ],
             [
-              "<b>An,</b> ko <b>a</b> jangoowo<b>.</b>",
+              "<b>An</b>, ko <b>a</b> jangoowo.",
               "<b>Toi</b>, <b>tu</b> es élève.",
               "<b>You</b>, <b>you</b> are a student."
             ]

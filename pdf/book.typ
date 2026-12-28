@@ -20,12 +20,16 @@
 #set text(font: serif, size: 10pt, fill: ink, lang: "en", region: "US", hyphenate: false, fallback: false)
 #set par(leading: 0.62em, spacing: 0.95em, justify: false)
 #set smartquote(enabled: false)
+// Gentium's own superscripts are too small to read at this size
+#set super(typographic: false, size: .66em, baseline: -.42em)
 #set footnote(numbering: "1")
 #set footnote.entry(separator: line(length: 34%, stroke: .5pt + ink), gap: .5em)
 #show footnote.entry: set text(font: sans, stretch: 75%, size: 7.8pt)
 #show regex("[❶❷❸❹❺❻❼❽❾]"): it => circled(it.text)
 #show regex("✖"): it => text(font: sans, weight: 700, size: 1.1em, "×")
 #show regex("→"): it => text(font: sans, it)
+// a line may end with a dash but not start with one
+#show "—": it => sym.wj + it
 
 #show: marginalia.setup.with(
   inner: (far: size.inner / 2, width: 0pt, sep: size.inner / 2),
@@ -39,7 +43,7 @@
 #show heading: set text(font: sans, stretch: 100%, weight: 800, fill: ink)
 #show heading.where(level: 1): set text(font: serif, weight: 400, size: 32pt)
 #show heading.where(level: 2): it => section-title(it.body)
-#show heading.where(level: 3): it => ruled-title(it.body, size: 10pt)
+#show heading.where(level: 3): it => ruled-title(it.body, size: 11.5pt, above: 15pt, below: 7pt)
 #show heading.where(level: 4): it => block(above: 13pt, below: 7pt, sticky: true, it.body)
 #show heading.where(level: 4): set text(font: serif, weight: 400, size: 12pt)
 
@@ -92,7 +96,11 @@
     },
   ) if whole
   show par: it => if whole { block(width: 78%, it) } else { it }
-  chapter-opening(chapter)
-  for section in chapter.sections { render-section(section, chapter) }
-  if plain { overview(book, size, running-foot) }
+  if plain {
+    in-two-columns(chapter, size.gap + size.note)
+    overview(book, size, running-foot)
+  } else {
+    chapter-opening(chapter)
+    for section in chapter.sections { render-section(section, chapter) }
+  }
 }

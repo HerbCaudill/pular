@@ -663,8 +663,8 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>O</b> kaan<b>ii.</b>", "She <b>became ugly</b>."],
-            ["<b>Mi</b> weel<b>aama.</b>", "I’ve <b>become hungry</b>."]
+            ["<b>O</b> kaan<b>ii</b>.", "She <b>became ugly</b>."],
+            ["<b>Mi</b> weel<b>aama</b>.", "I’ve <b>become hungry</b>."]
           ]
         },
         {

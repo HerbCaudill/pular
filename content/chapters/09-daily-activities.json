@@ -507,7 +507,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Himo</b> naan<b>a</b> Pular<b>.</b>", "He understands Pular."],
+            ["<b>Himo</b> naan<b>a</b> Pular.", "He understands Pular."],
             ["<b>Miɗo</b> hiwr<b>oo</b> mawɓe maa.", "I greet your parents."]
           ]
         },

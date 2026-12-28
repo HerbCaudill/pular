@@ -660,7 +660,7 @@
         },
         {
           "type": "p",
-          "text": "English has no noun class system. French has two classes: masculine and feminine. Every noun falls into one class or the other, and words that modify the noun must agree with its class: articles (<term>le</term> <term><n>livre,</n></term> <term>la</term> <term><n>table</n></term>), adjectives (<term><n>un</n></term> <term>bon</term> <term><n>livre</n></term><term>,</term> <term><n>une</n></term> <term>bonne</term> <term><n>table</n></term>), demonstratives (<term>ce</term> <term><n>livre,</n></term> <term>cette</term> <term><n>table</n></term>) and so on."
+          "text": "English has no noun class system. French has two classes: masculine and feminine. Every noun falls into one class or the other, and words that modify the noun must agree with its class: articles (<term>le</term> <term><n>livre,</n></term> <term>la</term> <term><n>table</n></term>), adjectives (<term><n>un</n></term> <term>bon</term> <term><n>livre</n></term>, <term><n>une</n></term> <term>bonne</term> <term><n>table</n></term>), demonstratives (<term>ce</term> <term><n>livre,</n></term> <term>cette</term> <term><n>table</n></term>) and so on."
         },
         {
           "type": "p",

@@ -14,7 +14,8 @@
 /// A white number on a black disk.
 #let circled(character) = {
   let digit = str.to-unicode(character) - str.to-unicode("❶") + 1
-  box(height: .7em, baseline: 0pt, align(center + horizon, circle(radius: .47em, fill: ink, inset: 0pt, align(
+  // the box is as tall as a capital, so that the disk doesn't push its line away from the one above
+  box(height: .64em, width: .94em, place(center + horizon, circle(radius: .47em, fill: ink, inset: 0pt, align(
     center + horizon,
     text(font: sans, stretch: 100%, style: "normal", weight: 700, size: .68em, fill: white, str(digit)),
   ))))
@@ -39,7 +40,7 @@
     let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {
-      if voice == "hand" { inside() } else { small(weight: 700, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { small(weight: 700, hyphenate: false, inside(voice: "condensed")) }
     } else if tag == "i" { text(style: "italic", inside()) } else if tag == "r" {
       text(style: "normal", inside())
     } else if tag == "n" { text(weight: plain, inside()) } else if tag == "fr" {

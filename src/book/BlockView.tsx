@@ -37,7 +37,7 @@ export function BlockView(
           </h4>
         )
       return (
-        <h3 id={address(block.id)} className="book-ruled mt-10 mb-4 text-lg">
+        <h3 id={address(block.id)} className="book-ruled mt-10 mb-4 text-[1.375rem]">
           <InlineText source={block.text} />
         </h3>
       )

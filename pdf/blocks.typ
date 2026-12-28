@@ -36,9 +36,12 @@
   above: above,
   below: below,
   sticky: true,
-  inset: (bottom: size * .5),
+  inset: (bottom: size * .4),
   stroke: (bottom: dotted(thickness: size * .12)),
-  text(font: sans, stretch: 100%, weight: 800, size: size, body),
+  {
+    set par(justify: false)
+    text(font: sans, stretch: 100%, weight: 800, size: size, hyphenate: false, body)
+  },
 )
 
 /// "Competence 5 [ FOOD ]"
@@ -79,8 +82,8 @@
   shift: true,
   keep-order: true,
   alignment: "top",
-  text-style: (font: sans, stretch: 75%, weight: 300, size: 7.8pt, fill: ink),
-  par-style: (leading: .66em, spacing: .95em),
+  text-style: (font: sans, stretch: 75%, weight: 300, size: 7.8pt, fill: ink, hyphenate: false),
+  par-style: (leading: .66em, spacing: .95em, justify: false),
   body,
 )
 
@@ -155,31 +158,42 @@
 #let is-brace(nodes) = nodes.len() == 1 and nodes.at(0) in ("{", "}")
 #let brace(nodes) = text(font: serif, size: 22pt, baseline: -1pt, nodes.at(0))
 
-#let examples(item) = block(above: 9pt, below: 11pt, breakable: item.rows.len() > 6, inset: (left: 24pt), layout(size => {
-  let styled(cell, column) = {
-    set par(leading: .54em)
-    if is-brace(cell) { return brace(cell) }
-    let english = column == "english"
-    condensed(
-      size: 9.3pt,
-      weight: if english { 300 } else { 400 },
-      style: if english { "italic" } else { "normal" },
-      inline(cell, voice: "condensed"),
+/// The space between two rows of examples.
+#let examples-gap = 6.4pt
+
+/// Example sentences beside their translations. Examples that come straight before or after others
+/// (`joins-previous`, `joins-next`) read as the same list.
+#let examples(item, joins-previous: false, joins-next: false) = block(
+  above: if joins-previous { examples-gap } else { 9pt },
+  below: if joins-next { examples-gap } else { 11pt },
+  breakable: item.rows.len() > 6,
+  inset: (left: 24pt),
+  layout(size => {
+    let styled(cell, column) = {
+      set par(leading: .54em)
+      if is-brace(cell) { return brace(cell) }
+      let english = column == "english"
+      condensed(
+        size: 9.3pt,
+        weight: if english { 300 } else { 400 },
+        style: if english { "italic" } else { "normal" },
+        inline(cell, voice: "condensed"),
+      )
+    }
+    let count = item.columns.len()
+    let widest(index) = calc.max(..item.rows.map(row => measure(styled(row.at(index), item.columns.at(index))).width))
+    let columns = if count == 1 { (1fr,) } else if count == 2 {
+      (calc.max(calc.min(widest(0) + 4pt, size.width * .5), size.width * .32), 1fr)
+    } else { (auto,) * (count - 1) + (1fr,) }
+    grid(
+      columns: columns,
+      column-gutter: 15pt,
+      row-gutter: examples-gap,
+      align: (_, _) => top + left,
+      ..item.rows.map(row => row.enumerate().map(((index, cell)) => styled(cell, item.columns.at(index)))).flatten(),
     )
-  }
-  let count = item.columns.len()
-  let widest(index) = calc.max(..item.rows.map(row => measure(styled(row.at(index), item.columns.at(index))).width))
-  let columns = if count == 1 { (1fr,) } else if count == 2 {
-    (calc.max(calc.min(widest(0) + 4pt, size.width * .5), size.width * .32), 1fr)
-  } else { (auto,) * (count - 1) + (1fr,) }
-  grid(
-    columns: columns,
-    column-gutter: 15pt,
-    row-gutter: 6.4pt,
-    align: (_, _) => top + left,
-    ..item.rows.map(row => row.enumerate().map(((index, cell)) => styled(cell, item.columns.at(index)))).flatten(),
-  )
-}))
+  }),
+)
 
 #let hatching = tiling(size: (5pt, 5pt), place(line(start: (0%, 100%), end: (100%, 0%), stroke: .4pt + luma(175))))
 
@@ -570,11 +584,16 @@
   let words = (words.at(0).clusters().slice(1).join("", default: ""),) + words.slice(1)
   let two-lines = measure(width: 100pt, [x \ x]).height
   let leading = par.leading.to-absolute()
-  let capital = text(size: two-lines * 1.38, top-edge: "cap-height", bottom-edge: "baseline", letter)
+  // level with the top of the first line's capitals and the foot of the second line
+  let capital = {
+    let edges = (top-edge: "cap-height", bottom-edge: "baseline")
+    let height = measure(width: 100pt, text(..edges, [H \ H])).height
+    text(size: 100pt * (height / measure(text(size: 100pt, ..edges, "H")).height), ..edges, letter)
+  }
   let room = size.width - measure(capital).width - 2.5pt
   let count = words.len()
   while count > 1 and measure(width: room, inline(words.slice(0, count))).height > two-lines + 1pt { count -= 1 }
-  block(spacing: 0pt, grid(columns: (auto, 1fr), column-gutter: 2.5pt, pad(top: .12em, capital), { for item in notes { item }; inline(words.slice(0, count)) }))
+  block(spacing: 0pt, grid(columns: (auto, 1fr), column-gutter: 2.5pt, capital, { for item in notes { item }; inline(words.slice(0, count)) }))
   if count < words.len() {
     v(leading, weak: true)
     block(spacing: 0pt, inline(words.slice(count)))
@@ -609,17 +628,10 @@
     if chapter.kind == "text" { need-room(340pt) }
     cartoon-title(item)
   } else if kind == "art" {
-    if item.art == "map-fuuta-jallon" {
-      in-margin({
-        image(art-path(item.art), width: 100%)
-        condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed"))
-      })
-    } else {
-      block(above: 7pt, below: 12pt, breakable: false, {
-        art(item.art)
-        if "caption" in item { condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed")) }
-      })
-    }
+    block(above: 7pt, below: 12pt, breakable: false, {
+      art(item.art)
+      if "caption" in item { condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed")) }
+    })
   } else if kind == "dialogue" { dialogue(item) } else if kind == "panels" {
     block(above: 8pt, below: 2pt, sticky: true, grid(
       columns: item.at("spans", default: (1,) * item.panels.len()).map(span => span * 1fr),
@@ -707,7 +719,8 @@
         for item in notes { item }
         grid(columns: (1fr, auto), column-gutter: 18pt, text-column, body)
       })
-      if wide { marginalia.wideblock(pair) } else { pair }
+      // white, to cover the dotted line beside the margin
+      if wide { marginalia.wideblock(block(fill: white, pair)) } else { pair }
       notes = ()
     } else if item.type == "heading" {
       // notes wait for the text under the heading, and a reference table starts with its introduction
@@ -725,12 +738,15 @@
         })
       }
       // an introduction stays with its examples
-      if next in ("examples", "vocab", "phrases", "table") { block(sticky: true, paragraph) } else { paragraph }
+      if next in ("list", "examples", "vocab", "phrases", "table") { block(sticky: true, paragraph) } else { paragraph }
       notes = ()
     } else {
       if notes.len() > 0 { anchored(for item in notes { item }) }
       notes = ()
-      if item.type not in ("note", "gloss") and not item.at("margin", default: false) { render(item, chapter) }
+      if item.type == "examples" {
+        let joins-previous = index > 1 and blocks.at(index - 2).type == "examples"
+        examples(item, joins-previous: joins-previous, joins-next: next == "examples")
+      } else if item.type not in ("note", "gloss") and not item.at("margin", default: false) { render(item, chapter) }
     }
   }
 }
@@ -798,4 +814,37 @@
   if "english" in chapter {
     block(below: 18pt, text(style: "italic", size: 14pt)[(#inline(chapter.english))])
   }
+}
+
+/// A large drawing that runs across the margin beside its column, with its caption below it in the
+/// margin. `reach` is how far it goes past the column.
+#let art-into-margin(item, reach) = place(top, float: true, clearance: 14pt, layout(size => {
+  let drawn = book.drawings.at(item.art)
+  let width = size.width + reach
+  let height = width * drawn.height / drawn.width
+  block(width: 100%, height: height, {
+    // white, to cover the dotted line beside the margin
+    place(top + left, block(width: width, fill: white, image(art-path(item.art), width: width)))
+    in-margin({
+      v(height + 6pt)
+      condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed"))
+    })
+  })
+}))
+
+/// The introduction, in two columns as in the 2001 book. Its map belongs at the head of the second
+/// column, so it comes after the first topic: by then it no longer fits in the first one.
+#let in-two-columns(chapter, reach) = {
+  set page(columns: 2)
+  set columns(gutter: 20pt)
+  set text(hyphenate: true)
+  set par(justify: true)
+  place(top, scope: "parent", float: true, clearance: 16pt, block(width: 100%, chapter-opening(chapter)))
+  let into-margin(item) = item.at("intoMargin", default: false)
+  let blocks = chapter.sections.map(section => section.blocks).flatten()
+  let running = blocks.filter(item => not into-margin(item))
+  let second-topic = running.enumerate().filter(((_, item)) => item.type == "heading").at(1).at(0)
+  render-all(running.slice(0, second-topic), chapter)
+  for item in blocks.filter(into-margin) { art-into-margin(item, reach) }
+  render-all(running.slice(second-topic), chapter)
 }

@@ -24,6 +24,17 @@
   }
 
   /*
+    No heading or paragraph ends in a line of one word. List items are left alone, because an
+    exercise's prompt and its hint would be broken far too early.
+  */
+  .book :is(h1, h3, h4) {
+    text-wrap: balance;
+  }
+  .book :is(p, dd) {
+    text-wrap: pretty;
+  }
+
+  /*
     Bold in running text is condensed sans, which keeps Pular words apart from the English. Fira's
     lowercase letters are taller than Gentium's, so beside the serif it is set smaller to match.
     The PDFs' `beside-serif` in pdf/text.typ is the same.
@@ -205,6 +216,20 @@
     text-underline-offset: 0.2em;
   }
 
+  /* Example sentences are indented alike. One set straight after another reads as the same list. */
+  .book-examples {
+    margin-block: 1rem;
+    overflow-x: auto;
+  }
+  .book-examples + .book-examples {
+    margin-top: -1rem;
+  }
+  @container (min-width: 36rem) {
+    .book-examples {
+      margin-left: 2rem;
+    }
+  }
+
   /* A bold title over a dotted line. */
   .book-ruled {
     padding-bottom: 0.35em;
@@ -232,6 +257,10 @@
   .book-numbered > li {
     padding-left: 1.75rem;
   }
+  /* An exercise's hint moves to the next line whole, and only wraps if it is longer than a line. */
+  .book-numbered .book-hint {
+    display: inline-block;
+  }
   /* The number hangs in the indent as part of the first line, so it shares that line's baseline. */
   .book-numbered > li::before {
     content: counter(list-item);
@@ -251,19 +280,29 @@
     font-size: 3.1em;
     line-height: 0.75;
   }
+  /* Level with the top of the first line's capitals and the foot of the second line. */
+  @supports (initial-letter: 2) {
+    .book-drop-cap::first-letter {
+      float: none;
+      margin: 0 0.3em 0 0;
+      font-size: inherit;
+      line-height: inherit;
+      initial-letter: 2;
+    }
+  }
 
   .book-hatched {
     background: repeating-linear-gradient(135deg, transparent 0 5px, var(--border) 5px 6px);
   }
 
-  /* Notes are boxed within the text until there is room to set them beside it. */
+  /* Notes are boxed within the text, nearly as large as it, until there is room to set them beside it. */
   .book-margin {
     margin-block: 1.75rem;
     padding: 1rem;
     border-radius: 0.5rem;
     background: var(--muted);
     font-family: var(--font-condensed);
-    font-size: 0.875rem;
+    font-size: 1rem;
     font-weight: 300;
     line-height: 1.45;
   }
@@ -295,6 +334,7 @@
       margin: 0.25rem calc(-1 * (var(--margin-column) + var(--margin-gap))) 2rem 0;
       padding: 0;
       background: none;
+      font-size: 0.875rem;
     }
   }
 

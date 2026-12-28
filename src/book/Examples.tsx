@@ -12,7 +12,7 @@ export function Examples(
   const address = useAddress()
   const wide = block.columns.length > 2
   return (
-    <div data-sideways className={cn("my-4 overflow-x-auto @xl:ml-8", wide && "@xl:ml-4")}>
+    <div data-sideways className="book-examples">
       <table className="book-words">
         <tbody>
           {block.rows.map((row, index) => (

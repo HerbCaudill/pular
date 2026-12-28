@@ -721,7 +721,7 @@
           "rows": [
             ["<b>Who</b> went to the market today?", "<b>I</b> went to the market today."],
             ["<b>Where</b> did you go today?", "I went <b>to the market</b> today."],
-            ["<b>When</b> did you go to the market?", "I went to the market <b>today.</b>"]
+            ["<b>When</b> did you go to the market?", "I went to the market <b>today</b>."]
           ]
         },
         {

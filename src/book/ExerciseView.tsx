@@ -12,7 +12,7 @@ export function ExerciseView(
   const address = useAddress()
   return (
     <section>
-      <h3 id={address(exercise.id)} className="book-ruled mt-10 mb-3 flex gap-3 text-lg">
+      <h3 id={address(exercise.id)} className="book-ruled mt-10 mb-3 flex gap-3 text-[1.375rem]">
         <span>{letter}.</span>
         <span>
           <InlineText source={exercise.title} />
