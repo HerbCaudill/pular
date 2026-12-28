@@ -23,18 +23,19 @@ test("adds the chapters before the one opened without moving the text", async ({
   await page.addInitScript(() => {
     const tops: number[] = []
     Object.assign(window, { tops })
-    // resizing something every frame gets this called after the app's own observer, just before each paint
-    const ruler = document.createElement("div")
     const measure = () => {
       const heading = document.getElementById("food/the-stative")!
       tops.push(heading.getBoundingClientRect().top)
     }
+    // Observers report in the order they were made, just before each paint. A new one every frame is
+    // always the last, even after React's strict mode has made the app's own observer again.
+    let last: ResizeObserver | undefined
     const watch = () => {
-      if (!ruler.isConnected && document.getElementById("food/the-stative")) {
-        document.body.append(ruler)
-        new ResizeObserver(measure).observe(ruler)
+      last?.disconnect()
+      if (document.getElementById("food/the-stative")) {
+        last = new ResizeObserver(measure)
+        last.observe(document.documentElement)
       }
-      ruler.style.width = `${(tops.length % 2) + 1}px`
       requestAnimationFrame(watch)
     }
     requestAnimationFrame(watch)
