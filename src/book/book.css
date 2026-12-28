@@ -554,6 +554,11 @@
     text-underline-offset: 0.2em;
   }
 
+  /* What scrolls sideways. Without this Safari scrolls the whole book badly; see `.app-content`. */
+  [data-sideways] {
+    isolation: isolate;
+  }
+
   /* Example sentences are indented alike. One set straight after another reads as the same list. */
   .book-examples {
     margin-block: 1rem;

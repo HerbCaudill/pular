@@ -44,6 +44,11 @@ body {
 .app-content {
   /* Otherwise text that only screen readers see stays put as the rest scrolls, and `holdPlace` holds on to it. */
   position: relative;
+  /*
+    Otherwise Safari gives everything in the page that has a `position` a layer of its own, thousands
+    in the whole book, and an iPhone can't paint them in time. `[data-sideways]` needs it too.
+  */
+  isolation: isolate;
   flex: 1;
   min-height: 0;
   min-width: 0;
