@@ -7,7 +7,7 @@ export function Instructions(
   { source }: Props,
 ) {
   return (
-    <p className="my-3 text-base leading-normal italic">
+    <p className="my-3 text-lg leading-normal italic">
       <InlineText source={source} />
     </p>
   )

@@ -547,7 +547,7 @@
 #let instructions(nodes, notes: ()) = block(above: 6pt, below: 9pt, sticky: true, {
   set par(leading: .5em)
   for item in notes { item }
-  text(style: "italic", size: 9pt, inline(nodes))
+  text(style: "italic", size: 10pt, inline(nodes))
 })
 
 // EVERYTHING
