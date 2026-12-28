@@ -48,8 +48,8 @@
     "height": 1447.9
   },
   "cover": {
-    "width": 6199.6,
-    "height": 7367.8
+    "width": 6200,
+    "height": 5962
   },
   "daily-1": {
     "width": 3315,
@@ -134,6 +134,10 @@
     "width": 37.9,
     "height": 39.4
   },
+  "icon-chicken": {
+    "width": 44.3,
+    "height": 55.5
+  },
   "icon-cow": {
     "width": 53.2,
     "height": 48.2
@@ -149,6 +153,14 @@
   "icon-lightbulb": {
     "width": 43.3,
     "height": 52
+  },
+  "icon-mug": {
+    "width": 51,
+    "height": 48.9
+  },
+  "icon-orange": {
+    "width": 45.3,
+    "height": 38.5
   },
   "icon-pencil": {
     "width": 76.6,

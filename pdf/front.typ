@@ -20,9 +20,33 @@
   body
 }
 
+/// What the book holds: one centered run of text with a little drawing before each thing. The
+/// drawings share one scale; src/book/CoverIncludes.tsx has the same.
+#let cover-includes(book) = {
+  set text(size: 12.5pt)
+  set par(leading: 1em)
+  let items = book.cover.includes.map(item => box({
+    if "icon" in item {
+      let name = "icon-" + item.icon
+      let height = book.drawings.at(name).height * .034em
+      box(height: height, baseline: height / 2 - .3em, image(art-path(name), height: height))
+      h(.35em)
+    }
+    inline(item.text)
+  }))
+  items.join([ #h(.9em) ])
+}
+
 #let front-matter(book, size, running-foot) = {
   page(margin: 0pt, footer: none, {
-    place(bottom + center, dy: -size.height * .035, image(art-path("cover"), width: 100%, height: size.height * .93, fit: "contain"))
+    set align(center)
+    v(size.height * .035)
+    image(art-path("cover"), width: 94%)
+    v(1fr)
+    text(font: sans, weight: 700, size: 19pt, inline(book.cover.subtitle))
+    v(12pt, weak: true)
+    block(width: 82%, cover-includes(book))
+    v(size.height * .06)
   })
   page(footer: none, align(bottom, {
     set text(font: sans, stretch: 75%, size: 9pt)

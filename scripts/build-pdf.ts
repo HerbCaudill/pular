@@ -61,7 +61,7 @@ function copyDrawings() {
   }
 }
 
-/** Read every chapter with its text parsed, plus the size of each drawing. */
+/** Read the cover and every chapter with their text parsed, plus the size of each drawing. */
 function readBook() {
   const folder = join(root, "content/chapters")
   const chapters = readdirSync(folder)
@@ -69,7 +69,8 @@ function readBook() {
     .sort()
     .map(file => parseText(JSON.parse(readFileSync(join(folder, file), "utf8"))))
   const drawings = JSON.parse(readFileSync(join(root, "content/drawings.json"), "utf8"))
-  return { chapters, drawings }
+  const cover = parseText(JSON.parse(readFileSync(join(root, "content/cover.json"), "utf8")))
+  return { chapters, cover, drawings }
 }
 
 /** Replace every marked-up string in a chapter with its parsed form. */

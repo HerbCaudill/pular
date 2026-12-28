@@ -1,0 +1,16 @@
+{
+  "subtitle": "Learner’s guide to Pular (Fuuta Jallon)",
+  "includes": [
+    { "text": "<b>Includes</b> 9 competences &amp; 4 texts" },
+    { "icon": "chicken", "text": "Funny pictures" },
+    { "icon": "speech", "text": "Dialogues" },
+    { "icon": "orange", "text": "Vocabulary" },
+    { "icon": "mug", "text": "Phrasebooks" },
+    { "icon": "book", "text": "Grammar" },
+    { "icon": "pencil", "text": "Exercises" },
+    { "icon": "hut", "text": "Cultural notes" },
+    { "icon": "key", "text": "Reference tables" },
+    { "icon": "cow", "text": "Historical background" },
+    { "icon": "lightbulb", "text": "Unsolicited advice" }
+  ]
+}

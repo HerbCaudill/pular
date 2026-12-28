@@ -1,4 +1,6 @@
 import { IconDownload } from "@tabler/icons-react"
+import cover from "../../content/cover.json"
+import { CoverIncludes } from "@/book/CoverIncludes"
 import { Drawing } from "@/book/Drawing"
 import { InlineText } from "@/book/InlineText"
 import { chapters } from "@/content/chapters"
@@ -13,11 +15,17 @@ export function HomePage(
 ) {
   return (
     <div className="grid max-w-6xl gap-x-14 gap-y-8 px-5 py-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:px-10">
-      <div>
-        <h1 className="sr-only">
-          <span lang="ff">Miɗo waawi Pular!</span> Learner’s guide to Pular (Fuuta Jallon)
+      <div className="max-w-md">
+        <h1 lang="ff" className="sr-only">
+          Miɗo waawi Pular!
         </h1>
-        <Drawing name="cover" className="max-w-md" />
+        <div aria-hidden>
+          <Drawing name="cover" />
+        </div>
+        <p className="mt-6 text-center text-xl font-bold text-balance">
+          <InlineText source={cover.subtitle} />
+        </p>
+        <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />
       </div>
       <div>
         <nav aria-label="Contents">
