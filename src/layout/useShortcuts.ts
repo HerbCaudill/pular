@@ -47,8 +47,9 @@ const neighbor = (
 ) => {
   const index = chapters.findIndex(chapter => path === `/${chapter.id}`)
   const chapter = index >= 0 && chapters[index + step]
-  // a wide table or cartoon in focus uses the arrows to scroll
-  if (!chapter || document.activeElement?.closest("[data-sideways]")) return undefined
+  // a wide table or cartoon in focus uses the arrows to scroll, and an open footnote keeps the reader here
+  if (!chapter || document.activeElement?.closest("[data-sideways], [role=dialog]"))
+    return undefined
   return () => routeStore.go(`/${chapter.id}`)
 }
 

@@ -5,6 +5,7 @@ import { parseMarkup } from "@/markup/parseMarkup"
 import type { Element, Inline } from "@/markup/types"
 import { webReferences } from "@/markup/webReferences"
 import { Link } from "@/router/Link"
+import { FootnoteMark } from "./FootnoteMark"
 
 /** A string of the book's markup as the web edition shows it. */
 export function InlineText(
@@ -69,16 +70,8 @@ const renderElement = (
           <span className="book-hand">{inside}</span>
         </span>
       )
-    case "fn": {
-      const id = attributes?.id
-      return (
-        <sup id={`fnref-${id}`}>
-          <Link href={`#fn-${id}`} aria-label={`Footnote ${id}`} className="book-link px-0.5">
-            {id}
-          </Link>
-        </sup>
-      )
-    }
+    case "fn":
+      return <FootnoteMark number={Number(attributes?.id)} />
     case "page":
       return (
         <Link href={`/${attributes?.to.replace("/", "#")}`} className="book-link">

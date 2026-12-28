@@ -57,6 +57,30 @@ test("keeps the reader's place through a reload", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "The stative", exact: true })).toBeInViewport()
 })
 
+test("shows a footnote beside its marker, without moving the page", async ({ page }) => {
+  await page.goto("/greetings")
+  const marker = page.getByRole("button", { name: "Footnote 5" })
+  const note = page.getByRole("dialog", { name: "Footnote 5" })
+  await marker.evaluate(element => element.scrollIntoView({ block: "center" }))
+  /** How far down the page is. */
+  const scrolled = () => page.getByRole("main").evaluate(element => element.scrollTop)
+  const before = await scrolled()
+
+  await marker.click()
+  await expect(note).toBeInViewport({ ratio: 0.99 })
+  await expect(note).toContainText("because American learners")
+  expect(await scrolled()).toBe(before)
+  await expect(page).toHaveURL("/greetings")
+  await page.keyboard.press("Escape")
+  await expect(note).toBeHidden()
+
+  await marker.press("Enter")
+  await expect(note).toBeVisible()
+  await page.getByRole("banner").click({ position: { x: 2, y: 2 } })
+  await expect(note).toBeHidden()
+  expect(await scrolled()).toBe(before)
+})
+
 test("offers a way out of an address that leads nowhere", async ({ page }) => {
   await page.goto("/nothing-here")
   await page.getByRole("link", { name: "Go to the contents" }).click()
