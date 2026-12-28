@@ -37,15 +37,15 @@
   sticky: true,
   inset: (bottom: size * .5),
   stroke: (bottom: dotted(thickness: size * .12)),
-  text(font: sans, stretch: 100%, weight: 700, size: size, body),
+  text(font: sans, stretch: 100%, weight: 800, size: size, body),
 )
 
 /// "Competence 5 [ FOOD ]"
 #let running-label(chapter, scale: 1) = {
-  set text(font: sans, stretch: 100%, weight: 700, size: 7.6pt * scale)
+  set text(font: sans, stretch: 100%, weight: 800, size: 7.6pt * scale)
   if chapter.kind == "text" [Text] else [Competence]
   h(.35em)
-  text(size: 2em, style: if chapter.number == 1 { "normal" } else { "italic" }, str(chapter.number))
+  text(size: 2em, weight: 900, str(chapter.number))
   h(.5em)
   [\[ ]
   upper(inline(chapter.topic))
@@ -104,7 +104,7 @@
       set par(leading: .45em)
       text(weight: 700, inline(item.pular, voice: "condensed"))
       linebreak()
-      text(style: "italic", inline(item.english, voice: "condensed"))
+      text(weight: 300, style: "italic", inline(item.english, voice: "condensed"))
     })
   } else if kind == "list" {
     list(indent: 0pt, body-indent: 5pt, marker: square-marker, ..item.items.map(entry => inline(
@@ -117,8 +117,8 @@
       stretch: 100%,
       fill: white,
       size: 6.6pt,
-      weight: 700,
-      inline(item.text),
+      weight: 800,
+      upper(inline(item.text)),
     ))
   } else if kind == "art" { image(art-path(item.art), width: 100%) } else { panic("No margin style for " + kind) }
 }
@@ -130,21 +130,21 @@
   let (icon, label) = note-labels.at(item.icon)
   grid(
     columns: (auto, 1fr),
-    column-gutter: 6pt,
+    column-gutter: 5pt,
     align: horizon,
-    image(art-path(icon), height: if item.icon == "key" { 13pt } else { 22pt }),
-    text(font: sans, stretch: 100%, weight: 700, size: 7.2pt, {
-      set par(leading: .4em)
-      label
+    image(art-path(icon), height: if item.icon == "key" { 11pt } else { 20pt }),
+    text(font: sans, stretch: 100%, weight: 800, size: 6.8pt, {
+      set par(leading: .45em)
+      label-capitals(tracking: .05em, label)
     }),
   )
-  v(5pt, weak: true)
+  v(9pt, weak: true)
   for part in item.blocks { note-block(part, chapter) }
 })
 
 #let gloss(item) = in-margin({
   set par(leading: .45em, spacing: .5em, hanging-indent: 7pt)
-  set text(style: "italic")
+  set text(weight: 300, style: "italic")
   for entry in item.entries { par(inline(entry, voice: "condensed")) }
 })
 
@@ -158,7 +158,13 @@
   let styled(cell, column) = {
     set par(leading: .54em)
     if is-brace(cell) { return brace(cell) }
-    condensed(size: 9.3pt, style: if column == "english" { "italic" } else { "normal" }, inline(cell, voice: "condensed"))
+    let english = column == "english"
+    condensed(
+      size: 9.3pt,
+      weight: if english { 300 } else { 400 },
+      style: if english { "italic" } else { "normal" },
+      inline(cell, voice: "condensed"),
+    )
   }
   let count = item.columns.len()
   let widest(index) = calc.max(..item.rows.map(row => measure(styled(row.at(index), item.columns.at(index))).width))
@@ -176,44 +182,78 @@
 
 #let hatching = tiling(size: (5pt, 5pt), place(line(start: (0%, 100%), end: (100%, 0%), stroke: .4pt + luma(175))))
 
+/// Is this cell a label?
+#let is-heading(cell) = cell.kind in ("head", "head2", "vert")
+
+/// Does this row label the columns under it, rather than hold forms of its own? The same rule as in
+/// src/book/GrammarTable.tsx.
+#let is-column-headings(rows, index) = (
+  rows.at(index).all(cell => is-heading(cell) or cell.text.len() == 0)
+    or (index == 0 and is-heading(rows.at(0).at(0)) and not rows.slice(1, calc.min(2, rows.len())).any(row => is-heading(row.at(0))))
+)
+
 #let data-table(item, small: false) = {
   let scale = if small { .84 } else { 1 }
   let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
+  let in-margin = item.at("margin", default: false)
+  // capitals are wide, so where columns are narrow the headings are set tighter
+  let (heading-size, heading-tracking) = if in-margin { (6pt, 0em) } else if count > 8 { (7.7pt, .02em) } else { (7.9pt, .1em) }
   let styled(cell) = {
     let kind = cell.kind
-    let body = inline(cell.text, voice: if kind in ("text", "example") and not small { "serif" } else { "condensed" })
+    // in a heading, what isn't bold is light
+    let body = inline(
+      cell.text,
+      voice: if kind in ("text", "example") and not small { "serif" } else { "condensed" },
+      plain: if is-heading(cell) { 300 } else { 400 },
+    )
     set par(leading: .54em)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
-      condensed(size: 8.6pt * scale, weight: if small { 700 } else { 500 }, body)
+      condensed(size: heading-size * scale, weight: 700, label-capitals(tracking: heading-tracking, body))
     } else if kind == "vert" {
-      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, body))
+      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, weight: 700, label-capitals(body)))
     } else if kind in ("form", "strong", "word") { condensed(size: 9.2pt * scale, weight: 700, body) } else if (
       kind in ("thin", "english")
-    ) { condensed(size: 9pt * scale, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (
+    ) { condensed(size: 9pt * scale, weight: 300, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (
       kind == "list"
     ) { condensed(size: 8.6pt * scale, body) } else if small { text(font: sans, stretch: 75%, size: 7.8pt, body) } else {
       text(size: 9.6pt, body)
     }
   }
-  let grid-lines = if small { .4pt + luma(150) } else { (x: none, y: .5pt + luma(150)) }
+  // forms joined by braces are a list, not a grid, so they take no lines
+  let has(test) = item.rows.any(row => row.any(test))
+  let braced = has(cell => is-brace(cell.text)) and not has(is-heading)
+  let rule = if braced { none } else { 1.1pt + ink }
+  let grid-lines = if braced { none } else if small { .4pt + luma(150) } else { (x: none, y: .5pt + luma(150)) }
+  let (x, y) = if small { (4pt, 3.2pt) } else {
+    (if in-margin { 2pt } else if count > 8 { 3.6pt } else { 6pt }, if braced { 1.6pt } else { 3.4pt })
+  }
   let body = table(
     columns: count,
-    inset: if small { (x: 4pt, y: 3.2pt) } else { (x: if item.at("margin", default: false) { 2pt } else if count > 8 { 3.6pt } else { 6pt }, y: 3.4pt) },
+    inset: (x: x, y: y),
     stroke: grid-lines,
-    align: (x, y) => if small { center + horizon } else { left + horizon },
-    table.hline(stroke: 1.1pt + ink),
+    table.hline(stroke: rule),
     ..item
       .rows
+      .enumerate()
+      .map(((index, row)) => {
+        // column headings sit at the foot of their row, so long ones and short ones share a line
+        let vertical = if is-column-headings(item.rows, index) { bottom } else { horizon }
+        // a row with a brace of its own starts a new group
+        let above = if braced and index > 0 and row.any(cell => is-brace(cell.text)) { 9pt } else { y }
+        row.map(cell => (vertical: vertical, above: above, ..cell))
+      })
       .flatten()
       .map(cell => table.cell(
         colspan: cell.at("colspan", default: 1),
         rowspan: cell.at("rowspan", default: 1),
+        align: (if small { center } else { left }) + cell.vertical,
+        inset: (x: x, top: cell.above, bottom: y),
         fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == true {
           luma(93%)
         },
         styled(cell),
       )),
-    table.hline(stroke: 1.1pt + ink),
+    table.hline(stroke: rule),
   )
   if "title" in item {
     block(below: 5pt, sticky: true, text(font: sans, stretch: 100%, weight: 700, size: 9pt, inline(item.title)))
@@ -304,10 +344,10 @@
       .enumerate()
       .map(((index, cell)) => {
         set par(leading: .5em)
-        if head { condensed(size: 8.2pt, inline(cell, voice: "condensed")) } else if (
+        if head { condensed(size: 7.6pt, weight: 700, label-capitals(inline(cell, voice: "condensed"))) } else if (
           item.columns.at(index) == "pular"
         ) { condensed(size: 9pt, weight: 700, inline(cell, voice: "condensed")) } else {
-          condensed(size: 9pt, style: "italic", inline(cell, voice: "condensed"))
+          condensed(size: 9pt, weight: 300, style: "italic", inline(cell, voice: "condensed"))
         }
       }),
   )
@@ -325,7 +365,7 @@
     set par(leading: .5em)
     condensed(size: 9pt, weight: 700, inline(pular, voice: "condensed"))
     linebreak()
-    condensed(size: 9pt, style: "italic", inline(english, voice: "condensed"))
+    condensed(size: 9pt, weight: 300, style: "italic", inline(english, voice: "condensed"))
   }))
 }
 
@@ -391,14 +431,12 @@
 
 #let number-mark(index) = text(font: sans, stretch: 100%, weight: 700, size: 7pt, str(index + 1))
 
-#let numbered(index, body) = grid(columns: (14pt, 1fr), align: (left + top, left + top), {
-  v(2pt)
-  number-mark(index)
-}, body)
+/// The number hangs in the indent as part of the first line, so it shares that line's baseline.
+#let numbered(index, body, leading: .62em) = par(leading: leading, hanging-indent: 14pt, box(width: 14pt, number-mark(index)) + body)
 
 #let items(item) = {
   let entries = item.items.enumerate(start: item.at("start", default: 1) - 1).map(((index, entry)) => {
-    let prompt = numbered(index, { set par(leading: .5em); inline(entry.prompt) })
+    let prompt = numbered(index, inline(entry.prompt), leading: .5em)
     unit(gap: if entry.answers.len() > 0 { 8pt } else if entry.prompt.any(node => type(node) != str and node.tag == "br") { 7pt } else { 5.5pt }, {
       prompt
       if entry.answers.len() > 0 { block(above: 1pt, inset: (left: 14pt), stack(..entry.answers.map(render-answer))) }
@@ -444,14 +482,12 @@
 #let answer-grid(item) = {
   let drills = item.columns.all(name => name == "answer")
   let numbered-rows = not drills
-  let styled(name, cell) = if name == "answer" {
+  let styled(name, cell, number: none) = if name == "answer" {
     if is-lines(cell) { stack(..cell.map(answer-line)) } else { answer-line(cell) }
   } else {
     let lines = if is-lines(cell) { cell } else { (cell,) }
-    block(inset: (bottom: 1.5pt), {
-      set par(leading: .5em)
-      lines.map(part => inline(part)).join(linebreak())
-    })
+    let prompt = lines.map(part => inline(part)).join(linebreak())
+    block(inset: (bottom: 1.5pt), if number == none { par(leading: .5em, prompt) } else { numbered(number, prompt, leading: .5em) })
   }
   let narrow = item.columns.len() == 2 and item.columns.at(0) != "answer"
   let shares = item.columns.map(name => if name == "answer" { if narrow { 1.25fr } else { 1fr } } else if narrow { 1fr } else { .62fr })
@@ -463,11 +499,10 @@
       let tall = row.enumerate().any(((column, cell)) => item.columns.at(column) == "answer" and is-lines(cell) and cell.len() > 1)
       row.enumerate().map(((column, cell)) => {
         let name = item.columns.at(column)
-        let body = styled(name, cell)
-        if numbered-rows and column == 0 {
-          body = if name == "answer" {
-            grid(columns: (14pt, 1fr), align: bottom, pad(bottom: 3.5pt, number-mark(index)), body)
-          } else { numbered(index, body) }
+        let first = numbered-rows and column == 0
+        let body = styled(name, cell, number: if first { index })
+        if first and name == "answer" {
+          body = grid(columns: (14pt, 1fr), align: bottom, pad(bottom: 3.5pt, number-mark(index)), body)
         }
         if is-lines(cell) and name != "answer" { body = pad(bottom: 5pt, body) }
         grid.cell(breakable: false, align: if tall { top } else { bottom }, if tall and name != "answer" { pad(top: 5pt, body) } else { body })
@@ -476,7 +511,7 @@
   let head = if "head" in item {
     item.head.enumerate().map(((column, cell)) => pad(
       left: if numbered-rows and column == 0 { 14pt } else { 0pt },
-      condensed(size: 8.2pt, weight: 700, inline(cell, voice: "condensed")),
+      condensed(size: 7.6pt, weight: 700, label-capitals(inline(cell, voice: "condensed"))),
     ))
   } else { () }
   block(above: 4pt, below: 8pt, inset: (left: if drills { 14pt } else { 0pt }), grid(
@@ -512,8 +547,8 @@
 #let cartoon-title(item) = block(above: 14pt, below: 7pt, sticky: true, grid(
   columns: (1fr,) * item.parts.len(),
   column-gutter: 10pt,
-  ..item.parts.map(part => block(width: 100%, fill: ink, inset: (x: 6pt, y: 4.4pt), condensed(size: 9pt, fill: white, {
-    strong(inline(part.pular, voice: "condensed"))
+  ..item.parts.map(part => block(width: 100%, fill: ink, inset: (x: 6pt, y: 4.4pt), condensed(size: 9pt, weight: 300, fill: white, {
+    text(stretch: 100%, weight: 800, inline(part.pular, voice: "condensed"))
     if "english" in part {
       [ (]
       inline(part.english, voice: "condensed")

@@ -36,7 +36,7 @@
   clearance: 18pt,
 )
 
-#show heading: set text(font: sans, stretch: 100%, weight: 700, fill: ink)
+#show heading: set text(font: sans, stretch: 100%, weight: 800, fill: ink)
 #show heading.where(level: 1): set text(font: serif, weight: 400, size: 32pt)
 #show heading.where(level: 2): it => section-title(it.body)
 #show heading.where(level: 3): it => ruled-title(it.body, size: 10pt)
@@ -72,7 +72,7 @@
   let label = if "number" in chapter {
     running-label(chapter)
   } else {
-    text(font: sans, weight: 700, size: 7.6pt, upper(inline(chapter.topic)))
+    text(font: sans, weight: 800, size: 7.6pt, upper(inline(chapter.topic)))
   }
   pagebreak(weak: true, to: "odd")
   set page(

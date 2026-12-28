@@ -16,7 +16,7 @@
 })
 
 #let contents-group(title, body) = {
-  block(above: 17pt, below: 9pt, text(font: sans, weight: 700, size: 11.5pt, title))
+  block(above: 17pt, below: 9pt, text(font: sans, weight: 800, size: 11.5pt, title))
   body
 }
 
@@ -43,7 +43,7 @@
     v(size.height * .035)
     image(art-path("cover"), width: 94%)
     v(1fr)
-    text(font: sans, weight: 700, size: 19pt, inline(book.cover.subtitle))
+    text(font: sans, weight: 700, size: 19pt, upper(inline(book.cover.subtitle)))
     v(12pt, weak: true)
     block(width: 82%, cover-includes(book))
     v(size.height * .06)
@@ -84,7 +84,7 @@
 
 /// Two tables that show the whole book at a glance.
 #let overview(book, size, running-foot) = {
-  let foot = running-foot(text(font: sans, weight: 700, size: 7.6pt)[OVERVIEW], numbering: "i")
+  let foot = running-foot(text(font: sans, weight: 800, size: 7.6pt)[OVERVIEW], numbering: "i")
   set page(background: none, footer: foot)
   pagebreak(weak: true)
   let chapters = book.chapters.filter(chapter => "number" in chapter)
@@ -99,7 +99,8 @@
   }
   let side(body, count) = table.cell(rowspan: count, align: center + horizon, rotate(-90deg, reflow: true, text(
     size: 8pt,
-    body,
+    tracking: .5em,
+    upper(body),
   )))
   let rows(cells) = {
     let result = ()
@@ -107,13 +108,13 @@
       let group = chapters.filter(chapter => chapter.kind == kind)
       for (index, chapter) in group.enumerate() {
         if index == 0 { result.push(side(name, group.len())) }
-        result.push(table.cell(align: center + horizon, text(font: sans, weight: 700, size: 9pt, str(chapter.number))))
+        result.push(table.cell(align: center + horizon, text(font: sans, weight: 900, size: 9pt, str(chapter.number))))
         result += cells(chapter)
       }
     }
     result
   }
-  let head(..names) = names.pos().map(name => text(font: sans, stretch: 75%, weight: 700, size: 8pt, name))
+  let head(..names) = names.pos().map(name => text(font: sans, stretch: 75%, weight: 700, size: 7.4pt, label-capitals(name)))
   let grid-lines = (x: .4pt + luma(170), y: .4pt + luma(170))
   marginalia.wideblock({
     [#block(below: 9pt, heading(level: 1)[Overview])#label("overview")]
@@ -123,7 +124,7 @@
       inset: (x: 4.5pt, y: 3.6pt),
       stroke: grid-lines,
       table.hline(stroke: 1pt + ink),
-      ..head([], [], [Vocabulary], [Grammar], [Cultural notes], [Key words]),
+      ..head("", "", "Vocabulary", "Grammar", "Cultural notes", "Key words"),
       ..rows(chapter => ("vocabulary", "grammar", "cultural notes", "key words").map(name => list-of(chapter, name))),
       table.hline(stroke: 1pt + ink),
     )
@@ -137,7 +138,7 @@
       stroke: grid-lines,
       align: horizon,
       table.hline(stroke: 1pt + ink),
-      ..head([], [], [Theme], [Title], [], [Page]),
+      ..head("", "", "Theme", "Title", "", "Page"),
       ..rows(chapter => (
         text(font: sans, weight: 700, size: 8.4pt, inline(chapter.topic)),
         inline(chapter.title),

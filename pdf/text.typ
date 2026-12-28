@@ -1,4 +1,6 @@
 // Typefaces, colors, and the inline markup.
+//
+// Each weight has one job, the same as in the web edition; see src/book/book.css.
 
 #let sans = "Fira Sans"
 #let serif = "Gentium Plus"
@@ -29,20 +31,21 @@
 #let beside-serif = .86em
 
 /// Typeset parsed markup. `voice` is what the surrounding text is set in: serif, condensed or hand.
-#let inline(nodes, voice: "serif") = {
+/// `plain` is the weight of words marked as not bold.
+#let inline(nodes, voice: "serif", plain: 400) = {
   let small(body, ..args) = if voice == "serif" { condensed(size: beside-serif, ..args, body) } else { condensed(..args, body) }
   for node in nodes {
     if type(node) == str { node; continue }
-    let inside(voice: voice) = inline(node.children, voice: voice)
+    let inside(voice: voice) = inline(node.children, voice: voice, plain: plain)
     let tag = node.tag
     if tag == "br" { linebreak() } else if tag == "b" or tag == "term" {
       if voice == "hand" { inside() } else { small(weight: 700, inside(voice: "condensed")) }
     } else if tag == "i" { text(style: "italic", inside()) } else if tag == "r" {
       text(style: "normal", inside())
-    } else if tag == "n" { text(weight: 400, inside()) } else if tag == "fr" {
+    } else if tag == "n" { text(weight: plain, inside()) } else if tag == "fr" {
       text(style: "italic", inside())
     } else if tag == "en" {
-      if voice == "hand" { inside() } else { small(size: .84em, weight: 400, inside(voice: "condensed")) }
+      if voice == "hand" { inside() } else { small(size: .84em, weight: 300, inside(voice: "condensed")) }
     } else if tag == "def" {
       box(stroke: (bottom: dotted(thickness: .8pt)), outset: (bottom: 2pt), inside())
     } else if tag == "hand" { text(font: hand, stretch: 100%, weight: 400, size: 1.35em, inside(voice: "hand")) } else if (
@@ -73,6 +76,10 @@
     } else { panic("No style for " + tag) }
   }
 }
+
+/// The spaced capitals that label a column, a group of rows or a kind of note. The content itself is
+/// in sentence case.
+#let label-capitals(..args, body) = text(tracking: .1em, ..args, upper(body))
 
 /// The words of some parsed markup, with no styling.
 #let plain-text(nodes) = nodes.map(node => if type(node) == str { node } else { plain-text(node.children) }).join("")
