@@ -27,6 +27,7 @@
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--foreground);
   --color-muted: var(--muted);
+  --color-shade-dark: var(--shade-dark);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--foreground);
@@ -50,6 +51,8 @@
   --primary-foreground: #fff;
   --secondary: #eef3ef;
   --muted: #f1f5f1;
+  /* the darkest of a table's three shades; the middle one is --muted */
+  --shade-dark: #d7e3da;
   --muted-foreground: #5d6660;
   --accent: #e3ece5;
   --destructive: #a63a2b;

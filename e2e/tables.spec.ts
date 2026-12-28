@@ -52,6 +52,18 @@ test("draws no lines around forms joined by braces", async ({ page }) => {
   expect(new Set(borders)).toEqual(new Set(["0px"]))
 })
 
+test("shades active, reflexive and passive rows in three steps", async ({ page }) => {
+  await page.goto("/reference-tables")
+  const table = page.getByRole("table").filter({ hasText: "with stative pronoun" })
+  const shade = (name: string) =>
+    table
+      .getByText(name, { exact: true })
+      .first()
+      .evaluate(node => getComputedStyle(node.closest("th, td")!).backgroundColor)
+  const shades = await Promise.all(["-ugol", "-agol", "-egol"].map(shade))
+  expect(new Set(shades).size).toBe(3)
+})
+
 test("parts stative from the empty cell beside it", async ({ page }) => {
   await page.goto("/reference-tables")
   const table = page.getByRole("table").filter({ hasText: "with stative pronoun" })

@@ -120,49 +120,49 @@
                 "text": "<i>with active pronoun<br/>(</i><b><i>mi</i></b><i>,</i> <b><i>a</i></b><i>, etc.)</i>",
                 "kind": "thin",
                 "colspan": 2,
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>active<br/>(past)</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>focus; narrative</i>",
                 "kind": "thin",
                 "colspan": 3,
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>contextual</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>present;<br/>subjunctive</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>future;<br/>habitual;<br/>progressive</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>focus</i>",
                 "kind": "thin",
                 "colspan": 2,
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>negative</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>imperative; desiderative</i>",
                 "kind": "thin",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
@@ -211,67 +211,67 @@
               {
                 "text": "Active",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ugol",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ii",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-i",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-uɗaa<fn id=\"1\"/><br/>-uɗen<br/>-uɗon",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-aali<br/>-aa<fn id=\"2\"/>",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ude",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-a",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ay",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ata",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ataa<sup>1</sup><br/>-eten<br/>-oton",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ataa",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-u<sup>1</sup><br/>-en<br/>-ee",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
@@ -404,32 +404,32 @@
               {
                 "text": "Active",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ugol",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-iino",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-unoo",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-unoɗaa<br/>-unoɗen<br/>-unoɗon",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-aano",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "",
@@ -441,22 +441,22 @@
                 "text": "-ayno",
                 "kind": "text",
                 "colspan": 2,
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-aynoo",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-aynoɗaa<br/>-aynoɗen<br/>-aynoɗon",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "-ataano",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "",
@@ -1975,37 +1975,37 @@
               {
                 "text": "1<sup>st</sup><br/>person",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "I",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "mi",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "miɗo<fn id=\"3\"/>",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "lan",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "min",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "an",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
@@ -2084,74 +2084,74 @@
               {
                 "text": "1<sup>st</sup><br/>person<br/>exclusive",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "we<br/><n><i>excluding<br/>the listener</i></n>",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "men",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "meɗen<fn id=\"4\"/>",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "men",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "menen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "amen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "1<sup>st</sup><br/>person inclusive",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "we<br/><n><i>including<br/>the listener</i></n>",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "en",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "hiɗen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "en",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "enen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "men",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [

@@ -74,8 +74,11 @@ export type TableCell = {
   colspan?: number
   /** How many rows it covers. */
   rowspan?: number
-  /** Whether it is shaded, or hatched to show there is no such form. */
-  shade?: true | "hatch"
+  /**
+   * Whether it is shaded, or hatched to show there is no such form. A table that tells three groups
+   * of rows apart shades the first `dark`, the second lightly and the third not at all.
+   */
+  shade?: true | "dark" | "hatch"
   /** Draws the line to its right even though the table's rules leave that line out. */
   ruledRight?: true
 }

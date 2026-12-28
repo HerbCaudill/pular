@@ -830,76 +830,76 @@
               {
                 "text": "I",
                 "kind": "form",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "mi …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-i",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "mi …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-ii",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "mi …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-aa",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "ko ka maakiti",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<b>mi</b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "yah<b>i</b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "<i>it is to the market</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<b><i>I</i></b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>went</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
@@ -1045,152 +1045,152 @@
               {
                 "text": "we <n>(incl)</n>",
                 "kind": "form",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "…",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-uɗen",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "…",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-iɗen",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "…",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-aɗen",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "ko ka maakiti",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "yah<b>uɗen</b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "<i>it is to the market</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<b><i>we</i></b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>went</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "we <n>(excl)</n>",
                 "kind": "form",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "men …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-i",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "men …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-ii",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "men …",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "-aa",
                 "kind": "text",
-                "shade": true,
+                "shade": "dark",
                 "rowspan": 2
               },
               {
                 "text": "ko ka maakiti",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<b>men</b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "yah<b>i</b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "<i>it is to the market</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<b><i>we</i></b>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "<i>went</i>",
                 "kind": "pular",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [

@@ -264,9 +264,9 @@
         rowspan: cell.at("rowspan", default: 1),
         align: (if small { center } else { left }) + vertical,
         inset: (x: x, top: above, bottom: y),
-        fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == true {
-          luma(93%)
-        },
+        fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == "dark" {
+          luma(85%)
+        } else if cell.at("shade", default: false) == true { luma(93%) },
       ))
     })
   let body = ruled-table(rules: item.rules, columns: (auto,) * count, rows)

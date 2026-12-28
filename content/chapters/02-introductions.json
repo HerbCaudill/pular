@@ -339,22 +339,22 @@
               {
                 "text": "1<sup>st</sup> person",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "I",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "mi",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "min",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
@@ -406,44 +406,44 @@
               {
                 "text": "1<sup>st</sup> person<br/>exclusive",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "we<br/><n><i>excluding<br/>the listener</i></n>",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "men",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "menen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [
               {
                 "text": "1<sup>st</sup> person<br/>inclusive",
                 "kind": "head",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "we<br/><n><i>including<br/>the listener</i></n>",
                 "kind": "strong",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "en",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               },
               {
                 "text": "enen",
                 "kind": "text",
-                "shade": true
+                "shade": "dark"
               }
             ],
             [

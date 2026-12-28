@@ -103,6 +103,7 @@ function Cell(
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
         /^(text|example)$/.test(cell.kind) && "font-serif",
         cell.shade === true && "bg-muted",
+        cell.shade === "dark" && "bg-shade-dark",
         cell.shade === "hatch" && "book-hatched",
         isBrace(cell) && "text-3xl",
         cell.text.split("<br/>").every(isShort) && "whitespace-nowrap",

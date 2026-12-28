@@ -26,4 +26,6 @@ Write `&amp;`, `&lt;` and `&gt;` for those characters.
 
 Lines in a table are hairlines unless its `rules` say otherwise. They follow the 2001 book, table by table. A line is numbered by how many columns or rows come before it, so `"rows": { "double": [1] }` draws a double line under the first row. A line can be `dashed`, `heavy`, `double` or `none`; where `none` parts two columns, their headings still have a hairline between them. A table with no lines at all has `"rules": "none"`. No line is drawn through a cell that covers several columns or rows. A cell with `"ruledRight": true` has a hairline to its right even where `none` would leave it out.
 
+A cell's `shade` is `true` for the usual tint, `"hatch"` where there is no such form, and `"dark"` in tables that the 2001 book shades in three steps: dark, then the usual tint, then white.
+
 A long table with `"stickyHead": true` keeps its column headings in view on the web while its rows scroll. Where the table is wider than the screen, as it can be with very large text, it scrolls sideways instead and the headings scroll with it. The PDFs ignore this.
