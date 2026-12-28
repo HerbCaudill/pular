@@ -15,22 +15,27 @@ export function BookLinks(
           key={paper}
           href={href}
           title={`Download the book as a PDF for ${paper} paper`}
-          className="hover:bg-hover flex h-10 items-center gap-1.5 rounded-md px-3 text-sm"
+          className={link}
         >
-          <IconFileTypePdf className="size-5" /> {paper}
+          <IconFileTypePdf className={icon} /> {paper}
         </a>
       ))}
       <a
         href={repository}
         aria-label="Source on GitHub"
         title="Source on GitHub"
-        className="hover:bg-hover ml-auto flex size-10 items-center justify-center rounded-md"
+        className={cn(link, "ml-auto")}
       >
-        <IconBrandGithub className="size-5" />
+        <IconBrandGithub className={icon} /> Source
       </a>
     </div>
   )
 }
+
+/** Small in the sidebar, and big enough to tap in the drawer. */
+const link =
+  "hover:bg-hover flex h-10 items-center gap-1.5 rounded-md px-3 text-sm lg:h-8 lg:gap-1 lg:text-xs"
+const icon = "size-5 lg:size-4"
 
 type Props = {
   /** Extra classes, such as when to show it. */
