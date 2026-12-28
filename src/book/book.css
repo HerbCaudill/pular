@@ -271,6 +271,15 @@
     text-align: left;
     text-transform: uppercase;
   }
+  /*
+    A narrow table widens to fit its name on one line, where the text column has room for the
+    longest name. A note in the margin doesn't, and neither does a phone.
+  */
+  @container (min-width: 42rem) {
+    .book-table-caption:not(.book-margin *) {
+      white-space: nowrap;
+    }
+  }
 
   .book-defined {
     border-bottom: 2px dotted var(--line);

@@ -19,6 +19,19 @@ for (const { path, heading, neighbor } of [
     expect(Math.abs(neighborBaseline - baseline)).toBeLessThan(1)
   })
 
+test("widens a narrow table to fit its name on one line", async ({ page, isMobile }) => {
+  test.skip(isMobile, "a phone lets the name wrap")
+  await page.goto("/ceremonies")
+  await page.evaluate(() => document.fonts.ready)
+  const table = page.getByRole("table", { name: "Some common adjectives" })
+  const lines = await table.locator("caption").evaluate(caption => {
+    const range = document.createRange()
+    range.selectNodeContents(caption)
+    return range.getClientRects().length
+  })
+  expect(lines).toBe(1)
+})
+
 test("ranks the lines of a table as the printed book does", async ({ page }) => {
   await page.goto("/places-things")
   const table = page.getByRole("table", { name: "Some generic nouns" })
