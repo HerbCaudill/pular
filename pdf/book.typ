@@ -72,7 +72,7 @@
   )
 }
 
-#front-matter(book, size, running-foot)
+#front-matter(book, size, running-foot, margin-rule)
 
 #for chapter in book.chapters {
   let plain = chapter.kind == "introduction"

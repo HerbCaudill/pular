@@ -8,7 +8,8 @@
 #let page-of(target, style: "1") = context link(label(target), numbering(style, ..counter(page).at(label(target))))
 
 /// A contents line: a name, dots, and a page number.
-#let contents-line(body, target, style: "1") = block(spacing: 5.6pt, inset: (left: 24pt), {
+#let contents-line(body, target, style: "1") = block(spacing: 6pt, inset: (left: 14pt), {
+  set text(size: 11pt)
   link(label(target), body)
   h(3pt)
   box(width: 1fr, repeat(gap: 2.2pt)[.])
@@ -17,7 +18,7 @@
 })
 
 #let contents-group(title, body) = {
-  block(above: 17pt, below: 9pt, text(font: sans, weight: 800, size: 11.5pt, title))
+  block(above: 19pt, below: 10pt, text(font: sans, weight: 800, size: 11.5pt, tracking: -.015em, title))
   body
 }
 
@@ -43,7 +44,7 @@
   items.join([ #h(.5em) ])
 }
 
-#let front-matter(book, size, running-foot) = {
+#let front-matter(book, size, running-foot, margin-rule) = {
   // the words keep the proportions to the picture that they have in the 2001 cover, as in src/book/Cover.tsx
   let picture-width = size.width * .94
   page(margin: 0pt, footer: none, {
@@ -72,8 +73,9 @@
       Available online at #link("https://pular.herbcaudill.com")[*pular.herbcaudill.com*]
     ]
   }))
-  page(footer: none, {
-    text(size: 32pt)[Contents]
+  page(footer: none, background: margin-rule, {
+    // Gentium Plus has nothing between regular and bold; this is its successor's medium
+    block(below: 30pt, text(font: "Gentium", weight: 500, size: 32pt)[Contents])
     let of(kind) = book.chapters.filter(chapter => chapter.kind == kind)
     let headings(chapter, level: 3) = chapter
       .sections
