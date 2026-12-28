@@ -4,7 +4,7 @@
 
 #let sans = "Fira Sans"
 #let serif = "Gentium Plus"
-#let hand = "Yamberen Hand"
+#let hand = "Caveat-Yamberen"
 #let ink = luma(8%)
 #let dotted(thickness: 1.1pt, paint: ink) = (paint: paint, thickness: thickness, dash: (0pt, thickness * 1.75), cap: "round")
 

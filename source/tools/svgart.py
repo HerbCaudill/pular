@@ -2,7 +2,7 @@ import sys,glob,re,html,math; sys.path.insert(0,'work')
 from epstext import parse,width,MAP
 BACK={ord(v):chr(k) for k,v in MAP.items()}
 JW=4943.8
-FAM={'FougoumbaPlain':('Fira Sans Condensed',400,.83),'FougoumbaBold':('Fira Sans Condensed',600,.84),'SigonSerifPlain':('Gentium Plus',400,1),'SigonSansBold':('Fira Sans',700,.83),'YamberenPlain':('Yamberen Hand',400,.98),
+FAM={'FougoumbaPlain':('Fira Sans Condensed',400,.83),'FougoumbaBold':('Fira Sans Condensed',600,.84),'SigonSerifPlain':('Gentium Plus',400,1),'SigonSansBold':('Fira Sans',700,.83),'YamberenPlain':('Caveat-Yamberen',400,.98),
 'Helvetica':('Fira Sans Condensed',400,.83)}
 def n(x): return ('%.1f'%x).rstrip('0').rstrip('.')
 def build(name):

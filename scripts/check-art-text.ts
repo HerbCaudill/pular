@@ -16,7 +16,7 @@ async function main() {
     ["Fira Sans", 400, "normal", "FiraSans-Regular.ttf"],
     ["Fira Sans", 700, "normal", "FiraSans-Bold.ttf"],
     ["Gentium Plus", 400, "normal", "GentiumPlus-Regular.ttf"],
-    ["Yamberen Hand", 400, "normal", "YamberenHand-Regular.ttf"],
+    ["Caveat-Yamberen", 400, "normal", "CaveatYamberen-Regular.ttf"],
   ] as const
   const css = faces
     .map(

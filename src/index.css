@@ -18,8 +18,8 @@
 @import "@fontsource/gentium-plus/700-italic.css";
 
 @font-face {
-  font-family: "Yamberen Hand";
-  src: url("./fonts/YamberenHand-Regular.woff2") format("woff2");
+  font-family: "Caveat-Yamberen";
+  src: url("./fonts/CaveatYamberen-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -27,7 +27,7 @@
   --font-sans: "Fira Sans", system-ui, sans-serif;
   --font-condensed: "Fira Sans Condensed", "Fira Sans", system-ui, sans-serif;
   --font-serif: "Gentium Plus", Georgia, serif;
-  --font-hand: "Yamberen Hand", cursive;
+  --font-hand: "Caveat-Yamberen", cursive;
   --container-60rem: 60rem;
 
   --color-background: var(--background);

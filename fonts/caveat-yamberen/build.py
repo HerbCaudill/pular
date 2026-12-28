@@ -1,10 +1,12 @@
-"""Build Yamberen Hand: Caveat plus the hooked letters of Pular (ɓ Ɓ ɗ Ɗ ƴ Ƴ), set 4% tighter.
+"""Build Caveat-Yamberen: Caveat plus the hooked letters of Pular (ɓ Ɓ ɗ Ɗ ƴ Ƴ), set 4% tighter.
 
-Run: uvx --from fonttools --with skia-pathops python fonts/yamberen-hand/build.py
+Run: uvx --from fonttools --with skia-pathops --with brotli python fonts/caveat-yamberen/build.py
+It writes the .ttf for the PDFs and drawings and the .woff2 for the app.
 
 Each hook is drawn as one continuous pen stroke that grows out of the letter's own stem, so its
 width, slant and rounding follow the letter rather than looking stuck on.
 """
+import copy
 import math
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -63,7 +65,8 @@ def arch(ch,y,near,rise,reach,drop,box,end=.80):
 big=2000
 G={}
 G['ɓ']=(arch('b',400,235,660,232,108,poly([(0,400),(big,400),(big,big),(0,big)])),t['hmtx']['b'][0]+5,0)
-G['ɗ']=(arch('d',395,415,660,226,108,poly([(340,395),(big,395),(big,big),(340,big)])),t['hmtx']['d'][0]+45,0)
+def hooked_d(rise,reach,drop): return (arch('d',395,415,rise,reach,drop,poly([(340,395),(big,395),(big,big),(340,big)])),t['hmtx']['d'][0]+45,0)
+G['ɗ']=hooked_d(660,226,108)
 ym,ysl,yw=stem('y',180,310); y0=stem('y',135,290)[0]
 G['ƴ']=(P.op(P.op(base('y'),poly([(235,180),(big,180),(big,big),(235,big)]),P.PathOp.DIFFERENCE),ink(y0,[((y0[0]+15,y0[1]+30),(ym[0]-ysl*15,165),ym),((ym[0]+ysl*75,255),(372,328),(412,386)),((444,432),(514,450),(529,398)),((536,374),(526,354),(512,338))],[(0,yw-2),(.14,yw),(.55,56),(.8,51),(1,42)]),P.PathOp.UNION),t['hmtx']['y'][0]+82,0)
 yy=440; mY=span('Y',yy,520)
@@ -72,11 +75,25 @@ B=base('B')
 G['Ɓ']=(P.op(B,ink((200,499),[((176,482),(140,488),(137,528)),((134,580),(192,604),(248,619)),((308,635),(372,642),(440,637))],[(0,42),(.1,47),(.4,53),(.7,57),(1,57)],1),P.PathOp.UNION),t['hmtx']['B'][0]+10,10)
 D=P.op(base('D'),poly([(0,600),(299,600),(309,640),(0,640)]),P.PathOp.DIFFERENCE)
 G['Ɗ']=(P.op(D,ink((150,533),[((126,516),(88,520),(84,562)),((80,612),(136,636),(194,650)),((262,667),(338,679),(420,661))],[(0,42),(.1,47),(.4,54),(.7,61),(1,60)],1),P.PathOp.UNION),t['hmtx']['D'][0]+10,10)
-for ch,(p,adv,sh) in G.items():
-    p.simplify(fix_winding=True); p.convertConicsToQuads(); gp=TTGlyphPen(None); p.draw(TransformPen(Cu2QuPen(gp,1),(1,0,0,1,sh,0))); g=gp.glyph(); n='uni%04X'%ord(ch)
+def add_glyph(n,p,adv,sh):
+    p.simplify(fix_winding=True); p.convertConicsToQuads(); gp=TTGlyphPen(None); p.draw(TransformPen(Cu2QuPen(gp,1),(1,0,0,1,sh,0))); g=gp.glyph()
     t['glyf'][n]=g; g.recalcBounds(t['glyf']); t['hmtx'][n]=(adv,g.xMin)
+for ch,drawn in G.items():
+    n='uni%04X'%ord(ch); add_glyph(n,*drawn)
     for x in t['cmap'].tables:
         if x.isUnicode(): x.cmap[ord(ch)]=n
+
+# The hook of ɗ would land on the dot of a following i, as in ɗiɗi, so that pair gets its own letters:
+# a ɗ whose hook is higher and more open, and an i whose dot is lower.
+add_glyph('uni0257.before_i',*hooked_d(690,232,85))
+def lower_dot(name,by):
+    g=copy.deepcopy(t['glyf'][name]); start=0
+    for end in g.endPtsOfContours:
+        contour=range(start,end+1); start=end+1
+        if min(g.coordinates[k][1] for k in contour)<350: continue
+        for k in contour: x,y=g.coordinates[k]; g.coordinates[k]=(x,y-by)
+    low=name+'.low_dot'; t['glyf'][low]=g; g.recalcBounds(t['glyf']); t['hmtx'][low]=t['hmtx'][name]; return low
+low_dots={n:lower_dot(n,50) for n in ('i','i.ss01','i.ss02')}
 
 # Caveat is loosely spaced; the book sets it 4% of an em tighter.
 for name,(adv,lsb) in list(t['hmtx'].metrics.items()):
@@ -91,9 +108,26 @@ for f in gpos.FeatureList.FeatureRecord:
     if f.FeatureTag=='kern':
         f.Feature.LookupListIndex.append(len(gpos.LookupList.Lookup)-1); f.Feature.LookupCount=len(f.Feature.LookupListIndex)
 
+# Swap in the ɗi letters. This comes after Caveat's own alternates, so it covers whichever i they chose.
+gsub=t['GSUB'].table
+def add_substitution(lookup_builder):
+    gsub.LookupList.Lookup.append(lookup_builder.build()); gsub.LookupList.LookupCount=len(gsub.LookupList.Lookup)
+def single(mapping):
+    b=otl.SingleSubstBuilder(t,None); b.mapping=mapping
+    b.lookup_index=len(gsub.LookupList.Lookup); add_substitution(b); return b
+high_hook=single({'uni0257':'uni0257.before_i'}); low_dot=single(low_dots)
+together=otl.ChainContextSubstBuilder(t,None)
+together.rules.append(otl.ChainContextualRule([],[['uni0257'],list(low_dots)],[],[[high_hook],[low_dot]]))
+add_substitution(together)
+for f in gsub.FeatureList.FeatureRecord:
+    if f.FeatureTag=='calt':
+        f.Feature.LookupListIndex.append(len(gsub.LookupList.Lookup)-1); f.Feature.LookupCount=len(f.Feature.LookupListIndex)
+
 for r in t['name'].names:
-    v={1:'Yamberen Hand',2:'Regular',3:'Yamberen Hand Regular; based on Caveat 2.000',4:'Yamberen Hand Regular',6:'YamberenHand-Regular',16:'Yamberen Hand',17:'Regular'}.get(r.nameID)
+    v={1:'Caveat-Yamberen',2:'Regular',3:'Caveat-Yamberen Regular; based on Caveat 2.000',4:'Caveat-Yamberen Regular',6:'CaveatYamberen-Regular',16:'Caveat-Yamberen',17:'Regular'}.get(r.nameID)
     if v: r.string=v
 if 'STAT' in t: del t['STAT']
 t['OS/2'].usWeightClass=400
-t.save(HERE.parent/'YamberenHand-Regular.ttf')
+t.save(HERE.parent/'CaveatYamberen-Regular.ttf')
+t.flavor='woff2'
+t.save(HERE.parents[1]/'src/fonts/CaveatYamberen-Regular.woff2')
