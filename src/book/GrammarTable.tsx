@@ -63,7 +63,8 @@ function Cell(
       className={cn(
         "px-1.5 text-left",
         className,
-        heading && "text-sm font-bold",
+        // in a heading, what isn't bold is light
+        heading && "text-sm font-bold [&_.font-normal]:font-light",
         /^(form|strong|word)$/.test(cell.kind) && "font-bold",
         /^(thin|english)$/.test(cell.kind) && "font-light italic",
         /^(text|example)$/.test(cell.kind) && "font-serif",

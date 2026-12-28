@@ -7,6 +7,8 @@
     700 (font-bold)       Pular words and phrases, and small labels
     400                   text to read at length
     300 (font-light)      translations and hints beside Pular, in the condensed sans
+                          and, set large, the name of each kind of margin note, so that it
+                          stands apart from the extra bold titles below it
   Lettering in the drawings that asks for 600 is drawn with the 700 file.
 */
 @layer components {

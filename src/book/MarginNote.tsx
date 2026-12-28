@@ -19,7 +19,7 @@ export function MarginNote(
           <InlineText source={note.title} />
         </p>
       )}
-      <p className="mb-3 flex items-center gap-2.5 font-sans text-sm leading-tight font-extrabold">
+      <p className="font-condensed mb-3 flex items-center gap-2.5 text-2xl leading-tight font-light">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
         <span className="max-w-[9em]">{label}</span>
       </p>
