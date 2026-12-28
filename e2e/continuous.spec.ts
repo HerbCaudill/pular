@@ -70,10 +70,7 @@ test("keeps the reader's place when the text is set to another width", async ({ 
 
 test("tells apart the notes of different chapters", async ({ page }) => {
   await page.goto("/family#fn-1")
-  await expect(page.getByText("The word “one” has many different forms")).toBeInViewport()
   await expect(chapter(page, "Introduction")).toBeAttached()
-  await page.getByRole("link", { name: "Back to footnote 1 in the text" }).nth(2).click()
-  await expect(page).toHaveURL("/family#fnref-1")
   const marker = chapter(page, "Family").getByRole("button", { name: "Footnote 1" })
   await expect(marker).toBeInViewport()
   await marker.click()

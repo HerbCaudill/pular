@@ -2,7 +2,6 @@ import { memo } from "react"
 import { BlockList } from "@/book/BlockList"
 import { ChapterContext } from "@/book/ChapterContext"
 import { ChapterOutline } from "@/book/ChapterOutline"
-import { Footnotes } from "@/book/Footnotes"
 import { Icon } from "@/book/Icon"
 import { InlineText } from "@/book/InlineText"
 import { chapterLabel } from "@/content/chapterLabel"
@@ -70,7 +69,6 @@ export const ChapterPage = memo(function ChapterPage(
               <BlockList blocks={blocks} path={`${index}`} />
             </section>
           ))}
-          {chapter.footnotes && <Footnotes chapter={chapter} />}
         </article>
       </div>
     </ChapterContext>

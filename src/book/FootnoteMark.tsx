@@ -16,7 +16,7 @@ export function FootnoteMark(
   if (!note) throw new Error(`No footnote ${number}`)
   const name = `Footnote ${number}`
   return (
-    <sup id={address(`fnref-${number}`)}>
+    <sup id={address(`fn-${number}`)}>
       <Popover open={open} onOpenChange={setOpen}>
         {/* sup has no line height, so padding gives the number its box; the invisible edge makes it big enough to tap */}
         <PopoverTrigger
