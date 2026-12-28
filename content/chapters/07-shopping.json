@@ -996,7 +996,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi heɓaali teew.",
+                  "pular": "Mi heɓaali teewu.",
                   "english": "I didn’t get any meat."
                 },
                 {
@@ -1399,7 +1399,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi ñaamataa teew.",
+                  "prompt": "Mi ñaamataa teewu.",
                   "answers": [""]
                 },
                 {

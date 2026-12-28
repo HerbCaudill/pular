@@ -249,7 +249,7 @@
     "answers": [
       { "accept": ["Miɗo faalaa yahugol ka maakiti."], "english": "I want to go to the market." },
       { "accept": ["Ɗun no moƴƴi."], "english": "That’s good." },
-      { "accept": ["Mi ñaamay teew."], "english": "I will eat meat." },
+      { "accept": ["Mi ñaamay teewu."], "english": "I will eat meat." },
       { "accept": ["O ñawlike lan mbuuɗi."], "english": "He lent me money." },
       { "accept": ["Men yahii."], "english": "We went." },
       { "accept": ["Miɗo yiɗi kobokobo."], "english": "I like eggplant." },

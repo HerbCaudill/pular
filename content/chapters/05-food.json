@@ -107,8 +107,10 @@
           "rows": [
             ["ɓeydugol", "add, increase"],
             ["defugol", "cook"],
+            ["ɗowtugol", "accompany, guide"],
             ["haarugol", "be full"],
             ["heɓugol", "obtain"],
+            ["hewtugol", "arrive"],
             ["hirtagol", "eat dinner"],
             ["hiwragol", "greet"],
             ["hoɗugol", "live (somewhere)"],
@@ -116,7 +118,9 @@
             ["iwugol", "come from"],
             ["lootagol", "wash"],
             ["ñaamugol", "eat"],
+            ["pikugol", "give a shot to"],
             ["soƴƴugol", "eat lunch"],
+            ["waalagol", "lie down"],
             ["yarugol", "drink"],
             ["ƴakkugol", "munch, bite"]
           ]
@@ -134,7 +138,10 @@
             ["moƴƴa", "well"],
             ["buy", "a lot"],
             ["seeɗa", "a little"],
-            ["tun", "only"]
+            ["tun", "only"],
+            ["haa", "very, a lot (after a verb)"],
+            ["hande", "today"],
+            ["jooni", "now"]
           ]
         },
         {
@@ -153,12 +160,13 @@
             ["bireedi <n>on</n>", "bread"],
             ["boofo <n>on</n>", "egg"],
             ["buudi <n>on</n>", "papaya or squash"],
+            ["foññe <n>kon</n>", "fonio (a small grain)"],
             ["gerto <n>on</n>", "chicken"],
             ["jakatu <n>on</n>", "bitter eggplant"],
             ["kaaba <n>on</n>", "corn"],
             ["kaccu <n>on</n>", "lemon/lime"],
             ["kobokobo <n>on</n>", "eggplant"],
-            ["kosan <n>ɗan</n>", "sour milk"],
+            ["kosan <n>ɗan</n>", "fermented milk, like yogurt"],
             ["lacciri <n>ndin</n>", "corn couscous"],
             ["lanɗan <n>ɗan</n>", "salt"],
             ["leemunne <n>on</n>", "orange"],
@@ -173,6 +181,7 @@
             ["ndiyan <n>ɗan</n>", "water"],
             ["nebban <n>ɗan</n>", "oil"],
             ["ñiiri <n>ndin</n>", "cooked grain"],
+            ["ñiiri maaro", "cooked rice"],
             ["piya <n>on</n>", "avocado"],
             ["powabar <n>on</n>", "pepper"],
             ["pompiteeri <n>on</n>", "potato"],
@@ -182,7 +191,7 @@
             ["sukkar <n>on</n>", "sugar"],
             ["taku <n>on</n>", "okra"],
             ["tamaati <n>on</n>", "tomato"],
-            ["teew <n>ngun</n>", "meat"],
+            ["teewu <n>ngun</n>", "meat"],
             ["tiga <n>on</n>", "peanut"]
           ]
         },
@@ -204,7 +213,8 @@
             ["hurgo <n>ngon</n>", "latrine"],
             ["kuri <n>on</n>", "kitchen hut"],
             ["tande <n>on</n>", "gravel yard"],
-            ["galle <n>ɗen</n>", "family compound"]
+            ["galle <n>ɗen</n>", "family compound"],
+            ["kaalisi <n>on</n>", "money"]
           ]
         },
         {
@@ -243,12 +253,12 @@
             ["Okkoran ñiiri.", "Let me have some food."],
             ["Okkoran ndiyan mi yara.", "Let me have water to drink."],
             ["Bismillahi!", "Welcome! (In God’s name.)"],
-            ["Ko tooli!", "Welcome! (Be seated.)"],
+            ["Ko toolii!", "Welcome! (Be seated.)"],
             ["Albarka.", "Thank you. (God bless you.)"],
             ["Barka’alla.", "You are welcome."],
             ["No weli!", "It tastes good!"],
             ["Welaa!", "It tastes bad!"],
-            ["Mi haari.", "I’m full."],
+            ["Mi haarii.", "I’m full."],
             ["Miɗo faalaa…", "I want…"],
             ["Mi faalaaka…", "I don’t want…"],
             ["Miɗo weelaa.", "I’m hungry."],
@@ -401,14 +411,17 @@
         },
         {
           "type": "p",
-          "text": "The table <print>below</print><web>above</web> shows the verb endings we’ve seen so far. A comprehensive table is on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>. Here are some examples with the stative endings."
+          "text": "The table shows the verb endings we’ve seen so far. A comprehensive table is on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>. Here are some examples with the stative endings."
         },
         {
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
             ["Hiɓe yiɗ<b>i</b> maafe tiga.", "They <b>like</b> peanut sauce."],
-            ["Baafal ngal no uddit<b>ii</b>.", "The door is <b>open</b>."],
+            [
+              "Baafal ngal no uddit<b>ii</b>.",
+              "The door is <b>open</b>. (from <b><r>udditagol</r></b>, to come open)"
+            ],
             ["Hiɗa faal<b>aa</b> ñaamugol?", "Do you <b>want</b> to eat?"]
           ]
         },
@@ -421,8 +434,11 @@
           "columns": ["pular", "english"],
           "rows": [
             ["Mi and<b>aa</b> Bubakar.", "I <b>don’t know</b> Bubakar."],
-            ["Baafal ngal omb<b>aaki</b>.", "The door <b>is not shut</b>."],
-            ["O faal<b>aaka</b> teew.", "He <b>doesn’t want</b> meat."]
+            [
+              "Baafal ngal omb<b>aaki</b>.",
+              "The door <b>is not shut</b>. (from <b><r>ombagol</r></b>, to close)"
+            ],
+            ["O faal<b>aaka</b> teewu.", "He <b>doesn’t want</b> meat."]
           ]
         },
         {
@@ -451,7 +467,7 @@
             },
             {
               "type": "p",
-              "text": "Three things can help you keep this straight: ❶ context; ❷ a slightly different stress pattern in pronunciation; and ❸ the difference between the active pronoun (<b>mi</b>) and the stative pronoun (<b>miɗo</b>)."
+              "text": "Three things can help you keep this straight: ❶ context; ❷ the vowel, which is long in “hungry” (<b>weelaa</b>) and short in “not good” (<b>welaa</b>), so that the stress is slightly different too; and ❸ the difference between the active pronoun (<b>mi</b>) and the stative pronoun (<b>miɗo</b>)."
             }
           ]
         },
@@ -687,7 +703,7 @@
         },
         {
           "type": "p",
-          "text": "Or you can leave out the noun/pronoun altogether, leaving the sentence vague as to what is being referred to."
+          "text": "When it’s obvious what you’re talking about, you can leave out the noun or pronoun altogether—but not when you mean a person."
         },
         {
           "type": "examples",
@@ -759,7 +775,7 @@
             },
             {
               "type": "p",
-              "text": "During the month of <b>Sumayee</b> (which falls at different times of the year, since the Islamic calendar is lunar), Muslim adults fast during the day and eat only at night. To fast is <b>hoorugol</b>."
+              "text": "During Ramadan (<b>Suumayee</b>), most Muslim adults go without food and drink from dawn to sunset. It falls at different times of the year, since the Islamic calendar is lunar. To fast is <b>hoorugol</b>."
             },
             {
               "type": "p",
@@ -784,7 +800,7 @@
         },
         {
           "type": "p",
-          "text": "The focus form takes the active (short) pronoun (see page <page to=\"food/stative-pronouns-and-the-no-particle\"/>). The verb endings for the focused perfective are the same as for the stative (above), with one twist: When the pronoun is <term>a</term>, <term>en</term>, or <term>on</term>, a funny little inversion takes place."
+          "text": "Put <term>ko</term> before whatever you want to emphasize. If that’s the subject, use a noun or the independent pronoun, and the verb comes right after it: <term>Ko min yahi.</term> If it’s anything else, use the active (short) pronoun: <term>Ko ka maakiti mi yahi.</term> (The pronouns are on page <page to=\"food/stative-pronouns-and-the-no-particle\"/>.) The verb endings for the focused perfective are the same as for the stative (above), with one twist: When the pronoun is <term>a</term>, <term>en</term>, or <term>on</term>, a funny little inversion takes place."
         },
         {
           "type": "table",
@@ -1463,7 +1479,7 @@
             ],
             [
               {
-                "text": "luuɓi <b>ɗus</b>",
+                "text": "luuɓi <b>dus</b>",
                 "kind": "pular"
               },
               {
@@ -1502,14 +1518,14 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["Mi haari <b>tef</b>!", "I am <b>totally</b> full!"],
+            ["Mi haarii <b>tef</b>!", "I am <b>totally</b> full!"],
             ["Hiɗa kaani <b>kas</b>!", "You are <b>very</b> ugly!"],
             ["Ɗan ndiyan no wojji <b>cos</b>!", "That water is <b>totally</b> red!"]
           ]
         },
         {
           "type": "p",
-          "text": "There’s a lot of regional variation—for instance, some say <term>Mi haari tew</term>. Most intensifiers are used with one and only one stative verb: <term>cos</term> can only be used with <term>wojjugol</term>, “to be red.” Others can be used with a handful of related words: <term>tef</term> can be used with words having to do with fullness, like <term>haarugol</term> (to have one’s stomach full) and <term>heewugol</term> (to be full)."
+          "text": "There’s a lot of regional variation—for instance, some say <term>Mi haarii tew</term>. Most intensifiers are used with one and only one stative verb: <term>cos</term> can only be used with <term>wojjugol</term>, “to be red.” Others can be used with a handful of related words: <term>tef</term> can be used with words having to do with fullness, like <term>haarugol</term> (to have one’s stomach full) and <term>heewugol</term> (to be full)."
         },
         {
           "type": "examples",
@@ -1518,7 +1534,7 @@
         },
         {
           "type": "p",
-          "text": "A few other common intensifiers are given in the table <print>to the right</print><web>above</web>. There are dozens more; ask around if you’re interested. You don’t really need to know these, but the ability to use a few of these correctly impresses people far out of proportion to the difficulty of learning to do so."
+          "text": "The table lists a few more common intensifiers. There are dozens more; ask around if you’re interested. You don’t really need to know these, but the ability to use a few of these correctly impresses people far out of proportion to the difficulty of learning to do so."
         }
       ]
     },
@@ -1570,6 +1586,10 @@
               "type": "phrase",
               "pular": "Wata ɓe aru!",
               "english": "They must not come!<br/>Let them not come!"
+            },
+            {
+              "type": "p",
+              "text": "After <b>yo</b> and <b>wata</b>, the verb keeps the singular ending whoever the subject is: <b>Aree!</b> but <b>Wata on aru!</b>"
             },
             {
               "type": "p",
@@ -1627,7 +1647,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo woni lanɗo Amerik? <en>(Bill Clinton)</en>",
+                  "prompt": "Ko hombo woni lanɗo Amerik? <en>(you tell us)</en>",
                   "answers": [""]
                 },
                 {
@@ -1675,7 +1695,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "The Fulɓe are some of the most hospitable people you’ll ever meet, and it’s hard to go anywhere without being fed. Hours before dinnertime, you’re likely to be told to stay and eat (“it’s almost ready”). Feel free to accept or turn down these invitations as you see fit; they may or may not be just being polite."
+                  "text": "The Fulɓe are some of the most hospitable people you’ll ever meet, and it’s hard to go anywhere without being fed. Hours before dinnertime, you’re likely to be told to stay and eat (“it’s almost ready”). Feel free to accept or turn down these invitations as you see fit; some are sincere and some are just politeness. If you stay, you’ll probably share a bowl: Wash your hands first, eat with your right hand, and keep to the part in front of you."
                 },
                 {
                   "type": "p",
@@ -1683,7 +1703,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi haari.",
+                  "pular": "Mi haarii.",
                   "english": "I’m full."
                 },
                 {
@@ -1698,7 +1718,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "On the flipside, a PCV living alone and cooking for themselves is unfortunately often unable to reciprocate all this spontaneous hospitality when unexpected guests arrive. Anyone who fails to understand this and gives you a hard time is either just teasing or being rude. In any event, here are some handy phrases:"
+                  "text": "On the flipside, a PCV living alone and cooking for themselves is unfortunately often unable to reciprocate all this spontaneous hospitality when unexpected guests arrive. Anyone who gives you a hard time about it is probably just teasing. In any event, here are some handy phrases:"
                 },
                 {
                   "type": "phrase",
@@ -1734,7 +1754,7 @@
                 ["naatugol", ["", ""], ["", ""]],
                 ["cippagol", ["", ""], ["", ""]],
                 ["lootagol", ["", ""], ["", ""]],
-                ["wallugol lan", ["", ""], ["", ""]],
+                ["ɓeydugol seeɗa", ["", ""], ["", ""]],
                 ["wonugol ton", ["", ""], ["", ""]],
                 ["ɗowtugol mo", ["", ""], ["", ""]]
               ]
@@ -1807,7 +1827,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko lakree mi waɗi ka taabal.",
+                  "prompt": "Ko lakre mi waɗi ka taabal.",
                   "answers": [""]
                 },
                 {
@@ -1926,7 +1946,7 @@
               ]
             }
           ],
-          "instructions": "Negate the following sentences."
+          "instructions": "Make each affirmative sentence negative, and each negative sentence affirmative."
         },
         {
           "type": "exercise",
@@ -2002,7 +2022,7 @@
             {
               "type": "grid",
               "columns": ["answer", "answer"],
-              "rows": [["Himo Ameriki.", "O alaa Ameriki."]]
+              "rows": [["Himo Amerik.", "O alaa Amerik."]]
             },
             {
               "type": "items",
@@ -2080,7 +2100,19 @@
               "rows": [["", ""]]
             }
           ],
-          "instructions": "Answer the following questions in complete sentences, using the stative pronoun and the responses provided; then negate the resulting sentence."
+          "instructions": "Answer the following questions in complete sentences, using the stative pronoun and the responses provided; then make the sentence negative. The plain answer has no verb: use the long pronoun and the place (<term>Himo ka suudu.</term>). For the negative, use the short pronoun and <term>alaa</term> (<term>O alaa ka suudu.</term>). Names of towns and countries don’t take <term>ka</term>; see page <page to=\"places-things/saying-where-things-are\"/>."
+        },
+        {
+          "type": "exercise",
+          "id": "at-the-restaurant",
+          "title": "At the restaurant",
+          "instructions": "Work with a partner. One of you runs a restaurant and has only two dishes today. The other asks what there is, orders something, and asks for water. The first thing the customer orders isn’t available. Then switch roles. On your own? Write the conversation.",
+          "blocks": [
+            {
+              "type": "lines",
+              "count": 8
+            }
+          ]
         }
       ]
     }

@@ -12,7 +12,7 @@
       { "accept": ["Ko miñan Amadu woni ɓeyngu makko.", "Ko miññiraawo Amadu woni ɓeyngu makko."] },
       { "accept": ["Ko Senegal ɓe iwi."] },
       { "accept": ["Ko ka Alfa ɓe yahi."] },
-      { "accept": ["Ko Bill Clinton woni lanɗo Amerik."] },
+      { "accept": ["Ko … woni lanɗo Amerik."], "mode": "example" },
       { "accept": ["Ko ɓeyngu Ablaye addi ñiiri ndin."] },
       { "accept": ["Ko Fuuta Jallon mi faalaa hoɗugol.", "Ko ka Fuuta Jallon mi faalaa hoɗugol."] },
       { "accept": ["Ko karambol e laɓi mi jogii ka jiifa.", "Ko karambol e laɓi mi jogii."] },
@@ -53,10 +53,10 @@
       { "accept": ["wata a looto!"] },
       { "accept": ["lootee!"] },
       { "accept": ["wata on looto!"] },
-      { "accept": ["wallan!"] },
-      { "accept": ["wata a wallan!"] },
-      { "accept": ["wallee lan!"] },
-      { "accept": ["wata on wallan!"] },
+      { "accept": ["ɓeydu seeɗa!"] },
+      { "accept": ["wata a ɓeydu seeɗa!"] },
+      { "accept": ["ɓeydee seeɗa!"] },
+      { "accept": ["wata on ɓeydu seeɗa!"] },
       { "accept": ["wonu ton!"] },
       { "accept": ["wata a wonu ton!"] },
       { "accept": ["wonee ton!"] },
@@ -165,6 +165,16 @@
       },
       { "accept": ["Hiɓe ɗoo.", "Hiɓe gaa.", "Himo ɗoo.", "Himo gaa."] },
       { "accept": ["Ɓe alaa ɗoo.", "Ɓe alaa gaa.", "O alaa ɗoo.", "O alaa gaa."] }
+    ]
+  },
+  "at-the-restaurant": {
+    "modes": ["example"],
+    "answers": [
+      {
+        "accept": [
+          "A: Miɗo weelaa. Ñiiri no woodi?\nB: Hii-hi. Lacciri e kosan no woodi. Ñiiri e maafe tiga kadi no woodi.\nA: Miɗo faalaa maafe haako.\nB: O’o, maafe haako alaa hande.\nA: Awa, addu ñiiri e maafe tiga. Okkoran ndiyan mi yara.\nB: Awa. Bismillahi!"
+        ]
+      }
     ]
   }
 }

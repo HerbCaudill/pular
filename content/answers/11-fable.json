@@ -22,7 +22,7 @@
     "modes": ["exact", "example"],
     "answers": [
       { "accept": ["nguya"] },
-      { "accept": ["Nguya teew welaa."], "english": "The other meat doesn’t taste good." },
+      { "accept": ["Nguya teewu welaa."], "english": "The other meat doesn’t taste good." },
       { "accept": ["ndeya"] },
       { "accept": ["Ndeya fayande no heewi."], "english": "The other pot is full." },
       { "accept": ["ngala"] },
