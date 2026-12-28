@@ -311,7 +311,7 @@
         },
         {
           "type": "p",
-          "text": "This is a work in progress, and we welcome advice and criticism from all sides: trainers, trainees, volunteers, Peace Corps staff, and others. This manual is available online at <b>www.ibamba.net/pular</b>; the authors’ email addresses are given below."
+          "text": "This is a work in progress, and we welcome advice and criticism from all sides: trainers, trainees, volunteers, Peace Corps staff, and others. This manual is available online at <b>www.ibamba.net/pular</b>."
         },
         {
           "type": "p",
@@ -323,15 +323,37 @@
         },
         {
           "type": "p",
-          "text": "<b>Herbert Caudill</b><br/>herb@ibamba.net"
+          "text": "<b>Herbert Caudill</b>"
         },
         {
           "type": "p",
-          "text": "<b>Ousmane Besseko Diallo</b><br/>besseko@yahoo.fr"
+          "text": "<b>Ousmane Besseko Diallo</b>"
         },
         {
           "type": "p",
           "text": "<i>Conakry, Guinea, July 2000</i>"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "note-on-the-2026-update",
+          "text": "Note on the 2026 update"
+        },
+        {
+          "type": "p",
+          "text": "With lots of help from robot friends, I’ve modernized this document. It’s now available as a web app as well as a PDF in letter and A4 sizes, with a single set of content feeding into all three versions and bypassing Microsoft Word altogether. I’ve fixed a bunch of little issues that have nagged me for the last 26 years: little mistakes, typographic glitches, and so on. Beyond that, Claude caught an additional 86 mistakes in English—and 198 in Pular!"
+        },
+        {
+          "type": "p",
+          "text": "I’m very happy to hear from time to time from people who have used this book: both foreigners seeking to learn the language—and more and more often, from the children of Fulɓe who have grown up in other countries who want to reconnect with their parents’ culture."
+        },
+        {
+          "type": "p",
+          "text": "I hope this manual continues to be helpful! Please drop me a line if you do use it."
+        },
+        {
+          "type": "p",
+          "text": "<b>Herb Caudill</b><br/><i>Barcelona, December 2026</i>"
         }
       ]
     }
