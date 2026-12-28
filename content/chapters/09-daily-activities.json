@@ -11,7 +11,7 @@
           "type": "cartoon-title",
           "parts": [
             {
-              "pular": "Susan ko janoowo",
+              "pular": "Susan ko jannoowo",
               "english": "Susan is a teacher"
             }
           ]
@@ -118,7 +118,7 @@
             ["immagol", "get up"],
             ["salmingol", "greet"],
             ["fokkitugol", "start off"],
-            ["heɓulagol", "get ready"],
+            ["hebulagol", "get ready"],
             ["yewtugol", "talk, converse"],
             ["hootugol", "go home"],
             ["waalagol", "lie down"],
@@ -165,7 +165,7 @@
             ["Ko saa’i hombo nii?", "What time is it?"],
             ["Ko waqtu hombo arataa?", "What time will you come?"],
             ["Ko e subaka mi arata.", "I will come at dawn."],
-            ["Mi artay e nder balde nayi.", "I’ll come back within four days."],
+            ["Mi artay e nder balɗe nayi.", "I’ll come back within four days."],
             ["A heɓulike?", "Are you ready?"]
           ]
         },
@@ -221,7 +221,7 @@
             ["ñalaande <n>nden</n>", "balɗe <n>ɗen</n>", "day"],
             ["yontere <n>nden</n>", "jonte <n>ɗen</n>", "week"],
             ["lewru <n>ndun</n>", "lebbi <n>ɗin</n>", "month"],
-            ["hitaande <n>nden</n>", "dubbi <n>ɗin</n>", "year"]
+            ["hitaande <n>nden</n>", "duuɓi <n>ɗin</n>", "year"]
           ]
         },
         {
@@ -500,7 +500,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["<b>Himo</b> naan<b>a</b> Pular<b>.</b>", "He understands Pular."],
-            ["<b>Miɗo</b> hiwr<b>o</b> mawɓe maa.", "I greet your parents."]
+            ["<b>Miɗo</b> hiwr<b>oo</b> mawɓe maa.", "I greet your parents."]
           ]
         },
         {
@@ -542,7 +542,7 @@
               "Attends jusqu’à ce que je me lave.<br/>(Wait until I bathe.)"
             ],
             [
-              "O jabataa <b>mi</b> naat<b>a</b>.",
+              "O jaɓataa <b>mi</b> naat<b>a</b>.",
               "Il n’accepte pas que j’entre.<br/>(He won’t let me come in.)"
             ],
             [
@@ -597,7 +597,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["<b>Si</b> mi hewtoyii, mi ñamay.", "<b>When</b> I get there, I’ll eat."]]
+          "rows": [["<b>Si</b> mi hewtoyii, mi ñaamay.", "<b>When</b> I get there, I’ll eat."]]
         },
         {
           "type": "p",
@@ -852,7 +852,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Naɓu ɓe bireedi ñaande woo ñaande.",
+                  "prompt": "Naɓu ɓe bireedi ñande woo ñande.",
                   "answers": [""]
                 }
               ]

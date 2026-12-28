@@ -44,7 +44,7 @@
         },
         {
           "type": "story",
-          "text": "Feere ɓurnde moƴƴande, danda ɓeyngure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji din ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
+          "text": "Feere ɓurnde moƴƴande, danda ɓeyngure fii heɓugol mikoroobuuji ɗin, ko <def>hawkoygol</def> resaaji ɗin ka haani ton. Yimɓe ɓen no waawi <def>ɓennude</def> koy kulloy si koy hewtii ka ndiyan, ka ñaametee, ka juuɗe, e ka defetee ɗon."
         },
         {
           "type": "story",
@@ -91,7 +91,7 @@
             },
             {
               "type": "phrase",
-              "pular": "O tawii hay gooto alaa ka suuɗu.",
+              "pular": "O tawii hay gooto alaa ka suudu.",
               "english": "He discovered no one was home."
             },
             {
@@ -105,7 +105,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Taway be yahii.",
+              "pular": "Taway ɓe yahii.",
               "english": "(You’ll find) they’ve left."
             },
             {
@@ -144,12 +144,12 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["<b>Ko faalaɗa?</b>", "What do you want?"],
+            ["<b>Ko faalaɗaa?</b>", "What do you want?"],
             [
-              "<b>Ko haɗunoɗa arde?</b><fn id=\"1\"/>",
+              "<b>Ko haɗunoɗaa arde?</b><fn id=\"1\"/>",
               "Why didn’t you come?<br/>(literally, What prevented you from coming?)"
             ],
-            ["<b>Ka yahunoɗa?</b>", "Where’d you go?"]
+            ["<b>Ka yahunoɗaa?</b>", "Where’d you go?"]
           ]
         },
         {
@@ -235,11 +235,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun wi’unoɗa?",
+                  "prompt": "Ko honɗun wi’unoɗaa?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun wonuɗa e ñaamude?",
+                  "prompt": "Ko honɗun wonuɗaa e ñaamude?",
                   "answers": [""]
                 },
                 {
@@ -317,7 +317,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Hiɗa footuno daraade.",
+                  "pular": "Hiɗa fotunoo daraade.",
                   "english": "You ought to have stopped."
                 },
                 {
@@ -352,9 +352,9 @@
               "type": "word-bank",
               "words": [
                 "pete",
-                "galeeji",
+                "galleeji",
                 "taali",
-                "cuudi",
+                "cuuɗi",
                 "hoɓɓe",
                 "bolle",
                 "budde",
@@ -549,5 +549,5 @@
       ]
     }
   ],
-  "footnotes": ["In rapid speech, you will hear <b>Ko hannoɗa arde?</b>"]
+  "footnotes": ["In rapid speech, you will hear <b>Ko hannoɗaa arde?</b>"]
 }

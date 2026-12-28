@@ -48,7 +48,7 @@
           "blocks": [
             {
               "type": "proverb",
-              "pular": "Jon hundukko majjataa.",
+              "pular": "Jon hunduko majjataa.",
               "english": "If you have a mouth you can’t get lost."
             }
           ]
@@ -65,7 +65,7 @@
           "rows": [
             ["selugol", "turn"],
             ["hewtugol", "arrive"],
-            ["dowtugol", "guide"],
+            ["ɗowtugol", "guide"],
             ["jokkugol", "follow"],
             ["rewugol", "pass (by)"],
             ["taƴitugol", "cut across"],
@@ -202,7 +202,7 @@
         {
           "type": "phrases",
           "rows": [
-            ["Miɗo jaanga.", "I’m cold."],
+            ["Miɗo jaangaa.", "I’m cold."],
             ["Hande no ɓuuɓi.", "It’s cold today."],
             ["Miɗo ngulaa.", "I’m hot."],
             ["Hendu no waɗi.", "The wind is blowing."],
@@ -261,7 +261,7 @@
           "rows": [
             ["Ko oto hombo woni e yahude Labe?", "Which car is going to Labé?"],
             ["Ko Labe mi yahata.", "I’m going to Labé."],
-            ["Mi yobay pilaasi ɗiɗi.", "I’ll pay for two seats."],
+            ["Mi yoɓay pilaasi ɗiɗi.", "I’ll pay for two seats."],
             ["Oto on heewi?", "Is the car full?"],
             ["On siwaa yahude?", "Will it be a while before you leave?"],
             ["Ko kilyanɓe njelo manki?", "How many more passengers do you need?"],
@@ -269,7 +269,7 @@
             ["Mi hoolaaki ɗun.", "Yeah, right."],
             ["Paasi on ko jelu?", "How much is the fare?"],
             ["Kun sakun yoɓetaake.", "I shouldn’t have to pay for that little bag."],
-            ["Ko ka haakunde mi wonata.", "I’ll sit in the middle."],
+            ["Ko ka hakkunde mi wonata.", "I’ll sit in the middle."],
             ["Mahen.", "Let’s go."]
           ]
         }
@@ -623,7 +623,7 @@
         },
         {
           "type": "p",
-          "text": "These are all rather vague sentences. To be more precise, we use <term>burugol</term> as a modal verb, which makes another verb comparative."
+          "text": "These are all rather vague sentences. To be more precise, we use <term>ɓurugol</term> as a modal verb, which makes another verb comparative."
         },
         {
           "type": "examples",
@@ -650,7 +650,7 @@
           "rows": [
             ["Taksi no <b>satti ɓuri</b> kaar.", "A taxi is <b>more expensive</b> than a bus."],
             [
-              "Ko taksi <b>ɓuri</b> kaar <b>saatude</b>.",
+              "Ko taksi <b>ɓuri</b> kaar <b>sattude</b>.",
               "A taxi is <b>more expensive</b> than a bus."
             ]
           ]
@@ -774,7 +774,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Pular/Faransee; sattugol ekitaade",
+                  "prompt": "Pular/Faransi; sattugol ekitaade",
                   "answers": [""]
                 },
                 {
@@ -819,7 +819,7 @@
               ]
             }
           ],
-          "instructions": "Write a comparative sentence using <b>burugol</b> or <b>fotugol</b> with each of the following sets of words, then translate."
+          "instructions": "Write a comparative sentence using <b>ɓurugol</b> or <b>fotugol</b> with each of the following sets of words, then translate."
         },
         {
           "type": "exercise",
@@ -1029,7 +1029,7 @@
               "items": [
                 {
                   "prompt": "A neeɓii Lagine?",
-                  "answers": ["Mi neeɓaali ɓuy."]
+                  "answers": ["Mi neeɓaali buy."]
                 },
                 {
                   "prompt": "A neeɓay ɗoo?",
@@ -1143,7 +1143,7 @@
               "type": "grid",
               "columns": ["prompt", "answer", "answer"],
               "rows": [
-                ["o", "Himo faala yahude.", "O faalaaka yahude."],
+                ["o", "Himo faalaa yahude.", "O faalaaka yahude."],
                 ["a", "", ""],
                 ["mi", "", ""],
                 ["men", "", ""],
@@ -1165,7 +1165,7 @@
               "items": [
                 {
                   "prompt": "There are too many people at the well.",
-                  "answers": ["Yimɓe no ɗuuɗi ka woynɗu."]
+                  "answers": ["Yimɓe no ɗuuɗi ka woyndu."]
                 },
                 {
                   "prompt": "You have a lot of work.",
@@ -1236,7 +1236,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi weltike ɓuy.",
+                  "pular": "Mi weltike buy.",
                   "english": "I’m very pleased."
                 },
                 {
@@ -1303,7 +1303,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi sooday mafeeji. <en>(mbuudi)</en>",
+                  "prompt": "Mi sooday maafeeji. <en>(mbuuɗi)</en>",
                   "answers": [""]
                 },
                 {
@@ -1398,7 +1398,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Addu mbuudi makko jango.",
+                  "prompt": "Addu mbuuɗi makko jango.",
                   "answers": [""]
                 },
                 {

@@ -65,7 +65,7 @@
           "rows": [
             ["almeeti <n>on</n>", "box of matches"],
             ["buusii <n>on</n>", "candle"],
-            ["wureere <n>nden</n>", "sheet"],
+            ["wudere <n>nden</n>", "sheet"],
             ["loonde <n>nden</n>", "water jar"],
             ["fayande <n>nden</n>", "cooking pot"],
             ["bagi <n>on</n>", "cloth"],
@@ -117,12 +117,12 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko kosan faalaɗaa, kaa ko biraaɗan?",
+              "pular": "Ko kosan faalaɗaa, kaa ko ɓiraaɗan?",
               "english": "Do you want sour milk, or do you want fresh milk?"
             },
             {
               "type": "phrase",
-              "pular": "Miɗo faala nebban tiga maa nebban ture.",
+              "pular": "Miɗo faalaa nebban tiga maa nebban ture.",
               "english": "I want either peanut oil or palm oil."
             }
           ]
@@ -163,7 +163,7 @@
             ["wuluure", "one thousand"],
             ["guluuji jowi", "five thousand"],
             [
-              "guluuji ɗiɗi e temeɗɗe jeeɗiɗi e cappande jowi",
+              "guluuji ɗiɗi e teemeɗɗe jeeɗiɗi e cappande jowi",
               "two thousand seven<br/>hundred and fifty"
             ]
           ]
@@ -199,16 +199,16 @@
           "type": "phrases",
           "rows": [
             ["Tamaati on ko jelu?", "How much are the tomatoes?"],
-            ["Miɗo faala soodude tamaati.", "I want to buy tomatoes."],
-            ["Ko basaale mi faala.", "It’s onions that I want."],
+            ["Miɗo faalaa soodude tamaati.", "I want to buy tomatoes."],
+            ["Ko basalle mi faalaa.", "It’s onions that I want."],
             ["No satti.", "That’s expensive."],
-            ["Fii sooɗugol ko jelu?", "How much is it really?"],
+            ["Fii soodugol ko jelu?", "How much is it really?"],
             ["Ɗuytanan seeɗa.", "Come down a bit for me."],
             ["On ɗuytataa seeɗa?", "Won’t you come down a little?"],
             ["Ɓeydu seeɗa.", "Give me a little more."],
             ["No moƴƴi.", "That’s good."],
-            ["Miɗo yiiɗi ɗun.", "I like that."],
-            ["A maraa cewdi wuluure?", "Don’t you have change for a thousand?"],
+            ["Miɗo yiɗi ɗun.", "I like that."],
+            ["A maraa cewɗi wuluure?", "Don’t you have change for a thousand?"],
             ["Maaro no woodi?", "Is there rice?"],
             ["Maaro alaa.", "There is no rice."],
             ["Maaro no woodi.", "There is rice."],
@@ -614,7 +614,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["<b>Himo</b> kaan<b>i</b>.", "He <b>is ugly</b>."],
-            ["<b>Miɗo</b> weel<b>a</b>.", "I <b>am hungry</b>."]
+            ["<b>Miɗo</b> weel<b>aa</b>.", "I <b>am hungry</b>."]
           ]
         },
         {
@@ -722,7 +722,7 @@
               "<b>this</b> chicken"
             ],
             ["baafal <b>ngal</b>", "<b>the</b> door", "<b>ngal</b> baafal", "<b>this</b> door"],
-            ["linngii <b>ngii</b>", "<b>the</b> fish", "<b>ngii</b> linngii", "<b>this</b> fish"],
+            ["linngii <b>ngin</b>", "<b>the</b> fish", "<b>ngii</b> linngii", "<b>this</b> fish"],
             ["caangol <b>ngol</b>", "<b>the</b> river", "<b>ngol</b> caangol", "<b>this</b> river"]
           ]
         },
@@ -780,7 +780,7 @@
               "type": "grid",
               "columns": ["given", "answer"],
               "rows": [
-                ["123", "temmedere e nogay e tati"],
+                ["123", "teemedere e nogay e tati"],
                 ["220", ""],
                 ["750", ""],
                 ["1,200", ""],
@@ -805,7 +805,7 @@
               "type": "grid",
               "columns": ["answer", "given", "answer"],
               "rows": [
-                ["dii", "dolokkeeji", "<caps>these shirts</caps>"],
+                ["ɗii", "dolokkaaji", "<caps>these shirts</caps>"],
                 ["", "mawɓe", ""],
                 ["", "pelle", ""],
                 ["", "ca’e", ""],
@@ -1073,7 +1073,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko kanɓe jooɗoto e ɗee julle.",
+                  "prompt": "Ko kamɓe jooɗoto e ɗee julle.",
                   "answers": [""]
                 },
                 {
@@ -1085,11 +1085,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko min subii oo dolokke.",
+                  "prompt": "Ko min suɓii oo dolokke.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ɓee ɗoo sensi mbuddi wuluure an.",
+                  "prompt": "Ko ɓee ɗoo sensi mbuuɗi wuluure an.",
                   "answers": [""]
                 },
                 {
@@ -1097,7 +1097,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko guluuji jowi mi yobi.",
+                  "prompt": "Ko guluuji jowi mi yoɓi.",
                   "answers": [""]
                 }
               ]
@@ -1114,14 +1114,14 @@
               "type": "grid",
               "columns": ["prompt", "answer"],
               "rows": [
-                ["deftere", "Ko ndee deftere ɗoo falaɗaa, kaa ko ndee ɗaa?"],
+                ["deftere", "Ko ndee deftere ɗoo faalaɗaa, kaa ko ndee ɗaa?"],
                 ["gertogal", ""],
                 ["suudu", ""],
                 ["leemuneere", ""],
                 ["laɓi", ""],
                 ["gorko", ""],
                 ["pootihun", ""],
-                ["buuɗi", ""],
+                ["buudi", ""],
                 ["maaro", ""],
                 ["mbeewa", ""],
                 ["paɗe", ""],
@@ -1194,7 +1194,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi ittii kooje ka gaar watiir.",
+                  "prompt": "Mi ittii kooƴe ka gaar watiir.",
                   "answers": [""]
                 },
                 {
@@ -1218,7 +1218,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "En haraali.",
+                  "prompt": "En haaraali.",
                   "answers": [""]
                 }
               ]
@@ -1235,14 +1235,14 @@
               "type": "grid",
               "columns": ["answer", "given", "answer"],
               "rows": [
-                ["ngal", "gatal", "no njandi"],
+                ["ngal", "gatal", "no njanɗi"],
                 ["", "leemuneere", ""],
                 ["", "rewɓe", ""],
                 ["", "paykun", ""],
                 ["", "kosan", ""],
                 ["", "bagi", ""],
                 ["", "yeeyoowo", ""],
-                ["", "wureere", ""],
+                ["", "wudere", ""],
                 ["", "siyooru", ""],
                 ["", "gertogal", ""],
                 ["", "leppi", ""],
@@ -1281,7 +1281,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Miɗo faalaa taamaati.",
+                  "prompt": "Miɗo faalaa tamaati.",
                   "answers": [""]
                 },
                 {
@@ -1393,11 +1393,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Mi ñamataa teew.",
+                  "prompt": "Mi ñaamataa teew.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "O ñawlaaki lan mbuddi.",
+                  "prompt": "O ñawlaaki lan mbuuɗi.",
                   "answers": [""]
                 },
                 {

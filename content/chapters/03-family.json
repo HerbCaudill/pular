@@ -94,8 +94,8 @@
             ["baaba", "father"],
             ["neene", "mother"],
             ["ben", "father (respectful)"],
-            ["yuuma", "mother (respectful)"],
-            ["ɓen mawɗo", "father’s older brother"],
+            ["yumma", "mother (respectful)"],
+            ["ben mawɗo", "father’s older brother"],
             ["miñan", "younger brother or sister"],
             ["koto", "older brother"],
             ["jaaja", "older sister"],
@@ -113,7 +113,7 @@
             ["siinaa", "co-wife"],
             ["taanira", "grandchild"],
             ["mawɓe", "parents, older relatives<br/>(literally, old ones)"],
-            ["biɗɗo", "child (son, daughter, nephew, etc.)"],
+            ["ɓiɗɗo", "child (son, daughter, nephew, etc.)"],
             ["goreejo", "age-mate"],
             ["ɓeynguure <n>nden</n>", "nuclear family (wives &amp; children)"],
             ["musidal <n>ngal</n>", "extended family"],
@@ -144,7 +144,7 @@
             ["Ko duuɓi jelu maruɗaa?", "How old are you?"],
             ["Ko duuɓi nogay e jeetati mi mari.", "I am twenty-eight years old."],
             ["Ko duuɓi jelu o mari?", "How old is he?"],
-            ["Ko duuɓi sappo e goo o mari.", "He is eleven years old."],
+            ["Ko duuɓi sappo e go’o o mari.", "He is eleven years old."],
             ["Adama Hawa ko jaaja an.", "Adama Hawa is my older sister."],
             ["Jariatu ko ɓeyngu Yunuusa.", "Jariatou is Younoussa’s wife."]
           ]
@@ -840,7 +840,7 @@
                 "kind": "text"
               },
               {
-                "text": "kanɓe",
+                "text": "kamɓe",
                 "kind": "text"
               },
               {
@@ -930,7 +930,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Woo, o wawataa Pular.",
+              "pular": "Woo, o waawataa Pular.",
               "english": "(He says) he doesn’t speak Pular."
             },
             {
@@ -939,7 +939,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Woo himo mari biɓɓe nogayo.",
+              "pular": "Woo himo mari ɓiɓɓe nogayo.",
               "english": "They say he has twenty children."
             },
             {
@@ -1388,7 +1388,7 @@
               "lines": [
                 {
                   "speaker": "A",
-                  "text": "Ko <blank w=\"16\"/> ɓen maa innetee?"
+                  "text": "Ko <blank w=\"16\"/> ben maa innetee?"
                 },
                 {
                   "speaker": "B",
@@ -1442,7 +1442,7 @@
                 "Sellu e Alfa ko ɓiɓɓe Bataa.",
                 "Jan ko kaawu Sellu.",
                 "Habi ko neene Sori.",
-                "Moodi Baata ko biddo Assiatu.",
+                "Moodi Baata ko ɓiɗɗo Assiatu.",
                 "Baaba moodi Habi ko Mamudu.",
                 "Saliu ko bappa Idrissa.",
                 "Miñan Kajatu ko ɓeyngu Sajo.",

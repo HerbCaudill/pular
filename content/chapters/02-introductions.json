@@ -184,9 +184,9 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["Ko honno inneteɗa?", "What is your name?"],
-            ["Ko honno wi’eteɗa?", "What is your name?"],
-            ["Ko honno yetteteɗa?", "What is your last name?"],
+            ["Ko honno inneteɗaa?", "What is your name?"],
+            ["Ko honno wi’eteɗaa?", "What is your name?"],
+            ["Ko honno yetteteɗaa?", "What is your last name?"],
             ["Innde maa?", "Your name?"],
             ["Yettoore maa?", "Your last name?"],
             ["Ko honto iwuɗaa?", "Where do you come from?"],
@@ -472,7 +472,7 @@
                 "kind": "text"
               },
               {
-                "text": "kanɓe",
+                "text": "kamɓe",
                 "kind": "text"
               }
             ]
@@ -532,7 +532,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Miɗo faala jombude ma.",
+                  "pular": "Miɗo faalaa jombude ma.",
                   "english": "I want to marry you."
                 },
                 {
@@ -551,7 +551,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ɗun no fandi.",
+                  "pular": "Ɗun no fanɗi.",
                   "english": "That’s not adequate."
                 },
                 {
@@ -580,7 +580,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi falaaka jombeede.",
+                  "pular": "Mi faalaaka jombeede.",
                   "english": "I don’t want to get married."
                 },
                 {
@@ -594,7 +594,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Mi falaaka maa.",
+                  "pular": "Mi faalaaka maa.",
                   "english": "I don’t like you."
                 },
                 {
@@ -774,7 +774,7 @@
                   ]
                 },
                 {
-                  "prompt": "Kanɓe, ko ɓe rewɓe?",
+                  "prompt": "Kamɓe, ko ɓe rewɓe?",
                   "answers": [
                     {
                       "label": "yes:",
@@ -894,7 +894,7 @@
                 ["", "Ko Faransi iwuɗaa?", "Hii-hi, mi jombii."],
                 ["", "Ko honno yetteteɗaa?", "Ko Saliu mi innete."],
                 ["", "No marsude?", "Hii-hi, ko Faransi mi iwi."],
-                ["", "Ko mo a honto?", "Seeda."],
+                ["", "Ko mo a honto?", "Seeɗa."],
                 ["", "A jombii?", "Jam tun."]
               ]
             }

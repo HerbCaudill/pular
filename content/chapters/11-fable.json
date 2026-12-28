@@ -40,12 +40,12 @@
         },
         {
           "type": "story",
-          "text": "Ko <def>sari</def> e nagge <def>yeddondirnoo</def> fii jeyeede e <def>angal</def> jeyeede ko honɗun ɓuri. Ko wonnoo sabu ɗun, ko sari arnoo tawi ka nge <def>saanaa</def> ɗon huɗo ɗuɗaa, kadi haako ko nge addananoo kon lannii.",
+          "text": "Ko <def>sari</def> e nagge <def>yeddondirnoo</def> fii jeyeede e <def>angal</def> jeyeede ko honɗun ɓuri. Ko wonnoo sabu ɗun, ko sari arnoo tawi ka nge <def>saanaa</def> ɗon huɗo ɗuuɗaa, kadi haako ko nge addananoo kon lannii.",
           "dropCap": true
         },
         {
           "type": "story",
-          "text": "Sari jali nge, inni: “Enee ngeya, ko honɗun <def>bonnuɗaa</def>?” Nagge ngen inni: “Mi bonnaa hay fus. Ko jeyɗo lan on saanimmi ɗoo.” Kisan sari inii: “Min goy mi jeyaaka. Ko ka faalaami yaarude woo yaaraymi. Ko ko faalaami waɗude woo waɗaymi.” Nagge ngen <def>hayli hoore</def>, inni: “En fotti goy. Kono jooni yahu tun. Min non, miɗo sikki <def>sitta</def> jeyeede <def>edii</def> angal jeyeede, kono a faamoyay ontuma.”"
+          "text": "Sari jali nge, inni: “Enee ngeya, ko honɗun <def>bonnuɗaa</def>?” Nagge ngen inni: “Mi bonnaa hay fus. Ko jeyɗo lan on saanimmi ɗoo.” Kisan sari inni: “Min goy mi jeyaaka. Ko ka faalaami yaarude woo yaaraymi. Ko ko faalaami waɗude woo waɗaymi.” Nagge ngen <def>hayli hoore</def>, inni: “En fotti goy. Kono jooni yahu tun. Min non, miɗo sikki <def>sitta</def> jeyeede <def>edii</def> angal jeyeede, kono a faamoyay ontuma.”"
         },
         {
           "type": "story",
@@ -124,7 +124,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Mi sikki hiɓe ɗanni?",
+              "pular": "Mi sikki hiɓe ɗaanii?",
               "english": "Perhaps he is sleeping?"
             }
           ]
@@ -362,7 +362,7 @@
               "If I hadn’t come, I wouldn’t have seen you."
             ],
             [
-              "Si o yah<b>iino</b>, o sood<b>ayno</b> ɓireedi.",
+              "Si o yah<b>iino</b>, o sood<b>ayno</b> bireedi.",
               "If he had gone, he would have bought bread."
             ]
           ]
@@ -569,7 +569,7 @@
               "Mi nangii ngal gertogal ɗoo, kono <b>ngala</b> laawike.",
               "I caught this chicken, but <b>the other one</b> got away."
             ],
-            ["Ko <b>ɗama</b> ndiyan ɓuri laabude.", "<b>That other</b> water is cleaner."]
+            ["Ko <b>ɗama</b> ndiyan ɓuri laaɓude.", "<b>That other</b> water is cleaner."]
           ]
         },
         {
@@ -610,7 +610,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Nge yah<b>i</b> seeda nii…", "(The cow) went a little ways…"]]
+          "rows": [["Nge yah<b>i</b> seeɗa nii…", "(The cow) went a little ways…"]]
         },
         {
           "type": "p",
@@ -619,7 +619,7 @@
         {
           "type": "examples",
           "columns": ["pular", "english"],
-          "rows": [["Nge yah<b>ii</b> seeda nii.", "(The cow) went a little ways."]]
+          "rows": [["Nge yah<b>ii</b> seeɗa nii.", "(The cow) went a little ways."]]
         },
         {
           "type": "p",
@@ -738,7 +738,7 @@
                   "answers": ["Mi yi’aali ndu hande."]
                 },
                 {
-                  "prompt": "Ko <def>nduu bareeru</def> ƴaaki lan.",
+                  "prompt": "Ko <def>nduu bareeru</def> ƴakki lan.",
                   "answers": ["Ko kayru ƴakki lan."]
                 },
                 {
@@ -762,7 +762,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honto <def>ñaariru ndun</def> yahi?",
+                  "prompt": "Ko honto <def>ñaariiru ndun</def> yahi?",
                   "answers": [""]
                 },
                 {
@@ -802,7 +802,7 @@
                   ["", ""]
                 ],
                 [
-                  ["Mi wawataa Pular.", ""],
+                  ["Mi waawataa Pular.", ""],
                   ["", ""]
                 ],
                 [

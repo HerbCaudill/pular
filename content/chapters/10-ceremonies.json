@@ -60,7 +60,7 @@
         },
         {
           "type": "story",
-          "text": "Si boobo on innaama, ñi’e ɗen <def>sendee</def> ñaamee, <def>goro</def> on e cobbal ngal senndee."
+          "text": "Si boobo on innaama, ñi’e ɗen <def>sendee</def> ñaamee, <def>goro</def> on e cobbal ngal sendee."
         },
         {
           "type": "story",
@@ -88,7 +88,7 @@
           "entries": [
             "<b><r>ƴamugol</r></b> ask for a woman’s hand",
             "<b><r>toragol</r></b> beg",
-            "<r>boggol (</r>pl. <b><r>boggi</r></b><r>)</r> rope",
+            "<r>ɓoggol (</r>pl. <b><r>ɓoggi</r></b><r>)</r> rope",
             "<b><r>si neeɓi seeɗa...</r></b> after a while...",
             "<b><r>humpitagol</r></b> find out about",
             "<b><r>dewgal</r></b> marriage",
@@ -111,7 +111,7 @@
         },
         {
           "type": "story",
-          "text": "Si tawi <def>tiggugol</def> ngol hewtii, futuuɓe ɓen addora wudere haddeteende e dolokke <def>daneejo</def> e tigaare <def>raneere</def> e <def>dadorgol</def>. Fow aray ka suudu yaye maa ka suudu yumma <def>jombaajo</def> on."
+          "text": "Si tawi <def>tiggugol</def> ngol hewtii, futuuɓe ɓen addora wudere haddeteende e dolokke <def>daneejo</def> e tigaare <def>raneere</def> e <def>dadorgol</def>. Fow aray ka suudu yaaye maa ka suudu yumma <def>jombaajo</def> on."
         },
         {
           "type": "story",
@@ -294,7 +294,7 @@
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
             ["haalugol", "talk", "haal<b>an</b>gol goɗɗo", "talk to someone"],
-            ["windugol", "write", "wind<b>an</b>agol goɗɗo", "write to someone"]
+            ["windugol", "write", "wind<b>an</b>gol goɗɗo", "write to someone"]
           ]
         },
         {
@@ -524,7 +524,7 @@
             ["sukaajo kaanu<b>ɗo</b>", "ugly youngster"],
             ["fayɓe kaanu<b>ɓe</b>", "ugly children"],
             ["paɗe kaanu<b>ɗe</b>", "ugly shoes"],
-            ["dolokaaji kaanu<b>ɗi</b>", "ugly shirts"],
+            ["dolokkaaji kaanu<b>ɗi</b>", "ugly shirts"],
             ["gertogal kaanu<b>ngal</b>", "ugly chicken"],
             ["bareeru kaanu<b>ndu</b>", "ugly dog"],
             ["paykun kaanu<b>kun</b>", "ugly kid"]
@@ -591,7 +591,7 @@
                 "kind": "english"
               },
               {
-                "text": "njandugol",
+                "text": "njanɗugol",
                 "kind": "word"
               }
             ],
@@ -639,7 +639,7 @@
             ],
             [
               {
-                "text": "baleejo",
+                "text": "ɓaleejo",
                 "kind": "word"
               },
               {
@@ -661,7 +661,7 @@
                 "kind": "english"
               },
               {
-                "text": "rawnegol",
+                "text": "rawnugol",
                 "kind": "word"
               }
             ],
@@ -855,7 +855,7 @@
           "columns": ["pular", "english"],
           "rows": [
             ["gertogal <b>ngal</b> hirsaaka <b>ngal</b>", "the chicken that wasn’t slaughtered"],
-            ["ndiyan <b>ɗan</b> hiɓɓaali <b>ɗan</b>", "the water that didn’t spill"]
+            ["ndiyan <b>ɗan</b> hibbaali <b>ɗan</b>", "the water that didn’t spill"]
           ]
         },
         {
@@ -868,7 +868,7 @@
           "rows": [
             ["bareeru <b>ndu</b> Yaya humi <b>ndun</b>", "the dog that Yaya tied up"],
             [
-              "gerto <b>ngal</b> ɓe hirsata jango <b>ngal</b>",
+              "gertogal <b>ngal</b> ɓe hirsata jango <b>ngal</b>",
               "the chicken that they will slaughter tomorrow"
             ]
           ]
@@ -948,7 +948,7 @@
           "rows": [
             ["Bareeru <b>humaandu</b> nagataa waandu.", "A tied-up dog catches no monkeys."],
             ["Wata a ñaamu teew <b>ngu</b> defaaka.", "Don’t eat meat that hasn’t been cooked."],
-            ["Wata gerto yaw <b>ko</b> hocata.", "A chicken shouldn’t sneer at what it gathers."],
+            ["Wata gerto yaw <b>ko</b> hoccata.", "A chicken shouldn’t sneer at what it gathers."],
             ["Mi andaa <b>ka</b> ɓe woni.", "I don’t know where they are."],
             ["Neeɓii <b>ka</b> mi fini.", "It’s been a while since I woke up."]
           ]
@@ -1033,7 +1033,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "<def>Woɓɓe</def> susataa mafe haako.",
+                  "pular": "<def>Woɓɓe</def> suusataa maafe haako.",
                   "english": "<def>Some people</def> can’t stand leaf sauce."
                 },
                 {
@@ -1066,7 +1066,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Bareeji goo ƴakataa be’i.",
+                  "pular": "Bareeji goo ƴakkataa be’i.",
                   "english": "Some dogs don’t eat goats."
                 },
                 {
@@ -1165,10 +1165,10 @@
                 ["", "jiwo mo jonnunoomi deftere on", "the cow you brought us"],
                 ["", "kaalisi mo mi ñawlunoma on", "the friends I went to lycée with"],
                 ["", "kaydi ndi jonnuɗammi ndin", "the stick I beat the dog with"],
-                ["", "labarki ki mi fembortono kin", "the girl I gave the book to"],
+                ["", "laɓarki ki mi fembortono kin", "the girl I gave the book to"],
                 ["", "lekkoljo mo immaaki on", "the money I lent you"],
                 ["", "nagge nge addannoɗon men ngen", "the monkey that didn’t die"],
-                ["", "ndiyan ɗan lootirɗa suuɗu ndun ɗan", "the paper you gave me"],
+                ["", "ndiyan ɗan lootirɗa suudu ndun ɗan", "the paper you gave me"],
                 ["", "paykun kun mi yaltini ka klaas kun", "the razor I used to shave with"],
                 [
                   "",
@@ -1198,7 +1198,7 @@
                 ["barehun", ""],
                 ["mangoore", ""],
                 ["lekki", ""],
-                ["neɓɓan", ""],
+                ["nebban", ""],
                 ["karambol", ""],
                 ["tiga", ""]
               ]
@@ -1239,7 +1239,7 @@
                 ["ndiyan", "gootan", "the same water"],
                 ["coggu", "", ""],
                 ["ñande", "", ""],
-                ["woofonde", "", ""],
+                ["woofoonde", "", ""],
                 ["gertogal", "", ""],
                 ["fayɓe", "", ""],
                 ["sariya", "", ""],
@@ -1257,7 +1257,7 @@
                 ["rewɓe", "", ""],
                 ["barehoy", "", ""],
                 ["caangol", "", ""],
-                ["ñariiru", "", ""],
+                ["ñaariiru", "", ""],
                 ["fello", "", ""],
                 ["ɓeyngu", "", ""],
                 ["cuurun", "", ""],

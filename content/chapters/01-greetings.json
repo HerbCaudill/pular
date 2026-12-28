@@ -900,7 +900,7 @@
                 "kind": "form"
               },
               {
-                "text": "<term>ƴ</term>iiyan <en>(blood)</en>",
+                "text": "<term>ƴ</term>iiƴan <en>(blood)</en>",
                 "kind": "text"
               },
               {
@@ -1109,7 +1109,7 @@
                   "answers": []
                 },
                 {
-                  "prompt": "lubugol <en>(to lend)</en><br/>luuɓugol <en>(to stink)</en>",
+                  "prompt": "luɓugol <en>(to lend)</en><br/>luuɓugol <en>(to stink)</en>",
                   "answers": []
                 }
               ]
@@ -1135,7 +1135,7 @@
                 ["", "On belike e jam?", "Peace only."],
                 ["", "En bimbi.", "God willing."],
                 ["", "Hii-hi.", "Is everything OK?"],
-                ["", "Si Alla jabi.", "See you in the morning."]
+                ["", "Si Alla jaɓi.", "See you in the morning."]
               ]
             }
           ],

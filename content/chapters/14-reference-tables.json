@@ -217,7 +217,7 @@
                 "shade": true
               },
               {
-                "text": "-uɗa<fn id=\"1\"/><br/>-uɗen<br/>-uɗon",
+                "text": "-uɗaa<fn id=\"1\"/><br/>-uɗen<br/>-uɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -284,7 +284,7 @@
                 "shade": true
               },
               {
-                "text": "-iɗa<br/>-iɗen<br/>-iɗon",
+                "text": "-iɗaa<br/>-iɗen<br/>-iɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -314,7 +314,7 @@
                 "shade": true
               },
               {
-                "text": "-otoɗa<br/>-otoɗen<br/>-otoɗon",
+                "text": "-otoɗaa<br/>-otoɗen<br/>-otoɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -347,7 +347,7 @@
                 "kind": "text"
               },
               {
-                "text": "-aɗa<br/>-aɗen<br/>-aɗon",
+                "text": "-aɗaa<br/>-aɗen<br/>-aɗon",
                 "kind": "text"
               },
               {
@@ -371,7 +371,7 @@
                 "kind": "text"
               },
               {
-                "text": "-eteɗa<br/>-eteɗen<br/>-eteɗon",
+                "text": "-eteɗaa<br/>-eteɗen<br/>-eteɗon",
                 "kind": "text"
               },
               {
@@ -410,7 +410,7 @@
                 "shade": true
               },
               {
-                "text": "-unoɗa<br/>-unoɗen<br/>-unoɗon",
+                "text": "-unoɗaa<br/>-unoɗen<br/>-unoɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -437,7 +437,7 @@
                 "shade": true
               },
               {
-                "text": "-aynoɗa<br/>-aynoɗen<br/>-aynoɗon",
+                "text": "-aynoɗaa<br/>-aynoɗen<br/>-aynoɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -475,7 +475,7 @@
                 "shade": true
               },
               {
-                "text": "-inoɗa<br/>-inoɗen<br/>-inoɗon",
+                "text": "-inoɗaa<br/>-inoɗen<br/>-inoɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -496,7 +496,7 @@
                 "shade": true
               },
               {
-                "text": "-otonoɗa<br/>-otonoɗen<br/>-otonoɗon",
+                "text": "-otonoɗaa<br/>-otonoɗen<br/>-otonoɗon",
                 "kind": "text",
                 "shade": true
               },
@@ -524,7 +524,7 @@
                 "kind": "text"
               },
               {
-                "text": "-anoɗa<br/>-anoɗen<br/>-anoɗon",
+                "text": "-anoɗaa<br/>-anoɗen<br/>-anoɗon",
                 "kind": "text"
               },
               {
@@ -541,7 +541,7 @@
                 "kind": "text"
               },
               {
-                "text": "-etenoɗa<br/>-etenoɗen<br/>-etenoɗon",
+                "text": "-etenoɗaa<br/>-etenoɗen<br/>-etenoɗon",
                 "kind": "text"
               },
               {
@@ -727,17 +727,17 @@
                 "shade": true
               },
               {
-                "text": "o imike, <b>o</b> yah<b>i</b><br/><i>she got up and went</i>",
+                "text": "o immike, <b>o</b> yah<b>i</b><br/><i>she got up and went</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "o imike, <b>o</b> loot<b>ii</b><br/><i>she got up and washed herself</i>",
+                "text": "o immike, <b>o</b> loot<b>ii</b><br/><i>she got up and washed herself</i>",
                 "kind": "example",
                 "shade": true
               },
               {
-                "text": "o imike, <b>o</b> piy<b>aa</b><br/><i>he got up and was beaten</i>",
+                "text": "o immike, <b>o</b> piy<b>aa</b><br/><i>he got up and was beaten</i>",
                 "kind": "example",
                 "shade": true
               }
@@ -866,15 +866,15 @@
                 "kind": "thin"
               },
               {
-                "text": "o imoto, <b>o</b> yah<b>a</b><br/><i>she’ll get up and go</i>",
+                "text": "o immoto, <b>o</b> yah<b>a</b><br/><i>she’ll get up and go</i>",
                 "kind": "example"
               },
               {
-                "text": "o imoto, <b>o</b> loot<b>oo</b><br/><i>she’ll get up and wash herself</i>",
+                "text": "o immoto, <b>o</b> loot<b>oo</b><br/><i>she’ll get up and wash herself</i>",
                 "kind": "example"
               },
               {
-                "text": "o imoto, <b>o</b> piy<b>ee</b><br/><i>he’ll get up and be beaten</i>",
+                "text": "o immoto, <b>o</b> piy<b>ee</b><br/><i>he’ll get up and be beaten</i>",
                 "kind": "example"
               }
             ],
@@ -1575,7 +1575,7 @@
                 "shade": true
               },
               {
-                "text": "o ɗan<b>oto</b><br/><i>she will fall asleep</i>",
+                "text": "o ɗaan<b>oto</b><br/><i>she will fall asleep</i>",
                 "kind": "example",
                 "shade": true
               },
@@ -2186,7 +2186,7 @@
                 "kind": "text"
               },
               {
-                "text": "kanɓe",
+                "text": "kamɓe",
                 "kind": "text"
               },
               {
@@ -2250,7 +2250,7 @@
             ],
             [
               {
-                "text": "maakiti, saariya",
+                "text": "maakiti, sariya",
                 "kind": "text",
                 "shade": true
               },
@@ -2300,7 +2300,7 @@
                 "kind": "form"
               },
               {
-                "text": "ledde, pelle, gertoɗe",
+                "text": "leɗɗe, pelle, gertooɗe",
                 "kind": "text"
               },
               {
@@ -2494,7 +2494,7 @@
                 "rowspan": 4
               },
               {
-                "text": "ñariiru, sondu, waandu",
+                "text": "ñaariiru, sondu, waandu",
                 "kind": "text",
                 "shade": true
               },
@@ -2571,7 +2571,7 @@
                 "rowspan": 4
               },
               {
-                "text": "yeeso, baawo, jungo",
+                "text": "yeeso, ɓaawo, jungo",
                 "kind": "text"
               },
               {
@@ -2700,7 +2700,7 @@
             ],
             [
               {
-                "text": "kinal, koyngal, ƴiyal",
+                "text": "kinal, koyngal, ƴi’al",
                 "kind": "text",
                 "shade": true
               },
@@ -3087,7 +3087,7 @@
                 "rowspan": 2
               },
               {
-                "text": "ndiyan, biraadan, nebban",
+                "text": "ndiyan, ɓiraaɗan, nebban",
                 "kind": "text"
               },
               {
@@ -4531,7 +4531,7 @@
                 "shade": true
               },
               {
-                "text": "gongii",
+                "text": "gonngii",
                 "kind": "text",
                 "shade": true
               }

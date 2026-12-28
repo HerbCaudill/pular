@@ -132,9 +132,9 @@
             ["karambol <n>ngol</n>", "karambi <n>ɗin</n>", "pen"],
             ["jiifa <n>on</n>", "jiifaaji <n>ɗin</n>", "pocket"],
             ["gatal <n>ngal</n>", "gate <n>ɗen</n>", "prayer mat"],
-            ["suudu <n>ndun</n>", "cuudi <n>ɗin</n>", "room, house"],
+            ["suudu <n>ndun</n>", "cuuɗi <n>ɗin</n>", "room, house"],
             ["lekkol <n>ngol</n>", "lekkolji <n>ɗin</n>", "school"],
-            ["baalii <n>ngii</n>", "baali <n>ɗin</n>", "sheep"],
+            ["baalii <n>ngin</n>", "baali <n>ɗin</n>", "sheep"],
             ["wudere <n>nden</n>", "gude <n>ɗen</n>", "sheet"],
             ["dolokke <n>on</n>", "dolokkaaji <n>ɗin</n>", "shirt"],
             ["paɗal <n>ngal</n>", "paɗe <n>ɗen</n>", "shoe"],
@@ -205,7 +205,7 @@
           "type": "vocab",
           "columns": ["pular", "english", "pular", "english"],
           "rows": [
-            ["ley", "below, under", "baawo", "behind"],
+            ["ley", "below, under", "ɓaawo", "behind"],
             ["dow", "above, over", "nder", "inside"],
             ["hoore", "on top of", "hakkunde", "between"],
             ["takko", "beside, next to", "yaasi", "outside"],
@@ -373,11 +373,11 @@
             ],
             [
               {
-                "text": "dolokke <n>nden</n>",
+                "text": "dolokke <n>on</n>",
                 "kind": "word"
               },
               {
-                "text": "dolokaaji <n>ɗin</n>",
+                "text": "dolokkaaji <n>ɗin</n>",
                 "kind": "word"
               },
               {
@@ -538,7 +538,7 @@
             ],
             [
               {
-                "text": "ñariiru <n>ndun</n>",
+                "text": "ñaariiru <n>ndun</n>",
                 "kind": "word"
               },
               {
@@ -660,7 +660,7 @@
             ["<n>fello</n> ngon", "<b>the</b> hill"],
             ["<n>coggu</n> ngun", "<b>the</b> price"],
             ["<n>gertogal</n> ngal", "<b>the</b> chicken"],
-            ["<n>sonsoliwii</n> ngii", "<b>the</b> mosquito"],
+            ["<n>sonsoliwii</n> ngin", "<b>the</b> mosquito"],
             ["<n>laawol</n> ngol", "<b>the</b> road"],
             ["<n>mbeewa</n> mban", "<b>the</b> goat"],
             ["<n>haala</n> kan", "<b>the</b> language"],
@@ -779,7 +779,7 @@
             ],
             [
               {
-                "text": "ngal, ngel, ngii, ngol",
+                "text": "ngal, ngel, ngin, ngol",
                 "kind": "text"
               }
             ],
@@ -1223,11 +1223,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Karambol maa no ka nder jifa an.",
+                  "prompt": "Karambol maa no ka nder jiifa an.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "heyngu maa no ka saare.",
+                  "prompt": "ɓeyngu maa no ka saare.",
                   "answers": [""]
                 },
                 {
@@ -1252,7 +1252,7 @@
               "type": "items",
               "items": [
                 {
-                  "prompt": "caabije  <blank w=\"13\"><caps>keys</caps></blank>",
+                  "prompt": "caabiije  <blank w=\"13\"><caps>keys</caps></blank>",
                   "answers": ["Caabiije ɗen no ka nder jiifa an."]
                 },
                 {
@@ -1308,7 +1308,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "mafe  <blank w=\"26\"/>",
+                  "prompt": "maafe  <blank w=\"26\"/>",
                   "answers": [""]
                 },
                 {
@@ -1331,12 +1331,12 @@
                 {
                   "prompt": "Karambol ngol no ka taabal.",
                   "answers": [
-                    "Karamɓe ɗen no ka taabal.",
+                    "Karambi ɗin no ka taabal.",
                     "<caps>The pens are on the table.</caps>"
                   ]
                 },
                 {
-                  "prompt": "Mbeeawa mban no ka ngesa.",
+                  "prompt": "Mbeewa mban no ka ngesa.",
                   "answers": ["", ""]
                 },
                 {
@@ -1348,7 +1348,7 @@
                   "answers": ["", ""]
                 },
                 {
-                  "prompt": "Ñariiru ndun no ka ɗow maaɗi.",
+                  "prompt": "Ñaariiru ndun no ka ɗow maadi.",
                   "answers": ["", ""]
                 },
                 {

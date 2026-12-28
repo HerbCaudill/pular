@@ -35,14 +35,14 @@
           "lines": [
             "Mamadu no fanɗi, no dolni.",
             "Mamadu no mari hakkil.",
-            "Himo welti.",
+            "Himo weltii.",
             "Mamadu no moƴƴi."
           ],
           "right": [
-            "Aliu no juuti, no lo’ i, no sewi.",
-            "Ali no njandi hoore.",
+            "Aliu no juuti, no lo’i, no sewi.",
+            "Ali no njanɗi hoore.",
             "Himo monii.",
-            "Ali moƴaa."
+            "Ali moƴƴaa."
           ]
         },
         {
@@ -169,7 +169,7 @@
             ["bernde <n>nden</n>", "heart"],
             ["heyre <n>nden</n>", "liver"],
             ["ƴiiƴan <n>ɗan</n>", "blood"],
-            ["gurii <n>ngii</n>", "skin"],
+            ["gurii <n>ngin</n>", "skin"],
             ["ɓandu <n>ndun</n>", "body"],
             ["ɓaawo <n>ngon</n>", "back"],
             ["kinal <n>ngal</n>", "nose"],
@@ -187,7 +187,7 @@
           "columns": ["pular", "pular", "english"],
           "head": ["Singular", "Plural", ""],
           "rows": [
-            ["ƴiitere <n>nden</n>", "gite <n>ɗen</n>", "eye"],
+            ["yiitere <n>nden</n>", "gite <n>ɗen</n>", "eye"],
             ["jungo <n>ngon</n>", "juuɗe <n>ɗen</n>", "arm; hand"],
             ["hondu <n>ndun</n>", "kolli <n>ɗin</n>", "finger"],
             ["walbo <n>ngon</n>", "balbe <n>ɗen</n>", "shoulder"],
@@ -274,7 +274,7 @@
             ["lo’ugol", "be weak"],
             ["arsikegol", "be lucky"],
             ["njanɗugol", "be big"],
-            ["fandugol", "be small"]
+            ["fanɗugol", "be small"]
           ]
         }
       ]
@@ -532,7 +532,7 @@
                 "kind": "text"
               },
               {
-                "text": "kanɓe",
+                "text": "kamɓe",
                 "kind": "text"
               },
               {
@@ -581,7 +581,7 @@
           "rows": [
             ["Hoore nden no muusude <b>lan</b>.", "(My) head is hurting <b>me</b>."],
             ["Ko hombo jonni <b>ma</b> ɗun?", "Who gave <b>you</b> that?"],
-            ["Junnu <b>mo</b> lekki kin.", "Give <b>him</b> the medicine."],
+            ["Jonnu <b>mo</b> lekki kin.", "Give <b>him</b> the medicine."],
             ["Ko kanko ñawndata <b>men</b>.", "He will heal <b>us</b>."]
           ]
         },
@@ -829,7 +829,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-otoɗa",
+                "text": "-otoɗaa",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -841,7 +841,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-eteɗa",
+                "text": "-eteɗaa",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -924,7 +924,7 @@
                 "kind": "pular"
               },
               {
-                "text": "yah<b>i</b>",
+                "text": "yah<b>ata</b>",
                 "kind": "pular"
               }
             ],
@@ -956,7 +956,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-aten",
+                "text": "-eten",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -996,7 +996,7 @@
                 "shade": true
               },
               {
-                "text": "yah<b>aten</b>",
+                "text": "yah<b>eten</b>",
                 "kind": "pular",
                 "shade": true
               }
@@ -1108,7 +1108,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-aton",
+                "text": "-oton",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -1148,7 +1148,7 @@
                 "shade": true
               },
               {
-                "text": "yah<b>aton</b>",
+                "text": "yah<b>oton</b>",
                 "kind": "pular",
                 "shade": true
               }
@@ -1244,15 +1244,15 @@
           "columns": ["pular", "english"],
           "rows": [
             [
-              "Ko honɗun mus<b>ata</b> ma?<br/>Ko reedu ndun muus<b>ata</b> lan.",
+              "Ko honɗun muus<b>ata</b> ma?<br/>Ko reedu ndun muus<b>ata</b> lan.",
               "What hurts you?<br/>My stomach hurts me."
             ],
             [
-              "Ko honto hirt<b>otoɗa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>oto</b>.",
+              "Ko honto hirt<b>otoɗaa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>oto</b>.",
               "Where will you eat supper?<br/>I’ll eat supper at Cerno Aliu’s."
             ],
             [
-              "Ko honno inn<b>eteɗa</b>?<br/>Ko Mamadu Aliu mi inn<b>ete</b>.",
+              "Ko honno inn<b>eteɗaa</b>?<br/>Ko Mamadu Aliu mi inn<b>ete</b>.",
               "What are you called?<br/>I am called Mamadu Aliu."
             ]
           ]
@@ -1282,7 +1282,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko hondun woni e muusude?",
+              "pular": "Ko honɗun woni e muusude?",
               "english": "What is hurting?"
             },
             {
@@ -1300,7 +1300,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko hombo woni yiɗaa mafe haako?",
+              "pular": "Ko hombo woni yiɗaa maafe haako?",
               "english": "Who is it that doesn’t like leaf sauce?"
             },
             {
@@ -1309,7 +1309,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Ko honɗun wonuɗa e ñaamude?",
+              "pular": "Ko honɗun wonuɗaa e ñaamude?",
               "english": "What are you eating?"
             },
             {
@@ -1515,7 +1515,7 @@
           "rows": [
             [
               {
-                "text": "Miɗo faala yahude.",
+                "text": "Miɗo faalaa yahude.",
                 "kind": "pular"
               },
               {
@@ -1531,7 +1531,7 @@
             ],
             [
               {
-                "text": "Miɗo faala yahugol.",
+                "text": "Miɗo faalaa yahugol.",
                 "kind": "pular"
               }
             ]
@@ -1589,7 +1589,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko yonte nangumaa?",
+                  "prompt": "Ko jonte nangumaa?",
                   "answers": [""]
                 },
                 {
@@ -1601,7 +1601,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "No ɓuuti seeɗa?",
+                  "prompt": "No ɓutti seeɗa?",
                   "answers": [""]
                 },
                 {
@@ -1641,7 +1641,7 @@
                 },
                 {
                   "type": "p",
-                  "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?” (<b>No ɓuuti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
+                  "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?” (<b>No ɓutti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
                 },
                 {
                   "type": "p",
@@ -1658,7 +1658,7 @@
               "columns": ["answer", "answer", "answer"],
               "rows": [
                 [
-                  ["Susan no nawni.", "Bandu makko", "no wuli.", ""],
+                  ["Susan no nawni.", "Ɓandu makko", "no wuli.", ""],
                   ["", "", "", ""],
                   ["", "", "", ""]
                 ]
@@ -1712,14 +1712,14 @@
                 ["", "howru", "", "<i>toni</i>"],
                 ["", "jungo", "", "<i>teppe</i>"],
                 ["", "koyngal", "", "<i>noppi</i>"],
-                ["", "newre", "", "<i>ñi’e</i>"],
+                ["", "newre", "", "<i>ñiiƴe</i>"],
                 ["", "nowru", "", "<i>newe</i>"],
                 ["", "ñiire", "", "<i>kolli</i>"],
                 ["", "teppere", "", "<i>koppi</i>"],
                 ["", "tonndu", "", "<i>koyɗe</i>"],
                 ["", "walbo", "", "<i>juuɗe</i>"],
                 ["", "ƴi’al", "", "<i>boɓi</i>"],
-                ["", "ƴiitere", "", "<i>balbe</i>"]
+                ["", "yiitere", "", "<i>balbe</i>"]
               ]
             }
           ],
@@ -1746,7 +1746,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko mafe hakko mi ñaamata.",
+                  "prompt": "Ko maafe haako mi ñaamata.",
                   "answers": [""]
                 },
                 {
@@ -1772,18 +1772,18 @@
               "items": [
                 {
                   "prompt": "Ko honto ɓe ñaamata?",
-                  "answers": ["Ko ka njatigiiɓe maɓɓe ɓe ñaamata."]
+                  "answers": ["Ko ka njaatigiiɓe maɓɓe ɓe ñaamata."]
                 },
                 {
                   "prompt": "Ko honto ɓe yahata?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honde tuma yahaten?",
+                  "prompt": "Ko honde tuma yaheten?",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo addata ñiiri ɗin?",
+                  "prompt": "Ko hombo addata ñiiri ndin?",
                   "answers": [""]
                 },
                 {
@@ -1815,7 +1815,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo woni yobaali?",
+                  "prompt": "Ko hombo woni yoɓaali?",
                   "answers": [""]
                 },
                 {
@@ -1823,7 +1823,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hombo woni yiɗaa mafe tiga?",
+                  "prompt": "Ko hombo woni yiɗaa maafe tiga?",
                   "answers": [""]
                 },
                 {
@@ -1831,7 +1831,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko hondun ɓe yarata?",
+                  "prompt": "Ko honɗun ɓe yarata?",
                   "answers": [""]
                 },
                 {
@@ -1861,7 +1861,7 @@
                 },
                 {
                   "prompt": "<u>Miñan an</u> faalaaka arde.",
-                  "answers": ["Ko minyan an woni faalaaka arde."]
+                  "answers": ["Ko miñan an woni faalaaka arde."]
                 },
                 {
                   "prompt": "<u>Bubakar</u> andaa Porto.",
@@ -1872,7 +1872,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "<u>Baaba an</u> yiɗaa mafe haako.",
+                  "prompt": "<u>Baaba an</u> yiɗaa maafe haako.",
                   "answers": [""]
                 },
                 {
@@ -1905,7 +1905,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Take us along to town. <en>(naborgol)</en>",
+                  "prompt": "Take us along to town. <en>(naɓorgol)</en>",
                   "answers": [""]
                 },
                 {
@@ -1966,15 +1966,15 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ndiyan tun o faala.",
+                  "prompt": "Ko ndiyan tun o faalaa.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko takko an o joodii.",
+                  "prompt": "Ko takko an o jooɗii.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko kanko tun hebi <i>Bacc</i> on.",
+                  "prompt": "Ko kanko tun heɓi <i>Bacc</i> on.",
                   "answers": [""]
                 },
                 {

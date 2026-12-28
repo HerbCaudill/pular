@@ -63,7 +63,7 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["anɗugol", "know"],
+            ["andugol", "know"],
             ["ɓendugol", "be ripe or ready"],
             ["ɓuuɓugol", "be cold"],
             ["ɗonɗegol", "be thirsty"],
@@ -105,14 +105,14 @@
           "type": "vocab",
           "columns": ["pular", "english"],
           "rows": [
-            ["beydugol", "add, increase"],
+            ["ɓeydugol", "add, increase"],
             ["defugol", "cook"],
             ["haarugol", "be full"],
-            ["hebugol", "obtain"],
+            ["heɓugol", "obtain"],
             ["hirtagol", "eat dinner"],
             ["hiwragol", "greet"],
             ["hoɗugol", "live (somewhere)"],
-            ["ittugol kooje", "eat breakfast"],
+            ["ittugol kooƴe", "eat breakfast"],
             ["iwugol", "come from"],
             ["lootagol", "wash"],
             ["ñaamugol", "eat"],
@@ -149,7 +149,7 @@
           "rows": [
             ["bantara <n>on</n>", "cassava"],
             ["basalle <n>on</n>", "onion"],
-            ["ɓiraadan <n>ɗan</n>", "milk"],
+            ["ɓiraaɗan <n>ɗan</n>", "milk"],
             ["bireedi <n>on</n>", "bread"],
             ["boofo <n>on</n>", "egg"],
             ["buudi <n>on</n>", "papaya or squash"],
@@ -171,7 +171,7 @@
             ["mbeewa <n>mban</n>", "goat"],
             ["ñamaku <n>on</n>", "hot pepper"],
             ["ndiyan <n>ɗan</n>", "water"],
-            ["neɓɓan <n>ɗan</n>", "oil"],
+            ["nebban <n>ɗan</n>", "oil"],
             ["ñiiri <n>ndin</n>", "cooked grain"],
             ["piya <n>on</n>", "avocado"],
             ["powabar <n>on</n>", "pepper"],
@@ -249,13 +249,13 @@
             ["No weli!", "It tastes good!"],
             ["Welaa!", "It tastes bad!"],
             ["Mi haari.", "I’m full."],
-            ["Miɗo faala…", "I want…"],
-            ["Mi falaaka…", "I don’t want…"],
-            ["Miɗo weela.", "I’m hungry."],
-            ["Mi welaaka.", "I’m not hungry."],
-            ["Miɗo ɗonɗa.", "I’m thirsty."],
+            ["Miɗo faalaa…", "I want…"],
+            ["Mi faalaaka…", "I don’t want…"],
+            ["Miɗo weelaa.", "I’m hungry."],
+            ["Mi weelaaka.", "I’m not hungry."],
+            ["Miɗo ɗonɗaa.", "I’m thirsty."],
             ["Mi ɗonɗaaka.", "I’m not thirsty."],
-            ["Miɗo faala yahude ka hurgo.", "I need to go to the bathroom."]
+            ["Miɗo faalaa yahude ka hurgo.", "I need to go to the bathroom."]
           ]
         }
       ]
@@ -398,7 +398,7 @@
           "type": "examples",
           "columns": ["pular", "english"],
           "rows": [
-            ["Hiɓe yiiɗ<b>i</b> maafe tiga.", "They <b>like</b> peanut sauce."],
+            ["Hiɓe yiɗ<b>i</b> maafe tiga.", "They <b>like</b> peanut sauce."],
             ["Baafal ngal no uddit<b>ii</b>.", "The door is <b>open</b>."],
             ["Hiɗa faal<b>aa</b> ñaamugol?", "Do you <b>want</b> to eat?"]
           ]
@@ -639,7 +639,7 @@
                 "shade": true
               },
               {
-                "text": "kanɓe",
+                "text": "kamɓe",
                 "kind": "text"
               },
               {
@@ -722,11 +722,11 @@
               "Ko <b>min</b> yahi ka maakiti hande.<br/>It is <b>I</b> who went to the market today."
             ],
             [
-              "Ko <b>honto</b> yahuɗa hande?",
+              "Ko <b>honto</b> yahuɗaa hande?",
               "Ko <b>ka maakiti</b> mi yahi hande.<br/>It is <b>to the market</b> that I went today."
             ],
             [
-              "Ko <b>honde tuma</b> yahuɗa ka maakiti?",
+              "Ko <b>honde tuma</b> yahuɗaa ka maakiti?",
               "Ko <b>hande</b> mi yahi ka maakiti.<br/>It is <b>today</b> that I went to the market."
             ]
           ]
@@ -755,7 +755,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Mi wawaali.",
+              "pular": "Mi waawaali.",
               "english": "I couldn’t hack it."
             },
             {
@@ -889,7 +889,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-uɗa",
+                "text": "-uɗaa",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -901,7 +901,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-iɗa",
+                "text": "-iɗaa",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -913,7 +913,7 @@
                 "rowspan": 2
               },
               {
-                "text": "-aɗa",
+                "text": "-aɗaa",
                 "kind": "text",
                 "shade": true,
                 "rowspan": 2
@@ -929,7 +929,7 @@
                 "shade": true
               },
               {
-                "text": "yah<b>uɗa</b>",
+                "text": "yah<b>uɗaa</b>",
                 "kind": "pular",
                 "shade": true
               }
@@ -1324,7 +1324,7 @@
               "When did we arrive?<br/>We arrived at ten o’clock."
             ],
             [
-              "Ko honto jooɗ<b>iɗa</b>?<br/>Ko ɗoo mi jooɗ<b>ii</b>.",
+              "Ko honto jooɗ<b>iɗaa</b>?<br/>Ko ɗoo mi jooɗ<b>ii</b>.",
               "Where did you sit?<br/>I sat here."
             ],
             [
@@ -1486,7 +1486,7 @@
         },
         {
           "type": "p",
-          "text": "There’s a lot of regional variation—for instance, some say <term>Mi haari tew</term>. Most intensifiers are used with one and only one stative verb: <term>cos</term> can only be used with <term>wojjugol</term>, “to be red.” Others can be used with a handful of related words: <term>tef</term> can be used with words having to do with fullness, like <term>haarugol</term> (to have one’s stomach full) and <term>hewugol</term> (to be full)."
+          "text": "There’s a lot of regional variation—for instance, some say <term>Mi haari tew</term>. Most intensifiers are used with one and only one stative verb: <term>cos</term> can only be used with <term>wojjugol</term>, “to be red.” Others can be used with a handful of related words: <term>tef</term> can be used with words having to do with fullness, like <term>haarugol</term> (to have one’s stomach full) and <term>heewugol</term> (to be full)."
         },
         {
           "type": "examples",
@@ -1527,7 +1527,7 @@
             },
             {
               "type": "phrase",
-              "pular": "Himo faala yo a looto.",
+              "pular": "Himo faalaa yo a looto.",
               "english": "He wants you to bathe."
             },
             {
@@ -1572,7 +1572,7 @@
                   "answers": ["Ko koto an yahi ka saare."]
                 },
                 {
-                  "prompt": "Ko honɗun faalaaɗa ñaamugol? <en>(rice and peanut sauce)</en>",
+                  "prompt": "Ko honɗun faalaɗaa ñaamugol? <en>(rice and peanut sauce)</en>",
                   "answers": [""]
                 },
                 {
@@ -1588,7 +1588,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honto hoɗuɗa? <en>(next to the school)</en>",
+                  "prompt": "Ko honto hoɗuɗaa? <en>(next to the school)</en>",
                   "answers": [""]
                 },
                 {
@@ -1612,11 +1612,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honto faalaaɗa hoɗugol? <en>(Fuuta Jallon)</en>",
+                  "prompt": "Ko honto faalaɗaa hoɗugol? <en>(Fuuta Jallon)</en>",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko honɗun jogiɗa ka jiifa? <en>(a pen and a knife)</en>",
+                  "prompt": "Ko honɗun jogiɗaa ka jiifa? <en>(a pen and a knife)</en>",
                   "answers": [""]
                 },
                 {
@@ -1624,7 +1624,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko homɓo jey ndee deftere? <en>(your teacher)</en>",
+                  "prompt": "Ko hombo jey ndee deftere? <en>(your teacher)</en>",
                   "answers": [""]
                 },
                 {
@@ -1684,7 +1684,7 @@
                 },
                 {
                   "type": "phrase",
-                  "pular": "Ko seeda nii mi defi hande.",
+                  "pular": "Ko seeɗa nii mi defi hande.",
                   "english": "I only cooked a little bit today."
                 },
                 {
@@ -1744,7 +1744,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Ko ɗuuɓi nogay o mari.",
+                  "prompt": "Ko duuɓi nogay o mari.",
                   "answers": [""]
                 },
                 {
@@ -1825,7 +1825,7 @@
                   "answers": ["Portojo on andaa buruure nden."]
                 },
                 {
-                  "prompt": "Mi welaaka.",
+                  "prompt": "Mi weelaaka.",
                   "answers": ["Miɗo weelaa."]
                 },
                 {
@@ -1833,7 +1833,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Miɗo faala yahugol ton.",
+                  "prompt": "Miɗo faalaa yahugol ton.",
                   "answers": [""]
                 },
                 {
@@ -1845,11 +1845,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Hiɓe dondaa.",
+                  "prompt": "Hiɓe ɗonɗaa.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Portoɓe ɓen no faala ñaamugol.",
+                  "prompt": "Portoɓe ɓen no faalaa ñaamugol.",
                   "answers": [""]
                 },
                 {
@@ -1865,11 +1865,11 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Aliu no faala yarugol leemune.",
+                  "prompt": "Aliu no faalaa yarugol leemune.",
                   "answers": [""]
                 },
                 {
-                  "prompt": "Bareeru maa ndun falaaka yarugol.",
+                  "prompt": "Bareeru maa ndun faalaaka yarugol.",
                   "answers": [""]
                 },
                 {
@@ -1881,7 +1881,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "Men falaaka jangugol hande.",
+                  "prompt": "Men faalaaka jangugol hande.",
                   "answers": [""]
                 },
                 {
@@ -1889,7 +1889,7 @@
                   "answers": [""]
                 },
                 {
-                  "prompt": "En maraa neɓɓan buy.",
+                  "prompt": "En maraa nebban buy.",
                   "answers": [""]
                 },
                 {
@@ -1942,7 +1942,7 @@
                   "answers": ["", ""]
                 },
                 {
-                  "prompt": "Cippo ka maaɗi.",
+                  "prompt": "Cippo ka maadi.",
                   "answers": ["", ""]
                 },
                 {
