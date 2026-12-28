@@ -191,7 +191,7 @@ def cells(tr):
         c['bm']=bookmarks(tc)
         r.append(c)
     return r
-KIND={'Vocab Pular':'pular','Vocab English':'english','Example Pular':'pular','Example':'english','T Head Caps':'head','Head Caps':'head','T Head Ext':'head2','T Head Vert':'vert','T Head Thin':'thin','T Heading Top':'thin','T Text Bold':'form','T Text Plain':'text','T Text Large':'text','T Text Large Bold':'strong','T Ex Pular':'example','T Title':'title','Normal':'text','Body Text 1':'text','m Note':'text','e Text':'prompt','e Solution':'answer','e Match English':'match','tc Pular':'text','tc Text Thin':'list','tc Theme':'head','tc English':'english','Dialogue A':'dialogue','Draft':'draft','Cartoon':'art'}
+KIND={'Vocab Pular':'word','Vocab English':'english','Example Pular':'pular','Example':'english','T Head Caps':'head','Head Caps':'head','T Head Ext':'head2','T Head Vert':'vert','T Head Thin':'thin','T Heading Top':'thin','T Text Bold':'form','T Text Plain':'text','T Text Large':'text','T Text Large Bold':'strong','T Ex Pular':'example','T Title':'title','Normal':'text','Body Text 1':'text','m Note':'text','e Text':'prompt','e Solution':'answer','e Match English':'match','tc Pular':'text','tc Text Thin':'list','tc Theme':'head','tc English':'english','Dialogue A':'dialogue','Draft':'draft','Cartoon':'art'}
 def cell(c):
     st=c['ps'][0][0]
     for s in c['ps']:

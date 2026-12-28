@@ -1,0 +1,774 @@
+// How each kind of block in a chapter is laid out.
+
+#import "text.typ": *
+#import "marginalia/lib.typ" as marginalia
+
+#let book = json("/pdf/.build/book.json")
+#let art-path(name) = "/pdf/.build/art/" + name + ".svg"
+
+/// Start a new page unless there is this much room left on this one. An empty block that size moves
+/// to the next page by itself, so nothing has to look up its own position.
+#let need-room(height) = {
+  block(breakable: false, height: height, above: 0pt, below: 0pt)
+  v(-height)
+}
+
+// TITLES
+
+#let icons = (vocabulary: "icon-speech", grammar: "icon-book", exercises: "icon-pencil")
+
+/// A handwritten section title with its drawing, such as Vocabulary.
+#let section-title(body) = {
+  let name = lower(if body.has("text") { body.text } else { "" })
+  block(above: 0pt, below: 12pt, sticky: true, grid(
+    columns: (auto, auto),
+    column-gutter: 9pt,
+    align: horizon,
+    if name in icons { image(art-path(icons.at(name)), height: if name == "exercises" { 15pt } else { 24pt }) },
+    text(font: hand, stretch: 100%, weight: 400, size: 33pt, body),
+  ))
+}
+
+/// A bold title over a dotted line.
+#let ruled-title(body, size: 10pt, above: 17pt, below: 8pt) = block(
+  width: 100%,
+  above: above,
+  below: below,
+  sticky: true,
+  inset: (bottom: size * .5),
+  stroke: (bottom: dotted(thickness: size * .12)),
+  text(font: sans, stretch: 100%, weight: 700, size: size, body),
+)
+
+/// "Competence 5 [ FOOD ]"
+#let running-label(chapter, scale: 1) = {
+  set text(font: sans, stretch: 100%, weight: 700, size: 7.6pt * scale)
+  if chapter.kind == "text" [Text] else [Competence]
+  h(.35em)
+  text(size: 2em, style: if chapter.number == 1 { "normal" } else { "italic" }, str(chapter.number))
+  h(.5em)
+  [\[ ]
+  upper(inline(chapter.topic))
+  [ \]]
+}
+
+/// Drawings that need less than the full column.
+#let art-shares = (greetings-fill-in: 86%, family-portrait: 58%, family-tree-exercise: 66%, professions: 88%, market-vendor: 60%, map-labe: 100%, map-maali: 100%)
+
+/// A drawing's width: the cartoons fill the column, small drawings keep their size.
+#let art-width(name, available) = {
+  let drawn = book.drawings.at(name)
+  if name in art-shares { available * art-shares.at(name) } else if drawn.width > 2000 { available } else {
+    calc.min(drawn.width * .1288pt, available)
+  }
+}
+
+#let art(name, width: auto) = layout(size => image(art-path(name), width: if width == auto { art-width(name, size.width) } else { width }))
+
+// MARGIN
+
+#let note-labels = (
+  wisdom: ("icon-cow", "Ancient wisdom\nof the Fulɓe"),
+  key: ("icon-key", "Key words"),
+  culture: ("icon-hut", "Cultural notes"),
+  note: ("icon-lightbulb", "Please note"),
+)
+
+/// Put something in the margin beside the current line.
+#let in-margin(body) = marginalia.note(
+  counter: none,
+  numbering: none,
+  shift: true,
+  keep-order: true,
+  alignment: "top",
+  text-style: (font: sans, stretch: 75%, size: 8.6pt, fill: ink),
+  par-style: (leading: .58em, spacing: .85em),
+  body,
+)
+
+/// A margin note's own title.
+#let note-heading(nodes, target: none) = {
+  ruled-title(inline(nodes, voice: "condensed"), size: 8pt, above: 10pt, below: 7pt)
+  if target != none { place(top, [#metadata("note")#label(target)]) }
+}
+
+#let note-block(item, chapter) = {
+  let kind = item.type
+  if kind == "heading" { note-heading(item.text, target: chapter.id + "/" + item.id) } else if kind == "p" {
+    par(inline(item.text, voice: "condensed"))
+  } else if kind == "proverb" {
+    block(above: 8pt, below: 9pt, text(font: hand, stretch: 100%, size: 21.5pt, {
+      set par(leading: .28em)
+      inline(item.pular, voice: "hand")
+    }))
+    block(text(weight: 700, size: 9pt, inline(item.english, voice: "condensed")))
+  } else if kind == "phrase" {
+    block(breakable: false, above: 6pt, below: 6pt, {
+      set par(leading: .45em)
+      text(weight: 700, inline(item.pular, voice: "condensed"))
+      linebreak()
+      text(style: "italic", inline(item.english, voice: "condensed"))
+    })
+  } else if kind == "list" {
+    list(indent: 0pt, body-indent: 5pt, marker: square-marker, ..item.items.map(entry => inline(
+      entry,
+      voice: "condensed",
+    )))
+  } else if kind == "art-title" {
+    block(width: 100%, fill: luma(20%), inset: (x: 5pt, y: 3pt), above: 9pt, below: 5pt, text(
+      font: sans,
+      stretch: 100%,
+      fill: white,
+      size: 6.6pt,
+      weight: 700,
+      upper(inline(item.text)),
+    ))
+  } else if kind == "art" { image(art-path(item.art), width: 100%) } else { panic("No margin style for " + kind) }
+}
+
+#let note(item, chapter) = in-margin({
+  if "title" in item {
+    block(below: 14pt, text(font: serif, stretch: 100%, size: 12pt, inline(item.title)))
+  }
+  let (icon, label) = note-labels.at(item.icon)
+  grid(
+    columns: (auto, 1fr),
+    column-gutter: 6pt,
+    align: horizon,
+    image(art-path(icon), height: if item.icon == "key" { 13pt } else { 22pt }),
+    text(font: sans, stretch: 100%, weight: 700, size: 7.2pt, {
+      set par(leading: .4em)
+      label
+    }),
+  )
+  v(5pt, weak: true)
+  for part in item.blocks { note-block(part, chapter) }
+})
+
+#let gloss(item) = in-margin({
+  set par(leading: .45em, spacing: .5em, hanging-indent: 7pt)
+  set text(style: "italic")
+  for entry in item.entries { par(inline(entry, voice: "condensed")) }
+})
+
+// GRAMMAR
+
+/// A brace drawn as tall as the rows it joins.
+#let is-brace(nodes) = nodes.len() == 1 and nodes.at(0) in ("{", "}")
+#let brace(nodes) = text(font: serif, size: 22pt, baseline: -1pt, nodes.at(0))
+
+#let examples(item) = block(above: 9pt, below: 11pt, breakable: item.rows.len() > 6, inset: (left: 24pt), layout(size => {
+  let styled(cell, column) = {
+    set par(leading: .54em)
+    if is-brace(cell) { return brace(cell) }
+    condensed(size: 9.3pt, style: if column == "english" { "italic" } else { "normal" }, inline(cell, voice: "condensed"))
+  }
+  let count = item.columns.len()
+  let widest(index) = calc.max(..item.rows.map(row => measure(styled(row.at(index), item.columns.at(index))).width))
+  let columns = if count == 1 { (1fr,) } else if count == 2 {
+    (calc.max(calc.min(widest(0) + 4pt, size.width * .5), size.width * .32), 1fr)
+  } else { (auto,) * (count - 1) + (1fr,) }
+  grid(
+    columns: columns,
+    column-gutter: 15pt,
+    row-gutter: 6.4pt,
+    align: (_, _) => top + left,
+    ..item.rows.map(row => row.enumerate().map(((index, cell)) => styled(cell, item.columns.at(index)))).flatten(),
+  )
+}))
+
+#let hatching = tiling(size: (5pt, 5pt), place(line(start: (0%, 100%), end: (100%, 0%), stroke: .4pt + luma(175))))
+
+#let data-table(item, small: false) = {
+  let scale = if small { .84 } else { 1 }
+  let count = item.rows.at(0).map(cell => cell.at("colspan", default: 1)).sum()
+  let styled(cell) = {
+    let kind = cell.kind
+    let body = inline(cell.text, voice: if kind in ("text", "example") and not small { "serif" } else { "condensed" })
+    set par(leading: .54em)
+    if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
+      condensed(size: 8.6pt * scale, weight: if small { 700 } else { 500 }, body)
+    } else if kind == "vert" {
+      rotate(-90deg, reflow: true, condensed(size: 8pt * scale, tracking: .12em, upper(body)))
+    } else if kind in ("form", "strong", "word") { condensed(size: 9.2pt * scale, weight: 700, body) } else if (
+      kind in ("thin", "english")
+    ) { condensed(size: 9pt * scale, style: "italic", body) } else if kind == "pular" { condensed(size: 9.2pt * scale, body) } else if (
+      kind == "list"
+    ) { condensed(size: 8.6pt * scale, body) } else if small { text(font: sans, stretch: 75%, size: 7.8pt, body) } else {
+      text(size: 9.6pt, body)
+    }
+  }
+  let grid-lines = if small { .4pt + luma(150) } else { (x: none, y: .5pt + luma(150)) }
+  let body = table(
+    columns: count,
+    inset: if small { (x: 4pt, y: 3.2pt) } else { (x: if item.at("margin", default: false) { 2pt } else if count > 8 { 3.6pt } else { 6pt }, y: 3.4pt) },
+    stroke: grid-lines,
+    align: (x, y) => if small { center + horizon } else { left + horizon },
+    table.hline(stroke: 1.1pt + ink),
+    ..item
+      .rows
+      .flatten()
+      .map(cell => table.cell(
+        colspan: cell.at("colspan", default: 1),
+        rowspan: cell.at("rowspan", default: 1),
+        fill: if cell.at("shade", default: false) == "hatch" { hatching } else if cell.at("shade", default: false) == true {
+          luma(93%)
+        },
+        styled(cell),
+      )),
+    table.hline(stroke: 1.1pt + ink),
+  )
+  if "title" in item {
+    block(below: 5pt, sticky: true, text(font: sans, stretch: 100%, weight: 700, size: 9pt, inline(item.title)))
+  }
+  body
+}
+
+// VOCABULARY
+
+/// Pour units into `n` even columns, over as many pages as they need. Each unit is a row; one that is
+/// `sticky`, such as a title, stays with the rows after it. Margin notes travel with the unit they
+/// precede.
+/// Under a section title at the top of a page, `below-title` is whatever comes between the two; the
+/// room left is then known without looking up a position, which keeps the layout from chasing itself.
+#let balanced(units, n: 2, gutter: 18pt, below-title: none, reserve: 0pt) = layout(size => context {
+  let width = (size.width - gutter * (n - 1)) / n
+  let heights = units.map(unit => measure(width: width, unit.body).height)
+  let full = page.height - 42pt - 62pt
+  let bottom = full + 42pt
+  let here-left = if below-title == none { bottom - here().position().y } else {
+    full - 66pt - reserve - measure(width: size.width, below-title).height
+  }
+  // Fill columns of one height; returns the rows in each column and the first row left over.
+  let fill(from, height) = {
+    let columns = ()
+    let index = from
+    for _ in range(n) {
+      let rows = ()
+      let used = 0pt
+      while index < units.len() {
+        let need = heights.at(index)
+        let ahead = index
+        let kept = 0
+        while ahead + 1 < units.len() and (units.at(ahead).sticky or (kept > 0 and kept < 3)) {
+          ahead += 1
+          kept += 1
+          need += heights.at(ahead)
+        }
+        if used + need > height { break }
+        // a title at the top of a column needs no space over it
+        rows.push(index)
+        used += heights.at(index)
+        index += 1
+      }
+      columns.push(rows)
+    }
+    (columns, index)
+  }
+  let from = 0
+  let room = if here-left < 150pt { full } else { here-left }
+  while from < units.len() {
+    let (columns, next) = fill(from, room)
+    if next == units.len() {
+      let (low, high) = (0pt, room)
+      for _ in range(12) {
+        let middle = (low + high) / 2
+        if fill(from, middle).at(1) == units.len() { high = middle } else { low = middle }
+      }
+      columns = fill(from, high).at(0)
+    }
+    if next == from { panic("A row is taller than the page") }
+    block(breakable: false, spacing: 0pt, width: 100%, {
+      for index in range(from, next) { for item in units.at(index).at("notes", default: ()) { item } }
+      grid(columns: (width,) * n, column-gutter: gutter, ..columns.map(rows => stack(..rows.map(index => units.at(index).body))))
+    })
+    from = next
+    room = full
+  }
+})
+
+#let unit(body, sticky: false, notes: (), gap: 6.2pt) = (
+  body: block(width: 100%, inset: (bottom: gap), body),
+  sticky: sticky,
+  notes: notes,
+)
+
+/// Rows of words and meanings, with four-column lists read down one pair and then the other.
+#let vocabulary-rows(item) = if item.columns.len() == 4 {
+  item.rows.map(row => row.slice(0, 2)) + item.rows.map(row => row.slice(2)).filter(row => row.any(cell => cell.len() > 0))
+} else { item.rows }
+
+#let vocabulary-units(item, chapter) = {
+  let columns = if item.columns.len() == 3 { (1fr, 1fr, .9fr) } else { (44%, 1fr) }
+  let cells(row, head: false) = grid(
+    columns: columns,
+    column-gutter: 7pt,
+    ..row
+      .enumerate()
+      .map(((index, cell)) => {
+        set par(leading: .5em)
+        if head { condensed(size: 8.2pt, inline(cell, voice: "condensed")) } else if (
+          item.columns.at(index) == "pular"
+        ) { condensed(size: 9pt, weight: 700, inline(cell, voice: "condensed")) } else {
+          condensed(size: 9pt, style: "italic", inline(cell, voice: "condensed"))
+        }
+      }),
+  )
+  let units = ()
+  if "head" in item { units.push(unit(cells(item.head, head: true), sticky: true)) }
+  let rows = vocabulary-rows(item)
+  units + rows.enumerate().map(((index, row)) => unit(cells(row), gap: if index == rows.len() - 1 { 16pt } else { 6.2pt }))
+}
+
+#let phrase-units(item) = {
+  item
+  .rows
+  .enumerate()
+  .map(((index, (pular, english))) => unit(gap: if index == item.rows.len() - 1 { 16pt } else { 7pt }, {
+    set par(leading: .5em)
+    condensed(size: 9pt, weight: 700, inline(pular, voice: "condensed"))
+    linebreak()
+    condensed(size: 9pt, style: "italic", inline(english, voice: "condensed"))
+  }))
+}
+
+#let vocabulary-columns = (food: 3, travel-directions: 3, shopping: 3)
+
+#let vocabulary-section(blocks, chapter) = {
+  let units = ()
+  let notes = ()
+  let lead = ()
+  for item in blocks {
+    if item.type == "note" { notes.push(note(item, chapter)); continue }
+    if item.type == "p" and units.len() == 0 { lead.push(par(inline(item.text))); continue }
+    let made = if item.type == "heading" {
+      (
+        unit(sticky: true, gap: 5pt, [
+          #show heading: it => ruled-title(it.body, size: 9.4pt, above: 0pt, below: 0pt)
+          #heading(level: 3, inline(item.text))#label(chapter.id + "/" + item.id)
+        ]),
+      )
+    } else if item.type == "vocab" { vocabulary-units(item, chapter) } else if item.type == "phrases" {
+      phrase-units(item)
+    } else if item.type == "p" { (unit(par(inline(item.text)), gap: 9pt),) } else if item.type == "examples" {
+      vocabulary-units(item, chapter)
+    } else if item.type == "art" { (unit(image(art-path(item.art), width: 100%), gap: 12pt),) } else if (
+      item.type == "table"
+    ) { (unit(data-table(item), gap: 12pt),) } else {
+      panic("No vocabulary style for " + item.type)
+    }
+    made.at(0).notes = notes
+    notes = ()
+    units += made
+  }
+  for part in lead { part }
+  for item in notes { item }
+  // footnotes take room at the foot of the page
+  let footnotes = if repr(blocks).contains("tag: \"fn\"") { 34pt } else { 0pt }
+  if units.len() > 0 {
+    balanced(units, n: vocabulary-columns.at(chapter.id, default: 2), below-title: [#for part in lead { part }], reserve: footnotes)
+  }
+}
+
+// EXERCISES
+
+#let line-height = 17pt
+
+/// A dotted line to write on, with an example answer in handwriting if there is one.
+#let answer-line(nodes, label: none) = grid(
+  columns: if label == none { (1fr,) } else { (auto, 1fr) },
+  column-gutter: 4pt,
+  align: bottom,
+  ..if label != none { (text(font: sans, stretch: 100%, weight: 700, size: 7.6pt, inline(label)),) } else { () },
+  layout(size => {
+    set par(leading: .16em)
+    let written = text(font: hand, size: 14.5pt, inline(nodes, voice: "hand"))
+    let height = calc.max(line-height, measure(width: size.width - 6pt, written).height + 5pt)
+    block(width: 100%, height: height, stroke: (bottom: dotted()), inset: (x: 3pt, bottom: 2.6pt), align(bottom, written))
+  }),
+)
+
+#let render-answer(answer) = if type(answer) == dictionary { answer-line(answer.text, label: answer.label) } else {
+  answer-line(answer)
+}
+
+#let number-mark(index) = text(font: sans, stretch: 100%, weight: 700, size: 7pt, str(index + 1))
+
+#let numbered(index, body) = grid(columns: (14pt, 1fr), align: (left + top, left + top), {
+  v(2pt)
+  number-mark(index)
+}, body)
+
+#let items(item) = {
+  let entries = item.items.enumerate(start: item.at("start", default: 1) - 1).map(((index, entry)) => {
+    let prompt = numbered(index, { set par(leading: .5em); inline(entry.prompt) })
+    unit(gap: if entry.answers.len() > 0 { 8pt } else if entry.prompt.any(node => type(node) != str and node.tag == "br") { 7pt } else { 5.5pt }, {
+      prompt
+      if entry.answers.len() > 0 { block(above: 1pt, inset: (left: 14pt), stack(..entry.answers.map(render-answer))) }
+    })
+  })
+  let short = item.items.all(entry => entry.answers.len() == 0 and plain-text(entry.prompt).len() < 75)
+  if short and entries.len() > 12 {
+    need-room(150pt)
+    balanced(entries, n: 2)
+  } else {
+    for entry in entries { block(breakable: false, spacing: 0pt, entry.body) }
+  }
+}
+
+#let matching(item) = {
+  let letter(index) = "abcdefghijklmnopqrstuvwxyz".at(index)
+  let cell(name, value, index) = if name == "mark" {
+    box(width: 100%, stroke: (bottom: dotted()), align(center + bottom, {
+      box(height: 14pt)
+      text(font: hand, size: 14pt, inline(value, voice: "hand"))
+    }))
+  } else if name == "answer" { answer-line(value) } else if name == "prompt" {
+    numbered(index, inline(value))
+  } else {
+    grid(columns: (11pt, 1fr), if value.len() > 0 { text(font: sans, stretch: 100%, weight: 700, size: 7pt, letter(index)) }, condensed(size: 9.4pt, inline(
+      value,
+      voice: "condensed",
+    )))
+  }
+  let widths = (mark: 30pt, prompt: 1fr, answer: .7fr, match: 1fr)
+  grid(
+    columns: item.columns.map(name => widths.at(name)),
+    column-gutter: 9pt,
+    align: bottom,
+    row-gutter: 3pt,
+    ..item.rows.enumerate().map(((index, row)) => row.enumerate().map(((column, value)) => cell(item.columns.at(column), value, index))).flatten(),
+  )
+}
+
+/// Is this cell several lines rather than one parsed string?
+#let is-lines(cell) = cell.len() > 0 and cell.all(part => type(part) == array)
+
+#let answer-grid(item) = {
+  let drills = item.columns.all(name => name == "answer")
+  let numbered-rows = not drills
+  let styled(name, cell) = if name == "answer" {
+    if is-lines(cell) { stack(..cell.map(answer-line)) } else { answer-line(cell) }
+  } else {
+    let lines = if is-lines(cell) { cell } else { (cell,) }
+    block(inset: (bottom: 1.5pt), {
+      set par(leading: .5em)
+      lines.map(part => inline(part)).join(linebreak())
+    })
+  }
+  let narrow = item.columns.len() == 2 and item.columns.at(0) != "answer"
+  let shares = item.columns.map(name => if name == "answer" { if narrow { 1.25fr } else { 1fr } } else if narrow { 1fr } else { .62fr })
+  // Prompts sit on the line their answer starts on.
+  let rows = item
+    .rows
+    .enumerate()
+    .map(((index, row)) => {
+      let tall = row.enumerate().any(((column, cell)) => item.columns.at(column) == "answer" and is-lines(cell) and cell.len() > 1)
+      row.enumerate().map(((column, cell)) => {
+        let name = item.columns.at(column)
+        let body = styled(name, cell)
+        if numbered-rows and column == 0 {
+          body = if name == "answer" {
+            grid(columns: (14pt, 1fr), align: bottom, pad(bottom: 3.5pt, number-mark(index)), body)
+          } else { numbered(index, body) }
+        }
+        if is-lines(cell) and name != "answer" { body = pad(bottom: 5pt, body) }
+        grid.cell(breakable: false, align: if tall { top } else { bottom }, if tall and name != "answer" { pad(top: 5pt, body) } else { body })
+      })
+    })
+  let head = if "head" in item {
+    item.head.enumerate().map(((column, cell)) => pad(
+      left: if numbered-rows and column == 0 { 14pt } else { 0pt },
+      condensed(size: 8.2pt, weight: 700, inline(cell, voice: "condensed")),
+    ))
+  } else { () }
+  block(above: 4pt, below: 8pt, inset: (left: if drills { 14pt } else { 0pt }), grid(
+    columns: shares,
+    column-gutter: 12pt,
+    row-gutter: 2pt,
+    align: bottom,
+    ..head,
+    ..rows.flatten(),
+  ))
+}
+
+#let writing-lines(count) = stack(..range(count).map(_ => answer-line(())))
+
+#let conversation(item) = for line in item.lines {
+  block(spacing: 6pt, grid(columns: (16pt, 1fr), align: horizon, text(font: sans, stretch: 100%, weight: 700, size: 7.6pt, {
+    inline(line.speaker)
+    [:]
+  }), inline(line.text)))
+}
+
+#let instructions(nodes, notes: ()) = block(above: 6pt, below: 9pt, sticky: true, grid(
+  columns: (11pt, 1fr),
+  {
+    v(1.6pt)
+    square(size: 4.4pt, fill: ink)
+  },
+  text(font: sans, stretch: 100%, size: 8.5pt, { set par(leading: .5em); for item in notes { item }; inline(nodes, voice: "condensed") }),
+))
+
+// EVERYTHING
+
+#let cartoon-title(item) = block(above: 14pt, below: 7pt, sticky: true, grid(
+  columns: (1fr,) * item.parts.len(),
+  column-gutter: 10pt,
+  ..item.parts.map(part => block(width: 100%, fill: ink, inset: (x: 6pt, y: 4.4pt), condensed(size: 9pt, fill: white, {
+    strong(inline(part.pular, voice: "condensed"))
+    if "english" in part {
+      [ (]
+      inline(part.english, voice: "condensed")
+      [)]
+    }
+  }))),
+))
+
+#let dialogue(item) = {
+  let side(lines) = for line in lines { block(spacing: 5pt, condensed(size: 10.4pt, inline(line, voice: "condensed"))) }
+  block(breakable: false, above: 10pt, below: 12pt, if "right" in item {
+    grid(columns: (1fr, auto, 1fr), column-gutter: 14pt, align: (right + horizon, center, left + horizon), side(item.lines), image(
+      art-path(item.art),
+      width: 190pt,
+    ), side(item.right))
+  } else {
+    grid(columns: (auto, 1fr), column-gutter: 18pt, align: horizon, image(art-path(item.art), width: 165pt), side(item.lines))
+  })
+}
+
+/// Start a paragraph with a capital two lines tall.
+#let drop-cap(nodes, notes: ()) = layout(size => context {
+  let words = nodes.map(node => if type(node) == str { node.matches(regex("\\S+\\s*|\\s+")).map(found => found.text) } else { (node,) }).flatten()
+  let letter = words.at(0).clusters().at(0)
+  let words = (words.at(0).clusters().slice(1).join("", default: ""),) + words.slice(1)
+  let two-lines = measure(width: 100pt, [x \ x]).height
+  let leading = par.leading.to-absolute()
+  let capital = text(size: two-lines * 1.38, top-edge: "cap-height", bottom-edge: "baseline", letter)
+  let room = size.width - measure(capital).width - 2.5pt
+  let count = words.len()
+  while count > 1 and measure(width: room, inline(words.slice(0, count))).height > two-lines + 1pt { count -= 1 }
+  block(spacing: 0pt, grid(columns: (auto, 1fr), column-gutter: 2.5pt, pad(top: .12em, capital), { for item in notes { item }; inline(words.slice(0, count)) }))
+  if count < words.len() {
+    v(leading, weak: true)
+    block(spacing: 0pt, inline(words.slice(count)))
+  }
+})
+
+/// The larger, looser type of the stories.
+#let story-text(body) = {
+  set text(size: 11.4pt)
+  set par(leading: .82em, spacing: 1.1em)
+  body
+}
+
+#let render(item, chapter) = {
+  let kind = item.type
+  if kind == "heading" {
+    [#heading(level: item.level, inline(item.text))#label(chapter.id + "/" + item.id)]
+  } else if kind == "p" {
+    if item.at("dropCap", default: false) { drop-cap(item.text) } else { par(inline(item.text)) }
+  } else if kind == "list" {
+    list(indent: 4pt, body-indent: 6pt, spacing: 6pt, marker: square-marker, ..item.items.map(entry => inline(
+      entry,
+    )))
+  } else if kind == "note" { note(item, chapter) } else if kind == "examples" {
+    examples(item)
+  } else if kind == "table" {
+    if chapter.kind == "reference" {
+      block(above: 8pt, below: 16pt, breakable: false, data-table(item, small: true))
+    } else { block(above: 10pt, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
+  } else if kind == "cartoon-title" {
+    // a story starts on a page with room for a good part of it
+    if chapter.kind == "text" { need-room(340pt) }
+    cartoon-title(item)
+  } else if kind == "art" {
+    if item.art == "map-fuuta-jallon" {
+      in-margin({
+        image(art-path(item.art), width: 100%)
+        condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed"))
+      })
+    } else {
+      block(above: 7pt, below: 12pt, breakable: false, {
+        art(item.art)
+        if "caption" in item { condensed(size: 8.2pt, weight: 700, inline(item.caption, voice: "condensed")) }
+      })
+    }
+  } else if kind == "dialogue" { dialogue(item) } else if kind == "panels" {
+    block(above: 8pt, below: 2pt, sticky: true, grid(
+      columns: item.at("spans", default: (1,) * item.panels.len()).map(span => span * 1fr),
+      column-gutter: 8pt,
+      ..item.panels.map(lines => for line in lines {
+        block(spacing: 5pt, inset: (left: if line.at("reply", default: false) { 14pt } else { 0pt }), condensed(size: 9.7pt, inline(
+          line.text,
+          voice: "condensed",
+        )))
+      }),
+    ))
+  } else if kind == "story" {
+    story-text(par(inline(item.text)))
+  } else if kind == "caption" {
+    block(condensed(size: 8.6pt, weight: 700, inline(item.text, voice: "condensed")))
+  } else if kind == "instructions" { instructions(item.text) } else if kind == "items" { items(item) } else if (
+    kind == "matching"
+  ) { matching(item) } else if kind == "grid" { answer-grid(item) } else if kind == "lines" {
+    writing-lines(item.count)
+  } else if kind == "word-bank" {
+    block(above: 6pt, below: 10pt, grid(columns: (1fr,) * 7, row-gutter: 6pt, ..item.words.map(word => text(style: "italic", inline(
+      word,
+    )))))
+  } else if kind == "conversation" { conversation(item) } else if kind == "statements" {
+    for line in item.lines { block(spacing: 6.4pt, inline(line)) }
+  } else if kind == "art-lines" {
+    block(breakable: false, above: 8pt, below: 12pt, grid(columns: (auto, 1fr), column-gutter: 14pt, align: (
+      center + horizon,
+      top,
+    ), image(art-path(item.art), width: calc.min(book.drawings.at(item.art).width * .1288pt, 165pt)), writing-lines(item.lines)))
+  } else if kind == "columns" {
+    block(above: 8pt, below: 12pt, grid(columns: (1fr,) * item.columns.len(), column-gutter: 18pt, ..item.columns.map(column => {
+      block(below: 2pt, inline(column.prompt))
+      writing-lines(column.lines)
+    })))
+  } else if kind == "draw-box" {
+    rect(width: 100%, height: 230pt, stroke: .6pt + luma(150))
+  } else if kind == "draw-panels" {
+    grid(columns: (1fr,) * item.captions.len(), column-gutter: 8pt, row-gutter: 5pt, ..item.captions.map(_ => rect(
+      width: 100%,
+      height: 110pt,
+      stroke: .6pt + luma(150),
+    )), ..item.captions.map(caption => text(size: 9.4pt, { set par(leading: .45em); inline(caption) })))
+  } else if kind == "vocab" or kind == "phrases" {
+    let units = if kind == "vocab" { vocabulary-units(item, chapter) } else { phrase-units(item) }
+    block(above: 7pt, below: 0pt, inset: (left: 24pt), for row in units { block(spacing: 0pt, row.body) })
+  } else { panic("No style for " + kind) }
+}
+
+/// Something with no height that stays with what follows it.
+#let anchored(body) = block(sticky: true, above: 0pt, below: 0pt, height: 0pt, body)
+
+/// Lay blocks out in order, putting a table that sits `beside` its text in a second column.
+#let render-all(blocks, chapter) = {
+  let index = 0
+  let notes = ()
+  while index < blocks.len() {
+    let item = blocks.at(index)
+    index += 1
+    let next = if index < blocks.len() { blocks.at(index).type }
+    if item.type == "art" and next == "panels" {
+      block(breakable: false, above: 7pt, below: 10pt, {
+        render(item, chapter)
+        render(blocks.at(index), chapter)
+      })
+      index += 1
+      continue
+    }
+    if item.type in ("note", "gloss") {
+      notes.push(if item.type == "note" { note(item, chapter) } else { gloss(item) })
+      if index < blocks.len() { continue }
+    }
+    if item.at("margin", default: false) {
+      notes.push(in-margin(data-table(item)))
+      if index < blocks.len() { continue }
+    }
+    if "beside" in item {
+      let partners = blocks.slice(index, index + item.beside)
+      index += item.beside
+      for partner in partners { if partner.type == "note" { notes.push(note(partner, chapter)) } }
+      let text-column = for partner in partners { if partner.type != "note" { render(partner, chapter) } }
+      let (body, wide) = (data-table(item), item.at("wide", default: false))
+      let pair = block(above: 10pt, below: 12pt, breakable: false, {
+        for item in notes { item }
+        grid(columns: (1fr, auto), column-gutter: 18pt, text-column, body)
+      })
+      if wide { marginalia.wideblock(pair) } else { pair }
+      notes = ()
+    } else if item.type == "heading" {
+      // notes wait for the text under the heading, and a reference table starts with its introduction
+      if chapter.kind == "reference" and item.level == 3 { need-room(420pt) }
+      render(item, chapter)
+    } else if item.type == "story" and "dropCap" in item {
+      story-text(block(above: 1.1em, below: 1.1em, drop-cap(item.text, notes: notes)))
+      notes = ()
+    } else if item.type in ("p", "story") and "dropCap" not in item {
+      let paragraph = {
+        show: body => if item.type == "story" { story-text(body) } else { body }
+        par({
+          for item in notes { item }
+          inline(item.text)
+        })
+      }
+      // an introduction stays with its examples
+      if next in ("examples", "vocab", "phrases", "table") { block(sticky: true, paragraph) } else { paragraph }
+      notes = ()
+    } else {
+      if notes.len() > 0 { anchored(for item in notes { item }) }
+      notes = ()
+      if item.type not in ("note", "gloss") and not item.at("margin", default: false) { render(item, chapter) }
+    }
+  }
+}
+
+/// Keep something on one page if it is short enough for that to be reasonable.
+#let keep-together(body) = {
+  v(18pt, weak: true)
+  layout(size => {
+    let height = measure(width: size.width, body).height
+    block(breakable: height > page.height * .5, spacing: 0pt, body)
+  })
+}
+
+#let exercise(item, index, chapter) = {
+  let letter = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".at(index)
+  let notes = item.blocks.filter(part => part.type == "note").map(part => note(part, chapter))
+  keep-together({
+    [#heading(level: 3, [#box(width: 15pt)[#letter.]#inline(item.title)])#label(chapter.id + "/" + item.id)]
+    if "instructions" in item { instructions(item.instructions, notes: notes) } else { anchored(for item in notes { item }) }
+    render-all(item.blocks.filter(part => part.type != "note"), chapter)
+  })
+}
+
+#let render-section(section, chapter) = {
+  if section.kind != "opening" {
+    if section.kind == "vocabulary" { pagebreak(weak: true) } else {
+      v(24pt, weak: true)
+      need-room(if chapter.id == "greetings" and section.kind == "grammar" { 600pt } else { 190pt })
+    }
+    heading(level: 2, upper(section.kind.first()) + section.kind.slice(1))
+  }
+  if section.kind == "vocabulary" { vocabulary-section(section.blocks, chapter) } else if section.kind == "exercises" {
+    let index = 0
+    for item in section.blocks {
+      if item.type == "note" { anchored(note(item, chapter)) } else if item.type == "exercise" {
+        exercise(item, index, chapter)
+        index += 1
+      } else { render(item, chapter) }
+    }
+  } else { render-all(section.blocks, chapter) }
+}
+
+/// "In this chapter", in the margin of a chapter's first page.
+#let chapter-contents(chapter) = in-margin({
+  text(font: serif, stretch: 100%, size: 13pt)[In this chapter]
+  for group in chapter.contents {
+    ruled-title(inline(group.head), size: 7.6pt, above: 13pt, below: 6pt)
+    set par(leading: .45em)
+    list(
+      spacing: 5pt,
+      body-indent: 5pt,
+      marker: square-marker,
+      ..group.items.map(entry => link(label(chapter.id + "/" + entry.to), inline(entry.text, voice: "condensed"))),
+    )
+  }
+})
+
+#let chapter-opening(chapter) = {
+  current-footnotes.update(chapter.at("footnotes", default: ()))
+  if "contents" in chapter and chapter.contents.len() > 0 { chapter-contents(chapter) }
+  if "number" in chapter { block(below: 10pt, running-label(chapter, scale: 1.35)) }
+  set par(leading: .35em)
+  let title = inline(chapter.at("title", default: chapter.topic))
+  [#block(below: 10pt)[#heading(level: 1, title)]#label(chapter.id)]
+  if "english" in chapter {
+    block(below: 18pt, text(style: "italic", size: 14pt)[(#inline(chapter.english))])
+  }
+}

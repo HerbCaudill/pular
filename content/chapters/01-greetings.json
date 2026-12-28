@@ -1,1582 +1,1342 @@
 {
- "id": "greetings",
- "kind": "competence",
- "number": 1,
- "topic": "Greetings",
- "sections": [
-  {
-   "kind": "opening",
-   "blocks": [
+  "id": "greetings",
+  "kind": "competence",
+  "number": 1,
+  "topic": "Greetings",
+  "sections": [
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Salminagol mawɓe",
-       "english": "Greeting an old person"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "greetings-elder"
-    },
-    {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Salminagol sukaajo",
-       "english": "Greeting a young person"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "greetings-young"
-    }
-   ]
-  },
-  {
-   "kind": "vocabulary",
-   "blocks": [
-    {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Lekkun ɓee e ɗowkal mun.",
-       "english": "Every little tree gives its little bit of shade."
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "icon": "culture",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "Respect",
-       "id": "respect"
-      },
-      {
-       "type": "p",
-       "text": "As in French, older people, authority figures, and strangers are referred to in the plural. In Pular this also applies when referring to someone in the third person; when referring to your father, for instance, you would say respectfully “they are sleeping” rather than “he is sleeping.”"
-      },
-      {
-       "type": "p",
-       "text": "That’s the easy part. To complicate things further, there is a special vocabulary of respect—verbs like “to come” or “to sleep” or nouns like “head” or “hand” have completely different forms when applied to someone of status."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "This is a rather complete list of greetings. Do not think you need to know all of these at first; focus on the basics."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "basic-greetings",
-     "text": "Basic greetings"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "A jaraama.",
-       "I greet you."
-      ],
-      [
-       "On jaraama.",
-       "I greet you.<br/>[plural or respectful]"
-      ],
-      [
-       "Tanna alaa?",
-       "Is there no evil?"
-      ],
-      [
-       "Jam tun.",
-       "Peace only."
-      ],
-      [
-       "No wa’i?",
-       "What’s up?"
-      ],
-      [
-       "No marsude?",
-       "Ça marche?"
-      ],
-      [
-       "No marsude seeɗa.",
-       "Ça marche un peu."
-      ],
-      [
-       "No marsude fota.",
-       "Ça marche bien."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "questions-to-which-jam-tun-is-the-correct-answer",
-     "text": "Questions to which “Jam tun” is the correct answer"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Tanna alaa ton?",
-       "Is there no evil there? <fn id=\"1\"/>"
-      ],
-      [
-       "Tanna alaa gaa?",
-       "Is there no evil here? <fn id=\"2\"/>"
-      ],
-      [
-       "Ɓeyngure nden no e jam?",
-       "Is the family well?"
-      ],
-      [
-       "Fayɓe ɓen no e jam?",
-       "Are the children well?"
-      ],
-      [
-       "Boobo on no selli?",
-       "Is your baby healthy?"
-      ],
-      [
-       "Honno ɓeyngu maa waɗi?",
-       "How is your wife doing?"
-      ],
-      [
-       "Golle ɗen?",
-       "[And your] work?"
-      ],
-      [
-       "Paykoy koy?",
-       "[And] the children?"
-      ],
-      [
-       "A walli e jam?",
-       "Did you sleep in peace?"
-      ],
-      [
-       "On belike e jam?",
-       "Did you sleep in peace? [respectful]"
-      ],
-      [
-       "On ñalli e jam?",
-       "Have you spent the day in peace?"
-      ],
-      [
-       "On hiiri e jam?",
-       "Have you spent the evening in peace?"
-      ],
-      [
-       "Hiɗa e jam?",
-       "Are you well?"
-      ],
-      [
-       "Kori hiɗon e jam?",
-       "I hope you are well? [respectful]"
-      ],
-      [
-       "Onon le?",
-       "And you?"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "alternatives-to-jam-tun",
-     "text": "Alternatives to “Jam tun”"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Hiɓe e jam.",
-       "They are well."
-      ],
-      [
-       "Ko ƴettude Alla.",
-       "Thanks be to God."
-      ],
-      [
-       "Alhamdullilahi.",
-       "Thanks be to God."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "taking-leave",
-     "text": "Taking leave"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Oo-o!<fn id=\"3\"/>",
-       "Bye!"
-      ],
-      [
-       "En jango.",
-       "See you tomorrow."
-      ],
-      [
-       "En bimbi.",
-       "See you in the morning."
-      ],
-      [
-       "En ontuma.",
-       "See you later."
-      ],
-      [
-       "En ñalorma.",
-       "See you later today."
-      ],
-      [
-       "En kiikiide.",
-       "See you this afternoon."
-      ],
-      [
-       "En jemma.",
-       "See you tonight."
-      ],
-      [
-       "Si Alla jaɓi.",
-       "God willing."
-      ],
-      [
-       "A jaraama, naani?",
-       "Thanks, hear?"
-      ],
-      [
-       "Ñallen e jam.",
-       "Let’s pass the day in peace."
-      ],
-      [
-       "Hiiren e jam.",
-       "Let’s pass the evening in peace."
-      ],
-      [
-       "Waalen e jam.",
-       "Let us sleep well."
-      ],
-      [
-       "Ɓeloɗen e jam.",
-       "Let us sleep well. [respectful]"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "polite-words",
-     "text": "Polite words"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Hii-hi.",
-       "Yes."
-      ],
-      [
-       "Eyyo.<fn id=\"4\"/>",
-       "Yes."
-      ],
-      [
-       "O’o.",
-       "No."
-      ],
-      [
-       "O’owooye.",
-       "No."
-      ],
-      [
-       "A jaraama.",
-       "Thank you."
-      ],
-      [
-       "Awa.",
-       "OK."
-      ],
-      [
-       "Accee hakkee.",
-       "Please excuse me."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "useful-phrases-for-the-beginner",
-     "text": "Useful phrases for the beginner"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Pular an lannii!",
-       "That’s all the Pular I know!"
-      ],
-      [
-       "Mi waawataa Pular buy.",
-       "I don’t speak much Pular."
-      ],
-      [
-       "Miɗo waawi Pular seeɗa tun.",
-       "I speak Pular small-small."
-      ],
-      [
-       "Mi faamaali.",
-       "I don’t understand."
-      ],
-      [
-       "Miɗo ekitaade.",
-       "I am learning."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "kind": "grammar",
-   "blocks": [
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "spelling-and-pronunciation",
-     "text": "Spelling and pronunciation"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       {
-        "text": "LETTER used<br/>in this book",
-        "kind": "head",
-        "colspan": 2
-       },
-       {
-        "text": "English<br/>example",
-        "kind": "head"
-       },
-       {
-        "text": "pular<br/>example",
-        "kind": "head"
-       },
-       {
-        "text": "other<br/>writing systems",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "a",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>a</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "f<term>a</term>ther",
-        "kind": "text"
-       },
-       {
-        "text": "<term>a</term>wdi <en>(seed)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "b",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>b</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>b</term>oy",
-        "kind": "text"
-       },
-       {
-        "text": "<term>b</term>aaba <en>(father)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ɓ",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ɓ</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<term>ɓ</term>eyngu <en>(wife)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>bh</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "c",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>c</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>c</term>ello",
-        "kind": "text"
-       },
-       {
-        "text": "<term>c</term>oggu <en>(price)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>ty</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "d",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>d</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>d</term>og",
-        "kind": "text"
-       },
-       {
-        "text": "<term>d</term>anki <en>(bed)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ɗ",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ɗ</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<term>ɗ</term>atal <en>(path)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>dh</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "e",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>e</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "p<term>e</term>t",
-        "kind": "text"
-       },
-       {
-        "text": "<term>e</term>siraawo <en>(in-law)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "f",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>f</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>f</term>un",
-        "kind": "text"
-       },
-       {
-        "text": "<term>f</term>ayande <en>(cooking pot)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "g",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>g</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>g</term>irl",
-        "kind": "text"
-       },
-       {
-        "text": "<term>g</term>atal <en>(prayer mat)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "h",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>h</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>h</term>ouse",
-        "kind": "text"
-       },
-       {
-        "text": "<term>h</term>anki <en>(yesterday)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "i",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>i</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "sk<term>i</term>",
-        "kind": "text"
-       },
-       {
-        "text": "<term>i</term>nnde <en>(name)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "j",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>j</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>j</term>ump",
-        "kind": "text"
-       },
-       {
-        "text": "<term>j</term>ungo <en>(hand or arm)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>dy, di</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "k",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>k</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>k</term>ite",
-        "kind": "text"
-       },
-       {
-        "text": "<term>k</term>osan <en>(sour milk)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "l",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>l</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>l</term>eg",
-        "kind": "text"
-       },
-       {
-        "text": "<term>l</term>ekki <en>(tree)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "m",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>m</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>m</term>ouse",
-        "kind": "text"
-       },
-       {
-        "text": "<term>m</term>awɗo <en>(old person)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "mb",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>mb</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "a<term>mb</term>er",
-        "kind": "text"
-       },
-       {
-        "text": "<term>mb</term>eewa <en>(goat)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "n",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>n</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>n</term>ote",
-        "kind": "text"
-       },
-       {
-        "text": "<term>n</term>ebban <en>(oil)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "nd",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>nd</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "ma<term>nd</term>ate",
-        "kind": "text"
-       },
-       {
-        "text": "<term>nd</term>owru <en>(mouse)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ng",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ng</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "a<term>ng</term>er",
-        "kind": "text"
-       },
-       {
-        "text": "<term>ng</term>ayuuri <en>(lion)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "nj",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>nj</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "e<term>nj</term>oy",
-        "kind": "text"
-       },
-       {
-        "text": "<term>nj</term>aatigi <en>(friend)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ŋ",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ŋ</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "si<term>ng</term>",
-        "kind": "text"
-       },
-       {
-        "text": "<term>ŋ</term>ari <en>(beauty)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>nh</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ñ",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ñ</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "te<term>n</term>ure",
-        "kind": "text"
-       },
-       {
-        "text": "<term>ñ</term>aari <en>(cat)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>ny, ñ</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "o",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>o</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>o</term>pen",
-        "kind": "text"
-       },
-       {
-        "text": "<term>o</term>’owooye <en>(no)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "p",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>p</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>p</term>ath",
-        "kind": "text"
-       },
-       {
-        "text": "<term>p</term>uyɗo <en>(lazy person)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "r",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>r</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<term>r</term>eedu <en>(stomach)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "s",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>s</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>s</term>alt",
-        "kind": "text"
-       },
-       {
-        "text": "<term>s</term>aare <en>(town)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "t",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>t</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>t</term>alk",
-        "kind": "text"
-       },
-       {
-        "text": "<term>t</term>eew <en>(meat)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "u",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>u</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "t<term>u</term>tu",
-        "kind": "text"
-       },
-       {
-        "text": "<term>u</term>nirgal <en>(pestle)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>ou</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "w",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>w</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>w</term>ater",
-        "kind": "text"
-       },
-       {
-        "text": "<term>w</term>oyndu <en>(well)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>ou</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "y",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>y</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "<term>y</term>ellow",
-        "kind": "text"
-       },
-       {
-        "text": "<term>y</term>eeso <en>(face)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ƴ",
-        "kind": "form"
-       },
-       {
-        "text": "<n><hand>ƴ</hand></n>",
-        "kind": "form"
-       },
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<term>ƴ</term>iiyan <en>(blood)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<i>yh</i>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "<term>’</term>",
-        "kind": "form"
-       },
-       {
-        "text": "<term><n><hand>’</hand></n></term>",
-        "kind": "form"
-       },
-       {
-        "text": "<en>(glottal stop)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "<term><n>ƴ</n></term>i<term>’</term>al <en>(bone)</en>",
-        "kind": "text"
-       },
-       {
-        "text": "",
-        "kind": "text"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Pular is written the way it is pronounced. The orthography used in this book was adopted in 1966 at a UNESCO conference in Bamako, and abides by the principle of one symbol/one sound.",
-     "dropCap": true
-    },
-    {
-     "type": "p",
-     "text": "Speakers of Spanish or Italian should find Pular pronunciation easy; the five vowel sounds are the same as in those languages (<term>a</term>, <term>e</term>, <term>i</term>, <term>o</term>, <term>u</term>). There are only three sounds in Pular that are completely unfamiliar: these are the implosive consonants <term>ɓ</term>, <term>ɗ</term>, and <term>ƴ</term> (also known as funky ɓ, funky ɗ, and funky ƴ)."
-    },
-    {
-     "type": "p",
-     "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>mg</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
-    },
-    {
-     "type": "p",
-     "text": "Two more things: <term>c</term> is actually a <term>ch</term> sound like in Italian (“<term>c</term>ello”); and the <term>r</term> is rolled like in Spanish (“<term>r</term>umba”)."
-    },
-    {
-     "type": "p",
-     "text": "Double vowels (<b>aa</b>, <b>ee</b>, etc.) indicate a long vowel; double consonants (<b>bb</b>, <b>cc</b>, etc.) indicate a stressed consonant. These differences are very important in Pular and can be frustratingly subtle for the beginner."
-    },
-    {
-     "type": "p",
-     "text": "You should not worry too much about pronouncing all these sounds exactly right; getting rid of a foreign accent can take years, and isn’t really necessary; it is possible to be fluent in a language and still have a heavy accent. You do, however, need to learn to differentiate between <i>contrasting sounds</i>, both when listening and when speaking. From the beginning, you should <i>exaggerate</i> the difference between similar sounds—<term>b</term> vs. <term>ɓ</term>, <term>aa</term> vs. <term>a</term>, <term>tt</term> vs. <term>t</term>. Make the long vowels really long, and the short vowels very, very short, and so on. It may feel silly at first, but it will help you fix the differences in your mind and it will help you make yourself understood. The drills at the end of the chapter, worked with a patient informant, can help get you off to a good start."
-    },
-    {
-     "type": "p",
-     "text": "We suggest here a somewhat unorthodox handwritten form of the harmonized alphabet, which we find easier to write and highlights the differences between “regular” and “funky” consonants."
-    },
-    {
-     "type": "p",
-     "text": "There are other writing systems for Pular in use; the correspondences are listed in the above table. Most Fulɓe use a form of Arabic script to write Pular; if you need to communicate in writing with people, and feel up to a challenge, have someone teach you the letters. It’s not that hard and it can earn you a lot of respect."
-    }
-   ]
-  },
-  {
-   "kind": "exercises",
-   "blocks": [
-    {
-     "type": "note",
-     "icon": "culture",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "Body language",
-       "id": "body-language"
-      },
-      {
-       "type": "p",
-       "text": "Shaking hands with both hands, or holding your forearm or elbow, are signs of deference. So is looking to the ground or away from the person you are greeting. Looking someone straight in the eye, like your father told you to, can be interpreted as aggressiveness."
-      },
-      {
-       "type": "art-title",
-       "text": "WRONG"
-      },
-      {
-       "type": "art",
-       "art": "body-language-wrong"
-      },
-      {
-       "type": "art-title",
-       "text": "RIGHT"
-      },
-      {
-       "type": "art",
-       "art": "body-language-right"
-      },
-      {
-       "type": "heading",
-       "text": "Greetings during prayertime",
-       "id": "greetings-during-prayertime"
-      },
-      {
-       "type": "p",
-       "text": "Often older men pray while walking home around sunset. They cannot interrupt their prayer, and will answer a greeting with a nod or a grunt. If you see someone walking home holding prayer beads and with their lips moving, you may greet them by smiling, nodding, or clasping your hands together in front of your chest."
-      }
-     ]
-    },
-    {
-     "type": "exercise",
-     "id": "sounds-like",
-     "title": "Sounds like…",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
+      "kind": "opening",
+      "blocks": [
         {
-         "prompt": "habbagol <en>(to wait)</en><br/>haɓɓagol <en>(to tie o.s. up)</en>",
-         "answers": []
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Salminagol mawɓe",
+              "english": "Greeting an old person"
+            }
+          ]
         },
         {
-         "prompt": "tuttugol <en>(to spit)</en><br/>tuutugol <en>(to vomit)</en><br/>tutugol <en>(to plant a tree)</en>",
-         "answers": []
+          "type": "art",
+          "art": "greetings-elder"
         },
         {
-         "prompt": "haaɗugol <en>(to be spicy)</en><br/>haɗugol <en>(to prevent)</en>",
-         "answers": []
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Salminagol sukaajo",
+              "english": "Greeting a young person"
+            }
+          ]
         },
         {
-         "prompt": "sokugol <en>(to lock)</en><br/>sokkugol <en>(to eat a lot)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "bullal <en>(thorn)</en><br/>ɓullal <en>(swelling)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "Alla <en>(God)</en><br/>aala <en>(tool)</en><br/>alaa <en>(there is none)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "no woɗɗi <en>(it’s far)</en><br/>no woodi <en>(it exists)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "huɓɓugol <en>(to light)</en><br/>huɓugol <en>(to sprain)</en><br/>huuɓugol <en>(to surround)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "yaawugol <en>(to be fast)</en><br/>yawugol <en>(to despise)</en><br/>ƴawugol <en>(to climb)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "moƴƴa <en>(well [adv.])</en><br/>moƴƴaa <en>(bad [adj.])</en>",
-         "answers": []
-        },
-        {
-         "prompt": "yettugol <en>(to greet)</en><br/>ƴettugol <en>(to take)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "ɗuuɗugol <en>(to be numerous)</en><br/>duudegol <en>(to long for)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "wallugol <en>(to help)</en><br/>waalugol <en>(to pass the night)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "faatagol <en>(to die)</en><br/>fattagol <en>(to seek refuge)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "sellugol <en>(to be healthy)</en><br/>selugol <en>(to turn)</en><br/>seelugol <en>(to cut into strips)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "si’ugol <en>(to leak)</en><br/>siiwugol <en>(to pour)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "raddagol <en>(to go in single file)</en><br/>raɗagol <en>(to chase away)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "hulugol <en>(to be afraid of)</en><br/>huulugol <en>(to take aim)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "iilugol <en>(to sneeze)</en><br/>ilugol <en>(to flow)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "jaabagol <en>(to reply)</en><br/>jaɓɓagol <en>(to welcome)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "haɓugol <en>(to fight)</en><br/>haaɓugol <en>(to be fed up)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "finugol <en>(to wake up)</en><br/>fiinugol <en>(to flower)</en>",
-         "answers": []
-        },
-        {
-         "prompt": "lubugol <en>(to lend)</en><br/>luuɓugol <en>(to stink)</en>",
-         "answers": []
+          "type": "art",
+          "art": "greetings-young"
         }
-       ]
-      }
-     ],
-     "instructions": "Have someone pronounce the following sets of words; notice the stressed/non-stressed consonants (b/bb, etc.) long/short vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
+      ]
     },
     {
-     "type": "exercise",
-     "id": "matching",
-     "title": "Matching",
-     "blocks": [
-      {
-       "type": "matching",
-       "columns": [
-        "mark",
-        "prompt",
-        "match"
-       ],
-       "rows": [
-        [
-         "d",
-         "En ontuma.",
-         "How’s the family?"
-        ],
-        [
-         "",
-         "Jam tun.",
-         "Did you sleep well?"
-        ],
-        [
-         "",
-         "Tanaa alaa?",
-         "What’s up?"
-        ],
-        [
-         "",
-         "A ñalli e jam?",
-         "See you later."
-        ],
-        [
-         "",
-         "Ɓeyngure nden?",
-         "Yes."
-        ],
-        [
-         "",
-         "No wa’i?",
-         "Have you spent the day in peace?"
-        ],
-        [
-         "",
-         "On belike e jam?",
-         "Peace only."
-        ],
-        [
-         "",
-         "En bimbi.",
-         "God willing."
-        ],
-        [
-         "",
-         "Hii-hi.",
-         "Is everything OK?"
-        ],
-        [
-         "",
-         "Si Alla jabi.",
-         "See you in the morning."
-        ]
-       ]
-      }
-     ],
-     "instructions": "Match each Pular sentence with its closest English equivalent."
-    },
-    {
-     "type": "exercise",
-     "id": "translation-drill",
-     "title": "Translation drill",
-     "blocks": [
-      {
-       "type": "grid",
-       "columns": [
-        "prompt",
-        "answer"
-       ],
-       "rows": [
-        [
-         "Good morning.",
-         "On belike e jam?"
-        ],
-        [
-         "See you later.",
-         ""
-        ],
-        [
-         "How is work going?",
-         ""
-        ],
-        [
-         "Thanks be to God.",
-         ""
-        ],
-        [
-         "How’s it going?",
-         ""
-        ],
-        [
-         "See you tonight.",
-         ""
-        ],
-        [
-         "Thanks.",
-         ""
-        ],
-        [
-         "Is the baby well?",
-         ""
-        ],
-        [
-         "How are the kids?",
-         ""
-        ],
-        [
-         "Bye bye.",
-         ""
-        ]
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
+      "kind": "vocabulary",
+      "blocks": [
         {
-         "type": "heading",
-         "text": "The Will of God",
-         "id": "the-will-of-god"
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Lekkun ɓee e ɗowkal mun.",
+              "english": "Every little tree gives its little bit of shade."
+            }
+          ]
         },
         {
-         "type": "p",
-         "text": "<b>Si Alla jaɓi</b> means “God willing” (literally, “If God accepts”) and is a common response to “see you tomorrow” or other assertions about the future. Even the firmest of arrangements with someone will always have this caveat."
+          "type": "note",
+          "icon": "culture",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Respect",
+              "id": "respect"
+            },
+            {
+              "type": "p",
+              "text": "As in French, older people, authority figures, and strangers are referred to in the plural. In Pular this also applies when referring to someone in the third person; when referring to your father, for instance, you would say respectfully “they are sleeping” rather than “he is sleeping.”"
+            },
+            {
+              "type": "p",
+              "text": "That’s the easy part. To complicate things further, there is a special vocabulary of respect—verbs like “to come” or “to sleep” or nouns like “head” or “hand” have completely different forms when applied to someone of status."
+            }
+          ]
         },
         {
-         "type": "heading",
-         "text": "Living up to your predecessor",
-         "id": "living-up-to-your-predecessor"
+          "type": "p",
+          "text": "This is a rather complete list of greetings. Do not think you need to know all of these at first; focus on the basics."
         },
         {
-         "type": "p",
-         "text": "If you replace another volunteer, you will soon learn what a remarkable human being they were. In particular you will be told that they spoke Pular like a native-born Pullo, even if all they could say was <b>jaraama</b>. Here are some appropriate responses to the question “Why don’t you speak Pular?”"
+          "type": "heading",
+          "level": 3,
+          "id": "basic-greetings",
+          "text": "Basic greetings"
         },
         {
-         "type": "phrase",
-         "pular": "Mi neeɓaali gaa.",
-         "english": "I just got here."
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["A jaraama.", "I greet you."],
+            ["On jaraama.", "I greet you.<br/>[plural or respectful]"],
+            ["Tanna alaa?", "Is there no evil?"],
+            ["Jam tun.", "Peace only."],
+            ["No wa’i?", "What’s up?"],
+            ["No marsude?", "Ça marche?"],
+            ["No marsude seeɗa.", "Ça marche un peu."],
+            ["No marsude fota.", "Ça marche bien."]
+          ]
         },
         {
-         "type": "phrase",
-         "pular": "Miɗo ekitaade.",
-         "english": "I’m learning."
+          "type": "heading",
+          "level": 3,
+          "id": "questions-to-which-jam-tun-is-the-correct-answer",
+          "text": "Questions to which “Jam tun” is the correct answer"
         },
         {
-         "type": "phrase",
-         "pular": "Muñño, neebata mi waawa.",
-         "english": "Be patient, I’ll learn soon."
+          "type": "phrases",
+          "rows": [
+            ["Tanna alaa ton?", "Is there no evil there? <fn id=\"1\"/>"],
+            ["Tanna alaa gaa?", "Is there no evil here? <fn id=\"2\"/>"],
+            ["Ɓeyngure nden no e jam?", "Is the family well?"],
+            ["Fayɓe ɓen no e jam?", "Are the children well?"],
+            ["Boobo on no selli?", "Is your baby healthy?"],
+            ["Honno ɓeyngu maa waɗi?", "How is your wife doing?"],
+            ["Golle ɗen?", "[And your] work?"],
+            ["Paykoy koy?", "[And] the children?"],
+            ["A walli e jam?", "Did you sleep in peace?"],
+            ["On belike e jam?", "Did you sleep in peace? [respectful]"],
+            ["On ñalli e jam?", "Have you spent the day in peace?"],
+            ["On hiiri e jam?", "Have you spent the evening in peace?"],
+            ["Hiɗa e jam?", "Are you well?"],
+            ["Kori hiɗon e jam?", "I hope you are well? [respectful]"],
+            ["Onon le?", "And you?"]
+          ]
         },
         {
-         "type": "phrase",
-         "pular": "Miɗo ekitaade haala Faransi taho.",
-         "english": "I need to learn French first."
+          "type": "heading",
+          "level": 3,
+          "id": "alternatives-to-jam-tun",
+          "text": "Alternatives to “Jam tun”"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Hiɓe e jam.", "They are well."],
+            ["Ko ƴettude Alla.", "Thanks be to God."],
+            ["Alhamdullilahi.", "Thanks be to God."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "taking-leave",
+          "text": "Taking leave"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Oo-o!<fn id=\"3\"/>", "Bye!"],
+            ["En jango.", "See you tomorrow."],
+            ["En bimbi.", "See you in the morning."],
+            ["En ontuma.", "See you later."],
+            ["En ñalorma.", "See you later today."],
+            ["En kiikiide.", "See you this afternoon."],
+            ["En jemma.", "See you tonight."],
+            ["Si Alla jaɓi.", "God willing."],
+            ["A jaraama, naani?", "Thanks, hear?"],
+            ["Ñallen e jam.", "Let’s pass the day in peace."],
+            ["Hiiren e jam.", "Let’s pass the evening in peace."],
+            ["Waalen e jam.", "Let us sleep well."],
+            ["Ɓeloɗen e jam.", "Let us sleep well. [respectful]"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "polite-words",
+          "text": "Polite words"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Hii-hi.", "Yes."],
+            ["Eyyo.<fn id=\"4\"/>", "Yes."],
+            ["O’o.", "No."],
+            ["O’owooye.", "No."],
+            ["A jaraama.", "Thank you."],
+            ["Awa.", "OK."],
+            ["Accee hakkee.", "Please excuse me."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "useful-phrases-for-the-beginner",
+          "text": "Useful phrases for the beginner"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Pular an lannii!", "That’s all the Pular I know!"],
+            ["Mi waawataa Pular buy.", "I don’t speak much Pular."],
+            ["Miɗo waawi Pular seeɗa tun.", "I speak Pular small-small."],
+            ["Mi faamaali.", "I don’t understand."],
+            ["Miɗo ekitaade.", "I am learning."]
+          ]
         }
-       ]
-      }
-     ],
-     "instructions": "Write the closest equivalent in Pular."
+      ]
     },
     {
-     "type": "exercise",
-     "id": "fill-in-the-blanks",
-     "title": "Fill in the blanks",
-     "blocks": [
-      {
-       "type": "art",
-       "art": "greetings-fill-in"
-      }
-     ],
-     "instructions": "Complete the following dialogue."
-    },
-    {
-     "type": "exercise",
-     "id": "write-your-own",
-     "title": "Write your own",
-     "blocks": [
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
+      "kind": "grammar",
+      "blocks": [
         {
-         "type": "heading",
-         "text": "Women and Islam",
-         "id": "women-and-islam"
+          "type": "heading",
+          "level": 3,
+          "id": "spelling-and-pronunciation",
+          "text": "Spelling and pronunciation"
         },
         {
-         "type": "p",
-         "text": "The Fulɓe are not as strict with women as other Islamic societies; women are not segregated from men in day-to-day life, and they are not required to cover their heads or faces."
+          "type": "table",
+          "rows": [
+            [
+              {
+                "text": "Letter used<br/>in this book",
+                "kind": "head",
+                "colspan": 2
+              },
+              {
+                "text": "English<br/>example",
+                "kind": "head"
+              },
+              {
+                "text": "Pular<br/>example",
+                "kind": "head"
+              },
+              {
+                "text": "Other<br/>writing systems",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "a",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>a</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "f<term>a</term>ther",
+                "kind": "text"
+              },
+              {
+                "text": "<term>a</term>wdi <en>(seed)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "b",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>b</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>b</term>oy",
+                "kind": "text"
+              },
+              {
+                "text": "<term>b</term>aaba <en>(father)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ɓ",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ɓ</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<term>ɓ</term>eyngu <en>(wife)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>bh</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "c",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>c</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>c</term>ello",
+                "kind": "text"
+              },
+              {
+                "text": "<term>c</term>oggu <en>(price)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>ty</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "d",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>d</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>d</term>og",
+                "kind": "text"
+              },
+              {
+                "text": "<term>d</term>anki <en>(bed)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ɗ",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ɗ</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<term>ɗ</term>atal <en>(path)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>dh</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "e",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>e</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "p<term>e</term>t",
+                "kind": "text"
+              },
+              {
+                "text": "<term>e</term>siraawo <en>(in-law)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "f",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>f</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>f</term>un",
+                "kind": "text"
+              },
+              {
+                "text": "<term>f</term>ayande <en>(cooking pot)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "g",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>g</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>g</term>irl",
+                "kind": "text"
+              },
+              {
+                "text": "<term>g</term>atal <en>(prayer mat)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "h",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>h</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>h</term>ouse",
+                "kind": "text"
+              },
+              {
+                "text": "<term>h</term>anki <en>(yesterday)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "i",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>i</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "sk<term>i</term>",
+                "kind": "text"
+              },
+              {
+                "text": "<term>i</term>nnde <en>(name)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "j",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>j</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>j</term>ump",
+                "kind": "text"
+              },
+              {
+                "text": "<term>j</term>ungo <en>(hand or arm)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>dy, di</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "k",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>k</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>k</term>ite",
+                "kind": "text"
+              },
+              {
+                "text": "<term>k</term>osan <en>(sour milk)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "l",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>l</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>l</term>eg",
+                "kind": "text"
+              },
+              {
+                "text": "<term>l</term>ekki <en>(tree)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "m",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>m</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>m</term>ouse",
+                "kind": "text"
+              },
+              {
+                "text": "<term>m</term>awɗo <en>(old person)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "mb",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>mb</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "a<term>mb</term>er",
+                "kind": "text"
+              },
+              {
+                "text": "<term>mb</term>eewa <en>(goat)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "n",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>n</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>n</term>ote",
+                "kind": "text"
+              },
+              {
+                "text": "<term>n</term>ebban <en>(oil)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "nd",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>nd</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "ma<term>nd</term>ate",
+                "kind": "text"
+              },
+              {
+                "text": "<term>nd</term>owru <en>(mouse)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ng",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ng</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "a<term>ng</term>er",
+                "kind": "text"
+              },
+              {
+                "text": "<term>ng</term>ayuuri <en>(lion)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "nj",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>nj</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "e<term>nj</term>oy",
+                "kind": "text"
+              },
+              {
+                "text": "<term>nj</term>aatigi <en>(friend)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ŋ",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ŋ</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "si<term>ng</term>",
+                "kind": "text"
+              },
+              {
+                "text": "<term>ŋ</term>ari <en>(beauty)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>nh</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ñ",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ñ</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "te<term>n</term>ure",
+                "kind": "text"
+              },
+              {
+                "text": "<term>ñ</term>aari <en>(cat)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>ny, ñ</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "o",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>o</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>o</term>pen",
+                "kind": "text"
+              },
+              {
+                "text": "<term>o</term>’owooye <en>(no)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "p",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>p</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>p</term>ath",
+                "kind": "text"
+              },
+              {
+                "text": "<term>p</term>uyɗo <en>(lazy person)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "r",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>r</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<term>r</term>eedu <en>(stomach)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "s",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>s</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>s</term>alt",
+                "kind": "text"
+              },
+              {
+                "text": "<term>s</term>aare <en>(town)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "t",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>t</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>t</term>alk",
+                "kind": "text"
+              },
+              {
+                "text": "<term>t</term>eew <en>(meat)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "u",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>u</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "t<term>u</term>tu",
+                "kind": "text"
+              },
+              {
+                "text": "<term>u</term>nirgal <en>(pestle)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>ou</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "w",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>w</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>w</term>ater",
+                "kind": "text"
+              },
+              {
+                "text": "<term>w</term>oyndu <en>(well)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>ou</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "y",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>y</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "<term>y</term>ellow",
+                "kind": "text"
+              },
+              {
+                "text": "<term>y</term>eeso <en>(face)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ƴ",
+                "kind": "form"
+              },
+              {
+                "text": "<n><hand>ƴ</hand></n>",
+                "kind": "form"
+              },
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<term>ƴ</term>iiyan <en>(blood)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<i>yh</i>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "<term>’</term>",
+                "kind": "form"
+              },
+              {
+                "text": "<term><n><hand>’</hand></n></term>",
+                "kind": "form"
+              },
+              {
+                "text": "<en>(glottal stop)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "<term><n>ƴ</n></term>i<term>’</term>al <en>(bone)</en>",
+                "kind": "text"
+              },
+              {
+                "text": "",
+                "kind": "text"
+              }
+            ]
+          ],
+          "beside": 8,
+          "wide": true
         },
         {
-         "type": "p",
-         "text": "In general, in the Fuuta as in most of the world, women have a harder time than men getting respect and being taken seriously outside traditional feminine roles. Although white women receive more respect simply for being white, and in some cases are treated as honorary men, they will still likely find that they are accorded less respect than their male peers."
+          "type": "p",
+          "text": "Pular is written the way it is pronounced. The orthography used in this book was adopted in 1966 at a UNESCO conference in Bamako, and abides by the principle of one symbol/one sound.",
+          "dropCap": true
+        },
+        {
+          "type": "p",
+          "text": "Speakers of Spanish or Italian should find Pular pronunciation easy; the five vowel sounds are the same as in those languages (<term>a</term>, <term>e</term>, <term>i</term>, <term>o</term>, <term>u</term>). There are only three sounds in Pular that are completely unfamiliar: these are the implosive consonants <term>ɓ</term>, <term>ɗ</term>, and <term>ƴ</term> (also known as funky ɓ, funky ɗ, and funky ƴ)."
+        },
+        {
+          "type": "p",
+          "text": "The velar <term>ŋ</term> sound (which is like the <term>ng</term> in “sing”) as well as the <term>mb</term>, <term>mg</term>, <term>nj</term>, and <term>nd</term> combinations all exist in English, but may seem a bit strange at the beginning of a word. The palatal <term>ñ</term> is pronounced <term>ny</term>, just like in Spanish.<fn id=\"5\"/>"
+        },
+        {
+          "type": "p",
+          "text": "Two more things: <term>c</term> is actually a <term>ch</term> sound like in Italian (“<term>c</term>ello”); and the <term>r</term> is rolled like in Spanish (“<term>r</term>umba”)."
+        },
+        {
+          "type": "p",
+          "text": "Double vowels (<b>aa</b>, <b>ee</b>, etc.) indicate a long vowel; double consonants (<b>bb</b>, <b>cc</b>, etc.) indicate a stressed consonant. These differences are very important in Pular and can be frustratingly subtle for the beginner."
+        },
+        {
+          "type": "p",
+          "text": "You should not worry too much about pronouncing all these sounds exactly right; getting rid of a foreign accent can take years, and isn’t really necessary; it is possible to be fluent in a language and still have a heavy accent. You do, however, need to learn to differentiate between <i>contrasting sounds</i>, both when listening and when speaking. From the beginning, you should <i>exaggerate</i> the difference between similar sounds—<term>b</term> vs. <term>ɓ</term>, <term>aa</term> vs. <term>a</term>, <term>tt</term> vs. <term>t</term>. Make the long vowels really long, and the short vowels very, very short, and so on. It may feel silly at first, but it will help you fix the differences in your mind and it will help you make yourself understood. The drills at the end of the chapter, worked with a patient informant, can help get you off to a good start."
+        },
+        {
+          "type": "p",
+          "text": "We suggest here a somewhat unorthodox handwritten form of the harmonized alphabet, which we find easier to write and highlights the differences between “regular” and “funky” consonants."
+        },
+        {
+          "type": "p",
+          "text": "There are other writing systems for Pular in use; the correspondences are listed in the above table. Most Fulɓe use a form of Arabic script to write Pular; if you need to communicate in writing with people, and feel up to a challenge, have someone teach you the letters. It’s not that hard and it can earn you a lot of respect."
         }
-       ]
-      },
-      {
-       "type": "art-lines",
-       "art": "greetings-binnta-aliu",
-       "lines": 12
-      },
-      {
-       "type": "art-lines",
-       "art": "greetings-bobo-susan",
-       "lines": 12
-      }
-     ],
-     "instructions": "Come up with an exchange of greetings between the following pairs:"
+      ]
+    },
+    {
+      "kind": "exercises",
+      "blocks": [
+        {
+          "type": "note",
+          "icon": "culture",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Body language",
+              "id": "body-language"
+            },
+            {
+              "type": "p",
+              "text": "Shaking hands with both hands, or holding your forearm or elbow, are signs of deference. So is looking to the ground or away from the person you are greeting. Looking someone straight in the eye, like your father told you to, can be interpreted as aggressiveness."
+            },
+            {
+              "type": "art-title",
+              "text": "WRONG"
+            },
+            {
+              "type": "art",
+              "art": "body-language-wrong"
+            },
+            {
+              "type": "art-title",
+              "text": "RIGHT"
+            },
+            {
+              "type": "art",
+              "art": "body-language-right"
+            },
+            {
+              "type": "heading",
+              "text": "Greetings during prayertime",
+              "id": "greetings-during-prayertime"
+            },
+            {
+              "type": "p",
+              "text": "Often older men pray while walking home around sunset. They cannot interrupt their prayer, and will answer a greeting with a nod or a grunt. If you see someone walking home holding prayer beads and with their lips moving, you may greet them by smiling, nodding, or clasping your hands together in front of your chest."
+            }
+          ]
+        },
+        {
+          "type": "exercise",
+          "id": "sounds-like",
+          "title": "Sounds like…",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "habbagol <en>(to wait)</en><br/>haɓɓagol <en>(to tie o.s. up)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "tuttugol <en>(to spit)</en><br/>tuutugol <en>(to vomit)</en><br/>tutugol <en>(to plant a tree)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "haaɗugol <en>(to be spicy)</en><br/>haɗugol <en>(to prevent)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "sokugol <en>(to lock)</en><br/>sokkugol <en>(to eat a lot)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "bullal <en>(thorn)</en><br/>ɓullal <en>(swelling)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "Alla <en>(God)</en><br/>aala <en>(tool)</en><br/>alaa <en>(there is none)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "no woɗɗi <en>(it’s far)</en><br/>no woodi <en>(it exists)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "huɓɓugol <en>(to light)</en><br/>huɓugol <en>(to sprain)</en><br/>huuɓugol <en>(to surround)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "yaawugol <en>(to be fast)</en><br/>yawugol <en>(to despise)</en><br/>ƴawugol <en>(to climb)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "moƴƴa <en>(well [adv.])</en><br/>moƴƴaa <en>(bad [adj.])</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "yettugol <en>(to greet)</en><br/>ƴettugol <en>(to take)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "ɗuuɗugol <en>(to be numerous)</en><br/>duudegol <en>(to long for)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "wallugol <en>(to help)</en><br/>waalugol <en>(to pass the night)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "faatagol <en>(to die)</en><br/>fattagol <en>(to seek refuge)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "sellugol <en>(to be healthy)</en><br/>selugol <en>(to turn)</en><br/>seelugol <en>(to cut into strips)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "si’ugol <en>(to leak)</en><br/>siiwugol <en>(to pour)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "raddagol <en>(to go in single file)</en><br/>raɗagol <en>(to chase away)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "hulugol <en>(to be afraid of)</en><br/>huulugol <en>(to take aim)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "iilugol <en>(to sneeze)</en><br/>ilugol <en>(to flow)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "jaabagol <en>(to reply)</en><br/>jaɓɓagol <en>(to welcome)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "haɓugol <en>(to fight)</en><br/>haaɓugol <en>(to be fed up)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "finugol <en>(to wake up)</en><br/>fiinugol <en>(to flower)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "lubugol <en>(to lend)</en><br/>luuɓugol <en>(to stink)</en>",
+                  "answers": []
+                }
+              ]
+            }
+          ],
+          "instructions": "Have someone pronounce the following sets of words; notice the stressed/non-stressed consonants (b/bb, etc.) long/short vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
+        },
+        {
+          "type": "exercise",
+          "id": "matching",
+          "title": "Matching",
+          "blocks": [
+            {
+              "type": "matching",
+              "columns": ["mark", "prompt", "match"],
+              "rows": [
+                ["d", "En ontuma.", "How’s the family?"],
+                ["", "Jam tun.", "Did you sleep well?"],
+                ["", "Tanaa alaa?", "What’s up?"],
+                ["", "A ñalli e jam?", "See you later."],
+                ["", "Ɓeyngure nden?", "Yes."],
+                ["", "No wa’i?", "Have you spent the day in peace?"],
+                ["", "On belike e jam?", "Peace only."],
+                ["", "En bimbi.", "God willing."],
+                ["", "Hii-hi.", "Is everything OK?"],
+                ["", "Si Alla jabi.", "See you in the morning."]
+              ]
+            }
+          ],
+          "instructions": "Match each Pular sentence with its closest English equivalent."
+        },
+        {
+          "type": "exercise",
+          "id": "translation-drill",
+          "title": "Translation drill",
+          "blocks": [
+            {
+              "type": "grid",
+              "columns": ["prompt", "answer"],
+              "rows": [
+                ["Good morning.", "On belike e jam?"],
+                ["See you later.", ""],
+                ["How is work going?", ""],
+                ["Thanks be to God.", ""],
+                ["How’s it going?", ""],
+                ["See you tonight.", ""],
+                ["Thanks.", ""],
+                ["Is the baby well?", ""],
+                ["How are the kids?", ""],
+                ["Bye bye.", ""]
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "The Will of God",
+                  "id": "the-will-of-god"
+                },
+                {
+                  "type": "p",
+                  "text": "<b>Si Alla jaɓi</b> means “God willing” (literally, “If God accepts”) and is a common response to “see you tomorrow” or other assertions about the future. Even the firmest of arrangements with someone will always have this caveat."
+                },
+                {
+                  "type": "heading",
+                  "text": "Living up to your predecessor",
+                  "id": "living-up-to-your-predecessor"
+                },
+                {
+                  "type": "p",
+                  "text": "If you replace another volunteer, you will soon learn what a remarkable human being they were. In particular you will be told that they spoke Pular like a native-born Pullo, even if all they could say was <b>jaraama</b>. Here are some appropriate responses to the question “Why don’t you speak Pular?”"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi neeɓaali gaa.",
+                  "english": "I just got here."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Miɗo ekitaade.",
+                  "english": "I’m learning."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Muñño, neebata mi waawa.",
+                  "english": "Be patient, I’ll learn soon."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Miɗo ekitaade haala Faransi taho.",
+                  "english": "I need to learn French first."
+                }
+              ]
+            }
+          ],
+          "instructions": "Write the closest equivalent in Pular."
+        },
+        {
+          "type": "exercise",
+          "id": "fill-in-the-blanks",
+          "title": "Fill in the blanks",
+          "blocks": [
+            {
+              "type": "art",
+              "art": "greetings-fill-in"
+            }
+          ],
+          "instructions": "Complete the following dialogue."
+        },
+        {
+          "type": "exercise",
+          "id": "write-your-own",
+          "title": "Write your own",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Women and Islam",
+                  "id": "women-and-islam"
+                },
+                {
+                  "type": "p",
+                  "text": "The Fulɓe are not as strict with women as other Islamic societies; women are not segregated from men in day-to-day life, and they are not required to cover their heads or faces."
+                },
+                {
+                  "type": "p",
+                  "text": "In general, in the Fuuta as in most of the world, women have a harder time than men getting respect and being taken seriously outside traditional feminine roles. Although white women receive more respect simply for being white, and in some cases are treated as honorary men, they will still likely find that they are accorded less respect than their male peers."
+                }
+              ]
+            },
+            {
+              "type": "art-lines",
+              "art": "greetings-binnta-aliu",
+              "lines": 12
+            },
+            {
+              "type": "art-lines",
+              "art": "greetings-bobo-susan",
+              "lines": 12
+            }
+          ],
+          "instructions": "Come up with an exchange of greetings between the following pairs:"
+        }
+      ]
     }
-   ]
-  }
- ],
- "title": "No wa’i?",
- "english": "What’s up?",
- "contents": [
-  {
-   "head": "Vocabulary",
-   "items": [
+  ],
+  "title": "No wa’i?",
+  "english": "What’s up?",
+  "contents": [
     {
-     "text": "Basic greetings",
-     "to": "basic-greetings"
+      "head": "Vocabulary",
+      "items": [
+        {
+          "text": "Basic greetings",
+          "to": "basic-greetings"
+        },
+        {
+          "text": "Questions to which “Jam tun” is the correct answer",
+          "to": "questions-to-which-jam-tun-is-the-correct-answer"
+        },
+        {
+          "text": "Alternatives to “Jam tun”",
+          "to": "alternatives-to-jam-tun"
+        },
+        {
+          "text": "Taking leave",
+          "to": "taking-leave"
+        },
+        {
+          "text": "Polite words",
+          "to": "polite-words"
+        },
+        {
+          "text": "Useful phrases for the beginner",
+          "to": "useful-phrases-for-the-beginner"
+        }
+      ]
     },
     {
-     "text": "Questions to which “Jam tun” is the correct answer",
-     "to": "questions-to-which-jam-tun-is-the-correct-answer"
+      "head": "Grammar",
+      "items": [
+        {
+          "text": "Spelling and pronunciation",
+          "to": "spelling-and-pronunciation"
+        }
+      ]
     },
     {
-     "text": "Alternatives to “Jam tun”",
-     "to": "alternatives-to-jam-tun"
-    },
-    {
-     "text": "Taking leave",
-     "to": "taking-leave"
-    },
-    {
-     "text": "Polite words",
-     "to": "polite-words"
-    },
-    {
-     "text": "Useful phrases for the beginner",
-     "to": "useful-phrases-for-the-beginner"
+      "head": "Cultural Notes",
+      "items": [
+        {
+          "text": "Respect",
+          "to": "respect"
+        },
+        {
+          "text": "Women and Islam",
+          "to": "women-and-islam"
+        },
+        {
+          "text": "Body language",
+          "to": "body-language"
+        },
+        {
+          "text": "Greetings during prayertime",
+          "to": "greetings-during-prayertime"
+        },
+        {
+          "text": "The Will of God",
+          "to": "the-will-of-god"
+        },
+        {
+          "text": "Living up to your predecessor",
+          "to": "living-up-to-your-predecessor"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "head": "Grammar",
-   "items": [
-    {
-     "text": "Spelling and pronunciation",
-     "to": "spelling-and-pronunciation"
-    }
-   ]
-  },
-  {
-   "head": "Cultural Notes",
-   "items": [
-    {
-     "text": "Respect",
-     "to": "respect"
-    },
-    {
-     "text": "Women and Islam",
-     "to": "women-and-islam"
-    },
-    {
-     "text": "Body language",
-     "to": "body-language"
-    },
-    {
-     "text": "Greetings during prayertime",
-     "to": "greetings-during-prayertime"
-    },
-    {
-     "text": "The Will of God",
-     "to": "the-will-of-god"
-    },
-    {
-     "text": "Living up to your predecessor",
-     "to": "living-up-to-your-predecessor"
-    }
-   ]
-  }
- ],
- "footnotes": [
-  "Said to s/o at a distance or coming from elsewhere.",
-  "Said upon arriving at s/o’s home or place of work.",
-  "Have a native speaker say <b>o’o</b> (no) and then <b>oo-o</b> (goodbye) to see the difference in intonation.",
-  "Northern Fuuta Jallon; Senegal.",
-  "The palatal <b>ñ</b> is usually written <b>ñ</b>; this is the glyph adopted by the Bamako conference. We have chosen to go against convention here for three reasons: ❶ because American learners are more likely to be familiar with the <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ñ</b> mixed up with <b>ŋ</b> ."
- ]
+  ],
+  "footnotes": [
+    "Said to s/o at a distance or coming from elsewhere.",
+    "Said upon arriving at s/o’s home or place of work.",
+    "Have a native speaker say <b>o’o</b> (no) and then <b>oo-o</b> (goodbye) to see the difference in intonation.",
+    "Northern Fuuta Jallon; Senegal.",
+    "The palatal <b>ñ</b> is usually written <b>ñ</b>; this is the glyph adopted by the Bamako conference. We have chosen to go against convention here for three reasons: ❶ because American learners are more likely to be familiar with the <b>ñ</b> already, from Spanish; ❷ because we find it easier to write by hand; and ❸ because we always get <b>ñ</b> mixed up with <b>ŋ</b> ."
+  ]
 }

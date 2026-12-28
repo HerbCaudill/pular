@@ -1,1386 +1,1008 @@
 {
- "id": "introductions",
- "kind": "competence",
- "number": 2,
- "topic": "Introductions",
- "sections": [
-  {
-   "kind": "opening",
-   "blocks": [
+  "id": "introductions",
+  "kind": "competence",
+  "number": 2,
+  "topic": "Introductions",
+  "sections": [
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Ka diskotek",
-       "english": "At the dance club"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "introductions-club"
-    },
-    {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Ka gaar watiir",
-       "english": "At the taxi park"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "introductions-taxi-park"
-    }
-   ]
-  },
-  {
-   "kind": "vocabulary",
-   "blocks": [
-    {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Si tawi hoɗo fow ko bumɓe, ombu yiitere haa feƴƴaa.",
-       "english": "If you come to the village of the blind, close an eye until you leave."
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "occupations",
-     "text": "Occupations"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "singular",
-      "plural",
-      ""
-     ],
-     "rows": [
-      [
-       "jannoowo",
-       "jannooɓe",
-       "teacher"
-      ],
-      [
-       "jangoowo",
-       "jangooɓe",
-       "student"
-      ],
-      [
-       "lekkoljo",
-       "lekkolɓe",
-       "student"
-      ],
-      [
-       "dofturjo",
-       "dofturɓe",
-       "doctor"
-      ],
-      [
-       "ñawndoowo",
-       "ñawndooɓe",
-       "healer; doctor"
-      ],
-      [
-       "lanɗo",
-       "lamɓe",
-       "chief"
-      ],
-      [
-       "defoowo",
-       "defooɓe",
-       "cook"
-      ],
-      [
-       "remoowo",
-       "remooɓe",
-       "farmer"
-      ],
-      [
-       "baylo",
-       "wayluɓe",
-       "blacksmith"
-      ],
-      [
-       "almaamiijo",
-       "almaamiiɓe",
-       "imam"
-      ],
-      [
-       "yeeyoowo",
-       "yeeyooɓe",
-       "seller"
-      ],
-      [
-       "njulaajo",
-       "njulaaɓe",
-       "merchant"
-      ],
-      [
-       "ño’oowo",
-       "ño’ooɓe",
-       "tailor"
-      ],
-      [
-       "garankeejo",
-       "garankeeɓe",
-       "leatherworker"
-      ],
-      [
-       "ñamakalaajo",
-       "ñamakalaaɓe",
-       "praise singer (griot)"
-      ],
-      [
-       "golloowo",
-       "gollooɓe",
-       "worker"
-      ],
-      [
-       "feetuɗo",
-       "feetuɓe",
-       "crazy person"
-      ],
-      [
-       "wañoowo",
-       "wañooɓe",
-       "hunter"
-      ],
-      [
-       "karamokoojo",
-       "karamokooɓe",
-       "marabout; teacher"
-      ],
-      [
-       "ngaynaako",
-       "ngaynaaɓe",
-       "herdsman"
-      ],
-      [
-       "wolonteerjo",
-       "wolonteerɓe",
-       "volunteer"
-      ],
-      [
-       "tutoowo leɗɗe",
-       "tutooɓe leɗɗe",
-       "tree-planter"
-      ],
-      [
-       "wolonteerjo<br/>cellal",
-       "wolonteerɓe<br/>cellal",
-       "health<br/>volunteer"
-      ],
-      [
-       "yimoowo",
-       "yimooɓe",
-       "singer"
-      ],
-      [
-       "fijoowo",
-       "fijooɓe",
-       "actor; player"
-      ],
-      [
-       "dogoowo",
-       "dogooɓe",
-       "runner;<br/>athlete"
-      ],
-      [
-       "meniisiyeejo",
-       "meniisiyeeɓe",
-       "carpenter"
-      ],
-      [
-       "polisiijo",
-       "polisiiɓe",
-       "policeman"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "icon": "key",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "ko – wonaa",
-       "id": "ko-wonaa"
-      },
-      {
-       "type": "phrase",
-       "pular": "An, ko a jannoowo?",
-       "english": "Are you a teacher?"
-      },
-      {
-       "type": "phrase",
-       "pular": "Hii-hi, ko mi jannoowo matematik.",
-       "english": "Yes, I am a math teacher."
-      },
-      {
-       "type": "phrase",
-       "pular": "Kanko, ko o Amerikenjo?",
-       "english": "Is he an American?"
-      },
-      {
-       "type": "phrase",
-       "pular": "O’o, wonaa o Amerikenjo.",
-       "english": "No, he is not American."
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko o Faranseejo.",
-       "english": "He is French."
-      },
-      {
-       "type": "p",
-       "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>)"
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "nationalities-ethnicities",
-     "text": "Nationalities &amp; ethnicities"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "singular",
-      "plural",
-      ""
-     ],
-     "rows": [
-      [
-       "pullo",
-       "fulɓe",
-       "Peuhl"
-      ],
-      [
-       "pullo-fuuta",
-       "fulɓe-fuuta",
-       "Guinean Peuhl"
-      ],
-      [
-       "maninkaajo",
-       "maninkaaɓe",
-       "Malinké"
-      ],
-      [
-       "sosoojo",
-       "sosooɓe",
-       "Soussou"
-      ],
-      [
-       "forestieejo",
-       "forestieeɓe",
-       "Forestier"
-      ],
-      [
-       "portojo",
-       "portooɓe",
-       "White"
-      ],
-      [
-       "ɓaleejo",
-       "ɓaleeɓe",
-       "Black"
-      ],
-      [
-       "gine’enjo",
-       "gine’enɓe",
-       "Guinean"
-      ],
-      [
-       "amerikeenjo",
-       "amerikeenɓe",
-       "American"
-      ],
-      [
-       "faranseejo",
-       "faranseeɓe",
-       "French"
-      ],
-      [
-       "senegaleejo",
-       "senegaleeɓe",
-       "Senegalese"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "social-roles",
-     "text": "Social roles"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "singular",
-      "plural",
-      ""
-     ],
-     "rows": [
-      [
-       "gorko",
-       "worɓe",
-       "man"
-      ],
-      [
-       "debbo",
-       "rewɓe",
-       "woman"
-      ],
-      [
-       "paykun",
-       "paykoy",
-       "child"
-      ],
-      [
-       "suka",
-       "sukaaɓe",
-       "young person"
-      ],
-      [
-       "jiwo",
-       "jiwɓe",
-       "girl"
-      ],
-      [
-       "mawɗo",
-       "mawɓe",
-       "old person"
-      ],
-      [
-       "boobo",
-       "boobooɓe",
-       "baby"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-introductions",
-     "text": "Phrasebook: Introductions"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko honno inneteɗa?",
-       "What is your name?"
-      ],
-      [
-       "Ko honno wi’eteɗa?",
-       "What is your name?"
-      ],
-      [
-       "Ko honno yetteteɗa?",
-       "What is your last name?"
-      ],
-      [
-       "Innde maa?",
-       "Your name?"
-      ],
-      [
-       "Yettoore maa?",
-       "Your last name?"
-      ],
-      [
-       "Ko honto iwuɗaa?",
-       "Where do you come from?"
-      ],
-      [
-       "Ko Amerik mi iwi.",
-       "I come from America."
-      ],
-      [
-       "Ko mo a honto?",
-       "Where are you from?"
-      ],
-      [
-       "Ko mo mi Dakar.",
-       "I’m from Dakar."
-      ],
-      [
-       "Ko honɗun gollataa?",
-       "What do you do?"
-      ],
-      [
-       "Ko mi jannoowo.",
-       "I am a teacher."
-      ],
-      [
-       "Wonaa mi jannoowo.",
-       "I am not a teacher."
-      ],
-      [
-       "Ko honto hoɗuɗaa?",
-       "Where do you live?"
-      ],
-      [
-       "Ko Maamu mi hoɗi.",
-       "I live in Mamou."
-      ],
-      [
-       "An le?",
-       "And you?"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "a-couple-of-handy-words",
-     "text": "A couple of handy words"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "kadi",
-       "also"
-      ],
-      [
-       "tigi tigi",
-       "truly, specifically"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "cest-madame-ou-mademoiselle",
-     "text": "C’est madame … ou mademoiselle?"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "men",
-      "women",
-      ""
-     ],
-     "rows": [
-      [
-       "A jombii?",
-       "A jombaama?",
-       "Are you married?"
-      ],
-      [
-       "Mi jombaali.",
-       "Mi jombaaka.",
-       "I’m not married."
-      ],
-      [
-       "Mi jombii.",
-       "Mi jombaama.",
-       "I am married."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "kind": "grammar",
-   "blocks": [
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "personal-pronouns",
-     "text": "Personal pronouns"
-    },
-    {
-     "type": "note",
-     "icon": "note",
-     "blocks": [
-      {
-       "type": "p",
-       "text": "The <b>inclusive</b> “we”: The person being spoken to is included."
-      },
-      {
-       "type": "phrase",
-       "pular": "Enen, ko en rewɓe.",
-       "english": "“We (all of us) are women.”"
-      },
-      {
-       "type": "art",
-       "art": "we-inclusive"
-      },
-      {
-       "type": "p",
-       "text": "The <b>exclusive</b> “we”: the person being spoken to is not included."
-      },
-      {
-       "type": "phrase",
-       "pular": "Menen, ko men rewɓe.",
-       "english": "“We are women (not you).”"
-      },
-      {
-       "type": "art",
-       "art": "we-exclusive"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "We will introduce two types of personal pronouns now: the subject and the independent. (We give the French here because the independent pronoun is used similarly in Pular)."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>Min,</b> ko <b>mi</b> jannoowo<b>.</b>",
-       "<b>Moi</b>, <b>je</b> suis professeur.",
-       "<b>Me</b>, <b>I</b> am a teacher."
-      ],
-      [
-       "<b>An,</b> ko <b>a</b> jangoowo<b>.</b>",
-       "<b>Toi</b>, <b>tu</b> es élève.",
-       "<b>You</b>, <b>you</b> are a student."
-      ]
-     ]
-    },
-    {
-     "type": "table",
-     "title": "Subject &amp; independent pronouns",
-     "rows": [
-      [
-       {
-        "text": "",
-        "kind": "head"
-       },
-       {
-        "text": "person",
-        "kind": "head2"
-       },
-       {
-        "text": "english",
-        "kind": "head2"
-       },
-       {
-        "text": "subject",
-        "kind": "head"
-       },
-       {
-        "text": "independent",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "singular",
-        "kind": "vert",
-        "rowspan": 3
-       },
-       {
-        "text": "1<sup>st</sup> person",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "I",
-        "kind": "strong",
-        "shade": true
-       },
-       {
-        "text": "mi",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "min",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "2<sup>nd</sup> person",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "you",
-        "kind": "strong",
-        "shade": true
-       },
-       {
-        "text": "a",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "an",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "3<sup>rd</sup> person",
-        "kind": "head"
-       },
-       {
-        "text": "he<br/>she",
-        "kind": "strong"
-       },
-       {
-        "text": "o",
-        "kind": "text"
-       },
-       {
-        "text": "kanko",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "plural",
-        "kind": "vert",
-        "rowspan": 4
-       },
-       {
-        "text": "1<sup>st</sup> person<br/>exclusive",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "we<br/><n><i>excluding<br/>the listener</i></n>",
-        "kind": "strong",
-        "shade": true
-       },
-       {
-        "text": "men",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "menen",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "1<sup>st</sup> person<br/>inclusive",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "we<br/><n><i>including<br/>the listener</i></n>",
-        "kind": "strong",
-        "shade": true
-       },
-       {
-        "text": "en",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "enen",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "2<sup>nd</sup> Person",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "you",
-        "kind": "strong",
-        "shade": true
-       },
-       {
-        "text": "on",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "onon",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "3<sup>rd</sup> PERSON",
-        "kind": "head"
-       },
-       {
-        "text": "they",
-        "kind": "strong"
-       },
-       {
-        "text": "ɓe",
-        "kind": "text"
-       },
-       {
-        "text": "kanɓe",
-        "kind": "text"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Two differences between pronouns in English and in Pular: First, there are no masculine or feminine terms: <term>o</term> can mean “he” or “she”."
-    },
-    {
-     "type": "p",
-     "text": "Second, there are two ways to say “we”: If the person being spoken to is included, you use <term>en</term>; if the person being spoken to is not included, you use <term>men</term> (see <print>sidebar</print><web>the note</web>)."
-    },
-    {
-     "type": "p",
-     "text": "Note that the plural pronouns also serve to denote respect, as they do in French."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>A</b> jaraama.",
-       "Hello (familiar)"
-      ],
-      [
-       "<b>On</b> jaraama.",
-       "Hello. (respectful)"
-      ],
-      [
-       "<b>On</b> jaraama.",
-       "Hello. (to two or more people)"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "kind": "exercises",
-   "blocks": [
-    {
-     "type": "exercise",
-     "id": "getting-to-know-you",
-     "title": "Getting to know you",
-     "blocks": [
-      {
-       "type": "art",
-       "art": "introductions-fill-in"
-      },
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
+      "kind": "opening",
+      "blocks": [
         {
-         "type": "heading",
-         "text": "Will you marry me?",
-         "id": "will-you-marry-me"
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Ka diskotek",
+              "english": "At the dance club"
+            }
+          ]
         },
         {
-         "type": "p",
-         "text": "Female volunteers will likely deal with marriage proposals on a nearly daily basis. This is almost always done in a joking manner, and the best response is to not take things to seriously; play along with the joke. If someone really wants to propose, they will do it privately or through someone else."
+          "type": "art",
+          "art": "introductions-club"
         },
         {
-         "type": "p",
-         "text": "The proposal:"
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Ka gaar watiir",
+              "english": "At the taxi park"
+            }
+          ]
         },
         {
-         "type": "phrase",
-         "pular": "Miɗo faala jombude ma.",
-         "english": "I want to marry you."
-        },
-        {
-         "type": "p",
-         "text": "How to “accept”:"
-        },
-        {
-         "type": "phrase",
-         "pular": "Awa, mi salataako.",
-         "english": "OK, that’s fine."
-        },
-        {
-         "type": "phrase",
-         "pular": "Ko honto teŋe an woni?",
-         "english": "Where’s my dowry?"
-        },
-        {
-         "type": "phrase",
-         "pular": "Ɗun no fandi.",
-         "english": "That’s not adequate."
-        },
-        {
-         "type": "phrase",
-         "pular": "Hiɗa haani okkude mawɓe an ɓen na’i sappo.",
-         "english": "You’ll have to give my folks ten cows."
-        },
-        {
-         "type": "p",
-         "text": "Some gentle refusals:"
-        },
-        {
-         "type": "phrase",
-         "pular": "Miɗo mari moodi.",
-         "english": "I have a husband."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi ƴettaama.",
-         "english": "I’m already taken."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi andaa maa.",
-         "english": "I don’t know you."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi falaaka jombeede.",
-         "english": "I don’t want to get married."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi hewtaali jombeede taho.",
-         "english": "I’m not old enough to marry."
-        },
-        {
-         "type": "p",
-         "text": "Some not-so-gentle refusals (use with care):"
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi falaaka maa.",
-         "english": "I don’t like you."
-        },
-        {
-         "type": "phrase",
-         "pular": "Hiɗa kaani.",
-         "english": "You’re ugly."
-        },
-        {
-         "type": "phrase",
-         "pular": "Hiɗa fanɗi.",
-         "english": "You’re small."
-        },
-        {
-         "type": "phrase",
-         "pular": "Ko sagata mi faalaa.",
-         "english": "I want a young man."
-        },
-        {
-         "type": "phrase",
-         "pular": "Ko mawɗo mi faalaa.",
-         "english": "I want an old man."
+          "type": "art",
+          "art": "introductions-taxi-park"
         }
-       ]
-      }
-     ],
-     "instructions": "Complete the following dialogue."
+      ]
     },
     {
-     "type": "exercise",
-     "id": "who-are-you",
-     "title": "Who are you?",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
+      "kind": "vocabulary",
+      "blocks": [
         {
-         "prompt": "An, ko a Gine’enjo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": "Hi’I, ko mi Gine’enjo."
-          },
-          {
-           "label": "no:",
-           "text": "O’o, wonaa mi Gine’enjo. Ko mi Senegaleejo."
-          }
-         ]
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Si tawi hoɗo fow ko bumɓe, ombu yiitere haa feƴƴaa.",
+              "english": "If you come to the village of the blind, close an eye until you leave."
+            }
+          ]
         },
         {
-         "prompt": "Kanko, ko o jannoowo Angle?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "occupations",
+          "text": "Occupations"
         },
         {
-         "prompt": "An, ko a Pullo-Fuuta?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Singular", "Plural", ""],
+          "rows": [
+            ["jannoowo", "jannooɓe", "teacher"],
+            ["jangoowo", "jangooɓe", "student"],
+            ["lekkoljo", "lekkolɓe", "student"],
+            ["dofturjo", "dofturɓe", "doctor"],
+            ["ñawndoowo", "ñawndooɓe", "healer; doctor"],
+            ["lanɗo", "lamɓe", "chief"],
+            ["defoowo", "defooɓe", "cook"],
+            ["remoowo", "remooɓe", "farmer"],
+            ["baylo", "wayluɓe", "blacksmith"],
+            ["almaamiijo", "almaamiiɓe", "imam"],
+            ["yeeyoowo", "yeeyooɓe", "seller"],
+            ["njulaajo", "njulaaɓe", "merchant"],
+            ["ño’oowo", "ño’ooɓe", "tailor"],
+            ["garankeejo", "garankeeɓe", "leatherworker"],
+            ["ñamakalaajo", "ñamakalaaɓe", "praise singer (griot)"],
+            ["golloowo", "gollooɓe", "worker"],
+            ["feetuɗo", "feetuɓe", "crazy person"],
+            ["wañoowo", "wañooɓe", "hunter"],
+            ["karamokoojo", "karamokooɓe", "marabout; teacher"],
+            ["ngaynaako", "ngaynaaɓe", "herdsman"],
+            ["wolonteerjo", "wolonteerɓe", "volunteer"],
+            ["tutoowo leɗɗe", "tutooɓe leɗɗe", "tree-planter"],
+            ["wolonteerjo<br/>cellal", "wolonteerɓe<br/>cellal", "health<br/>volunteer"],
+            ["yimoowo", "yimooɓe", "singer"],
+            ["fijoowo", "fijooɓe", "actor; player"],
+            ["dogoowo", "dogooɓe", "runner;<br/>athlete"],
+            ["meniisiyeejo", "meniisiyeeɓe", "carpenter"],
+            ["polisiijo", "polisiiɓe", "policeman"]
+          ]
         },
         {
-         "prompt": "Kamɓe, ko ɓe Senegaleeɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "note",
+          "icon": "key",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "ko – wonaa",
+              "id": "ko-wonaa"
+            },
+            {
+              "type": "phrase",
+              "pular": "An, ko a jannoowo?",
+              "english": "Are you a teacher?"
+            },
+            {
+              "type": "phrase",
+              "pular": "Hii-hi, ko mi jannoowo matematik.",
+              "english": "Yes, I am a math teacher."
+            },
+            {
+              "type": "phrase",
+              "pular": "Kanko, ko o Amerikenjo?",
+              "english": "Is he an American?"
+            },
+            {
+              "type": "phrase",
+              "pular": "O’o, wonaa o Amerikenjo.",
+              "english": "No, he is not American."
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko o Faranseejo.",
+              "english": "He is French."
+            },
+            {
+              "type": "p",
+              "text": "The particle <b>ko</b> fills in for the verb “to be” in these sentences. The negation of <b>ko</b> is <b>wonaa</b> (also pronounced <b>wanaa</b>, <b>hinaa</b>, or just <b>naa</b>)"
+            }
+          ]
         },
         {
-         "prompt": "Onon, ko on Amerikenɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "nationalities-ethnicities",
+          "text": "Nationalities &amp; ethnicities"
         },
         {
-         "prompt": "Menen, ko men Fulɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Singular", "Plural", ""],
+          "rows": [
+            ["pullo", "fulɓe", "Peuhl"],
+            ["pullo-fuuta", "fulɓe-fuuta", "Guinean Peuhl"],
+            ["maninkaajo", "maninkaaɓe", "Malinké"],
+            ["sosoojo", "sosooɓe", "Soussou"],
+            ["forestieejo", "forestieeɓe", "Forestier"],
+            ["portojo", "portooɓe", "White"],
+            ["ɓaleejo", "ɓaleeɓe", "Black"],
+            ["gine’enjo", "gine’enɓe", "Guinean"],
+            ["amerikeenjo", "amerikeenɓe", "American"],
+            ["faranseejo", "faranseeɓe", "French"],
+            ["senegaleejo", "senegaleeɓe", "Senegalese"]
+          ]
         },
         {
-         "prompt": "An, ko a lanɗo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "social-roles",
+          "text": "Social roles"
         },
         {
-         "prompt": "Kanko, ko o almaamiijo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Singular", "Plural", ""],
+          "rows": [
+            ["gorko", "worɓe", "man"],
+            ["debbo", "rewɓe", "woman"],
+            ["paykun", "paykoy", "child"],
+            ["suka", "sukaaɓe", "young person"],
+            ["jiwo", "jiwɓe", "girl"],
+            ["mawɗo", "mawɓe", "old person"],
+            ["boobo", "boobooɓe", "baby"]
+          ]
         },
         {
-         "prompt": "Kamɓe, ko ɓe yeeyooɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-introductions",
+          "text": "Phrasebook: Introductions"
         },
         {
-         "prompt": "An, ko a mawɗo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Ko honno inneteɗa?", "What is your name?"],
+            ["Ko honno wi’eteɗa?", "What is your name?"],
+            ["Ko honno yetteteɗa?", "What is your last name?"],
+            ["Innde maa?", "Your name?"],
+            ["Yettoore maa?", "Your last name?"],
+            ["Ko honto iwuɗaa?", "Where do you come from?"],
+            ["Ko Amerik mi iwi.", "I come from America."],
+            ["Ko mo a honto?", "Where are you from?"],
+            ["Ko mo mi Dakar.", "I’m from Dakar."],
+            ["Ko honɗun gollataa?", "What do you do?"],
+            ["Ko mi jannoowo.", "I am a teacher."],
+            ["Wonaa mi jannoowo.", "I am not a teacher."],
+            ["Ko honto hoɗuɗaa?", "Where do you live?"],
+            ["Ko Maamu mi hoɗi.", "I live in Mamou."],
+            ["An le?", "And you?"]
+          ]
         },
         {
-         "prompt": "Min, ko mi jiwo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "a-couple-of-handy-words",
+          "text": "A couple of handy words"
         },
         {
-         "prompt": "Kanɓe, ko ɓe rewɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["kadi", "also"],
+            ["tigi tigi", "truly, specifically"]
+          ]
         },
         {
-         "prompt": "An, ko a debbo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "heading",
+          "level": 3,
+          "id": "cest-madame-ou-mademoiselle",
+          "text": "C’est madame … ou mademoiselle?"
         },
         {
-         "prompt": "Onon, ko on sukaaɓe?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
-        },
-        {
-         "prompt": "An, ko a lekkoljo?",
-         "answers": [
-          {
-           "label": "yes:",
-           "text": ""
-          },
-          {
-           "label": "no:",
-           "text": ""
-          }
-         ]
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Men", "Women", ""],
+          "rows": [
+            ["A jombii?", "A jombaama?", "Are you married?"],
+            ["Mi jombaali.", "Mi jombaaka.", "I’m not married."],
+            ["Mi jombii.", "Mi jombaama.", "I am married."]
+          ]
         }
-       ]
-      }
-     ],
-     "instructions": "Answer in the affirmative, then in the negative. Be sure to use the right pronoun in the response."
+      ]
     },
     {
-     "type": "exercise",
-     "id": "name-that-profession",
-     "title": "Name that profession",
-     "blocks": [
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
+      "kind": "grammar",
+      "blocks": [
         {
-         "type": "heading",
-         "text": "Last name games",
-         "id": "last-name-games"
+          "type": "heading",
+          "level": 3,
+          "id": "personal-pronouns",
+          "text": "Personal pronouns"
         },
         {
-         "type": "p",
-         "text": "An interesting custom in the Fuuta is <b>sanakuyaagal</b> or joking between clans. Here’s how it works: the Diallos tease the Baldes (or Bahs) and the Sows joke with the Barrys. These are the four “noble” last names of the Fulɓe-Fuuta; people with humbler last names (who are often descendants of slaves from other ethnic groups) don’t get to play."
+          "type": "note",
+          "icon": "note",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The <b>inclusive</b> “we”: The person being spoken to is included."
+            },
+            {
+              "type": "phrase",
+              "pular": "Enen, ko en rewɓe.",
+              "english": "“We (all of us) are women.”"
+            },
+            {
+              "type": "art",
+              "art": "we-inclusive"
+            },
+            {
+              "type": "p",
+              "text": "The <b>exclusive</b> “we”: the person being spoken to is not included."
+            },
+            {
+              "type": "phrase",
+              "pular": "Menen, ko men rewɓe.",
+              "english": "“We are women (not you).”"
+            },
+            {
+              "type": "art",
+              "art": "we-exclusive"
+            }
+          ]
         },
         {
-         "type": "p",
-         "text": "For example, a Barry might call a Sow a thief (<b>gujjo</b>) or a slave (<b>maccuɗo</b>) and otherwise ridicule their character and lineage, all in good fun. The cross-cousins don’t have to know each other well to start play-insulting each other."
+          "type": "p",
+          "text": "We will introduce two types of personal pronouns now: the subject and the independent. (We give the French here because the independent pronoun is used similarly in Pular)."
         },
         {
-         "type": "p",
-         "text": "Some portos take a Pullo last name and jump into the <b>sanakuyaagal</b> game with enthusiasm; this is usually good for laughs. Others are uncomfortable making jokes about slavery and the Fulɓe social hierarchy."
+          "type": "examples",
+          "columns": ["pular", "english", "english"],
+          "rows": [
+            [
+              "<b>Min,</b> ko <b>mi</b> jannoowo<b>.</b>",
+              "<b>Moi</b>, <b>je</b> suis professeur.",
+              "<b>Me</b>, <b>I</b> am a teacher."
+            ],
+            [
+              "<b>An,</b> ko <b>a</b> jangoowo<b>.</b>",
+              "<b>Toi</b>, <b>tu</b> es élève.",
+              "<b>You</b>, <b>you</b> are a student."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Subject &amp; independent pronouns",
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "head"
+              },
+              {
+                "text": "Person",
+                "kind": "head2"
+              },
+              {
+                "text": "English",
+                "kind": "head2"
+              },
+              {
+                "text": "Subject",
+                "kind": "head"
+              },
+              {
+                "text": "Independent",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "Singular",
+                "kind": "vert",
+                "rowspan": 3
+              },
+              {
+                "text": "1<sup>st</sup> person",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "I",
+                "kind": "strong",
+                "shade": true
+              },
+              {
+                "text": "mi",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "min",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "2<sup>nd</sup> person",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "you",
+                "kind": "strong",
+                "shade": true
+              },
+              {
+                "text": "a",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "an",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "3<sup>rd</sup> person",
+                "kind": "head"
+              },
+              {
+                "text": "he<br/>she",
+                "kind": "strong"
+              },
+              {
+                "text": "o",
+                "kind": "text"
+              },
+              {
+                "text": "kanko",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "Plural",
+                "kind": "vert",
+                "rowspan": 4
+              },
+              {
+                "text": "1<sup>st</sup> person<br/>exclusive",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "we<br/><n><i>excluding<br/>the listener</i></n>",
+                "kind": "strong",
+                "shade": true
+              },
+              {
+                "text": "men",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "menen",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "1<sup>st</sup> person<br/>inclusive",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "we<br/><n><i>including<br/>the listener</i></n>",
+                "kind": "strong",
+                "shade": true
+              },
+              {
+                "text": "en",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "enen",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "2<sup>nd</sup> person",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "you",
+                "kind": "strong",
+                "shade": true
+              },
+              {
+                "text": "on",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "onon",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "3<sup>rd</sup> person",
+                "kind": "head"
+              },
+              {
+                "text": "they",
+                "kind": "strong"
+              },
+              {
+                "text": "ɓe",
+                "kind": "text"
+              },
+              {
+                "text": "kanɓe",
+                "kind": "text"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two differences between pronouns in English and in Pular: First, there are no masculine or feminine terms: <term>o</term> can mean “he” or “she”."
+        },
+        {
+          "type": "p",
+          "text": "Second, there are two ways to say “we”: If the person being spoken to is included, you use <term>en</term>; if the person being spoken to is not included, you use <term>men</term> (see <print>sidebar</print><web>the note</web>)."
+        },
+        {
+          "type": "p",
+          "text": "Note that the plural pronouns also serve to denote respect, as they do in French."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["<b>A</b> jaraama.", "Hello (familiar)"],
+            ["<b>On</b> jaraama.", "Hello. (respectful)"],
+            ["<b>On</b> jaraama.", "Hello. (to two or more people)"]
+          ]
         }
-       ]
-      },
-      {
-       "type": "art",
-       "art": "professions"
-      }
-     ],
-     "instructions": "Write the Pular word for each of the following characters’ profession."
+      ]
     },
     {
-     "type": "exercise",
-     "id": "me-me-me",
-     "title": "Me, Me, Me",
-     "blocks": [
-      {
-       "type": "lines",
-       "count": 4
-      }
-     ],
-     "instructions": "Write a paragraph in which you introduce yourself."
-    },
-    {
-     "type": "exercise",
-     "id": "matching",
-     "title": "Matching",
-     "blocks": [
-      {
-       "type": "matching",
-       "columns": [
-        "mark",
-        "prompt",
-        "match"
-       ],
-       "rows": [
-        [
-         "g",
-         "Ko Lynne mi innete. Ko honno inneteɗaa?",
-         "Ko Diallo mi yettete."
-        ],
-        [
-         "",
-         "Tanaa alaa?",
-         "O’o, ko mi tutoowo leɗɗe."
-        ],
-        [
-         "",
-         "An ko a jannoowo?",
-         "O’o, ko mi Maninkaajo."
-        ],
-        [
-         "",
-         "A jombaama?",
-         "O’o, mi jombaaka taho."
-        ],
-        [
-         "",
-         "Ko a Pullo?",
-         "Ko mo mi Labe."
-        ],
-        [
-         "",
-         "Ko Faransi iwuɗaa?",
-         "Hii-hi, mi jombii."
-        ],
-        [
-         "",
-         "Ko honno yetteteɗaa?",
-         "Ko Saliu mi innete."
-        ],
-        [
-         "",
-         "No marsude?",
-         "Hii-hi, ko Faransi mi iwi."
-        ],
-        [
-         "",
-         "Ko mo a honto?",
-         "Seeda."
-        ],
-        [
-         "",
-         "A jombii?",
-         "Jam tun."
-        ]
-       ]
-      }
-     ],
-     "instructions": "Connect the question with the answer:"
-    },
-    {
-     "type": "exercise",
-     "id": "translation-drill",
-     "title": "Translation drill",
-     "blocks": [
-      {
-       "type": "grid",
-       "columns": [
-        "prompt",
-        "answer"
-       ],
-       "rows": [
-        [
-         "I am a health volunteer.",
-         "Ko mi wolonteerjo cellal."
-        ],
-        [
-         "You are children.",
-         ""
-        ],
-        [
-         "Ablaye lives in Mamou.",
-         ""
-        ],
-        [
-         "I am not a doctor.",
-         ""
-        ],
-        [
-         "She is American.",
-         ""
-        ],
-        [
-         "We are from America. <i>(said to a Guinean)</i>",
-         ""
-        ],
-        [
-         "They are teachers.",
-         ""
-        ],
-        [
-         "She is not married.",
-         ""
-        ],
-        [
-         "Me, I’m from New York.",
-         ""
-        ],
-        [
-         "We <i>(you and I)</i> are old.",
-         ""
-        ]
-       ]
-      }
-     ],
-     "instructions": "Put the following into Pular."
-    },
-    {
-     "type": "exercise",
-     "id": "write-your-own",
-     "title": "Write your own",
-     "blocks": [
-      {
-       "type": "art-lines",
-       "art": "introductions-trio",
-       "lines": 7
-      }
-     ],
-     "instructions": "Write a dialog between these three people."
+      "kind": "exercises",
+      "blocks": [
+        {
+          "type": "exercise",
+          "id": "getting-to-know-you",
+          "title": "Getting to know you",
+          "blocks": [
+            {
+              "type": "art",
+              "art": "introductions-fill-in"
+            },
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Will you marry me?",
+                  "id": "will-you-marry-me"
+                },
+                {
+                  "type": "p",
+                  "text": "Female volunteers will likely deal with marriage proposals on a nearly daily basis. This is almost always done in a joking manner, and the best response is to not take things to seriously; play along with the joke. If someone really wants to propose, they will do it privately or through someone else."
+                },
+                {
+                  "type": "p",
+                  "text": "The proposal:"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Miɗo faala jombude ma.",
+                  "english": "I want to marry you."
+                },
+                {
+                  "type": "p",
+                  "text": "How to “accept”:"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Awa, mi salataako.",
+                  "english": "OK, that’s fine."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ko honto teŋe an woni?",
+                  "english": "Where’s my dowry?"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ɗun no fandi.",
+                  "english": "That’s not adequate."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Hiɗa haani okkude mawɓe an ɓen na’i sappo.",
+                  "english": "You’ll have to give my folks ten cows."
+                },
+                {
+                  "type": "p",
+                  "text": "Some gentle refusals:"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Miɗo mari moodi.",
+                  "english": "I have a husband."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi ƴettaama.",
+                  "english": "I’m already taken."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi andaa maa.",
+                  "english": "I don’t know you."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi falaaka jombeede.",
+                  "english": "I don’t want to get married."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi hewtaali jombeede taho.",
+                  "english": "I’m not old enough to marry."
+                },
+                {
+                  "type": "p",
+                  "text": "Some not-so-gentle refusals (use with care):"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi falaaka maa.",
+                  "english": "I don’t like you."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Hiɗa kaani.",
+                  "english": "You’re ugly."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Hiɗa fanɗi.",
+                  "english": "You’re small."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ko sagata mi faalaa.",
+                  "english": "I want a young man."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ko mawɗo mi faalaa.",
+                  "english": "I want an old man."
+                }
+              ]
+            }
+          ],
+          "instructions": "Complete the following dialogue."
+        },
+        {
+          "type": "exercise",
+          "id": "who-are-you",
+          "title": "Who are you?",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "An, ko a Gine’enjo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": "Hi’I, ko mi Gine’enjo."
+                    },
+                    {
+                      "label": "no:",
+                      "text": "O’o, wonaa mi Gine’enjo. Ko mi Senegaleejo."
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Kanko, ko o jannoowo Angle?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "An, ko a Pullo-Fuuta?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Kamɓe, ko ɓe Senegaleeɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Onon, ko on Amerikenɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Menen, ko men Fulɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "An, ko a lanɗo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Kanko, ko o almaamiijo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Kamɓe, ko ɓe yeeyooɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "An, ko a mawɗo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Min, ko mi jiwo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Kanɓe, ko ɓe rewɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "An, ko a debbo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "Onon, ko on sukaaɓe?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "prompt": "An, ko a lekkoljo?",
+                  "answers": [
+                    {
+                      "label": "yes:",
+                      "text": ""
+                    },
+                    {
+                      "label": "no:",
+                      "text": ""
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "instructions": "Answer in the affirmative, then in the negative. Be sure to use the right pronoun in the response."
+        },
+        {
+          "type": "exercise",
+          "id": "name-that-profession",
+          "title": "Name that profession",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Last name games",
+                  "id": "last-name-games"
+                },
+                {
+                  "type": "p",
+                  "text": "An interesting custom in the Fuuta is <b>sanakuyaagal</b> or joking between clans. Here’s how it works: the Diallos tease the Baldes (or Bahs) and the Sows joke with the Barrys. These are the four “noble” last names of the Fulɓe-Fuuta; people with humbler last names (who are often descendants of slaves from other ethnic groups) don’t get to play."
+                },
+                {
+                  "type": "p",
+                  "text": "For example, a Barry might call a Sow a thief (<b>gujjo</b>) or a slave (<b>maccuɗo</b>) and otherwise ridicule their character and lineage, all in good fun. The cross-cousins don’t have to know each other well to start play-insulting each other."
+                },
+                {
+                  "type": "p",
+                  "text": "Some portos take a Pullo last name and jump into the <b>sanakuyaagal</b> game with enthusiasm; this is usually good for laughs. Others are uncomfortable making jokes about slavery and the Fulɓe social hierarchy."
+                }
+              ]
+            },
+            {
+              "type": "art",
+              "art": "professions"
+            }
+          ],
+          "instructions": "Write the Pular word for each of the following characters’ profession."
+        },
+        {
+          "type": "exercise",
+          "id": "me-me-me",
+          "title": "Me, Me, Me",
+          "blocks": [
+            {
+              "type": "lines",
+              "count": 4
+            }
+          ],
+          "instructions": "Write a paragraph in which you introduce yourself."
+        },
+        {
+          "type": "exercise",
+          "id": "matching",
+          "title": "Matching",
+          "blocks": [
+            {
+              "type": "matching",
+              "columns": ["mark", "prompt", "match"],
+              "rows": [
+                ["g", "Ko Lynne mi innete. Ko honno inneteɗaa?", "Ko Diallo mi yettete."],
+                ["", "Tanaa alaa?", "O’o, ko mi tutoowo leɗɗe."],
+                ["", "An ko a jannoowo?", "O’o, ko mi Maninkaajo."],
+                ["", "A jombaama?", "O’o, mi jombaaka taho."],
+                ["", "Ko a Pullo?", "Ko mo mi Labe."],
+                ["", "Ko Faransi iwuɗaa?", "Hii-hi, mi jombii."],
+                ["", "Ko honno yetteteɗaa?", "Ko Saliu mi innete."],
+                ["", "No marsude?", "Hii-hi, ko Faransi mi iwi."],
+                ["", "Ko mo a honto?", "Seeda."],
+                ["", "A jombii?", "Jam tun."]
+              ]
+            }
+          ],
+          "instructions": "Connect the question with the answer:"
+        },
+        {
+          "type": "exercise",
+          "id": "translation-drill",
+          "title": "Translation drill",
+          "blocks": [
+            {
+              "type": "grid",
+              "columns": ["prompt", "answer"],
+              "rows": [
+                ["I am a health volunteer.", "Ko mi wolonteerjo cellal."],
+                ["You are children.", ""],
+                ["Ablaye lives in Mamou.", ""],
+                ["I am not a doctor.", ""],
+                ["She is American.", ""],
+                ["We are from America. <i>(said to a Guinean)</i>", ""],
+                ["They are teachers.", ""],
+                ["She is not married.", ""],
+                ["Me, I’m from New York.", ""],
+                ["We <i>(you and I)</i> are old.", ""]
+              ]
+            }
+          ],
+          "instructions": "Put the following into Pular."
+        },
+        {
+          "type": "exercise",
+          "id": "write-your-own",
+          "title": "Write your own",
+          "blocks": [
+            {
+              "type": "art-lines",
+              "art": "introductions-trio",
+              "lines": 7
+            }
+          ],
+          "instructions": "Write a dialog between these three people."
+        }
+      ]
     }
-   ]
-  }
- ],
- "title": "Wonaa mi Faranseejo, ɗey!",
- "english": "No, I’m not French!",
- "contents": [
-  {
-   "head": "Vocabulary",
-   "items": [
+  ],
+  "title": "Wonaa mi Faranseejo, ɗey!",
+  "english": "No, I’m not French!",
+  "contents": [
     {
-     "text": "Occupations",
-     "to": "occupations"
+      "head": "Vocabulary",
+      "items": [
+        {
+          "text": "Occupations",
+          "to": "occupations"
+        },
+        {
+          "text": "Nationalities &amp; ethnicities",
+          "to": "nationalities-ethnicities"
+        },
+        {
+          "text": "Social roles",
+          "to": "social-roles"
+        },
+        {
+          "text": "Phrasebook: Introductions",
+          "to": "phrasebook-introductions"
+        },
+        {
+          "text": "A couple of handy words",
+          "to": "a-couple-of-handy-words"
+        },
+        {
+          "text": "C’est madame … ou mademoiselle?",
+          "to": "cest-madame-ou-mademoiselle"
+        }
+      ]
     },
     {
-     "text": "Nationalities &amp; ethnicities",
-     "to": "nationalities-ethnicities"
+      "head": "Grammar",
+      "items": [
+        {
+          "text": "Personal pronouns",
+          "to": "personal-pronouns"
+        }
+      ]
     },
     {
-     "text": "Social roles",
-     "to": "social-roles"
+      "head": "Cultural Notes",
+      "items": [
+        {
+          "text": "Will you marry me?",
+          "to": "will-you-marry-me"
+        },
+        {
+          "text": "Last name games",
+          "to": "last-name-games"
+        }
+      ]
     },
     {
-     "text": "Phrasebook: Introductions",
-     "to": "phrasebook-introductions"
-    },
-    {
-     "text": "A couple of handy words",
-     "to": "a-couple-of-handy-words"
-    },
-    {
-     "text": "C’est madame … ou mademoiselle?",
-     "to": "cest-madame-ou-mademoiselle"
+      "head": "Key Words",
+      "items": [
+        {
+          "text": "ko – wonaa",
+          "to": "ko-wonaa"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "head": "Grammar",
-   "items": [
-    {
-     "text": "Personal pronouns",
-     "to": "personal-pronouns"
-    }
-   ]
-  },
-  {
-   "head": "Cultural Notes",
-   "items": [
-    {
-     "text": "Will you marry me?",
-     "to": "will-you-marry-me"
-    },
-    {
-     "text": "Last name games",
-     "to": "last-name-games"
-    }
-   ]
-  },
-  {
-   "head": "Key Words",
-   "items": [
-    {
-     "text": "ko – wonaa",
-     "to": "ko-wonaa"
-    }
-   ]
-  }
- ]
+  ]
 }

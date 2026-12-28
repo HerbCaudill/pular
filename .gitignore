@@ -36,3 +36,5 @@ playwright-report
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+pdf/.build

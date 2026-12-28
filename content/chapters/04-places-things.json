@@ -1,2354 +1,1677 @@
 {
- "id": "places-things",
- "kind": "competence",
- "number": 4,
- "topic": "Places & Things",
- "sections": [
-  {
-   "kind": "opening",
-   "blocks": [
+  "id": "places-things",
+  "kind": "competence",
+  "number": 4,
+  "topic": "Places & Things",
+  "sections": [
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Leemuneere nden, deftere nden, e caabiije ɗen",
-       "english": "The orange, the book, and the keys"
-      }
-     ]
-    },
-    {
-     "type": "dialogue",
-     "art": "orange-book-keys",
-     "lines": [
-      "Leemuneere nden no ka hoore deftere.",
-      "Deftere nden no ka ley karambol.",
-      "Caabiije ɗen no ka takko deftere."
-     ]
-    },
-    {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Ko honto Fatu woni?",
-       "english": "Where is Fatu?"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "where-is-fatu"
-    },
-    {
-     "type": "panels",
-     "panels": [
-      [
-       {
-        "text": "Ko honto Fatu woni?"
-       },
-       {
-        "text": "Fatu no takko Susan.",
-        "reply": true
-       }
-      ],
-      [
-       {
-        "text": "Ko honto Susan woni?"
-       },
-       {
-        "text": "Fatu no hakkunde Sajo e Fatu.",
-        "reply": true
-       }
-      ],
-      [
-       {
-        "text": "Ko honto Sajo woni?"
-       },
-       {
-        "text": "Sajo no ka ley taabal ngal.",
-        "reply": true
-       },
-       {
-        "text": "Ko honto Fatu woni?"
-       },
-       {
-        "text": "Fatu no ka ɗow taabal ngal.",
-        "reply": true
-       }
+      "kind": "opening",
+      "blocks": [
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Leemuneere nden, deftere nden, e caabiije ɗen",
+              "english": "The orange, the book, and the keys"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "art": "orange-book-keys",
+          "lines": [
+            "Leemuneere nden no ka hoore deftere.",
+            "Deftere nden no ka ley karambol.",
+            "Caabiije ɗen no ka takko deftere."
+          ]
+        },
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Ko honto Fatu woni?",
+              "english": "Where is Fatu?"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "where-is-fatu"
+        },
+        {
+          "type": "panels",
+          "panels": [
+            [
+              {
+                "text": "Ko honto Fatu woni?"
+              },
+              {
+                "text": "Fatu no takko Susan.",
+                "reply": true
+              }
+            ],
+            [
+              {
+                "text": "Ko honto Susan woni?"
+              },
+              {
+                "text": "Fatu no hakkunde Sajo e Fatu.",
+                "reply": true
+              }
+            ],
+            [
+              {
+                "text": "Ko honto Sajo woni?"
+              },
+              {
+                "text": "Sajo no ka ley taabal ngal.",
+                "reply": true
+              },
+              {
+                "text": "Ko honto Fatu woni?"
+              },
+              {
+                "text": "Fatu no ka ɗow taabal ngal.",
+                "reply": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Mawɓe maa ɓen no gaa?",
+              "english": "Are your parents here?"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "parents-here"
+        }
       ]
-     ]
     },
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Mawɓe maa ɓen no gaa?",
-       "english": "Are your parents here?"
-      }
-     ]
+      "kind": "vocabulary",
+      "blocks": [
+        {
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Laɓi lesataa falawal mun.",
+              "english": "A knife can’t carve<br/>its own handle."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "nouns-a-starter-kit",
+          "text": "Nouns: A starter kit"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Singular", "Plural", ""],
+          "rows": [
+            ["saaku <n>on</n>", "saakuuji <n>ɗin</n>", "bag"],
+            ["danki <n>kin</n>", "danɗe <n>ɗen</n>", "bed"],
+            ["tablo <n>on</n>", "tablooji <n>ɗin</n>", "blackboard"],
+            ["deftere <n>nden</n>", "defte <n>ɗen</n>", "book"],
+            ["siyon <n>on</n>", "siyonje <n>ɗen</n>", "bucket"],
+            ["jullere <n>nden</n>", "julle <n>ɗen</n>", "chair"],
+            ["lakre <n>on</n>", "lakreeje <n>ɗen</n>", "chalk"],
+            ["nagge <n>ngen</n>", "na’i <n>ɗin</n>", "cow"],
+            ["baafal <n>ngal</n>", "baafe <n>ɗen</n>", "door"],
+            ["mbeewa <n>mban</n>", "be’i <n>ɗin</n>", "goat"],
+            ["laɓi <n>kin</n>", "laɗɗe <n>ɗen</n>", "knife"],
+            ["kayee <n>on</n>", "kayeeji <n>ɗin</n>", "notebook"],
+            ["karambol <n>ngol</n>", "karambi <n>ɗin</n>", "pen"],
+            ["jiifa <n>on</n>", "jiifaaji <n>ɗin</n>", "pocket"],
+            ["gatal <n>ngal</n>", "gate <n>ɗen</n>", "prayer mat"],
+            ["suudu <n>ndun</n>", "cuudi <n>ɗin</n>", "room, house"],
+            ["lekkol <n>ngol</n>", "lekkolji <n>ɗin</n>", "school"],
+            ["baalii <n>ngii</n>", "baali <n>ɗin</n>", "sheep"],
+            ["wudere <n>nden</n>", "gude <n>ɗen</n>", "sheet"],
+            ["dolokke <n>on</n>", "dolokkaaji <n>ɗin</n>", "shirt"],
+            ["paɗal <n>ngal</n>", "paɗe <n>ɗen</n>", "shoe"],
+            ["mboddi <n>ndin</n>", "bolle <n>ɗen</n>", "snake"],
+            ["saabunde <n>nden</n>", "caabune <n>ɗen</n>", "soap"],
+            ["saare <n>nden</n>", "ca’e <n>ɗen</n>", "town"],
+            ["leggal <n>ngal</n>", "leɗɗe <n>ɗen</n>", "tree"],
+            ["maadi <n>ndin</n>", "maadiiji <n>ɗin</n>", "wall"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "some-good-interjections-to-know",
+          "text": "Some good interjections to know"
+        },
+        {
+          "type": "p",
+          "text": "Most of these need to be heard to be used correctly."
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["kaa?", "Isn’t that so? Ou bien?"],
+            ["nee?", "Right?"],
+            ["nee!", "Is that a fact!"],
+            ["jaka!", "Well I declare!"],
+            ["naamu?", "Yes? (answer when one’s name is called)"],
+            ["naamu.", "(fills in the pauses in someone else’s speech)"],
+            ["Ee, allah.", "(mild oath; literally, “Oh, god.”)"],
+            ["Laa illaaha illallahu.", "(stronger oath; literally, “There is no god but Allah.”)"],
+            ["pellet.", "truly."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "verbs-a-starter-kit",
+          "text": "Verbs: A starter kit"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["yahugol", "go", "ndaarugol", "look"],
+            ["arugol", "come", "addugol", "bring"],
+            ["jonnugol", "give", "naɓugol", "take, send"],
+            ["ƴettugol", "take", "habbagol", "wait"],
+            ["wattugol", "put", "fittugol", "sweep, wipe clean"],
+            ["daragol", "stand", "fijugol", "play"],
+            ["jooɗagol", "sit", "amugol", "dance"],
+            ["ƴawugol", "climb", "yimugol", "sing"],
+            ["cippagol", "get down", "gollugol", "work"],
+            ["ombugol", "close", "windugol", "write"],
+            ["udditugol", "open", "jangugol", "study"],
+            ["yaltugol", "leave", "jannugol", "teach"],
+            ["naatugol", "enter", "", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "prepositions",
+          "text": "Prepositions"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["ley", "below, under", "baawo", "behind"],
+            ["dow", "above, over", "nder", "inside"],
+            ["hoore", "on top of", "hakkunde", "between"],
+            ["takko", "beside, next to", "yaasi", "outside"],
+            ["yeeso", "in front of", "", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-places-things",
+          "text": "Phrasebook: Places &amp; Things"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko honɗun nii?", "What is this?"],
+            ["Ko karambol nii.", "This is a pen."],
+            ["Ko honto Saajo woni?", "Where is Saajo?"],
+            ["Saajo no Maamun.", "Saajo is in Mamou."],
+            ["Saajo no ka maakiti.", "Saajo is at the market."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "more-useful-lines-for-the-beginner",
+          "text": "More useful lines for the beginner"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko honno ɗun innete e Pular?", "What’s this called in Pular?"],
+            ["Ko honno “livre” innete e Pular?", "How do you say “book” in Pular?"],
+            ["Ko honɗun woni “fijugol”?", "What does “fijugol” mean?"],
+            ["Haliree ɗoy.", "Speak slowly."],
+            ["Fillitee.", "Please repeat."]
+          ]
+        }
+      ]
     },
     {
-     "type": "art",
-     "art": "parents-here"
+      "kind": "grammar",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "plurals",
+          "text": "Plurals"
+        },
+        {
+          "type": "table",
+          "title": "Some sample plurals",
+          "rows": [
+            [
+              {
+                "text": "Singular",
+                "kind": "head"
+              },
+              {
+                "text": "Plural",
+                "kind": "head"
+              },
+              {
+                "text": "Meaning",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "pullo <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "fulɓe <n>ɓen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "Pullo",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "fello <n>ngon</n>",
+                "kind": "word"
+              },
+              {
+                "text": "pelle <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "hill",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "koɗo <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "hoɓɓe <n>ɓen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "guest",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "mboddi <n>ndin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bolle <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "snake",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "lewru <n>ndun</n>",
+                "kind": "word"
+              },
+              {
+                "text": "lebbi <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "month",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "finkaari <n>ndin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "pinkaaje <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "rifle",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "otowal <n>ngal</n>",
+                "kind": "word"
+              },
+              {
+                "text": "otooje <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "car",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "dolokke <n>nden</n>",
+                "kind": "word"
+              },
+              {
+                "text": "dolokaaji <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "shirt",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "karambol <n>ngol</n>",
+                "kind": "word"
+              },
+              {
+                "text": "karambi <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "pen",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "ngesa <n>mban</n>",
+                "kind": "word"
+              },
+              {
+                "text": "gese <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "field",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "paykun <n>kun</n>",
+                "kind": "word"
+              },
+              {
+                "text": "paykoy <n>koy</n>",
+                "kind": "word"
+              },
+              {
+                "text": "child",
+                "kind": "english"
+              }
+            ]
+          ],
+          "beside": 3
+        },
+        {
+          "type": "p",
+          "text": "In English, most plurals are formed by adding an <term>s</term> to the end of the word (one cat, two cat<term>s</term>). There are a few rules beyond that (one penn<b>y</b>, two penn<b>ies</b>) and a handful of irregularities (one <term>mouse</term>, two <term>mice</term>)."
+        },
+        {
+          "type": "p",
+          "text": "In Pular, plurals are very irregular; the whole word changes, and there are no easy rules—although there are patterns that will soon become apparent. Our advice is just to memorize the plural form of each noun along with the singular, and eventually you’ll get the hang of it."
+        },
+        {
+          "type": "p",
+          "text": "The table <print>to the right</print><web>above</web> gives a sampler of plural forms."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "generic-noun-forms",
+          "text": "Generic noun forms"
+        },
+        {
+          "type": "p",
+          "text": "Here’s another twist: In addition to the singular and plural noun forms, there is often a <i>generic</i> noun form that is neither singular nor plural."
+        },
+        {
+          "type": "p",
+          "text": "Some English nouns are essentially generic: “corn,” as in “corn is good for you,” refers to the grain in a general sense. You don’t say “one corn” or “two corns”; to discuss individual items, in this case, you say “one <i>ear of</i> corn.”"
+        },
+        {
+          "type": "p",
+          "text": "In Pular, you would say <term>kaaba</term> (corn), <term>kaabawal</term> (ear of corn), or <term>kaabaaje</term> (ears of corn). The following table gives some examples of nouns with generic, singular, and plural forms."
+        },
+        {
+          "type": "table",
+          "title": "Some generic nouns",
+          "rows": [
+            [
+              {
+                "text": "Singular",
+                "kind": "head"
+              },
+              {
+                "text": "Plural",
+                "kind": "head"
+              },
+              {
+                "text": "Generic",
+                "kind": "head"
+              },
+              {
+                "text": "Meaning",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "bareeru <n>ndun</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bareeji <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bare <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "dog",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "biiniiri <n>ndin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "biniije <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "biini <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bottle",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "otowal <n>ngal</n>",
+                "kind": "word"
+              },
+              {
+                "text": "otooje <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "oto <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "car",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "ñariiru <n>ndun</n>",
+                "kind": "word"
+              },
+              {
+                "text": "ñariiji <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "ñaari <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "cat",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "bareeru <n>ndun</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bareeji <n>ɗin</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bare <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "dog",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "saabiwal <n>ngal</n>",
+                "kind": "word"
+              },
+              {
+                "text": "caabiije <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "saabi <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "key",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "kotiraawo <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "kotiraaɓe <n>ɓen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "koto <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "older brother",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "leemunneere <n>nden</n>",
+                "kind": "word"
+              },
+              {
+                "text": "leemunneeje <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "leemunne <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "orange",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "bireediwal <n>ngal</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bireediije <n>ɗen</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bireedi <n>on</n>",
+                "kind": "word"
+              },
+              {
+                "text": "bread",
+                "kind": "english"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Often the generic form is the most commonly heard, and the singular is only used to emphasize that a single item is being referred to."
+        },
+        {
+          "type": "p",
+          "text": "The generic always takes the <term>on</term> article (<term><n>leemune</n></term> <term>on</term>) regardless of the class of the singular (<term><n>leemuneere</n></term> <term>nden</term>)."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "nouns-an-overview-of-the-class-system",
+          "text": "Nouns: An overview of the class system"
+        },
+        {
+          "type": "p",
+          "text": "English has no noun class system. French has two classes: masculine and feminine. Every noun falls into one class or the other, and words that modify the noun must agree with its class: articles (<term>le</term> <term><n>livre,</n></term> <term>la</term> <term><n>table</n></term>), adjectives (<term><n>un</n></term> <term>bon</term> <term><n>livre</n></term><term>,</term> <term><n>une</n></term> <term>bonne</term> <term><n>table</n></term>), demonstratives (<term>ce</term> <term><n>livre,</n></term> <term>cette</term> <term><n>table</n></term>) and so on."
+        },
+        {
+          "type": "p",
+          "text": "Pular has 24 classes. This sounds scary, but it’s not really that complicated: as with French, with a little practice it’s easy to guess what class a noun belongs to. While some classes are associated with certain <i>meanings</i>, it’s often easier to learn noun classes by the <i>sound</i> of the words. Let’s look at some of the most important classes (an exhaustive summary is on page <page to=\"reference-tables/table-4-class-system-summary\"/>)."
+        },
+        {
+          "type": "vocab",
+          "title": "examples of nouns in other classes",
+          "rows": [
+            ["<n>saare</n> nden", "<b>the</b> town"],
+            ["<n>mboddi</n> ndin", "<b>the</b> snake"],
+            ["<n>bareeru</n> ndun", "<b>the</b> dog"],
+            ["<n>naange</n> ngen", "<b>the</b> sun"],
+            ["<n>fello</n> ngon", "<b>the</b> hill"],
+            ["<n>coggu</n> ngun", "<b>the</b> price"],
+            ["<n>gertogal</n> ngal", "<b>the</b> chicken"],
+            ["<n>sonsoliwii</n> ngii", "<b>the</b> mosquito"],
+            ["<n>laawol</n> ngol", "<b>the</b> road"],
+            ["<n>mbeewa</n> mban", "<b>the</b> goat"],
+            ["<n>haala</n> kan", "<b>the</b> language"],
+            ["<n>laɓi</n> kin", "<b>the</b> knife"],
+            ["<n>maaro</n> kon", "<b>the</b> rice"],
+            ["<n>ndiyan</n> ɗan", "<b>the</b> water"]
+          ],
+          "columns": ["pular", "english"]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "id": "on-ben",
+          "text": "on, ɓen"
+        },
+        {
+          "type": "p",
+          "text": "The <term>on</term> class is used for singular human nouns:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["gorko <b>on</b>", "<b>the</b> man"],
+            ["portojo <b>on</b>", "<b>the</b> white person"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most words borrowed from other languages also fall into this class."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Bik <b>on</b>", "<b>the</b> pen"],
+            ["maakiti <b>on</b>", "<b>the</b> market"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Generic terms (as opposed to plural or singular, see above) are also in this class."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["kaaba <b>on</b>", "<b>the</b> corn"]]
+        },
+        {
+          "type": "p",
+          "text": "The <term>ɓen</term> class is used for plural human nouns exclusively."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["worɓe <b>ɓen</b>", "<b>the</b> men"],
+            ["portooɓe <b>ɓen</b>", "<b>the</b> white people"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "id": "den-din",
+          "text": "ɗen, ɗin"
+        },
+        {
+          "type": "p",
+          "text": "Almost all other plurals fall into either the <term>ɗen</term> class or the <term>ɗin</term> class."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["defte <b>ɗen</b>", "<b>the</b> books"],
+            ["bareeji <b>ɗin</b>", "<b>the</b> dogs"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "All plurals ending in <term>e</term> take <term>ɗen</term>; all plurals ending in <term>i</term> take <term>ɗin</term>."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "id": "kun-koy",
+          "text": "kun, koy"
+        },
+        {
+          "type": "table",
+          "title": "All 24 class articles",
+          "rows": [
+            [
+              {
+                "text": "<b>on, ɓen</b>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "<b>ɗen, ɗin</b>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "nden, ndin, ndun",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ngen, ngon, ngun",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ngal, ngel, ngii, ngol",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "mban",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "kan, kin, kon",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "kal, kol",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "<b>kun, koy</b>",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "ɗan, ɗun",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "<i>(Please don’t bother memorizing this list.)</i>",
+                "kind": "text"
+              }
+            ]
+          ],
+          "beside": 4
+        },
+        {
+          "type": "p",
+          "text": "The <term>kun</term> class is used for diminutives."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["paykun <b>kun</b>", "<b>the</b> (small) child"],
+            ["pootihun <b>kun</b>", "<b>the</b> little jar"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The <term>koy</term> class is used for the plurals of nouns in the <term>kun</term> class."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["paykoy <b>koy</b>", "<b>the</b> small children"],
+            ["pootihoy <b>koy</b>", "<b>the</b> small jars"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "id": "other-classes",
+          "text": "Other classes"
+        },
+        {
+          "type": "p",
+          "text": "The remaining classes aren’t as easy to categorize semantically or grammatically, so you’ll just have to learn what words go in which class, and train your ear as you go along. The above table gives an example for each of the remaining classes."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "articles",
+          "text": "Articles"
+        },
+        {
+          "type": "p",
+          "text": "In all of the above examples we have given the word with its <i>definite article</i> (equivalent to <term>the</term> in English or <term>le/la</term> in French). There is no <i>indefinite article</i> in Pular (equivalent to <term>a</term> in English or <term>un/une</term> in French)."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["gorko", "<b>a</b> man"],
+            ["gorko <b>on</b>", "<b>the</b> man"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The article can be used in addition to the possessive pronoun."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["<b>Deftere makko</b> no ka suudu.", "<b>A book of his</b> is in the house."],
+            ["<b>Deftere makko nden</b> no ka suudu.", "<b>His book</b> is in the house."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "verbs-an-overview",
+          "text": "Verbs: An overview"
+        },
+        {
+          "type": "table",
+          "title": "Three types of verbs",
+          "rows": [
+            [
+              {
+                "text": "Infinitive",
+                "kind": "head"
+              },
+              {
+                "text": "Example",
+                "kind": "head"
+              },
+              {
+                "text": "Meaning",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "-ugol",
+                "kind": "word"
+              },
+              {
+                "text": "yahugol",
+                "kind": "word"
+              },
+              {
+                "text": "to go",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "-agol",
+                "kind": "word"
+              },
+              {
+                "text": "jooɗagol",
+                "kind": "word"
+              },
+              {
+                "text": "to sit",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "-egol",
+                "kind": "word"
+              },
+              {
+                "text": "faalegol",
+                "kind": "word"
+              },
+              {
+                "text": "to want",
+                "kind": "english"
+              }
+            ]
+          ],
+          "beside": 2
+        },
+        {
+          "type": "p",
+          "text": "To make up for its complex noun system, Pular has a very straightforward, 99% predictable verb system."
+        },
+        {
+          "type": "p",
+          "text": "There are three infinitive endings: -<term>ugol</term>, -<term>agol</term>, and -<term>egol</term>. A verb can have three different forms: one in which the action is performed <i>on something/someone else by the subject</i> (<term>-ugol</term>, transitive), one in which it is performed <i>on the subject by the subject</i> (-<term>agol</term>, reflexive), one in which it is performed <i>on the subject by someone/something else</i> (-<term>egol</term>, passive)."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              {
+                "text": "<n>Transitive</n>",
+                "kind": "head"
+              },
+              {
+                "text": "loot<b>ugol</b>",
+                "kind": "pular"
+              },
+              {
+                "text": "to wash (something or someone)",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "<n>Reflexive</n>",
+                "kind": "head"
+              },
+              {
+                "text": "loot<b>agol</b>",
+                "kind": "pular"
+              },
+              {
+                "text": "to wash oneself",
+                "kind": "english"
+              }
+            ],
+            [
+              {
+                "text": "<n>Passive</n>",
+                "kind": "head"
+              },
+              {
+                "text": "loot<b>egol</b>",
+                "kind": "pular"
+              },
+              {
+                "text": "to be washed (by someone else)",
+                "kind": "english"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Each type of verb has its own set of endings. A complete table is on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>. There are no irregular verbs, and verbs are not conjugated."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "the-imperative",
+          "text": "The imperative"
+        },
+        {
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Leggal, ko waalii ka ndiyan woo, wontataa noora.",
+              "english": "No mater how long it sits in the water, a log doesn’t turn into a crocodile."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The verb endings for the imperative are given below."
+        },
+        {
+          "type": "table",
+          "title": "Imperative verb endings",
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "head",
+                "rowspan": 2
+              },
+              {
+                "text": "2<sup>nd</sup> person<br/>singular",
+                "kind": "head"
+              },
+              {
+                "text": "2<sup>nd</sup> person<br/>plural",
+                "kind": "head"
+              },
+              {
+                "text": "1<sup>st</sup> person<br/>plural (inclusive)",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "you <n>(an)</n>",
+                "kind": "form"
+              },
+              {
+                "text": "you all <n>(onon)</n>",
+                "kind": "form"
+              },
+              {
+                "text": "we <n>(enen)</n>",
+                "kind": "form"
+              }
+            ],
+            [
+              {
+                "text": "-ugol",
+                "kind": "form"
+              },
+              {
+                "text": "-u",
+                "kind": "text"
+              },
+              {
+                "text": "-ee",
+                "kind": "text"
+              },
+              {
+                "text": "-en",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-agol",
+                "kind": "form"
+              },
+              {
+                "text": "-o",
+                "kind": "text"
+              },
+              {
+                "text": "-ee",
+                "kind": "text"
+              },
+              {
+                "text": "-oɗen",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-egol",
+                "kind": "form"
+              },
+              {
+                "text": "<en>Passive verbs have no imperative form.</en>",
+                "kind": "example",
+                "colspan": 3
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here are some examples:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "pular", "english"],
+          "rows": [
+            ["arugol", "Ar<b>u</b>!", "Come! (said to one person)"],
+            [
+              "naatugol",
+              "Naat<b>ee</b> ka suudu.",
+              "Come into the house.<br/>(to several people or to a person of status)"
+            ],
+            ["yahugol", "Yah<b>en</b>!", "Let’s go!"],
+            ["jooɗagol", "Jooɗ<b>o</b>!", "Sit!"],
+            ["cippagol", "Cipp<b>oɗen</b> ka oto.", "Let’s get down from the car."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "prolocatives",
+          "text": "Prolocatives"
+        },
+        {
+          "type": "p",
+          "text": "In English, we use two prolocatives: <term>here</term> and <term>there</term>. In Pular there are quite a few; we’ll look at the basic ones here."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["<b>gaa</b>", "here (used for a place where one lives or works)"],
+            ["<b>ɗoo</b>", "here (used in a more general sense)"],
+            ["<b>too</b>", "over yonder"],
+            ["<b>ton</b>", "there"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "exercises",
+      "blocks": [
+        {
+          "type": "exercise",
+          "id": "where-the-heck",
+          "title": "Where the heck…",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ko honto neene maa woni?",
+                  "answers": ["Neene an no Konakiri."]
+                },
+                {
+                  "prompt": "Ko honto deftere nden woni?",
+                  "answers": ["Deftere nden no ka nder saku an."]
+                },
+                {
+                  "prompt": "Ko honto baaba men woni?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto deftere maa woni?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto suudu mo’on woni?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto moodi an woni?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto fayɓe makko woni?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Give reasonable answers to the following questions. Change the pronouns as appropriate."
+        },
+        {
+          "type": "exercise",
+          "id": "where-the-heck-part-two",
+          "title": "Where the heck… (part two)",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Oto amen no ka garaasi.",
+                  "answers": ["Ko honto oto mo’on woni?"]
+                },
+                {
+                  "prompt": "Goreejo an no ka lekkol.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Karambol maa no ka nder jifa an.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "heyngu maa no ka saare.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Lakre on no ka ley taabal ngal.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Bareeru mo’on no ka buruure.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Give a reasonable question for each of the following answers."
+        },
+        {
+          "type": "exercise",
+          "id": "fun-with-nouns",
+          "title": "Fun with nouns",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "caabije  <blank w=\"13\"><caps>keys</caps></blank>",
+                  "answers": ["Caabiije ɗen no ka nder jiifa an."]
+                },
+                {
+                  "prompt": "hoɗo  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "danki  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "buruure  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "hurgo  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "linetiiji  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "caangol  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "keliraawo  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "nges  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "maakiti  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "coonci  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "kulloy  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "dowɗi  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "juulirde  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "mafe  <blank w=\"26\"/>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "naange  <blank w=\"26\"/>",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Find out the meaning and class of each of the following words, then write a simple sentence with each one."
+        },
+        {
+          "type": "exercise",
+          "id": "one-goat-many-goats",
+          "title": "One goat, many goats",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Karambol ngol no ka taabal.",
+                  "answers": [
+                    "Karamɓe ɗen no ka taabal.",
+                    "<caps>The pens are on the table.</caps>"
+                  ]
+                },
+                {
+                  "prompt": "Mbeeawa mban no ka ngesa",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Lekkoljo on no ka nder suudu.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Miñirawo an no Konakiri.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Ñariiru ndun no ka ɗow maaɗi.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Laɓi kin no ka hoore taabal.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Koɗo an ko Faranseejo.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Siyo on no ka yaasi.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Paykun kun no ka hoore leggal.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Danki kin no ka takko maadi ndin.",
+                  "answers": ["", ""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Change the noun in the subject of each of the following sentences to plural (be sure to change the article to plural as well), then translate the sentence."
+        },
+        {
+          "type": "exercise",
+          "id": "hes-not-here",
+          "title": "He’s not here",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Moodi an no ka suudu.",
+                  "answers": ["Moodi an alaa ka suudu.", "<caps>My husband is not at home.</caps>"]
+                },
+                {
+                  "prompt": "Ɓeyngu maa no ka an.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Bareeru ndun alaa ka ley taabal.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Himo ka makko.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Na’i maa ɗin alaa ka buruure.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Hiɓe Pita.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Paykoy koy alaa ka an.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Ɓe alaa ka suudu.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Cerno no Maamu.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Fatumata alaa Labe.",
+                  "answers": ["", ""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Contradict the following statements, then translate."
+        },
+        {
+          "type": "exercise",
+          "id": "give-me-a-break",
+          "title": "Give me a break",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "I don’t speak much Pular.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Slow down.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I don’t understand.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "What is this called in Pular?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "What does “silɓaɗere” mean?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Repeat, please.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "‘How do you say “go away” in Pular?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "That’s all the Pular I know.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I’m learning.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I speak only a little Pular.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Give the closest Pular equivalent to the following expressions:"
+        },
+        {
+          "type": "exercise",
+          "id": "fun-with-prepositions",
+          "title": "Fun with prepositions",
+          "blocks": [
+            {
+              "type": "art-lines",
+              "art": "position-under",
+              "lines": 3
+            },
+            {
+              "type": "art-lines",
+              "art": "position-beside",
+              "lines": 3
+            },
+            {
+              "type": "art-lines",
+              "art": "position-behind",
+              "lines": 3
+            },
+            {
+              "type": "art-lines",
+              "art": "position-on-top",
+              "lines": 3
+            }
+          ],
+          "instructions": "Write a sentence or two for each of the following pictures, describing the relative positions of the orange, the book, and the keys."
+        },
+        {
+          "type": "exercise",
+          "id": "youre-the-patron",
+          "title": "You’re the “patron”",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Sending kids on errands",
+                  "id": "sending-kids-on-errands"
+                },
+                {
+                  "type": "p",
+                  "text": "In most African cultures, an adult can ask any child to run an errand for them, regardless of whether or not the child is related to them, or whether they know the child at all. “Child” in this context means “petit”—anyone younger and/or clearly lower in status than oneself."
+                },
+                {
+                  "type": "p",
+                  "text": "In the absence of telephones, vehicles, etc. this is often the most effective way to send a message, obtain candles or sugar at the last minute, transport heavy objects, etc. A reward of some sort (100F, a piece of candy, a page from <i>Newsweek</i>) may be appropriate but is not obligatory."
+                }
+              ]
+            },
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Close the door.",
+                  "answers": ["Ombu baafal ngal.", "Ombee baafal ngal."]
+                },
+                {
+                  "prompt": "Bring the knife.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Open the book.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Sit on the table.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Look at the board.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Climb on top of the table.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Leave the room.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Write on the blackboard.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Get down from the wall.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Wait.",
+                  "answers": ["", ""]
+                },
+                {
+                  "prompt": "Come in.",
+                  "answers": ["", ""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Write the following orders in Pular, first in the familiar, then with respect."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "kind": "vocabulary",
-   "blocks": [
+  ],
+  "title": "Ko honɗun nii?",
+  "english": "What’s this?",
+  "contents": [
     {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Laɓi lesataa falawal mun.",
-       "english": "A knife can’t carve<br/>its own handle."
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "nouns-a-starter-kit",
-     "text": "Nouns: A starter kit"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "singular",
-      "plural",
-      ""
-     ],
-     "rows": [
-      [
-       "saaku <n>on</n>",
-       "saakuuji <n>ɗin</n>",
-       "bag"
-      ],
-      [
-       "danki <n>kin</n>",
-       "danɗe <n>ɗen</n>",
-       "bed"
-      ],
-      [
-       "tablo <n>on</n>",
-       "tablooji <n>ɗin</n>",
-       "blackboard"
-      ],
-      [
-       "deftere <n>nden</n>",
-       "defte <n>ɗen</n>",
-       "book"
-      ],
-      [
-       "siyon <n>on</n>",
-       "siyonje <n>ɗen</n>",
-       "bucket"
-      ],
-      [
-       "jullere <n>nden</n>",
-       "julle <n>ɗen</n>",
-       "chair"
-      ],
-      [
-       "lakre <n>on</n>",
-       "lakreeje <n>ɗen</n>",
-       "chalk"
-      ],
-      [
-       "nagge <n>ngen</n>",
-       "na’i <n>ɗin</n>",
-       "cow"
-      ],
-      [
-       "baafal <n>ngal</n>",
-       "baafe <n>ɗen</n>",
-       "door"
-      ],
-      [
-       "mbeewa <n>mban</n>",
-       "be’i <n>ɗin</n>",
-       "goat"
-      ],
-      [
-       "laɓi <n>kin</n>",
-       "laɗɗe <n>ɗen</n>",
-       "knife"
-      ],
-      [
-       "kayee <n>on</n>",
-       "kayeeji <n>ɗin</n>",
-       "notebook"
-      ],
-      [
-       "karambol <n>ngol</n>",
-       "karambi <n>ɗin</n>",
-       "pen"
-      ],
-      [
-       "jiifa <n>on</n>",
-       "jiifaaji <n>ɗin</n>",
-       "pocket"
-      ],
-      [
-       "gatal <n>ngal</n>",
-       "gate <n>ɗen</n>",
-       "prayer mat"
-      ],
-      [
-       "suudu <n>ndun</n>",
-       "cuudi <n>ɗin</n>",
-       "room, house"
-      ],
-      [
-       "lekkol <n>ngol</n>",
-       "lekkolji <n>ɗin</n>",
-       "school"
-      ],
-      [
-       "baalii <n>ngii</n>",
-       "baali <n>ɗin</n>",
-       "sheep"
-      ],
-      [
-       "wudere <n>nden</n>",
-       "gude <n>ɗen</n>",
-       "sheet"
-      ],
-      [
-       "dolokke <n>on</n>",
-       "dolokkaaji <n>ɗin</n>",
-       "shirt"
-      ],
-      [
-       "paɗal <n>ngal</n>",
-       "paɗe <n>ɗen</n>",
-       "shoe"
-      ],
-      [
-       "mboddi <n>ndin</n>",
-       "bolle <n>ɗen</n>",
-       "snake"
-      ],
-      [
-       "saabunde <n>nden</n>",
-       "caabune <n>ɗen</n>",
-       "soap"
-      ],
-      [
-       "saare <n>nden</n>",
-       "ca’e <n>ɗen</n>",
-       "town"
-      ],
-      [
-       "leggal <n>ngal</n>",
-       "leɗɗe <n>ɗen</n>",
-       "tree"
-      ],
-      [
-       "maadi <n>ndin</n>",
-       "maadiiji <n>ɗin</n>",
-       "wall"
+      "head": "Vocabulary",
+      "items": [
+        {
+          "text": "Some good interjections to know",
+          "to": "some-good-interjections-to-know"
+        },
+        {
+          "text": "Nouns: A starter kit",
+          "to": "nouns-a-starter-kit"
+        },
+        {
+          "text": "Verbs: A starter kit",
+          "to": "verbs-a-starter-kit"
+        },
+        {
+          "text": "Prepositions",
+          "to": "prepositions"
+        },
+        {
+          "text": "Phrasebook: Places &amp; Things",
+          "to": "phrasebook-places-things"
+        },
+        {
+          "text": "More useful lines for the beginner",
+          "to": "more-useful-lines-for-the-beginner"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "some-good-interjections-to-know",
-     "text": "Some good interjections to know"
-    },
-    {
-     "type": "p",
-     "text": "Most of these need to be heard to be used correctly."
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "kaa?",
-       "Isn’t that so? Ou bien?"
-      ],
-      [
-       "nee?",
-       "Right?"
-      ],
-      [
-       "nee!",
-       "Is that a fact!"
-      ],
-      [
-       "jaka!",
-       "Well I declare!"
-      ],
-      [
-       "naamu?",
-       "Yes? (answer when one’s name is called)"
-      ],
-      [
-       "naamu.",
-       "(fills in the pauses in someone else’s speech)"
-      ],
-      [
-       "Ee, allah.",
-       "(mild oath; literally, “Oh, god.”)"
-      ],
-      [
-       "Laa illaaha illallahu.",
-       "(stronger oath; literally, “There is no god but Allah.”)"
-      ],
-      [
-       "pellet.",
-       "truly."
+      "head": "Grammar",
+      "items": [
+        {
+          "text": "Plurals",
+          "to": "plurals"
+        },
+        {
+          "text": "Generic noun forms",
+          "to": "generic-noun-forms"
+        },
+        {
+          "text": "Nouns: An overview of the class system",
+          "to": "nouns-an-overview-of-the-class-system"
+        },
+        {
+          "text": "Articles",
+          "to": "articles"
+        },
+        {
+          "text": "Verbs: An overview",
+          "to": "verbs-an-overview"
+        },
+        {
+          "text": "The imperative",
+          "to": "the-imperative"
+        },
+        {
+          "text": "Prolocatives",
+          "to": "prolocatives"
+        }
       ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "verbs-a-starter-kit",
-     "text": "Verbs: A starter kit"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "yahugol",
-       "go",
-       "ndaarugol",
-       "look"
-      ],
-      [
-       "arugol",
-       "come",
-       "addugol",
-       "bring"
-      ],
-      [
-       "jonnugol",
-       "give",
-       "naɓugol",
-       "take, send"
-      ],
-      [
-       "ƴettugol",
-       "take",
-       "habbagol",
-       "wait"
-      ],
-      [
-       "wattugol",
-       "put",
-       "fittugol",
-       "sweep, wipe clean"
-      ],
-      [
-       "daragol",
-       "stand",
-       "fijugol",
-       "play"
-      ],
-      [
-       "jooɗagol",
-       "sit",
-       "amugol",
-       "dance"
-      ],
-      [
-       "ƴawugol",
-       "climb",
-       "yimugol",
-       "sing"
-      ],
-      [
-       "cippagol",
-       "get down",
-       "gollugol",
-       "work"
-      ],
-      [
-       "ombugol",
-       "close",
-       "windugol",
-       "write"
-      ],
-      [
-       "udditugol",
-       "open",
-       "jangugol",
-       "study"
-      ],
-      [
-       "yaltugol",
-       "leave",
-       "jannugol",
-       "teach"
-      ],
-      [
-       "naatugol",
-       "enter",
-       "",
-       ""
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "prepositions",
-     "text": "Prepositions"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "ley",
-       "below, under",
-       "baawo",
-       "behind"
-      ],
-      [
-       "dow",
-       "above, over",
-       "nder",
-       "inside"
-      ],
-      [
-       "hoore",
-       "on top of",
-       "hakkunde",
-       "between"
-      ],
-      [
-       "takko",
-       "beside, next to",
-       "yaasi",
-       "outside"
-      ],
-      [
-       "yeeso",
-       "in front of",
-       "",
-       ""
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-places-things",
-     "text": "Phrasebook: Places &amp; Things"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko honɗun nii?",
-       "What is this?"
-      ],
-      [
-       "Ko karambol nii.",
-       "This is a pen."
-      ],
-      [
-       "Ko honto Saajo woni?",
-       "Where is Saajo?"
-      ],
-      [
-       "Saajo no Maamun.",
-       "Saajo is in Mamou."
-      ],
-      [
-       "Saajo no ka maakiti.",
-       "Saajo is at the market."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "more-useful-lines-for-the-beginner",
-     "text": "More useful lines for the beginner"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko honno ɗun innete e Pular?",
-       "What’s this called in Pular?"
-      ],
-      [
-       "Ko honno “livre” innete e Pular?",
-       "How do you say “book” in Pular?"
-      ],
-      [
-       "Ko honɗun woni “fijugol”?",
-       "What does “fijugol” mean?"
-      ],
-      [
-       "Haliree ɗoy.",
-       "Speak slowly."
-      ],
-      [
-       "Fillitee.",
-       "Please repeat."
-      ]
-     ]
     }
-   ]
-  },
-  {
-   "kind": "grammar",
-   "blocks": [
-    {
-     "type": "table",
-     "title": "Some sample plurals",
-     "rows": [
-      [
-       {
-        "text": "singular",
-        "kind": "head"
-       },
-       {
-        "text": "plural",
-        "kind": "head"
-       },
-       {
-        "text": "meaning",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "pullo <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "fulɓe <n>ɓen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "Pullo",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "fello <n>ngon</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "pelle <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "hill",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "koɗo <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "hoɓɓe <n>ɓen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "guest",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "mboddi <n>ndin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bolle <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "snake",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "lewru <n>ndun</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "lebbi <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "month",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "finkaari <n>ndin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "pinkaaje <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "rifle",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "otowal <n>ngal</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "otooje <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "car",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "dolokke <n>nden</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "dolokaaji <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "shirt",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "karambol <n>ngol</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "karambi <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "pen",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "ngesa <n>mban</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "gese <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "field",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "paykun <n>kun</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "paykoy <n>koy</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "child",
-        "kind": "english"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "plurals",
-     "text": "Plurals"
-    },
-    {
-     "type": "p",
-     "text": "In English, most plurals are formed by adding an <term>s</term> to the end of the word (one cat, two cat<term>s</term>). There are a few rules beyond that (one penn<b>y</b>, two penn<b>ies</b>) and a handful of irregularities (one <term>mouse</term>, two <term>mice</term>)."
-    },
-    {
-     "type": "p",
-     "text": "In Pular, plurals are very irregular; the whole word changes, and there are no easy rules—although there are patterns that will soon become apparent. Our advice is just to memorize the plural form of each noun along with the singular, and eventually you’ll get the hang of it."
-    },
-    {
-     "type": "p",
-     "text": "The table to the right gives a sampler of plural forms."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "generic-noun-forms",
-     "text": "Generic noun forms"
-    },
-    {
-     "type": "p",
-     "text": "Here’s another twist: In addition to the singular and plural noun forms, there is often a <i>generic</i> noun form that is neither singular nor plural."
-    },
-    {
-     "type": "p",
-     "text": "Some English nouns are essentially generic: “corn,” as in “corn is good for you,” refers to the grain in a general sense. You don’t say “one corn” or “two corns”; to discuss individual items, in this case, you say “one <i>ear of</i> corn.”"
-    },
-    {
-     "type": "p",
-     "text": "In Pular, you would say <term>kaaba</term> (corn), <term>kaabawal</term> (ear of corn), or <term>kaabaaje</term> (ears of corn). The following table gives some examples of nouns with generic, singular, and plural forms."
-    },
-    {
-     "type": "table",
-     "title": "some generic nouns",
-     "rows": [
-      [
-       {
-        "text": "singular",
-        "kind": "head"
-       },
-       {
-        "text": "plural",
-        "kind": "head"
-       },
-       {
-        "text": "generic",
-        "kind": "head"
-       },
-       {
-        "text": "meaning",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "bareeru <n>ndun</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bareeji <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bare <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "dog",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "biiniiri <n>ndin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "biniije <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "biini <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bottle",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "otowal <n>ngal</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "otooje <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "oto <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "car",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "ñariiru <n>ndun</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "ñariiji <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "ñaari <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "cat",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "bareeru <n>ndun</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bareeji <n>ɗin</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bare <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "dog",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "saabiwal <n>ngal</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "caabiije <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "saabi <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "key",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "kotiraawo <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "kotiraaɓe <n>ɓen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "koto <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "older brother",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "leemunneere <n>nden</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "leemunneeje <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "leemunne <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "orange",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "bireediwal <n>ngal</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bireediije <n>ɗen</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bireedi <n>on</n>",
-        "kind": "pular"
-       },
-       {
-        "text": "bread",
-        "kind": "english"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Often the generic form is the most commonly heard, and the singular is only used to emphasize that a single item is being referred to."
-    },
-    {
-     "type": "p",
-     "text": "The generic always takes the <term>on</term> article (<term><n>leemune</n></term> <term>on</term>) regardless of the class of the singular (<term><n>leemuneere</n></term> <term>nden</term>)."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "nouns-an-overview-of-the-class-system",
-     "text": "Nouns: An overview of the class system"
-    },
-    {
-     "type": "p",
-     "text": "English has no noun class system. French has two classes: masculine and feminine. Every noun falls into one class or the other, and words that modify the noun must agree with its class: articles (<term>le</term> <term><n>livre,</n></term> <term>la</term> <term><n>table</n></term>), adjectives (<term><n>un</n></term> <term>bon</term> <term><n>livre</n></term><term>,</term> <term><n>une</n></term> <term>bonne</term> <term><n>table</n></term>), demonstratives (<term>ce</term> <term><n>livre,</n></term> <term>cette</term> <term><n>table</n></term>) and so on."
-    },
-    {
-     "type": "p",
-     "text": "Pular has 24 classes. This sounds scary, but it’s not really that complicated: as with French, with a little practice it’s easy to guess what class a noun belongs to. While some classes are associated with certain <i>meanings</i>, it’s often easier to learn noun classes by the <i>sound</i> of the words. Let’s look at some of the most important classes (an exhaustive summary is on page <page to=\"reference-tables/table-4-class-system-summary\"/>)."
-    },
-    {
-     "type": "table",
-     "title": "examples of nouns in other classes",
-     "rows": [
-      [
-       {
-        "text": "<n>saare</n> nden",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> town",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>mboddi</n> ndin",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> snake",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>bareeru</n> ndun",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> dog",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>naange</n> ngen",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> sun",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>fello</n> ngon",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> hill",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>coggu</n> ngun",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> price",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>gertogal</n> ngal",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> chicken",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>sonsoliwii</n> ngii",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> mosquito",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>laawol</n> ngol",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> road",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>mbeewa</n> mban",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> goat",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>haala</n> kan",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> language",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>laɓi</n> kin",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> knife",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>maaro</n> kon",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> rice",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>ndiyan</n> ɗan",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>the</b> water",
-        "kind": "english"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 4,
-     "id": "on-ben",
-     "text": "on, ɓen"
-    },
-    {
-     "type": "p",
-     "text": "The <term>on</term> class is used for singular human nouns:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "gorko <b>on</b>",
-       "<b>the</b> man"
-      ],
-      [
-       "portojo <b>on</b>",
-       "<b>the</b> white person"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Most words borrowed from other languages also fall into this class."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Bik <b>on</b>",
-       "<b>the</b> pen"
-      ],
-      [
-       "maakiti <b>on</b>",
-       "<b>the</b> market"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Generic terms (as opposed to plural or singular, see above) are also in this class."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "kaaba <b>on</b>",
-       "<b>the</b> corn"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The <term>ɓen</term> class is used for plural human nouns exclusively."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "worɓe <b>ɓen</b>",
-       "<b>the</b> men"
-      ],
-      [
-       "portooɓe <b>ɓen</b>",
-       "<b>the</b> white people"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 4,
-     "id": "den-din",
-     "text": "ɗen, ɗin"
-    },
-    {
-     "type": "p",
-     "text": "Almost all other plurals fall into either the <term>ɗen</term> class or the <term>ɗin</term> class."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "defte <b>ɗen</b>",
-       "<b>the</b> books"
-      ],
-      [
-       "bareeji <b>ɗin</b>",
-       "<b>the</b> dogs"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "All plurals ending in <term>e</term> take <term>ɗen</term>; all plurals ending in <term>i</term> take <term>ɗin</term>."
-    },
-    {
-     "type": "heading",
-     "level": 4,
-     "id": "kun-koy",
-     "text": "kun, koy"
-    },
-    {
-     "type": "table",
-     "title": "all 24 class articles",
-     "rows": [
-      [
-       {
-        "text": "<b>on, ɓen</b>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "<b>ɗen, ɗin</b>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "nden, ndin, ndun",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ngen, ngon, ngun",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ngal, ngel, ngii, ngol",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "mban",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "kan, kin, kon",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "kal, kol",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "<b>kun, koy</b>",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "ɗan, ɗun",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "<i>(Please don’t bother memorizing this list.)</i>",
-        "kind": "text"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The <term>kun</term> class is used for diminutives."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "paykun <b>kun</b>",
-       "<b>the</b> (small) child"
-      ],
-      [
-       "pootihun <b>kun</b>",
-       "<b>the</b> little jar"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The <term>koy</term> class is used for the plurals of nouns in the <term>kun</term> class."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "paykoy <b>koy</b>",
-       "<b>the</b> small children"
-      ],
-      [
-       "pootihoy <b>koy</b>",
-       "<b>the</b> small jars"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 4,
-     "id": "other-classes",
-     "text": "Other classes"
-    },
-    {
-     "type": "p",
-     "text": "The remaining classes aren’t as easy to categorize semantically or grammatically, so you’ll just have to learn what words go in which class, and train your ear as you go along. The above table gives an example for each of the remaining classes."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "articles",
-     "text": "Articles"
-    },
-    {
-     "type": "p",
-     "text": "In all of the above examples we have given the word with its <i>definite article</i> (equivalent to <term>the</term> in English or <term>le/la</term> in French). There is no <i>indefinite article</i> in Pular (equivalent to <term>a</term> in English or <term>un/une</term> in French)."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "gorko",
-       "<b>a</b> man"
-      ],
-      [
-       "gorko <b>on</b>",
-       "<b>the</b> man"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The article can be used in addition to the possessive pronoun."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>Deftere makko</b> no ka suudu.",
-       "<b>A book of his</b> is in the house."
-      ],
-      [
-       "<b>Deftere makko nden</b> no ka suudu.",
-       "<b>His book</b> is in the house."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "verbs-an-overview",
-     "text": "Verbs: An overview"
-    },
-    {
-     "type": "table",
-     "title": "three types of verbs",
-     "rows": [
-      [
-       {
-        "text": "infinitive",
-        "kind": "head"
-       },
-       {
-        "text": "example",
-        "kind": "head"
-       },
-       {
-        "text": "meaning",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "-ugol",
-        "kind": "pular"
-       },
-       {
-        "text": "yahugol",
-        "kind": "pular"
-       },
-       {
-        "text": "to go",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "-agol",
-        "kind": "pular"
-       },
-       {
-        "text": "jooɗagol",
-        "kind": "pular"
-       },
-       {
-        "text": "to sit",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "-egol",
-        "kind": "pular"
-       },
-       {
-        "text": "faalegol",
-        "kind": "pular"
-       },
-       {
-        "text": "to want",
-        "kind": "english"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "To make up for its complex noun system, Pular has a very straightforward, 99% predictable verb system."
-    },
-    {
-     "type": "p",
-     "text": "There are three infinitive endings: -<term>ugol</term>, -<term>agol</term>, and -<term>egol</term>. A verb can have three different forms: one in which the action is performed <i>on something/someone else by the subject</i> (<term>-ugol</term>, transitive), one in which it is performed <i>on the subject by the subject</i> (-<term>agol</term>, reflexive), one in which it is performed <i>on the subject by someone/something else</i> (-<term>egol</term>, passive)."
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       {
-        "text": "<n>transitive</n>",
-        "kind": "head"
-       },
-       {
-        "text": "loot<b>ugol</b>",
-        "kind": "pular"
-       },
-       {
-        "text": "to wash (something or someone)",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>reflexive</n>",
-        "kind": "head"
-       },
-       {
-        "text": "loot<b>agol</b>",
-        "kind": "pular"
-       },
-       {
-        "text": "to wash oneself",
-        "kind": "english"
-       }
-      ],
-      [
-       {
-        "text": "<n>passive</n>",
-        "kind": "head"
-       },
-       {
-        "text": "loot<b>egol</b>",
-        "kind": "pular"
-       },
-       {
-        "text": "to be washed (by someone else)",
-        "kind": "english"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Each type of verb has its own set of endings. A complete table is on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>. There are no irregular verbs, and verbs are not conjugated."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "the-imperative",
-     "text": "The imperative"
-    },
-    {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Leggal, ko waalii ka ndiyan woo, wontataa noora.",
-       "english": "No mater how long it sits in the water, a log doesn’t turn into a crocodile."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The verb endings for the imperative are given below."
-    },
-    {
-     "type": "table",
-     "title": "imperative verb endings",
-     "rows": [
-      [
-       {
-        "text": "",
-        "kind": "head",
-        "rowspan": 2
-       },
-       {
-        "text": "2<sup>nd</sup> Person<br/>singular",
-        "kind": "head"
-       },
-       {
-        "text": "2<sup>nd</sup> Person<br/>plural",
-        "kind": "head"
-       },
-       {
-        "text": "1<sup>st</sup> Person<br/>plural (inclusive)",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "you <n>(an)</n>",
-        "kind": "form"
-       },
-       {
-        "text": "you all <n>(onon)</n>",
-        "kind": "form"
-       },
-       {
-        "text": "we <n>(enen)</n>",
-        "kind": "form"
-       }
-      ],
-      [
-       {
-        "text": "-ugol",
-        "kind": "form"
-       },
-       {
-        "text": "-u",
-        "kind": "text"
-       },
-       {
-        "text": "-ee",
-        "kind": "text"
-       },
-       {
-        "text": "-en",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "-agol",
-        "kind": "form"
-       },
-       {
-        "text": "-o",
-        "kind": "text"
-       },
-       {
-        "text": "-ee",
-        "kind": "text"
-       },
-       {
-        "text": "-oɗen",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "-egol",
-        "kind": "form"
-       },
-       {
-        "text": "<en>Passive verbs have no imperative form.</en>",
-        "kind": "example",
-        "colspan": 3
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Here are some examples:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "arugol",
-       "Ar<b>u</b>!",
-       "Come! (said to one person)"
-      ],
-      [
-       "naatugol",
-       "Naat<b>ee</b> ka suudu.",
-       "Come into the house.<br/>(to several people or to a person of status)"
-      ],
-      [
-       "yahugol",
-       "Yah<b>en</b>!",
-       "Let’s go!"
-      ],
-      [
-       "jooɗagol",
-       "Jooɗ<b>o</b>!",
-       "Sit!"
-      ],
-      [
-       "cippagol",
-       "Cipp<b>oɗen</b> ka oto.",
-       "Let’s get down from the car."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "prolocatives",
-     "text": "Prolocatives"
-    },
-    {
-     "type": "p",
-     "text": "In English, we use two prolocatives: <term>here</term> and <term>there</term>. In Pular there are quite a few; we’ll look at the basic ones here."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>gaa</b>",
-       "here (used for a place where one lives or works)"
-      ],
-      [
-       "<b>ɗoo</b>",
-       "here (used in a more general sense)"
-      ],
-      [
-       "<b>too</b>",
-       "over yonder"
-      ],
-      [
-       "<b>ton</b>",
-       "there"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "kind": "exercises",
-   "blocks": [
-    {
-     "type": "exercise",
-     "id": "where-the-heck",
-     "title": "Where the heck…",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ko honto neene maa woni?",
-         "answers": [
-          "Neene an no Konakiri."
-         ]
-        },
-        {
-         "prompt": "Ko honto deftere nden woni?",
-         "answers": [
-          "Deftere nden no ka nder saku an."
-         ]
-        },
-        {
-         "prompt": "Ko honto baaba men woni?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto deftere maa woni?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto suudu mo’on woni?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto moodi an woni?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto fayɓe makko woni?",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Give reasonable answers to the following questions. Change the pronouns as appropriate."
-    },
-    {
-     "type": "exercise",
-     "id": "where-the-heck-part-two",
-     "title": "Where the heck… (part two)",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Oto amen no ka garaasi.",
-         "answers": [
-          "Ko honto oto mo’on woni?"
-         ]
-        },
-        {
-         "prompt": "Goreejo an no ka lekkol.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Karambol maa no ka nder jifa an.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "heyngu maa no ka saare.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Lakre on no ka ley taabal ngal.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Bareeru mo’on no ka buruure.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Give a reasonable question for each of the following answers."
-    },
-    {
-     "type": "exercise",
-     "id": "fun-with-nouns",
-     "title": "Fun with nouns",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "caabije  <blank w=\"13\">KEYS</blank>",
-         "answers": [
-          "Caabiije ɗen no ka nder jiifa an."
-         ]
-        },
-        {
-         "prompt": "hoɗo  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "danki  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "buruure  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "hurgo  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "linetiiji  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "caangol  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "keliraawo  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "nges  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "maakiti  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "coonci  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "kulloy  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "dowɗi  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "juulirde  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "mafe  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "naange  <blank w=\"26\"/>",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Find out the meaning and class of each of the following words, then write a simple sentence with each one."
-    },
-    {
-     "type": "exercise",
-     "id": "one-goat-many-goats",
-     "title": "One goat, many goats",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Karambol ngol no ka taabal.",
-         "answers": [
-          "Karamɓe ɗen no ka taabal.",
-          "THE PENS ARE ON THE TABLE."
-         ]
-        },
-        {
-         "prompt": "Mbeeawa mban no ka ngesa",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Lekkoljo on no ka nder suudu.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Miñirawo an no Konakiri.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Ñariiru ndun no ka ɗow maaɗi.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Laɓi kin no ka hoore taabal.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Koɗo an ko Faranseejo.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Siyo on no ka yaasi.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Paykun kun no ka hoore leggal.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Danki kin no ka takko maadi ndin.",
-         "answers": [
-          "",
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Change the noun in the subject of each of the following sentences to plural (be sure to change the article to plural as well), then translate the sentence."
-    },
-    {
-     "type": "exercise",
-     "id": "hes-not-here",
-     "title": "He’s not here",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Moodi an no ka suudu.",
-         "answers": [
-          "Moodi an alaa ka suudu.",
-          "<caps>My husband is not at home.</caps>"
-         ]
-        },
-        {
-         "prompt": "Ɓeyngu maa no ka an.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Bareeru ndun alaa ka ley taabal.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Himo ka makko.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Na’i maa ɗin alaa ka buruure.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɓe Pita.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Paykoy koy alaa ka an.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Ɓe alaa ka suudu.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Cerno no Maamu.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Fatumata alaa Labe.",
-         "answers": [
-          "",
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Contradict the following statements, then translate."
-    },
-    {
-     "type": "exercise",
-     "id": "give-me-a-break",
-     "title": "Give me a break",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "I don’t speak much Pular.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Slow down.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I don’t understand.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "What is this called in Pular?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "What does “silɓaɗere” mean?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Repeat, please.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "‘How do you say “go away” in Pular?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "That’s all the Pular I know.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I’m learning.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I speak only a little Pular.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Give the closest Pular equivalent to the following expressions:"
-    },
-    {
-     "type": "exercise",
-     "id": "fun-with-prepositions",
-     "title": "Fun with prepositions",
-     "blocks": [
-      {
-       "type": "art-lines",
-       "art": "position-under",
-       "lines": 3
-      },
-      {
-       "type": "art-lines",
-       "art": "position-beside",
-       "lines": 3
-      },
-      {
-       "type": "art-lines",
-       "art": "position-behind",
-       "lines": 3
-      },
-      {
-       "type": "art-lines",
-       "art": "position-on-top",
-       "lines": 3
-      }
-     ],
-     "instructions": "Write a sentence or two for each of the following pictures, describing the relative positions of the orange, the book, and the keys."
-    },
-    {
-     "type": "exercise",
-     "id": "youre-the-patron",
-     "title": "You’re the “patron”",
-     "blocks": [
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Sending kids on errands",
-         "id": "sending-kids-on-errands"
-        },
-        {
-         "type": "p",
-         "text": "In most African cultures, an adult can ask any child to run an errand for them, regardless of whether or not the child is related to them, or whether they know the child at all. “Child” in this context means “petit”—anyone younger and/or clearly lower in status than oneself."
-        },
-        {
-         "type": "p",
-         "text": "In the absence of telephones, vehicles, etc. this is often the most effective way to send a message, obtain candles or sugar at the last minute, transport heavy objects, etc. A reward of some sort (100F, a piece of candy, a page from <i>Newsweek</i>) may be appropriate but is not obligatory."
-        }
-       ]
-      },
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Close the door.",
-         "answers": [
-          "Ombu baafal ngal.",
-          "Ombee baafal ngal."
-         ]
-        },
-        {
-         "prompt": "Bring the knife.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Open the book.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Sit on the table.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Look at the board.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Climb on top of the table.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Leave the room.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Write on the blackboard.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Get down from the wall.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Wait.",
-         "answers": [
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Come in.",
-         "answers": [
-          "",
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Write the following orders in Pular, first in the familiar, then with respect."
-    }
-   ]
-  }
- ],
- "title": "Ko honɗun nii?",
- "english": "What’s this?",
- "contents": [
-  {
-   "head": "Vocabulary",
-   "items": [
-    {
-     "text": "Some good interjections to know",
-     "to": "some-good-interjections-to-know"
-    },
-    {
-     "text": "Nouns: A starter kit",
-     "to": "nouns-a-starter-kit"
-    },
-    {
-     "text": "Verbs: A starter kit",
-     "to": "verbs-a-starter-kit"
-    },
-    {
-     "text": "Prepositions",
-     "to": "prepositions"
-    },
-    {
-     "text": "Phrasebook: Places &amp; Things",
-     "to": "phrasebook-places-things"
-    },
-    {
-     "text": "More useful lines for the beginner",
-     "to": "more-useful-lines-for-the-beginner"
-    }
-   ]
-  },
-  {
-   "head": "Grammar",
-   "items": [
-    {
-     "text": "Plurals",
-     "to": "plurals"
-    },
-    {
-     "text": "Generic noun forms",
-     "to": "generic-noun-forms"
-    },
-    {
-     "text": "Nouns: An overview of the class system",
-     "to": "nouns-an-overview-of-the-class-system"
-    },
-    {
-     "text": "Articles",
-     "to": "articles"
-    },
-    {
-     "text": "Verbs: An overview",
-     "to": "verbs-an-overview"
-    },
-    {
-     "text": "The imperative",
-     "to": "the-imperative"
-    },
-    {
-     "text": "Prolocatives",
-     "to": "prolocatives"
-    }
-   ]
-  }
- ]
+  ]
 }

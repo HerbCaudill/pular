@@ -17,7 +17,9 @@
     "test:all": "pnpm typecheck && pnpm test run && pnpm test:pw --max-failures=1 && pnpm test:pw:pwa",
     "typecheck": "tsc -b --noEmit",
     "format": "oxfmt .",
-    "icons:generate": "tsx scripts/generate-icons.ts"
+    "icons:generate": "tsx scripts/generate-icons.ts",
+    "pdf:build": "tsx scripts/build-pdf.ts",
+    "art:check": "tsx scripts/check-art-text.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

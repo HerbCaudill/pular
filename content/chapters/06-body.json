@@ -1,2985 +1,2205 @@
 {
- "id": "body",
- "kind": "competence",
- "number": 6,
- "topic": "Body",
- "sections": [
-  {
-   "kind": "opening",
-   "blocks": [
+  "id": "body",
+  "kind": "competence",
+  "number": 6,
+  "topic": "Body",
+  "sections": [
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Miɗo nawni seeɗa",
-       "english": "I’m a little sick"
-      }
-     ]
+      "kind": "opening",
+      "blocks": [
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Miɗo nawni seeɗa",
+              "english": "I’m a little sick"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "body-sick"
+        },
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Hino Mamadu e Ali",
+              "english": "Meet Mamadu and Ali"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "art": "body-mamadu-aliu",
+          "lines": [
+            "Mamadu no fanɗi, no dolni.",
+            "Mamadu no mari hakkil.",
+            "Himo welti.",
+            "Mamadu no moƴƴi."
+          ],
+          "right": [
+            "Aliu no juuti, no lo’ i, no sewi.",
+            "Ali no njandi hoore.",
+            "Himo monii.",
+            "Ali moƴaa."
+          ]
+        },
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Hoore nden",
+              "english": "The head"
+            },
+            {
+              "pular": "Ɓandu ndun",
+              "english": "The body"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "body-parts"
+        }
+      ]
     },
     {
-     "type": "art",
-     "art": "body-sick"
+      "kind": "vocabulary",
+      "blocks": [
+        {
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Unidooɓe ɗiɗo wata suuɗondir ley nolki.",
+              "english": "Two women pounding at the same pestle shouldn’t try to hide their armpits frm each other."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "nouns-gore-and-disease",
+          "text": "Nouns: Gore and disease"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["nawnaare", "sickness"],
+            ["ñawndoowo", "healer, doctor"],
+            ["cellal", "health"],
+            ["labutaani", "hospital"],
+            ["lekki", "medicine"],
+            ["pikiir", "shot"],
+            ["palu", "malaria"],
+            ["jonte", "malaria"],
+            ["jalbi", "worms"],
+            ["ñaw giggol", "sexually transmitted illness"],
+            ["feti", "measles"],
+            ["puƴe", "bumps"],
+            ["dogu reedu", "diarrhea"],
+            ["muusu", "pain"],
+            ["durma", "cold"],
+            ["barme", "wound"],
+            ["ɓullal", "abscess"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "verbs-sickness-and-pestilence",
+          "text": "Verbs: Sickness and pestilence"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["nangugol", "catch"],
+            ["wondugol", "be with"],
+            ["muusugol", "hurt"],
+            ["nawnugol", "be sick"],
+            ["ñawndugol", "heal"],
+            ["dogugol", "run"],
+            ["sikkugol", "think, believe"],
+            ["taƴugol", "cut"],
+            ["barmugol", "wound"],
+            ["ɓuttugol", "be better<br/>(LIT. cool down)"],
+            ["helugol", "break"],
+            ["ñaabegol", "have pinkeye"],
+            ["durmegol", "have a cold"],
+            ["soofugol", "urinate"],
+            ["bu’ugol", "defecate"],
+            ["tuutugol", "vomit"],
+            ["maayugol", "die"],
+            ["ɗojjugol", "cough"],
+            ["ŋatugol", "bite (mosquito, snake)"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "possibility",
+          "text": "Possibility"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Wonno ko jonte.", "Maybe it’s malaria."],
+            ["No gasa ko ɗun.", "Maybe that’s it."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "body-parts-things-you-only-have-one-of",
+          "text": "Body parts: Things you only have one of"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["hoore <n>nden</n>", "head"],
+            ["reedu <n>ndun</n>", "stomach"],
+            ["daande <n>nden</n>", "throat, neck"],
+            ["yeeso <n>ngon</n>", "face"],
+            ["sukkundu <n>ndun</n>", "back of neck"],
+            ["bernde <n>nden</n>", "heart"],
+            ["heyre <n>nden</n>", "liver"],
+            ["ƴiiƴan <n>ɗan</n>", "blood"],
+            ["gurii <n>ngii</n>", "skin"],
+            ["ɓandu <n>ndun</n>", "body"],
+            ["ɓaawo <n>ngon</n>", "back"],
+            ["kinal <n>ngal</n>", "nose"],
+            ["ɗengal <n>ngal</n>", "tongue"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "body-parts-things-you-have-two-or-more-of",
+          "text": "Body parts: Things you have two or more of"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "pular", "english"],
+          "head": ["Singular", "Plural", ""],
+          "rows": [
+            ["ƴiitere <n>nden</n>", "gite <n>ɗen</n>", "eye"],
+            ["jungo <n>ngon</n>", "juuɗe <n>ɗen</n>", "arm; hand"],
+            ["hondu <n>ndun</n>", "kolli <n>ɗin</n>", "finger"],
+            ["walbo <n>ngon</n>", "balbe <n>ɗen</n>", "shoulder"],
+            ["koyngal <n>ngal</n>", "koyɗe <n>ɗen</n>", "leg"],
+            ["fowre <n>nden</n>", "boɓi <n>ɗin</n>", "buttock"],
+            ["ñiire <n>nden</n>", "ñiiƴe <n>ɗen</n>", "tooth"],
+            ["howru <n>ndun</n>", "koppi <n>ɗin</n>", "knee"],
+            ["nowru <n>ndun</n>", "noppi <n>ɗin</n>", "ear"],
+            ["ƴi’al <n>ngal</n>", "ƴi’e <n>ɗen</n>", "bone"],
+            ["newre <n>nden</n>", "newe <n>ɗen</n>", "palm of hand"],
+            ["teppere <n>nden</n>", "teppe <n>ɗen</n>", "sole of foot"],
+            ["tonndu <n>ndun</n>", "toni <n>ɗin</n>", "lip"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-describing-people",
+          "text": "Phrasebook: Describing people"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko honno o wa’i?", "What is he/she like?"],
+            ["Enee, himo njanɗi?", "Is he/she tall?"],
+            ["Himo juuti.", "He is tall."],
+            ["O juutaa.", "He is not tall."],
+            ["Himo mari hakkil.", "He is smart."],
+            ["O maraa hakkil few.", "He has no brain at all."],
+            ["Himo njanɗi hoore.", "He has a big head."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-health",
+          "text": "Phrasebook: Health"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko honɗun muusay maa?", "What hurts you?"],
+            ["Ko honto muusay maa?", "Where does it hurt?"],
+            ["Ko honɗun waɗu maa?", "What’s wrong with you?"],
+            ["Ko hoore nden muusata lan.", "It’s my head that hurts."],
+            ["Hoore an nden no muusude lan.", "My head is hurting me."],
+            ["Ko honɗun nangu maa?", "What do you have?<br/>(LIT. What caught you?)"],
+            ["Ko jonte nangu lan.", "I’ve got malaria."],
+            ["Miɗo wondi e jalbi.", "I have worms."],
+            ["Goɗɗun ŋatii lan.", "Something bit me."],
+            ["Ɓandu an ndun no wuli.", "I have a fever. (LIT. My body is hot.)"],
+            ["No ɓutti seeɗa?", "Are you better?"],
+            ["No ndikki seeɗa?", "Are you better?"],
+            ["A jayti seeɗa?", "Are you better?"],
+            ["Yo Alla ɓeydu aafiya.", "May God bring you peace."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "physical-traits",
+          "text": "Physical traits"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["rawnugol", "be light-skinned"],
+            ["ɓawlugol", "be dark-skinned"],
+            ["sewugol", "be thin"],
+            ["sembugol", "be fat"],
+            ["juutugol", "be tall"],
+            ["raɓɓiɗugol", "be short"],
+            ["hawrugol", "be average"],
+            ["labegol", "be beautiful"],
+            ["kaanugol", "be ugly"],
+            ["nawyugol", "be old"],
+            ["weltagol", "be happy"],
+            ["komiɗugol", "be stupid"],
+            ["ƴoƴugol", "be clever"],
+            ["moƴƴugol", "be good"],
+            ["bonugol", "be bad"],
+            ["dolnugol", "be strong"],
+            ["lo’ugol", "be weak"],
+            ["arsikegol", "be lucky"],
+            ["njanɗugol", "be big"],
+            ["fandugol", "be small"]
+          ]
+        }
+      ]
     },
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Hino Mamadu e Ali",
-       "english": "Meet Mamadu and Ali"
-      }
-     ]
+      "kind": "grammar",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "object-pronouns",
+          "text": "Object pronouns"
+        },
+        {
+          "type": "p",
+          "text": "In English we use different pronouns to talk about the person who <i>does</i> an action (the <i>subject</i> of the verb) as opposed to the person who <i>undergoes</i> the action (the <i>object</i> of the verb)."
+        },
+        {
+          "type": "examples",
+          "columns": ["english"],
+          "rows": [["<b>I</b> gave it to John.    (<b>I</b> is a <b>subject</b> pronoun)"]]
+        },
+        {
+          "type": "examples",
+          "columns": ["english"],
+          "rows": [["John gave it to <b>me</b>.  (<b>me</b> is an <b>object</b> pronoun)"]]
+        },
+        {
+          "type": "p",
+          "text": "In Pular, the object pronouns are different only in the singular. Here are all of our pronouns to date:"
+        },
+        {
+          "type": "table",
+          "title": "Object pronouns",
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<n>Subject</n>",
+                "kind": "head",
+                "colspan": 2
+              },
+              {
+                "text": "",
+                "kind": "head"
+              },
+              {
+                "text": "",
+                "kind": "head"
+              },
+              {
+                "text": "",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "<n>Active<br/>(short)</n>",
+                "kind": "head"
+              },
+              {
+                "text": "<n>Stative<br/>(long)</n>",
+                "kind": "head"
+              },
+              {
+                "text": "<n>Independent</n>",
+                "kind": "head"
+              },
+              {
+                "text": "<n>Possessive</n>",
+                "kind": "head"
+              },
+              {
+                "text": "Object",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "I",
+                "kind": "form"
+              },
+              {
+                "text": "mi",
+                "kind": "text"
+              },
+              {
+                "text": "miɗo",
+                "kind": "text"
+              },
+              {
+                "text": "min",
+                "kind": "text"
+              },
+              {
+                "text": "an",
+                "kind": "text"
+              },
+              {
+                "text": "lan",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "you",
+                "kind": "form"
+              },
+              {
+                "text": "a",
+                "kind": "text"
+              },
+              {
+                "text": "hiɗa",
+                "kind": "text"
+              },
+              {
+                "text": "an",
+                "kind": "text"
+              },
+              {
+                "text": "maa",
+                "kind": "text"
+              },
+              {
+                "text": "ma",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "he/she",
+                "kind": "form"
+              },
+              {
+                "text": "o",
+                "kind": "text"
+              },
+              {
+                "text": "himo",
+                "kind": "text"
+              },
+              {
+                "text": "kanko",
+                "kind": "text"
+              },
+              {
+                "text": "makko",
+                "kind": "text"
+              },
+              {
+                "text": "mo",
+                "kind": "text",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "we <n>(incl)</n>",
+                "kind": "form"
+              },
+              {
+                "text": "en",
+                "kind": "text"
+              },
+              {
+                "text": "hiɗen",
+                "kind": "text"
+              },
+              {
+                "text": "enen",
+                "kind": "text"
+              },
+              {
+                "text": "men",
+                "kind": "text"
+              },
+              {
+                "text": "en",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "we <n>(excl)</n>",
+                "kind": "form"
+              },
+              {
+                "text": "men",
+                "kind": "text"
+              },
+              {
+                "text": "meɗen",
+                "kind": "text"
+              },
+              {
+                "text": "menen",
+                "kind": "text"
+              },
+              {
+                "text": "amen",
+                "kind": "text"
+              },
+              {
+                "text": "men",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "you <n>(pl)</n>",
+                "kind": "form"
+              },
+              {
+                "text": "on",
+                "kind": "text"
+              },
+              {
+                "text": "hiɗon",
+                "kind": "text"
+              },
+              {
+                "text": "onon",
+                "kind": "text"
+              },
+              {
+                "text": "mo’on",
+                "kind": "text"
+              },
+              {
+                "text": "on",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "they",
+                "kind": "form"
+              },
+              {
+                "text": "ɓe",
+                "kind": "text"
+              },
+              {
+                "text": "hiɓe",
+                "kind": "text"
+              },
+              {
+                "text": "kanɓe",
+                "kind": "text"
+              },
+              {
+                "text": "maɓɓe",
+                "kind": "text"
+              },
+              {
+                "text": "ɓe",
+                "kind": "text"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "icon": "key",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "waawugol",
+              "id": "waawugol"
+            },
+            {
+              "type": "p",
+              "text": "The English word “can” (as in “I can”) and the verb “to be able to” is translated in Pular by the verb <b>waawugol</b>."
+            },
+            {
+              "type": "phrase",
+              "pular": "Himo waawi dogugol.",
+              "english": "He can (really) run."
+            },
+            {
+              "type": "phrase",
+              "pular": "Ɓe waawataa Pular.",
+              "english": "They can’t (speak) Pular."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here are some examples:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Hoore nden no muusude <b>lan</b>.", "(My) head is hurting <b>me</b>."],
+            ["Ko hombo jonni <b>ma</b> ɗun?", "Who gave <b>you</b> that?"],
+            ["Junnu <b>mo</b> lekki kin.", "Give <b>him</b> the medicine."],
+            ["Ko kanko ñawndata <b>men</b>.", "He will heal <b>us</b>."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "To make up for the fact that we only have three new pronouns, we have a number of irregular forms to deal with; we’ll only look at the two most common ones here."
+        },
+        {
+          "type": "p",
+          "text": "Exception ❶: -<term>u</term> + <term>lan</term> = <term>-an</term> <i>(imperative)</i>"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "pular", "english"],
+          "rows": [
+            ["<b>wrong:</b>", "Jonn<b>u lan</b>!", ""],
+            ["<b>right:</b>", "Jonn<b>an</b>!", "Give it to me!"],
+            ["<b>wrong:</b>", "Okkor<b>u lan</b> ndiyan mi yara.", ""],
+            ["<b>right:</b>", "Okkor<b>an</b> ndiyan mi yara.", "Pass me some water to drink."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Exception ❷: -<term>ay</term> + <term>ma</term> = <term>-ete</term> <i>(future: see page</i> <page to=\"shopping/the-asserted-perfective-and-imperfective\"/><i>)</i>"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "pular", "english"],
+          "rows": [
+            ["<b>wrong:</b>", "Mi piy<b>ay ma</b>!", ""],
+            ["<b>right:</b>", "Mi piy<b>ete</b>!", "I will beat you!"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "time-vs-aspect",
+          "text": "Time vs. aspect"
+        },
+        {
+          "type": "p",
+          "text": "Verb forms in English and French are organized around <i>tense</i>—past, present, and future actions. In Pular, they are organized around <i>aspect</i>—complete and incomplete actions."
+        },
+        {
+          "type": "p",
+          "text": "Very roughly, the <i>past</i> is described with <i>perfective</i> verb forms, while the <i>future</i> is described with <i>imperfective</i> verb forms. But it’s not quite that simple. Here is an overview of the basic verb forms in Pular. (Keep in mind that the translations given here are approximate; again, the Pular sentences are not as unambiguous about <i>time</i> as the English equivalents given. There are ways to specify the time of an action more precisely; see pages <page to=\"daily-activities/putting-things-into-sequence\"/> and <page to=\"fable/talking-about-the-past\"/>.)"
+        },
+        {
+          "type": "p",
+          "text": "<term>Perfective</term> (complete actions):"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "english"],
+          "rows": [
+            ["<b>Himo</b> yah<b>i</b> ka saare.", "He <b>is gone</b> to town.", "(stative)"],
+            ["<b>O</b> yah<b>i</b> ka saare", "He <b>went</b> to town.", "(narrative)"],
+            ["<b>O</b> yah<b>ii</b> ka saare.", "He <b>did go</b> to town.", "(asserted)"],
+            ["<b>O</b> yah<b>aali</b> ka saare.", "He <b>didn’t go</b> to town.", "(negative)"],
+            ["Ko ka saare <b>o</b> yah<b>i</b>.", "It’s to town that he <b>went</b>.", "(focused)"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "<term>Imperfective</term> (incomplete actions):"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "english"],
+          "rows": [
+            ["<b>Himo</b> yah<b>ude</b> ka saare.", "He <b>is going</b> to town.", "(progressive)"],
+            ["<b>Himo</b> yah<b>a</b> ka saare.", "He <b>goes</b> to town.", "(simple/habitual)"],
+            ["<b>O</b> yah<b>ay</b> ka saare.", "He <b>will go</b> to town.", "(future)"],
+            ["<b>O</b> yah<b>ataa</b> ka saare.", "He <b>won’t go</b> to town.", "(negative)"],
+            [
+              "Ko ka saare <b>o</b> yah<b>ata</b>.",
+              "It’s to town that he <b>will go</b>.",
+              "(focused)"
+            ],
+            ["Yah<b>u</b> ka saare.", "<b>Go</b> to town.", "(imperative)"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Note that the pronoun form used (long, as in <term>himo yahi</term>; or short as in <term>o yahi</term>) changes the meaning of the verb form. A complete table of endings is given on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>."
+        },
+        {
+          "type": "p",
+          "text": "We’ve already seen the <i>focused perfective</i> and the <i>stative</i>; now we’ll look at the <i>focused imperfective</i> and the <i>progressive</i>."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "the-focused-imperfective",
+          "text": "The focused imperfective"
+        },
+        {
+          "type": "p",
+          "text": "The imperfective focus form is used to discuss <i>incomplete</i> actions—generally taking place now or in the future—and not states or <i>complete</i> (past) actions."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Ko honto o yahata?", "Where is he going? OR<br/>Where will he go?"],
+            [
+              "Ko ka saare o yahata.",
+              "It is to town that he is going. OR<br/>It is to town that he will go."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "As with the focused perfective, when the pronoun is <term>a</term>, <term>on</term>, or <term>en</term> there is an inversion."
+        },
+        {
+          "type": "table",
+          "title": "Focused imperfective endings (with inversions)",
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "form"
+              },
+              {
+                "text": "-ugol",
+                "kind": "form",
+                "colspan": 2
+              },
+              {
+                "text": "-agol",
+                "kind": "form",
+                "colspan": 2
+              },
+              {
+                "text": "-egol",
+                "kind": "form",
+                "colspan": 2
+              },
+              {
+                "text": "<caps>Example</caps> (<b>yahugol</b>)",
+                "kind": "pular",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "I",
+                "kind": "form",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "mi …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-ata",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "mi …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-oto",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "mi …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-ete",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b>mi</b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "yah<b>ata</b>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b><i>I</i></b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "you",
+                "kind": "form",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-ataa",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-otoɗa",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-eteɗa",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "yah<b>ataa</b>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b><i>you</i></b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "he/she",
+                "kind": "form",
+                "rowspan": 2
+              },
+              {
+                "text": "o …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-ata",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "o …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-oto",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "o …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-ete",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular"
+              },
+              {
+                "text": "<b>o</b>",
+                "kind": "pular"
+              },
+              {
+                "text": "yah<b>i</b>",
+                "kind": "pular"
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular"
+              },
+              {
+                "text": "<b><i>she</i></b>",
+                "kind": "pular"
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular"
+              }
+            ],
+            [
+              {
+                "text": "we <n>(incl)</n>",
+                "kind": "form",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-aten",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-otoɗen",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-eteɗen",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "yah<b>aten</b>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b><i>we</i></b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "we <n>(excl)</n>",
+                "kind": "form",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "men …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-ata",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "men …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-oto",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "men …",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-ete",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b>men</b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "yah<b>ata</b>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b><i>we</i></b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "you <n>(pl)</n>",
+                "kind": "form",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-aton",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-otoɗon",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "…",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "-eteɗon",
+                "kind": "text",
+                "shade": true,
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "yah<b>aton</b>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<b><i>you</i></b>",
+                "kind": "pular",
+                "shade": true
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular",
+                "shade": true
+              }
+            ],
+            [
+              {
+                "text": "they",
+                "kind": "form",
+                "rowspan": 2
+              },
+              {
+                "text": "ɓe …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-ata",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "ɓe …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-oto",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "ɓe …",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "-ete",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "ko ka maakiti",
+                "kind": "pular"
+              },
+              {
+                "text": "<b>ɓe</b>",
+                "kind": "pular"
+              },
+              {
+                "text": "yah<b>ata</b>",
+                "kind": "pular"
+              }
+            ],
+            [
+              {
+                "text": "<i>it is to the market</i>",
+                "kind": "pular"
+              },
+              {
+                "text": "<b><i>they</i></b>",
+                "kind": "pular"
+              },
+              {
+                "text": "<i>will go</i>",
+                "kind": "pular"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Again, questions are asked and answered in the focus form."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            [
+              "Ko honɗun mus<b>ata</b> ma?<br/>Ko reedu ndun muus<b>ata</b> lan.",
+              "What hurts you?<br/>My stomach hurts me."
+            ],
+            [
+              "Ko honto hirt<b>otoɗa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>oto</b>.",
+              "Where will you eat supper?<br/>I’ll eat supper at Cerno Aliu’s."
+            ],
+            [
+              "Ko honno inn<b>eteɗa</b>?<br/>Ko Mamadu Aliu mi inn<b>ete</b>.",
+              "What are you called?<br/>I am called Mamadu Aliu."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "the-progressive",
+          "text": "The progressive"
+        },
+        {
+          "type": "note",
+          "icon": "key",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "wonugol",
+              "id": "wonugol"
+            },
+            {
+              "type": "p",
+              "text": "The focus form as it has been presented thus far is not very versatile. In order to focus a progressive or negative construction, or a label, you need the word <b>woni</b> (from <b>wonugol</b>, to be) as an auxiliary."
+            },
+            {
+              "type": "p",
+              "text": "PROGRESSIVE:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko hondun woni e muusude?",
+              "english": "What is hurting?"
+            },
+            {
+              "type": "p",
+              "text": "LABEL:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko min woni lanɗo.",
+              "english": "I’m the boss."
+            },
+            {
+              "type": "p",
+              "text": "NEGATIVE:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko hombo woni yiɗaa mafe haako?",
+              "english": "Who is it that doesn’t like leaf sauce?"
+            },
+            {
+              "type": "p",
+              "text": "If appropriate, use the inverted forms:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko honɗun wonuɗa e ñaamude?",
+              "english": "What are you eating?"
+            },
+            {
+              "type": "p",
+              "text": "The word <b>wonaa</b> (the opposite of the focusing <b>ko</b>) is just the negative stative of <b>wonugol</b>."
+            },
+            {
+              "type": "phrase",
+              "pular": "Wonaa Aliu mi innete.",
+              "english": "My name isn’t Aliu."
+            },
+            {
+              "type": "phrase",
+              "pular": "Wonaa min woni lanɗo.",
+              "english": "I’m not the boss."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The progressive is used to denote an action which is currently underway."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Miɗo ñaamude.", "I am eating."]]
+        },
+        {
+          "type": "p",
+          "text": "Notice that it takes the long (stative) pronoun in the affirmative. The negative of the progressive uses the short pronoun + <term>alaa</term>."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Mi alaa ñaamude.", "I am not eating."]]
+        },
+        {
+          "type": "p",
+          "text": "Here is the progressive in the context of all the verb endings we’ve learned so far:"
+        },
+        {
+          "type": "table",
+          "title": "Progressive verb endings",
+          "rows": [
+            [
+              {
+                "text": "",
+                "kind": "head"
+              },
+              {
+                "text": "Perfective",
+                "kind": "head2",
+                "colspan": 2
+              },
+              {
+                "text": "Imperfective",
+                "kind": "head2",
+                "colspan": 3
+              }
+            ],
+            [
+              {
+                "text": "Infinitive",
+                "kind": "head"
+              },
+              {
+                "text": "Focus/<br/>stative",
+                "kind": "head"
+              },
+              {
+                "text": "Negative",
+                "kind": "head"
+              },
+              {
+                "text": "Progressive",
+                "kind": "head",
+                "shade": true
+              },
+              {
+                "text": "Focus",
+                "kind": "head"
+              },
+              {
+                "text": "Imperative",
+                "kind": "head"
+              }
+            ],
+            [
+              {
+                "text": "-ugol",
+                "kind": "form"
+              },
+              {
+                "text": "-i",
+                "kind": "text"
+              },
+              {
+                "text": "-aa",
+                "kind": "text"
+              },
+              {
+                "text": "-ude",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "-ata",
+                "kind": "text"
+              },
+              {
+                "text": "-u<br/>-en<br/>-ee",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-agol",
+                "kind": "form"
+              },
+              {
+                "text": "-ii",
+                "kind": "text"
+              },
+              {
+                "text": "-aaki",
+                "kind": "text"
+              },
+              {
+                "text": "-aade",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "-oto",
+                "kind": "text"
+              },
+              {
+                "text": "-o<br/>-oɗen<br/>-oɗee",
+                "kind": "text"
+              }
+            ],
+            [
+              {
+                "text": "-egol",
+                "kind": "form"
+              },
+              {
+                "text": "-aa",
+                "kind": "text"
+              },
+              {
+                "text": "-aaka",
+                "kind": "text"
+              },
+              {
+                "text": "-eede",
+                "kind": "text",
+                "shade": true
+              },
+              {
+                "text": "-ete",
+                "kind": "text"
+              },
+              {
+                "text": "✖",
+                "kind": "text"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some more examples:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Miɗo sood<b>ude</b> bireedi.", "I am buying bread."],
+            ["Himo loot<b>aade</b>.", "He is washing himself."],
+            ["Men <b>alaa</b> cipp<b>aade</b> ka oto.", "We’re not getting out of the car."],
+            ["Himo moor<b>eede</b> ton.", "She is having her hair braided there."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The progressive form of the verb is technically another infinitive form:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "english"],
+          "rows": [
+            ["<b>yahugol</b>", "to go", "(infinitive/verbal noun)"],
+            ["<b>yahude</b>", "going", "(infinitive/progressive)"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Both infinitives can be used following helper verbs:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              {
+                "text": "Miɗo faala yahude.",
+                "kind": "pular"
+              },
+              {
+                "text": "}",
+                "kind": "text",
+                "rowspan": 2
+              },
+              {
+                "text": "I want to go.",
+                "kind": "english",
+                "rowspan": 2
+              }
+            ],
+            [
+              {
+                "text": "Miɗo faala yahugol.",
+                "kind": "pular"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "While both of these are acceptable, some speakers prefer one over the other."
+        }
+      ]
     },
     {
-     "type": "dialogue",
-     "art": "body-mamadu-aliu",
-     "lines": [
-      "Mamadu no fanɗi, no dolni.",
-      "Mamadu no mari hakkil.",
-      "Himo welti.",
-      "Mamadu no moƴƴi."
-     ],
-     "right": [
-      "Aliu no juuti, no lo’ i, no sewi.",
-      "Ali no njandi hoore.",
-      "Himo monii.",
-      "Ali moƴaa."
-     ]
-    },
-    {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Hoore nden",
-       "english": "The head"
-      },
-      {
-       "pular": "Ɓandu ndun",
-       "english": "The body"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "body-parts"
+      "kind": "exercises",
+      "blocks": [
+        {
+          "type": "exercise",
+          "id": "drawing-time",
+          "title": "Drawing time",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Visiting the sick",
+                  "id": "visiting-the-sick"
+                },
+                {
+                  "type": "p",
+                  "text": "The Fulɓe, like most people, like to be visited when they are sick. It is nice to bring food or other gifts. In case of an extended illness involving an hospital stay and/or the purchase of medicine, a gift of money is appropriate."
+                }
+              ]
+            },
+            {
+              "type": "draw-box"
+            }
+          ],
+          "instructions": "Draw a person and label all the body parts you know."
+        },
+        {
+          "type": "exercise",
+          "id": "where-there-is-no-doctor",
+          "title": "Where there is no doctor",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ko honɗun woni e muusude maa?",
+                  "answers": ["Ko hoore an nden woni e muusude lan."]
+                },
+                {
+                  "prompt": "Ko honɗun ƴettuɗaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko yonte nangumaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hoore nden muusay maa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honɗun nangumaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "No ɓuuti seeɗa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Yo Alla ɓeydu aafiya.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ɓandu maa no wuli?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Wonno ko jonte nangumaa.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Hiɗa wondi e jalbi?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Give a reasonable response to teach of the following questions."
+        },
+        {
+          "type": "exercise",
+          "id": "oh-dear-what-could-the-matter-be",
+          "title": "Oh, dear, what could the matter be?",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Are you better?",
+                  "id": "are-you-better"
+                },
+                {
+                  "type": "p",
+                  "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?”(<b>No ɓuuti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
+                },
+                {
+                  "type": "p",
+                  "text": "The correct answer is “Yes”, regardless of how you feel. They are wishing you well, not really inquiring as to your health. By saying “Yes” you are really saying “If God wills it I will soon be better.”"
+                }
+              ]
+            },
+            {
+              "type": "art",
+              "art": "ailments-1"
+            },
+            {
+              "type": "grid",
+              "columns": ["answer", "answer", "answer"],
+              "rows": [
+                [
+                  ["Susan no nawni.", "Bandu makko", "no wuli.", ""],
+                  ["", "", "", ""],
+                  ["", "", "", ""]
+                ]
+              ]
+            },
+            {
+              "type": "art",
+              "art": "ailments-2"
+            },
+            {
+              "type": "grid",
+              "columns": ["answer", "answer", "answer"],
+              "rows": [
+                [
+                  ["", "", "", ""],
+                  ["", "", "", ""],
+                  ["", "", "", ""]
+                ]
+              ]
+            },
+            {
+              "type": "art",
+              "art": "ailments-3"
+            },
+            {
+              "type": "grid",
+              "columns": ["answer", "answer", "answer", "answer"],
+              "rows": [
+                [
+                  ["", "", "", ""],
+                  ["", "", "", ""],
+                  ["", "", "", ""],
+                  ["", "", "", ""]
+                ]
+              ]
+            }
+          ],
+          "instructions": "Write a sentence or two describing the condition of each of the following unhappy individuals."
+        },
+        {
+          "type": "exercise",
+          "id": "matching",
+          "title": "Matching",
+          "blocks": [
+            {
+              "type": "matching",
+              "columns": ["mark", "prompt", "answer", "match"],
+              "rows": [
+                ["h", "hondu", "finger", "<i>gite</i>"],
+                ["", "fowre", "", "<i>ƴi’e</i>"],
+                ["", "howru", "", "<i>toni</i>"],
+                ["", "jungo", "", "<i>teppe</i>"],
+                ["", "koyngal", "", "<i>noppi</i>"],
+                ["", "newre", "", "<i>ñi’e</i>"],
+                ["", "nowru", "", "<i>newe</i>"],
+                ["", "ñiire", "", "<i>kolli</i>"],
+                ["", "teppere", "", "<i>koppi</i>"],
+                ["", "tonndu", "", "<i>koyɗe</i>"],
+                ["", "walbo", "", "<i>juuɗe</i>"],
+                ["", "ƴi’al", "", "<i>boɓi</i>"],
+                ["", "ƴiitere", "", "<i>balbe</i>"]
+              ]
+            }
+          ],
+          "instructions": "Match the singular body part with its plural. Write the English word next to the singular."
+        },
+        {
+          "type": "exercise",
+          "id": "boring-grammar-drill-part-one",
+          "title": "Boring grammar drill, part one",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ko ka saare o yahata.",
+                  "answers": ["Himo yahude ka saare."]
+                },
+                {
+                  "prompt": "Ko reedu makko muusata mo.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko ka buruure mi hayloto.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko mafe hakko mi ñaamata.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko koto makko piyete.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko ka labutaani mi gollata.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Put the following sentences into the progressive:"
+        },
+        {
+          "type": "exercise",
+          "id": "questions-questions",
+          "title": "Questions, questions",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ko honto ɓe ñaamata?",
+                  "answers": ["Ko ka njatigiiɓe maɓɓe ɓe ñaamata."]
+                },
+                {
+                  "prompt": "Ko honto ɓe yahata?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honde tuma yahaten?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo addata ñiiri ɗin?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo woni e yimude?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honɗun habbotoɗen?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honɗun o jalata?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo windata leter on?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto mi jooɗoto?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honɗun woni e muusude ma?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo woni e arude too?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo woni yobaali?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto ɓe woni e yahude?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo woni yiɗaa mafe tiga?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo defata hiraande nden?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hondun ɓe yarata?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto loototoɗaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko hombo o woni e hiwraade?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Give reasonable answers to the following."
+        },
+        {
+          "type": "exercise",
+          "id": "boring-grammar-drill-part-two",
+          "title": "Boring grammar drill, part two",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Miɗo yahude <u>Labe</u>.",
+                  "answers": ["Ko Labe mi woni e yahude."]
+                },
+                {
+                  "prompt": "<u>Miñan an</u> faalaaka arde.",
+                  "answers": ["Ko minyan an woni faalaaka arde."]
+                },
+                {
+                  "prompt": "<u>Bubakar</u> andaa Porto.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Hiɓe darnude <u>lekkol</u> ton.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "<u>Baaba an</u> yiɗaa mafe haako.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "<u>Ngal baafal</u> ombaaki taho.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Miɗo ñaamude <u>lacciri e kosan</u>.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Focus the underlined word using <b>woni</b>."
+        },
+        {
+          "type": "exercise",
+          "id": "object-pronouns-2",
+          "title": "Object pronouns",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "They are thrashing him. <en>(beppingol)</en>",
+                  "answers": ["Hiɓe beppinde mo."]
+                },
+                {
+                  "prompt": "What did he tell you? <en>(innugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Take us along to town. <en>(naborgol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "May God save us. <en>(dandugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Show me the money. <en>(holugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "He wants them to release us. <en>(accitugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "His knee is hurting him. <en>(muusugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Don’t bite me. <en>(ƴakkingol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Give me the rice. <en>(okkorgol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Give them their books. <en>(jonnugol)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Can you cure me? <en>(ñawndugol)</en>",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Translate the following into Pular using the appropriate object pronoun. The verb to use is given."
+        },
+        {
+          "type": "exercise",
+          "id": "boring-grammar-drill-part-3",
+          "title": "Boring grammar drill, part 3",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ko ka saare o yahi.",
+                  "answers": ["Ko ka saare o yahata. <en><caps>(he is going to town.)</caps></en>"]
+                },
+                {
+                  "prompt": "Ko honɗun wi’uɗaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko ka hakkunde ɓe woni.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko ndiyan tun o faala.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko takko an o joodii.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko kanko tun hebi <i>Bacc</i> on.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honde tuma artuɗaa?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Ko honto yahuɗon?",
+                  "answers": [""]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Attitudes towards the body",
+                  "id": "attitudes-towards-the-body"
+                },
+                {
+                  "type": "p",
+                  "text": "Some random observations:"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Picking one’s nose in public is OK.",
+                    "Holding hands is not sexual; men hold hands with men, women with women, men with women, all in a friendly manner.",
+                    "Breasts are not erotic.",
+                    "Fat = prosperous, healthy, attractive.",
+                    "Skinny = poor, sick, ugly.",
+                    "Every illness is probably malaria.",
+                    "Contagion is not understood."
+                  ]
+                }
+              ]
+            }
+          ],
+          "instructions": "Put these perfective focus sentences into the imperfective, then translate the resulting sentence."
+        },
+        {
+          "type": "exercise",
+          "id": "it-takes-all-kinds",
+          "title": "It takes all kinds…",
+          "blocks": [
+            {
+              "type": "art",
+              "art": "body-types"
+            },
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Hadja",
+                  "answers": ["", "", ""]
+                },
+                {
+                  "prompt": "Cerno Iburahima",
+                  "answers": ["", "", ""]
+                },
+                {
+                  "prompt": "Binta",
+                  "answers": ["", "", ""]
+                },
+                {
+                  "prompt": "Lamin",
+                  "answers": ["", "", ""]
+                },
+                {
+                  "prompt": "Lamarana",
+                  "answers": ["", "", ""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Write a sentence or two describing each of the following individuals.."
+        },
+        {
+          "type": "exercise",
+          "id": "opposites",
+          "title": "Opposites",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Njaatigi an no njanɗi; koto makko no <blank w=\"16\"/>.",
+                  "answers": []
+                },
+                {
+                  "prompt": "Amadu no dolni; Ali <blank w=\"18\"/>",
+                  "answers": []
+                },
+                {
+                  "prompt": "Umar no sembi; goreejo makko on <blank w=\"18\"/>",
+                  "answers": []
+                },
+                {
+                  "prompt": "Hiɓe weltii; njaatigi maɓɓe <blank w=\"16\"/>.",
+                  "answers": []
+                },
+                {
+                  "prompt": "Ali no moƴƴi, kono Amadu <blank w=\"16\"/>.",
+                  "answers": []
+                }
+              ]
+            }
+          ],
+          "instructions": "Fill in the blanks with the opposite of the verbs used in the sentence."
+        },
+        {
+          "type": "exercise",
+          "id": "field-work",
+          "title": "Field work",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ask someone about their health or about the health of a family member. Take notes; report back to class.",
+                  "answers": []
+                },
+                {
+                  "prompt": "Describe a relative or friend to someone else. Ask them to describe someone they know. Look for new words.",
+                  "answers": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "kind": "vocabulary",
-   "blocks": [
+  ],
+  "title": "No ɓutti seeɗa?",
+  "english": "Are you feeling better?",
+  "contents": [
     {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Unidooɓe ɗiɗo wata suuɗondir ley nolki.",
-       "english": "Two women pounding at the same pestle shouldn’t try to hide their armpits frm each other."
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "nouns-gore-and-disease",
-     "text": "Nouns: Gore and disease"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "nawnaare",
-       "sickness"
-      ],
-      [
-       "ñawndoowo",
-       "healer, doctor"
-      ],
-      [
-       "cellal",
-       "health"
-      ],
-      [
-       "labutaani",
-       "hospital"
-      ],
-      [
-       "lekki",
-       "medicine"
-      ],
-      [
-       "pikiir",
-       "shot"
-      ],
-      [
-       "palu",
-       "malaria"
-      ],
-      [
-       "jonte",
-       "malaria"
-      ],
-      [
-       "jalbi",
-       "worms"
-      ],
-      [
-       "ñaw giggol",
-       "sexually transmitted illness"
-      ],
-      [
-       "feti",
-       "measles"
-      ],
-      [
-       "puƴe",
-       "bumps"
-      ],
-      [
-       "dogu reedu",
-       "diarrhea"
-      ],
-      [
-       "muusu",
-       "pain"
-      ],
-      [
-       "durma",
-       "cold"
-      ],
-      [
-       "barme",
-       "wound"
-      ],
-      [
-       "ɓullal",
-       "abscess"
+      "head": "Vocabulary",
+      "items": [
+        {
+          "text": "Nouns: Gore and disease",
+          "to": "nouns-gore-and-disease"
+        },
+        {
+          "text": "Verbs: Sickness and pestilence",
+          "to": "verbs-sickness-and-pestilence"
+        },
+        {
+          "text": "Possibility",
+          "to": "possibility"
+        },
+        {
+          "text": "Body parts: Things you only have one of",
+          "to": "body-parts-things-you-only-have-one-of"
+        },
+        {
+          "text": "Body parts: Things you have two or more of",
+          "to": "body-parts-things-you-have-two-or-more-of"
+        },
+        {
+          "text": "Phrasebook: Describing people",
+          "to": "phrasebook-describing-people"
+        },
+        {
+          "text": "Phrasebook: Health",
+          "to": "phrasebook-health"
+        },
+        {
+          "text": "Physical traits",
+          "to": "physical-traits"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "verbs-sickness-and-pestilence",
-     "text": "Verbs: Sickness<br/>and pestilence"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "nangugol",
-       "catch"
-      ],
-      [
-       "wondugol",
-       "be with"
-      ],
-      [
-       "muusugol",
-       "hurt"
-      ],
-      [
-       "nawnugol",
-       "be sick"
-      ],
-      [
-       "ñawndugol",
-       "heal"
-      ],
-      [
-       "dogugol",
-       "run"
-      ],
-      [
-       "sikkugol",
-       "think, believe"
-      ],
-      [
-       "taƴugol",
-       "cut"
-      ],
-      [
-       "barmugol",
-       "wound"
-      ],
-      [
-       "ɓuttugol",
-       "be better<br/>(LIT. cool down)"
-      ],
-      [
-       "helugol",
-       "break"
-      ],
-      [
-       "ñaabegol",
-       "have pinkeye"
-      ],
-      [
-       "durmegol",
-       "have a cold"
-      ],
-      [
-       "soofugol",
-       "urinate"
-      ],
-      [
-       "bu’ugol",
-       "defecate"
-      ],
-      [
-       "tuutugol",
-       "vomit"
-      ],
-      [
-       "maayugol",
-       "die"
-      ],
-      [
-       "ɗojjugol",
-       "cough"
-      ],
-      [
-       "ŋatugol",
-       "bite (mosquito, snake)"
+      "head": "Grammar",
+      "items": [
+        {
+          "text": "Object pronouns",
+          "to": "object-pronouns"
+        },
+        {
+          "text": "Time vs. aspect",
+          "to": "time-vs-aspect"
+        },
+        {
+          "text": "The focused imperfective",
+          "to": "the-focused-imperfective"
+        },
+        {
+          "text": "The progressive",
+          "to": "the-progressive"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "possibility",
-     "text": "Possibility"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Wonno ko jonte.",
-       "Maybe it’s malaria."
-      ],
-      [
-       "No gasa ko ɗun.",
-       "Maybe that’s it."
+      "head": "Cultural Notes",
+      "items": [
+        {
+          "text": "Visiting the sick",
+          "to": "visiting-the-sick"
+        },
+        {
+          "text": "Are you better?",
+          "to": "are-you-better"
+        },
+        {
+          "text": "Attitudes towards the body",
+          "to": "attitudes-towards-the-body"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "body-parts-things-you-only-have-one-of",
-     "text": "Body parts: Things you only have one of"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "hoore <n>nden</n>",
-       "head"
-      ],
-      [
-       "reedu <n>ndun</n>",
-       "stomach"
-      ],
-      [
-       "daande <n>nden</n>",
-       "throat, neck"
-      ],
-      [
-       "yeeso <n>ngon</n>",
-       "face"
-      ],
-      [
-       "sukkundu <n>ndun</n>",
-       "back of neck"
-      ],
-      [
-       "bernde <n>nden</n>",
-       "heart"
-      ],
-      [
-       "heyre <n>nden</n>",
-       "liver"
-      ],
-      [
-       "ƴiiƴan <n>ɗan</n>",
-       "blood"
-      ],
-      [
-       "gurii <n>ngii</n>",
-       "skin"
-      ],
-      [
-       "ɓandu <n>ndun</n>",
-       "body"
-      ],
-      [
-       "ɓaawo <n>ngon</n>",
-       "back"
-      ],
-      [
-       "kinal <n>ngal</n>",
-       "nose"
-      ],
-      [
-       "ɗengal <n>ngal</n>",
-       "tongue"
+      "head": "Key Words",
+      "items": [
+        {
+          "text": "waawugol",
+          "to": "waawugol"
+        },
+        {
+          "text": "wonugol",
+          "to": "wonugol"
+        }
       ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "body-parts-things-you-have-two-or-more-of",
-     "text": "Body parts: Things you have two or more of"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "head": [
-      "singular",
-      "plural",
-      ""
-     ],
-     "rows": [
-      [
-       "ƴiitere <n>nden</n>",
-       "gite <n>ɗen</n>",
-       "eye"
-      ],
-      [
-       "jungo <n>ngon</n>",
-       "juuɗe <n>ɗen</n>",
-       "arm; hand"
-      ],
-      [
-       "hondu <n>ndun</n>",
-       "kolli <n>ɗin</n>",
-       "finger"
-      ],
-      [
-       "walbo <n>ngon</n>",
-       "balbe <n>ɗen</n>",
-       "shoulder"
-      ],
-      [
-       "koyngal <n>ngal</n>",
-       "koyɗe <n>ɗen</n>",
-       "leg"
-      ],
-      [
-       "fowre <n>nden</n>",
-       "boɓi <n>ɗin</n>",
-       "buttock"
-      ],
-      [
-       "ñiire <n>nden</n>",
-       "ñiiƴe <n>ɗen</n>",
-       "tooth"
-      ],
-      [
-       "howru <n>ndun</n>",
-       "koppi <n>ɗin</n>",
-       "knee"
-      ],
-      [
-       "nowru <n>ndun</n>",
-       "noppi <n>ɗin</n>",
-       "ear"
-      ],
-      [
-       "ƴi’al <n>ngal</n>",
-       "ƴi’e <n>ɗen</n>",
-       "bone"
-      ],
-      [
-       "newre <n>nden</n>",
-       "newe <n>ɗen</n>",
-       "palm of hand"
-      ],
-      [
-       "teppere <n>nden</n>",
-       "teppe <n>ɗen</n>",
-       "sole of foot"
-      ],
-      [
-       "tonndu <n>ndun</n>",
-       "toni <n>ɗin</n>",
-       "lip"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-describing-people",
-     "text": "Phrasebook:<br/>Describing people"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko honno o wa’i?",
-       "What is he/she like?"
-      ],
-      [
-       "Enee, himo njanɗi?",
-       "Is he/she tall?"
-      ],
-      [
-       "Himo juuti.",
-       "He is tall."
-      ],
-      [
-       "O juutaa.",
-       "He is not tall."
-      ],
-      [
-       "Himo mari hakkil.",
-       "He is smart."
-      ],
-      [
-       "O maraa hakkil few.",
-       "He has no brain at all."
-      ],
-      [
-       "Himo njanɗi hoore.",
-       "He has a big head."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-health",
-     "text": "Phrasebook: Health"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko honɗun muusay maa?",
-       "What hurts you?"
-      ],
-      [
-       "Ko honto muusay maa?",
-       "Where does it hurt?"
-      ],
-      [
-       "Ko honɗun waɗu maa?",
-       "What’s wrong with you?"
-      ],
-      [
-       "Ko hoore nden muusata lan.",
-       "It’s my head that hurts."
-      ],
-      [
-       "Hoore an nden no muusude lan.",
-       "My head is hurting me."
-      ],
-      [
-       "Ko honɗun nangu maa?",
-       "What do you have?<br/>(LIT. What caught you?)"
-      ],
-      [
-       "Ko jonte nangu lan.",
-       "I’ve got malaria."
-      ],
-      [
-       "Miɗo wondi e jalbi.",
-       "I have worms."
-      ],
-      [
-       "Goɗɗun ŋatii lan.",
-       "Something bit me."
-      ],
-      [
-       "Ɓandu an ndun no wuli.",
-       "I have a fever. (LIT. My body is hot.)"
-      ],
-      [
-       "No ɓutti seeɗa?",
-       "Are you better?"
-      ],
-      [
-       "No ndikki seeɗa?",
-       "Are you better?"
-      ],
-      [
-       "A jayti seeɗa?",
-       "Are you better?"
-      ],
-      [
-       "Yo Alla ɓeydu aafiya.",
-       "May God bring you peace."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "physical-traits",
-     "text": "Physical traits"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "rawnugol",
-       "be light-skinned"
-      ],
-      [
-       "ɓawlugol",
-       "be dark-skinned"
-      ],
-      [
-       "sewugol",
-       "be thin"
-      ],
-      [
-       "sembugol",
-       "be fat"
-      ],
-      [
-       "juutugol",
-       "be tall"
-      ],
-      [
-       "raɓɓiɗugol",
-       "be short"
-      ],
-      [
-       "hawrugol",
-       "be average"
-      ],
-      [
-       "labegol",
-       "be beautiful"
-      ],
-      [
-       "kaanugol",
-       "be ugly"
-      ],
-      [
-       "nawyugol",
-       "be old"
-      ],
-      [
-       "weltagol",
-       "be happy"
-      ],
-      [
-       "komiɗugol",
-       "be stupid"
-      ],
-      [
-       "ƴoƴugol",
-       "be clever"
-      ],
-      [
-       "moƴƴugol",
-       "be good"
-      ],
-      [
-       "bonugol",
-       "be bad"
-      ],
-      [
-       "dolnugol",
-       "be strong"
-      ],
-      [
-       "lo’ugol",
-       "be weak"
-      ],
-      [
-       "arsikegol",
-       "be lucky"
-      ],
-      [
-       "njanɗugol",
-       "be big"
-      ],
-      [
-       "fandugol",
-       "be small"
-      ]
-     ]
     }
-   ]
-  },
-  {
-   "kind": "grammar",
-   "blocks": [
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "object-pronouns",
-     "text": "Object pronouns"
-    },
-    {
-     "type": "p",
-     "text": "In English we use different pronouns to talk about the person who <i>does</i> an action (the <i>subject</i> of the verb) as opposed to the person who <i>undergoes</i> the action (the <i>object</i> of the verb)."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>I</b> gave it to John.    (<b>I</b> is a <b>subject</b> pronoun)"
-      ]
-     ]
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "english"
-     ],
-     "rows": [
-      [
-       "John gave it to <b>me</b>.  (<b>me</b> is an <b>object</b> pronoun)"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "In Pular, the object pronouns are different only in the singular. Here are all of our pronouns to date:"
-    },
-    {
-     "type": "table",
-     "title": "object pronouns",
-     "rows": [
-      [
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<n>subject</n>",
-        "kind": "head",
-        "colspan": 2
-       },
-       {
-        "text": "",
-        "kind": "head"
-       },
-       {
-        "text": "",
-        "kind": "head"
-       },
-       {
-        "text": "",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "<n>active<br/>(short)</n>",
-        "kind": "head"
-       },
-       {
-        "text": "<n>stative<br/>(long)</n>",
-        "kind": "head"
-       },
-       {
-        "text": "<n>independent</n>",
-        "kind": "head"
-       },
-       {
-        "text": "<n>POSSESSIVE</n>",
-        "kind": "head"
-       },
-       {
-        "text": "object",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "I",
-        "kind": "form"
-       },
-       {
-        "text": "mi",
-        "kind": "text"
-       },
-       {
-        "text": "miɗo",
-        "kind": "text"
-       },
-       {
-        "text": "min",
-        "kind": "text"
-       },
-       {
-        "text": "an",
-        "kind": "text"
-       },
-       {
-        "text": "lan",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "you",
-        "kind": "form"
-       },
-       {
-        "text": "a",
-        "kind": "text"
-       },
-       {
-        "text": "hiɗa",
-        "kind": "text"
-       },
-       {
-        "text": "an",
-        "kind": "text"
-       },
-       {
-        "text": "maa",
-        "kind": "text"
-       },
-       {
-        "text": "ma",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "he/she",
-        "kind": "form"
-       },
-       {
-        "text": "o",
-        "kind": "text"
-       },
-       {
-        "text": "himo",
-        "kind": "text"
-       },
-       {
-        "text": "kanko",
-        "kind": "text"
-       },
-       {
-        "text": "makko",
-        "kind": "text"
-       },
-       {
-        "text": "mo",
-        "kind": "text",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "we <n>(incl)</n>",
-        "kind": "form"
-       },
-       {
-        "text": "en",
-        "kind": "text"
-       },
-       {
-        "text": "hiɗen",
-        "kind": "text"
-       },
-       {
-        "text": "enen",
-        "kind": "text"
-       },
-       {
-        "text": "men",
-        "kind": "text"
-       },
-       {
-        "text": "en",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "we <n>(excl)</n>",
-        "kind": "form"
-       },
-       {
-        "text": "men",
-        "kind": "text"
-       },
-       {
-        "text": "meɗen",
-        "kind": "text"
-       },
-       {
-        "text": "menen",
-        "kind": "text"
-       },
-       {
-        "text": "amen",
-        "kind": "text"
-       },
-       {
-        "text": "men",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "you <n>(pl)</n>",
-        "kind": "form"
-       },
-       {
-        "text": "on",
-        "kind": "text"
-       },
-       {
-        "text": "hiɗon",
-        "kind": "text"
-       },
-       {
-        "text": "onon",
-        "kind": "text"
-       },
-       {
-        "text": "mo’on",
-        "kind": "text"
-       },
-       {
-        "text": "on",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "they",
-        "kind": "form"
-       },
-       {
-        "text": "ɓe",
-        "kind": "text"
-       },
-       {
-        "text": "hiɓe",
-        "kind": "text"
-       },
-       {
-        "text": "kanɓe",
-        "kind": "text"
-       },
-       {
-        "text": "maɓɓe",
-        "kind": "text"
-       },
-       {
-        "text": "ɓe",
-        "kind": "text"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "icon": "key",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "waawugol",
-       "id": "waawugol"
-      },
-      {
-       "type": "p",
-       "text": "The English word “can” (as in “I can”) and the verb “to be able to” is translated in Pular by the verb <b>waawugol</b>."
-      },
-      {
-       "type": "phrase",
-       "pular": "Himo waawi dogugol.",
-       "english": "He can (really) run."
-      },
-      {
-       "type": "phrase",
-       "pular": "Ɓe waawataa Pular.",
-       "english": "They can’t (speak) Pular."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Here are some examples:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Hoore nden no muusude <b>lan</b>.",
-       "(My) head is hurting <b>me</b>."
-      ],
-      [
-       "Ko hombo jonni <b>ma</b> ɗun?",
-       "Who gave <b>you</b> that?"
-      ],
-      [
-       "Junnu <b>mo</b> lekki kin.",
-       "Give <b>him</b> the medicine."
-      ],
-      [
-       "Ko kanko ñawndata <b>men</b>.",
-       "He will heal <b>us</b>."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "To make up for the fact that we only have three new pronouns, we have a number of irregular forms to deal with; we’ll only look at the two most common ones here."
-    },
-    {
-     "type": "p",
-     "text": "Exception ❶: -<term>u</term> + <term>lan</term> = <term>-an</term> <i>(imperative)</i>"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>wrong:</b>",
-       "Jonn<b>u lan</b>!",
-       ""
-      ],
-      [
-       "<b>right:</b>",
-       "Jonn<b>an</b>!",
-       "Give it to me!"
-      ],
-      [
-       "<b>wrong:</b>",
-       "Okkor<b>u lan</b> ndiyan mi yara.",
-       ""
-      ],
-      [
-       "<b>right:</b>",
-       "Okkor<b>an</b> ndiyan mi yara.",
-       "Pass me some water to drink."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Exception ❷: -<term>ay</term> + <term>ma</term> = <term>-ete</term> <i>(future: see page</i> <page to=\"shopping/the-asserted-perfective-and-imperfective\"/><i>)</i>"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>wrong:</b>",
-       "Mi piy<b>ay ma</b>!",
-       ""
-      ],
-      [
-       "<b>right:</b>",
-       "Mi piy<b>ete</b>!",
-       "I will beat you!"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "time-vs-aspect",
-     "text": "Time vs. aspect"
-    },
-    {
-     "type": "p",
-     "text": "Verb forms in English and French are organized around <i>tense</i>—past, present, and future actions. In Pular, they are organized around <i>aspect</i>—complete and incomplete actions."
-    },
-    {
-     "type": "p",
-     "text": "Very roughly, the <i>past</i> is described with <i>perfective</i> verb forms, while the <i>future</i> is described with <i>imperfective</i> verb forms. But it’s not quite that simple. Here is an overview of the basic verb forms in Pular. (Keep in mind that the translations given here are approximate; again, the Pular sentences are not as unambiguous about <i>time</i> as the English equivalents given. There are ways to specify the time of an action more precisely; see pages <page to=\"daily-activities/putting-things-into-sequence\"/> and <page to=\"fable/talking-about-the-past\"/>.)"
-    },
-    {
-     "type": "p",
-     "text": "<term>Perfective</term> (complete actions):"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>Himo</b> yah<b>i</b> ka saare.",
-       "He <b>is gone</b> to town.",
-       "(stative)"
-      ],
-      [
-       "<b>O</b> yah<b>i</b> ka saare",
-       "He <b>went</b> to town.",
-       "(narrative)"
-      ],
-      [
-       "<b>O</b> yah<b>ii</b> ka saare.",
-       "He <b>did go</b> to town.",
-       "(asserted)"
-      ],
-      [
-       "<b>O</b> yah<b>aali</b> ka saare.",
-       "He <b>didn’t go</b> to town.",
-       "(negative)"
-      ],
-      [
-       "Ko ka saare <b>o</b> yah<b>i</b>.",
-       "It’s to town that he <b>went</b>.",
-       "(focused)"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "<term>Imperfective</term> (incomplete actions):"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>Himo</b> yah<b>ude</b> ka saare.",
-       "He <b>is going</b> to town.",
-       "(progressive)"
-      ],
-      [
-       "<b>Himo</b> yah<b>a</b> ka saare.",
-       "He <b>goes</b> to town.",
-       "(simple/habitual)"
-      ],
-      [
-       "<b>O</b> yah<b>ay</b> ka saare.",
-       "He <b>will go</b> to town.",
-       "(future)"
-      ],
-      [
-       "<b>O</b> yah<b>ataa</b> ka saare.",
-       "He <b>won’t go</b> to town.",
-       "(negative)"
-      ],
-      [
-       "Ko ka saare <b>o</b> yah<b>ata</b>.",
-       "It’s to town that he <b>will go</b>.",
-       "(focused)"
-      ],
-      [
-       "Yah<b>u</b> ka saare.",
-       "<b>Go</b> to town.",
-       "(imperative)"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Note that the pronoun form used (long, as in <term>himo yahi</term>; or short as in <term>o yahi</term>) changes the meaning of the verb form. A complete table of endings is given on page <page to=\"reference-tables/table-1-comprehensive-chart-of-verb-endings\"/>."
-    },
-    {
-     "type": "p",
-     "text": "We’ve already seen the <i>focused perfective</i> and the <i>stative</i>; now we’ll look at the <i>focused imperfective</i> and the <i>progressive</i>."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "the-focused-imperfective",
-     "text": "The focused imperfective"
-    },
-    {
-     "type": "p",
-     "text": "The imperfective focus form is used to discuss <i>incomplete</i> actions—generally taking place now or in the future—and not states or <i>complete</i> (past) actions."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko honto o yahata?",
-       "Where is he going? OR<br/>Where will he go?"
-      ],
-      [
-       "Ko ka saare o yahata.",
-       "It is to town that he is going. OR<br/>It is to town that he will go."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "As with the focused perfective, when the pronoun is <term>a</term>, <term>on</term>, or <term>en</term> there is an inversion."
-    },
-    {
-     "type": "table",
-     "title": "focused imperfective endings (with inversions)",
-     "rows": [
-      [
-       {
-        "text": "",
-        "kind": "form"
-       },
-       {
-        "text": "-ugol",
-        "kind": "form",
-        "colspan": 2
-       },
-       {
-        "text": "-agol",
-        "kind": "form",
-        "colspan": 2
-       },
-       {
-        "text": "-egol",
-        "kind": "form",
-        "colspan": 2
-       },
-       {
-        "text": "<caps>Example</caps> (<b>yahugol</b>)",
-        "kind": "pular",
-        "colspan": 3
-       }
-      ],
-      [
-       {
-        "text": "I",
-        "kind": "form",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "mi …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-ata",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "mi …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-oto",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "mi …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-ete",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b>mi</b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "yah<b>ata</b>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b><i>I</i></b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "you",
-        "kind": "form",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-ataa",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-otoɗa",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-eteɗa",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "yah<b>ataa</b>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b><i>you</i></b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "he/she",
-        "kind": "form",
-        "rowspan": 2
-       },
-       {
-        "text": "o …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-ata",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "o …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-oto",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "o …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-ete",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>o</b>",
-        "kind": "pular"
-       },
-       {
-        "text": "yah<b>i</b>",
-        "kind": "pular"
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular"
-       },
-       {
-        "text": "<b><i>she</i></b>",
-        "kind": "pular"
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular"
-       }
-      ],
-      [
-       {
-        "text": "we <n>(incl)</n>",
-        "kind": "form",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-aten",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-otoɗen",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-eteɗen",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "yah<b>aten</b>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b><i>we</i></b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "we <n>(excl)</n>",
-        "kind": "form",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "men …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-ata",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "men …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-oto",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "men …",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-ete",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b>men</b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "yah<b>ata</b>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b><i>we</i></b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "you <n>(pl)</n>",
-        "kind": "form",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-aton",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-otoɗon",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "…",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "-eteɗon",
-        "kind": "text",
-        "shade": true,
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "yah<b>aton</b>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<b><i>you</i></b>",
-        "kind": "pular",
-        "shade": true
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular",
-        "shade": true
-       }
-      ],
-      [
-       {
-        "text": "they",
-        "kind": "form",
-        "rowspan": 2
-       },
-       {
-        "text": "ɓe …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-ata",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "ɓe …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-oto",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "ɓe …",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "-ete",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "ko ka maakiti",
-        "kind": "pular"
-       },
-       {
-        "text": "<b>ɓe</b>",
-        "kind": "pular"
-       },
-       {
-        "text": "yah<b>ata</b>",
-        "kind": "pular"
-       }
-      ],
-      [
-       {
-        "text": "<i>it is to the market</i>",
-        "kind": "pular"
-       },
-       {
-        "text": "<b><i>they</i></b>",
-        "kind": "pular"
-       },
-       {
-        "text": "<i>will go</i>",
-        "kind": "pular"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Again, questions are asked and answered in the focus form."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko honɗun mus<b>ata</b> ma?<br/>Ko reedu ndun muus<b>ata</b> lan.",
-       "What hurts you?<br/>My stomach hurts me."
-      ],
-      [
-       "Ko honto hirt<b>otoɗa</b>?<br/>Ko ka Cerno Aliu mi hirt<b>oto</b>.",
-       "Where will you eat supper?<br/>I’ll eat supper at Cerno Aliu’s."
-      ],
-      [
-       "Ko honno inn<b>eteɗa</b>?<br/>Ko Mamadu Aliu mi inn<b>ete</b>.",
-       "What are you called?<br/>I am called Mamadu Aliu."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "the-progressive",
-     "text": "The progressive"
-    },
-    {
-     "type": "note",
-     "icon": "key",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "wonugol",
-       "id": "wonugol"
-      },
-      {
-       "type": "p",
-       "text": "The focus form as it has been presented thus far is not very versatile. In order to focus a progressive or negative construction, or a label, you need the word <b>woni</b> (from <b>wonugol</b>, to be) as an auxiliary."
-      },
-      {
-       "type": "p",
-       "text": "PROGRESSIVE:"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko hondun woni e muusude?",
-       "english": "What is hurting?"
-      },
-      {
-       "type": "p",
-       "text": "LABEL:"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko min woni lanɗo.",
-       "english": "I’m the boss."
-      },
-      {
-       "type": "p",
-       "text": "NEGATIVE:"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko hombo woni yiɗaa mafe haako?",
-       "english": "Who is it that doesn’t like leaf sauce?"
-      },
-      {
-       "type": "p",
-       "text": "If appropriate, use the inverted forms:"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko honɗun wonuɗa e ñaamude?",
-       "english": "What are you eating?"
-      },
-      {
-       "type": "p",
-       "text": "The word <b>wonaa</b> (the opposite of the focusing <b>ko</b>) is just the negative stative of <b>wonugol</b>."
-      },
-      {
-       "type": "phrase",
-       "pular": "Wonaa Aliu mi innete.",
-       "english": "My name isn’t Aliu."
-      },
-      {
-       "type": "phrase",
-       "pular": "Wonaa min woni lanɗo.",
-       "english": "I’m not the boss."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The progressive is used to denote an action which is currently underway."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Miɗo ñaamude.",
-       "I am eating."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Notice that it takes the long (stative) pronoun in the affirmative. The negative of the progressive uses the short pronoun + <term>alaa</term>."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Mi alaa ñaamude.",
-       "I am not eating."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Here is the progressive in the context of all the verb endings we’ve learned so far:"
-    },
-    {
-     "type": "table",
-     "title": "progressive verb endings",
-     "rows": [
-      [
-       {
-        "text": "",
-        "kind": "head"
-       },
-       {
-        "text": "perfective",
-        "kind": "head2",
-        "colspan": 2
-       },
-       {
-        "text": "imperfective",
-        "kind": "head2",
-        "colspan": 3
-       }
-      ],
-      [
-       {
-        "text": "infinitive",
-        "kind": "head"
-       },
-       {
-        "text": "FOCUS/<br/>stative",
-        "kind": "head"
-       },
-       {
-        "text": "negative",
-        "kind": "head"
-       },
-       {
-        "text": "progressive",
-        "kind": "head",
-        "shade": true
-       },
-       {
-        "text": "focus",
-        "kind": "head"
-       },
-       {
-        "text": "imPerative",
-        "kind": "head"
-       }
-      ],
-      [
-       {
-        "text": "-ugol",
-        "kind": "form"
-       },
-       {
-        "text": "-i",
-        "kind": "text"
-       },
-       {
-        "text": "-aa",
-        "kind": "text"
-       },
-       {
-        "text": "-ude",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "-ata",
-        "kind": "text"
-       },
-       {
-        "text": "-u<br/>-en<br/>-ee",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "-agol",
-        "kind": "form"
-       },
-       {
-        "text": "-ii",
-        "kind": "text"
-       },
-       {
-        "text": "-aaki",
-        "kind": "text"
-       },
-       {
-        "text": "-aade",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "-oto",
-        "kind": "text"
-       },
-       {
-        "text": "-o<br/>-oɗen<br/>-oɗee",
-        "kind": "text"
-       }
-      ],
-      [
-       {
-        "text": "-egol",
-        "kind": "form"
-       },
-       {
-        "text": "-aa",
-        "kind": "text"
-       },
-       {
-        "text": "-aaka",
-        "kind": "text"
-       },
-       {
-        "text": "-eede",
-        "kind": "text",
-        "shade": true
-       },
-       {
-        "text": "-ete",
-        "kind": "text"
-       },
-       {
-        "text": "✖",
-        "kind": "text"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Some more examples:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Miɗo sood<b>ude</b> bireedi.",
-       "I am buying bread."
-      ],
-      [
-       "Himo loot<b>aade</b>.",
-       "He is washing himself."
-      ],
-      [
-       "Men <b>alaa</b> cipp<b>aade</b> ka oto.",
-       "We’re not getting out of the car."
-      ],
-      [
-       "Himo moor<b>eede</b> ton.",
-       "She is having her hair braided there."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The progressive form of the verb is technically another infinitive form:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>yahugol</b>",
-       "to go",
-       "(infinitive/verbal noun)"
-      ],
-      [
-       "<b>yahude</b>",
-       "going",
-       "(infinitive/progressive)"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Both infinitives can be used following helper verbs:"
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       {
-        "text": "Miɗo faala yahude.",
-        "kind": "pular"
-       },
-       {
-        "text": "}",
-        "kind": "text",
-        "rowspan": 2
-       },
-       {
-        "text": "I want to go.",
-        "kind": "english",
-        "rowspan": 2
-       }
-      ],
-      [
-       {
-        "text": "Miɗo faala yahugol.",
-        "kind": "pular"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "While both of these are acceptable, some speakers prefer one over the other."
-    }
-   ]
-  },
-  {
-   "kind": "exercises",
-   "blocks": [
-    {
-     "type": "exercise",
-     "id": "drawing-time",
-     "title": "Drawing time",
-     "blocks": [
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Visiting the sick",
-         "id": "visiting-the-sick"
-        },
-        {
-         "type": "p",
-         "text": "The Fulɓe, like most people, like to be visited when they are sick. It is nice to bring food or other gifts. In case of an extended illness involving an hospital stay and/or the purchase of medicine, a gift of money is appropriate."
-        }
-       ]
-      },
-      {
-       "type": "draw-box"
-      }
-     ],
-     "instructions": "Draw a person and label all the body parts you know."
-    },
-    {
-     "type": "exercise",
-     "id": "where-there-is-no-doctor",
-     "title": "Where there is no doctor",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ko honɗun woni e muusude maa?",
-         "answers": [
-          "Ko hoore an nden woni e muusude lan."
-         ]
-        },
-        {
-         "prompt": "Ko honɗun ƴettuɗaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko yonte nangumaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hoore nden muusay maa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honɗun nangumaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "No ɓuuti seeɗa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Yo Alla ɓeydu aafiya.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ɓandu maa no wuli?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Wonno ko jonte nangumaa.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɗa wondi e jalbi?",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Give a reasonable response to teach of the following questions."
-    },
-    {
-     "type": "exercise",
-     "id": "oh-dear-what-could-the-matter-be",
-     "title": "Oh, dear, what could the matter be?",
-     "blocks": [
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Are you better?",
-         "id": "are-you-better"
-        },
-        {
-         "type": "p",
-         "text": "When you tell someone you’re sick, they will ask you: “Are you feeling better?”(<b>No ɓuuti seeɗa?</b>) If you answer that well, no, you’re not better at all yet, they will respond: “OK. But are you feeling better?”"
-        },
-        {
-         "type": "p",
-         "text": "The correct answer is “Yes”, regardless of how you feel. They are wishing you well, not really inquiring as to your health. By saying “Yes” you are really saying “If God wills it I will soon be better.”"
-        }
-       ]
-      },
-      {
-       "type": "art",
-       "art": "ailments-1"
-      },
-      {
-       "type": "grid",
-       "columns": [
-        "answer",
-        "answer",
-        "answer"
-       ],
-       "rows": [
-        [
-         [
-          "Susan no nawni.",
-          "Bandu makko",
-          "no wuli.",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ]
-        ]
-       ]
-      },
-      {
-       "type": "art",
-       "art": "ailments-2"
-      },
-      {
-       "type": "grid",
-       "columns": [
-        "answer",
-        "answer",
-        "answer"
-       ],
-       "rows": [
-        [
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ]
-        ]
-       ]
-      },
-      {
-       "type": "art",
-       "art": "ailments-3"
-      },
-      {
-       "type": "grid",
-       "columns": [
-        "answer",
-        "answer",
-        "answer",
-        "answer"
-       ],
-       "rows": [
-        [
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ],
-         [
-          "",
-          "",
-          "",
-          ""
-         ]
-        ]
-       ]
-      }
-     ],
-     "instructions": "Write a sentence or two describing the condition of each of the following unhappy individuals."
-    },
-    {
-     "type": "exercise",
-     "id": "matching",
-     "title": "Matching",
-     "blocks": [
-      {
-       "type": "matching",
-       "columns": [
-        "mark",
-        "prompt",
-        "answer",
-        "match"
-       ],
-       "rows": [
-        [
-         "h",
-         "hondu",
-         "finger",
-         "<i>gite</i>"
-        ],
-        [
-         "",
-         "fowre",
-         "",
-         "<i>ƴi’e</i>"
-        ],
-        [
-         "",
-         "howru",
-         "",
-         "<i>toni</i>"
-        ],
-        [
-         "",
-         "jungo",
-         "",
-         "<i>teppe</i>"
-        ],
-        [
-         "",
-         "koyngal",
-         "",
-         "<i>noppi</i>"
-        ],
-        [
-         "",
-         "newre",
-         "",
-         "<i>ñi’e</i>"
-        ],
-        [
-         "",
-         "nowru",
-         "",
-         "<i>newe</i>"
-        ],
-        [
-         "",
-         "ñiire",
-         "",
-         "<i>kolli</i>"
-        ],
-        [
-         "",
-         "teppere",
-         "",
-         "<i>koppi</i>"
-        ],
-        [
-         "",
-         "tonndu",
-         "",
-         "<i>koyɗe</i>"
-        ],
-        [
-         "",
-         "walbo",
-         "",
-         "<i>juuɗe</i>"
-        ],
-        [
-         "",
-         "ƴi’al",
-         "",
-         "<i>boɓi</i>"
-        ],
-        [
-         "",
-         "ƴiitere",
-         "",
-         "<i>balbe</i>"
-        ]
-       ]
-      }
-     ],
-     "instructions": "Match the singular body part with its plural. Write the English word next to the singular."
-    },
-    {
-     "type": "exercise",
-     "id": "boring-grammar-drill-part-one",
-     "title": "Boring grammar drill, part one",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ko ka saare o yahata.",
-         "answers": [
-          "Himo yahude ka saare."
-         ]
-        },
-        {
-         "prompt": "Ko reedu makko muusata mo.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko ka buruure mi hayloto.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko mafe hakko mi ñaamata.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko koto makko piyete.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko ka labutaani mi gollata.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Put the following sentences into the progressive:"
-    },
-    {
-     "type": "exercise",
-     "id": "questions-questions",
-     "title": "Questions, questions",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ko honto ɓe ñaamata?",
-         "answers": [
-          "Ko ka njatigiiɓe maɓɓe ɓe ñaamata."
-         ]
-        },
-        {
-         "prompt": "Ko honto ɓe yahata?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honde tuma yahaten?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo addata ñiiri ɗin?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo woni e yimude?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honɗun habbotoɗen?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honɗun o jalata?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo windata leter on?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto mi jooɗoto?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honɗun woni e muusude ma?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo woni e arude too?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo woni yobaali?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto ɓe woni e yahude?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo woni yiɗaa mafe tiga?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo defata hiraande nden?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hondun ɓe yarata?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto loototoɗaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko hombo o woni e hiwraade?",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Give reasonable answers to the following."
-    },
-    {
-     "type": "exercise",
-     "id": "boring-grammar-drill-part-two",
-     "title": "Boring grammar drill, part two",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Miɗo yahude <u>Labe</u>.",
-         "answers": [
-          "Ko Labe mi woni e yahude."
-         ]
-        },
-        {
-         "prompt": "<u>Miñan an</u> faalaaka arde.",
-         "answers": [
-          "Ko minyan an woni faalaaka arde."
-         ]
-        },
-        {
-         "prompt": "<u>Bubakar</u> andaa Porto.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɓe darnude <u>lekkol</u> ton.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "<u>Baaba an</u> yiɗaa mafe haako.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "<u>Ngal baafal</u> ombaaki taho.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Miɗo ñaamude <u>lacciri e kosan</u>.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Focus the underlined word using <b>woni</b>."
-    },
-    {
-     "type": "exercise",
-     "id": "object-pronouns-2",
-     "title": "Object pronouns",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "They are thrashing him. <en>(beppingol)</en>",
-         "answers": [
-          "Hiɓe beppinde mo."
-         ]
-        },
-        {
-         "prompt": "What did he tell you? <en>(innugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Take us along to town. <en>(naborgol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "May God save us. <en>(dandugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Show me the money. <en>(holugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "He wants them to release us. <en>(accitugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "His knee is hurting him. <en>(muusugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Don’t bite me. <en>(ƴakkingol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Give me the rice. <en>(okkorgol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Give them their books. <en>(jonnugol)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Can you cure me? <en>(ñawndugol)</en>",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Translate the following into Pular using the appropriate object pronoun. The verb to use is given."
-    },
-    {
-     "type": "exercise",
-     "id": "boring-grammar-drill-part-3",
-     "title": "Boring grammar drill, part 3",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ko ka saare o yahi.",
-         "answers": [
-          "Ko ka saare o yahata. <en><caps>(he is going to town.)</caps></en>"
-         ]
-        },
-        {
-         "prompt": "Ko honɗun wi’uɗaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko ka hakkunde ɓe woni.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko ndiyan tun o faala.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko takko an o joodii.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko kanko tun hebi <i>Bacc</i> on.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honde tuma artuɗaa?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Ko honto yahuɗon?",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Attitudes towards the body",
-         "id": "attitudes-towards-the-body"
-        },
-        {
-         "type": "p",
-         "text": "Some random observations:"
-        },
-        {
-         "type": "list",
-         "items": [
-          "Picking one’s nose in public is OK.",
-          "Holding hands is not sexual; men hold hands with men, women with women, men with women, all in a friendly manner.",
-          "Breasts are not erotic.",
-          "Fat = prosperous, healthy, attractive.",
-          "Skinny = poor, sick, ugly.",
-          "Every illness is probably malaria.",
-          "Contagion is not understood."
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Put these perfective focus sentences into the imperfective, then translate the resulting sentence."
-    },
-    {
-     "type": "exercise",
-     "id": "it-takes-all-kinds",
-     "title": "It takes all kinds…",
-     "blocks": [
-      {
-       "type": "art",
-       "art": "body-types"
-      },
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Hadja",
-         "answers": [
-          "",
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Cerno Iburahima",
-         "answers": [
-          "",
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Binta",
-         "answers": [
-          "",
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Lamin",
-         "answers": [
-          "",
-          "",
-          ""
-         ]
-        },
-        {
-         "prompt": "Lamarana",
-         "answers": [
-          "",
-          "",
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Write a sentence or two describing each of the following individuals.."
-    },
-    {
-     "type": "exercise",
-     "id": "opposites",
-     "title": "Opposites",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Njaatigi an no njanɗi; koto makko no <blank w=\"16\"/>.",
-         "answers": []
-        },
-        {
-         "prompt": "Amadu no dolni; Ali <blank w=\"18\"/>",
-         "answers": []
-        },
-        {
-         "prompt": "Umar no sembi; goreejo makko on <blank w=\"18\"/>",
-         "answers": []
-        },
-        {
-         "prompt": "Hiɓe weltii; njaatigi maɓɓe <blank w=\"16\"/>.",
-         "answers": []
-        },
-        {
-         "prompt": "Ali no moƴƴi, kono Amadu <blank w=\"16\"/>.",
-         "answers": []
-        }
-       ]
-      }
-     ],
-     "instructions": "Fill in the blanks with the opposite of the verbs used in the sentence."
-    },
-    {
-     "type": "exercise",
-     "id": "field-work",
-     "title": "Field work",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ask someone about their health or about the health of a family member. Take notes; report back to class.",
-         "answers": []
-        },
-        {
-         "prompt": "Describe a relative or friend to someone else. Ask them to describe someone they know. Look for new words.",
-         "answers": []
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ],
- "title": "No ɓutti seeɗa?",
- "english": "Are you feeling better?",
- "contents": [
-  {
-   "head": "Vocabulary",
-   "items": [
-    {
-     "text": "Nouns: Gore and disease",
-     "to": "nouns-gore-and-disease"
-    },
-    {
-     "text": "Verbs: Sickness and pestilence",
-     "to": "verbs-sickness-and-pestilence"
-    },
-    {
-     "text": "Possibility",
-     "to": "possibility"
-    },
-    {
-     "text": "Body parts: Things you only have one of",
-     "to": "body-parts-things-you-only-have-one-of"
-    },
-    {
-     "text": "Body parts: Things you have two or more of",
-     "to": "body-parts-things-you-have-two-or-more-of"
-    },
-    {
-     "text": "Phrasebook: Describing people",
-     "to": "phrasebook-describing-people"
-    },
-    {
-     "text": "Phrasebook: Health",
-     "to": "phrasebook-health"
-    },
-    {
-     "text": "Physical traits",
-     "to": "physical-traits"
-    }
-   ]
-  },
-  {
-   "head": "Grammar",
-   "items": [
-    {
-     "text": "Object pronouns",
-     "to": "object-pronouns"
-    },
-    {
-     "text": "Time vs. aspect",
-     "to": "time-vs-aspect"
-    },
-    {
-     "text": "The focused imperfective",
-     "to": "the-focused-imperfective"
-    },
-    {
-     "text": "The progressive",
-     "to": "the-progressive"
-    }
-   ]
-  },
-  {
-   "head": "Cultural Notes",
-   "items": [
-    {
-     "text": "Visiting the sick",
-     "to": "visiting-the-sick"
-    },
-    {
-     "text": "Are you better?",
-     "to": "are-you-better"
-    },
-    {
-     "text": "Attitudes towards the body",
-     "to": "attitudes-towards-the-body"
-    }
-   ]
-  },
-  {
-   "head": "Key Words",
-   "items": [
-    {
-     "text": "waawugol",
-     "to": "waawugol"
-    },
-    {
-     "text": "wonugol",
-     "to": "wonugol"
-    }
-   ]
-  }
- ]
+  ]
 }

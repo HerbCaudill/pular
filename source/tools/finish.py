@@ -8,7 +8,7 @@ BM=d['bookmarks']; FN=d['footnotes']; problems=[]
 NOTE_REFS={'gooto':('ceremonies','gooto'),'goddo':('ceremonies','goddo-goo'),'neldugol':('travel-directions','gifts-and-village-hospitality'),'desiderative':('food','yo-wata'),'tawugol':('useful-advice','tawugol')}
 BM.update(NOTE_REFS)
 # Wording that only holds for the printed page; the web edition says where the thing is on screen.
-SIDES=[('given in the table to the right.','given in the table <print>to the right</print><web>below</web>.'),('are listed to the right.','are listed <print>to the right</print><web>below</web>.'),('(see sidebar)','(see <print>sidebar</print><web>the note</web>)')]
+SIDES=[('The table to the right shows','The table <print>to the right</print><web>above</web> shows'),('The table to the right gives','The table <print>to the right</print><web>above</web> gives'),('given in the table to the right.','given in the table <print>to the right</print><web>above</web>.'),('are listed to the right.','are listed <print>to the right</print><web>above</web>.'),('(see sidebar)','(see <print>sidebar</print><web>the note</web>)')]
 # Exercise items in both published PDFs and the July 2000 manuscript that this manuscript lost.
 RESTORED=[('places-things','youre-the-patron','Wait.','Come in.',2),('travel-directions','fear-loathing-in-the-fuuta','I’m scared of your wife.','Don’t be afraid, we won’t have an accident.',1)]
 def plain(s): return re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',s.replace('<br/>',' '))).replace('&amp;','&').strip()
@@ -61,6 +61,51 @@ def marginalia(bl):
     group=bl[i+1:i+4]; assert all(b['type']=='note' for b in group); group[0]['title']=bl[i]['text']
     rest=bl[:i]+bl[i+4:]; k=next(k for k,b in enumerate(rest) if b['type']=='p' and b['text'].startswith('Each chapter includes'))
     return rest[:k]+group+rest[k:]
+# Word floated these tables beside the text. `beside` counts the blocks that share their width;
+# `margin` puts them in the margin. Two of them were anchored just before the heading they belong under.
+LAYOUT={('greetings',None,33):{'beside':8,'wide':True},('family',None,8):{'beside':3},('places-things','Some sample plurals',12):{'beside':3},
+ ('places-things','All 24 class articles',11):{'beside':4},('places-things','Three types of verbs',4):{'beside':2},('food','Stative verb endings',4):{'beside':4},
+ ('food','Stative pronouns',9):{'beside':2},('food','Some intensifiers',11):{'margin':True},('ceremonies','Participle forms',5):{'margin':True},('ceremonies','Some common adjectives',14):{'beside':5}}
+PULAR_HEADS=('on<br/>','ndun<br/>')
+def sentence_case(t):
+    """The manuscript set table headings in capitals, so how each was typed never showed."""
+    if t=='FOsRM': return 'Form'      # printed FOSRM; the three sister tables say FORM
+    if t.startswith(PULAR_HEADS): return t
+    parts=re.split(r'(<[^>]*>)',t); done=False
+    for i,p in enumerate(parts):
+        if p.startswith('<') or not p: continue
+        p=re.sub(r'\b(english|pular)\b',lambda m:m[1].capitalize(),p.lower())
+        if not done and re.search(r'\w',p):
+            if not p[0].isdigit(): p=p[:re.search(r'\w',p).start()]+p[re.search(r'\w',p).start()].upper()+p[re.search(r'\w',p).start()+1:]
+            done=True
+        parts[i]=p
+    return ''.join(parts)
+def tables(cid,bl):
+    for b in bl:
+        if b['type']=='exercise': tables(cid,b['blocks'])
+        if b['type'] in('grid','vocab') and 'head' in b: b['head']=[sentence_case(h) for h in b['head']]
+        if b['type']!='table': continue
+        if all(len(r)==2 and [x['kind'] for x in r]==['word','english'] for r in b['rows']):   # a word list with stray merged cells
+            b.update(type='vocab',columns=['pular','english'],rows=[[x['text'] for x in r] for r in b['rows']]); continue
+        if 'title' in b: b['title']=sentence_case(b['title'])
+        for r in b['rows']:
+            for x in r:
+                if x['kind'] in('head','head2','vert'): x['text']=sentence_case(x['text'])
+                # an example's translation is the lines with no highlighted ending
+                if x['kind']=='example': x['text']='<br/>'.join(l if '<b>' in l or '<en>' in l or not re.search(r'\w',l) else '<i>%s</i>'%l for l in x['text'].split('<br/>'))
+        b.update(LAYOUT.get((cid,b.get('title'),len(b['rows'])),{}))
+    out=[]
+    for b in bl:
+        if b['type']=='heading' and out and out[-1]['type']=='table' and ('beside' in out[-1] or 'margin' in out[-1]): t=out.pop(); out+=[b,t]
+        else: out.append(b)
+    for b in out:
+        if b['type'] in('heading',): b['text']=re.sub(r'\s*<br/>\s*',' ',b['text'])
+    if cid=='reference-tables':
+        for b in out:
+            if b['type']!='heading': continue
+            if 'continued' in b['text']: b['only']='print'
+            if ';' in b['text']: b['level']=4
+    return out
 chapters=[]
 for c in d['chapters']:
     if c['id']=='overview': continue
@@ -77,7 +122,7 @@ for c in d['chapters']:
             if b['type']=='exercise':
                 # margin notes sit beside the page, so they belong to the section, not the exercise
                 b['blocks']=merge(b['blocks'])
-        s['blocks']=marginalia(captions(merge(bl)))
+        s['blocks']=tables(c['id'],marginalia(captions(merge(bl))))
     c['sections']=[s for s in c['sections'] if s['blocks']]
     # margin-note headings are link targets too
     blocks=[b for s in c['sections'] for b in s['blocks']]; blocks+=[x for b in blocks if b['type']=='exercise' for x in b['blocks']]

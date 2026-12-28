@@ -1,0 +1,21 @@
+# Content
+
+The text of the book, one JSON file per chapter. The web app and both PDFs are built from these files, so a correction made here reaches all three.
+
+`src/content/types.ts` describes the shape of a chapter. Strings use a small inline markup that `src/markup/parseMarkup.ts` reads:
+
+| Markup                                | Meaning                                                   |
+| ------------------------------------- | --------------------------------------------------------- |
+| `<term>`                              | A word being discussed, usually Pular                     |
+| `<def>`                               | A word explained in the margin beside a text              |
+| `<fr>`                                | French                                                    |
+| `<en>`                                | A short English hint after a Pular word                   |
+| `<b>`, `<i>`, `<u>`, `<sup>`, `<sub>` | As in HTML                                                |
+| `<n>`, `<r>`                          | Not bold, not italic, where the surroundings are          |
+| `<caps>`, `<hand>`                    | Capitals; handwriting                                     |
+| `<blank w="12"/>`                     | A gap to fill in, `w` characters wide; may hold an answer |
+| `<fn id="1"/>`                        | A mark for the chapter's nth footnote                     |
+| `<page to="food/the-stative"/>`       | A page number in print, a link on the web                 |
+| `<print>`, `<web>`                    | Wording for one edition only                              |
+
+Write `&amp;`, `&lt;` and `&gt;` for those characters.

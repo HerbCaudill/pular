@@ -1,2306 +1,1520 @@
 {
- "id": "travel-directions",
- "kind": "competence",
- "number": 8,
- "topic": "Travel & Directions",
- "sections": [
-  {
-   "kind": "opening",
-   "blocks": [
+  "id": "travel-directions",
+  "kind": "competence",
+  "number": 8,
+  "topic": "Travel & Directions",
+  "sections": [
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Ka fulawa",
-       "english": "In the countryside"
-      }
-     ]
+      "kind": "opening",
+      "blocks": [
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Ka fulawa",
+              "english": "In the countryside"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "directions-bush-1"
+        },
+        {
+          "type": "art",
+          "art": "directions-bush-2"
+        },
+        {
+          "type": "cartoon-title",
+          "parts": [
+            {
+              "pular": "Ka saare",
+              "english": "In the big city"
+            }
+          ]
+        },
+        {
+          "type": "art",
+          "art": "directions-daka"
+        }
+      ]
     },
     {
-     "type": "art",
-     "art": "directions-bush-1"
+      "kind": "vocabulary",
+      "blocks": [
+        {
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Jon hundukko majjataa.",
+              "english": "If you have a mouth you can’t get lost."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "verbs",
+          "text": "Verbs"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["selugol", "turn"],
+            ["hewtugol", "arrive"],
+            ["dowtugol", "guide"],
+            ["jokkugol", "follow"],
+            ["rewugol", "pass (by)"],
+            ["taƴitugol", "cut across"],
+            ["woɗɗugol", "be far"],
+            ["ɓadagol", "be near"],
+            ["yiltagol", "turn back"],
+            ["lumbugol", "cross (river, village)"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "adverbs",
+          "text": "Adverbs"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["ɗoy", "slowly, carefully"],
+            ["tinna", "quickly"],
+            ["karahan", "with difficulty"],
+            ["kisan", "immediately"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "directions",
+          "text": "Directions"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["nano", "left"],
+            ["ñaamo", "right"],
+            ["telen", "towards"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-lost-and-found",
+          "text": "Phrasebook: Lost and found"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko Tensira mi faalaa yahude.", "I want to go to Tensira."],
+            ["Ko honno mi yahirta Tensira?", "How do I get to Tensira?"],
+            ["Miɗo ɗaɓɓitude laawol Tensira.", "I’m looking for the road to Tensira."],
+            ["No woɗɗi?", "Is it far?"],
+            ["No woɗɗi.", "It is far."],
+            ["Woɗɗaa.", "It is not far."],
+            ["Ko haa honto?", "To what point?"],
+            ["Jokku ngol laawol ɗoo.", "Follow this road here."],
+            ["Selir ka ñaamo.", "Turn right."],
+            ["Selir ka nano.", "Turn left."],
+            ["Yahu hara a selaali.", "Go without turning."],
+            ["Ko honno ɗoo innetee?", "What is this place called?"],
+            ["Ko honto nii?", "Where am I?"],
+            ["Mi majjii.", "I’ve gotten lost."],
+            ["Yo Alla welnu laawol ngol.", "May God make your path easy."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "places",
+          "text": "Places"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["buruure <n>nden</n>", "bush"],
+            ["fulawa <n>on</n>", "countryside"],
+            ["traawo <n>on</n>", "public road (from “travaux publiques”)"],
+            ["laawol <n>ngol</n>", "road, path"],
+            ["ɗatal <n>ngal</n>", "path"],
+            ["hoɗo <n>ngon</n>", "village"],
+            ["fello <n>ngon</n>", "hill, mountain"],
+            ["caangol <n>ngol</n>", "river"],
+            ["jurnde <n>nden</n>", "waterfall"],
+            ["maayo <n>ngon</n>", "large river, ocean"],
+            ["jaami’u <n>on</n>", "mosque"],
+            ["juulirde <n>nden</n>", "mosque"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most places in a city are called by their French names."
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["farmasii <n>on</n>", "pharmacy"],
+            ["garwatiir <n>on</n>", "taxi park"],
+            ["restoran <n>on</n>", "restaurant"],
+            ["", "etc."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "everybody-talks-about-the-weather",
+          "text": "Everybody talks about the weather…"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["ɓuuɓugol", "be cold or wet (said of the weather)"],
+            ["jaangegol", "be cold (said of a person)"],
+            ["wulugol", "be hot (said of the weather)"],
+            ["ngulegol", "be hot (said of a person)"],
+            ["lakkegol", "be sweaty"],
+            ["niɓɓugol", "be dark (or late in the day)"],
+            ["naange <n>ngen</n>", "sun"],
+            ["hendu <n>ndun</n>", "wind"],
+            ["ndiyan <n>ɗan</n>", "rain or water"],
+            ["jaangol <n>ngol</n>", "cold"],
+            ["nguleendi <n>ndin</n>", "heat"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-weather",
+          "text": "Phrasebook: Weather"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Miɗo jaanga.", "I’m cold."],
+            ["Hande no ɓuuɓi.", "It’s cold today."],
+            ["Miɗo ngulaa.", "I’m hot."],
+            ["Hendu no waɗi.", "The wind is blowing."],
+            ["Naange ngen no wuli.", "The sun is hot."],
+            ["No niɓɓiti.", "It’s dark."],
+            ["Ndiyan aray hande.", "It will rain today. (LIT. water will come today)"],
+            ["Jaangol no ton.", "It’s cold there."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "at-the-taxi-park",
+          "text": "At the taxi park"
+        },
+        {
+          "type": "p",
+          "text": "For obvious reasons, most taxi-park vocabulary is borrowed from French."
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["paasi", "fare"],
+            ["aparanti", "driver’s helper"],
+            ["bagaasi", "baggage"],
+            ["pilaasi", "seat"],
+            ["kilyan", "passenger"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here are some useful verbs to know:"
+        },
+        {
+          "type": "vocab",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["wayaasugol", "to travel"],
+            ["yaawugol", "to be quick"],
+            ["neeɓugol", "to take a long time"],
+            ["keldugol", "to be solid or in good condition"],
+            ["paanugol", "to break down (car, etc.)"],
+            ["muññagol", "to be patient"],
+            ["tampugol", "to suffer"]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "phrasebook-traveling",
+          "text": "Phrasebook: Traveling"
+        },
+        {
+          "type": "phrases",
+          "rows": [
+            ["Ko oto hombo woni e yahude Labe?", "Which car is going to Labé?"],
+            ["Ko Labe mi yahata.", "I’m going to Labé."],
+            ["Mi yobay pilaasi ɗiɗi.", "I’ll pay for two seats."],
+            ["Oto on heewi?", "Is the car full?"],
+            ["On siwaa yahude?", "Will it be a while before you leave?"],
+            ["Ko kilyanɓe njelo manki?", "How many more pasengers do you need?"],
+            ["En yahay kisan?", "Will we leave immediately?"],
+            ["Mi hoolaaki ɗun.", "Yeah, right."],
+            ["Paasi on ko jelu?", "How much is the fare?"],
+            ["Kun sakun yoɓetaake.", "I shouldn’t have to pay for that little bag."],
+            ["Ko ka haakunde mi wonata.", "I’ll sit in the middle."],
+            ["Mahen.", "Let’s go."]
+          ]
+        }
+      ]
     },
     {
-     "type": "art",
-     "art": "directions-bush-2"
+      "kind": "grammar",
+      "blocks": [
+        {
+          "type": "note",
+          "icon": "key",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "ɗuuɗugol",
+              "id": "duudugol"
+            },
+            {
+              "type": "p",
+              "text": "<b>Ɗuuɗugol</b> is a very important verb in Pular that has no direct equivalent in English. It means to be numerous, excessive, common, or frequent."
+            },
+            {
+              "type": "phrase",
+              "pular": "Fulɓe no ɗuuɗi Abidjan.",
+              "english": "There are a lot of Fulɓe in Abidjan."
+            },
+            {
+              "type": "phrase",
+              "pular": "Ɗate no ɗuuɗi, a majjay.",
+              "english": "There are too many paths, you’ll get lost."
+            },
+            {
+              "type": "phrase",
+              "pular": "Yimɓe ɗuuɗaa rewirde ton.",
+              "english": "People don’t pass that way very often."
+            },
+            {
+              "type": "phrase",
+              "pular": "Himo ɗuuɗi arsike.",
+              "english": "He has a lot of luck."
+            },
+            {
+              "type": "phrase",
+              "pular": "Ɓe ɗuuɗaa haala.",
+              "english": "They don’t talk much."
+            },
+            {
+              "type": "p",
+              "text": "The trick is to get out of the habit of using <b>buy</b> (a lot, very) where <b>ɗuuɗugol</b> can be used. <b>Fulɓe buy no Abidjan</b> (Many Fulɓe are in Abidjan) would be correct, but the above example is much more natural."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "introduction-to-infixes",
+          "text": "Introduction to infixes"
+        },
+        {
+          "type": "p",
+          "text": "In English we have <i>prefixes</i> (particles that attach to the beginning of a word) and <i>suffixes</i> (particles that go after a word). Verbs in particular can take a variety of prefixes with predictable results: we have <term>tie</term> and <term><u>un</u></term><term>tie</term> (reversative); <term>do</term> and <term><u>re</u></term><term>do</term> (repetitive); and so on."
+        },
+        {
+          "type": "p",
+          "text": "In Pular, verbs can take a number of <i>infixes</i> or <i>verbal extensions</i> that fit inside the verb, between the root and the ending. Here are a few examples:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "english"],
+          "rows": [
+            ["soodugol", "buy", ""],
+            ["sood<b>an</b>gol", "buy for", "<r><caps>(benefactive)</caps></r>"],
+            ["sood<b>oy</b>gol", "go and buy", "<r><caps>(distantive)</caps></r>"],
+            ["yahugol", "go", ""],
+            ["yaa<b>d</b>ugol", "go with", "<r><caps>(associative)</caps></r>"],
+            ["yaa<b>r</b>ugol", "go in a certain manner", "<r><caps>(manner)</caps></r>"],
+            ["yah<b>it</b>ugol", "go again", "<r><caps>(repetitive)</caps></r>"],
+            ["yah<b>an</b>gol", "go for", "<r><caps>(benefactive)</caps></r>"],
+            ["andugol", "know", ""],
+            ["and<b>in</b>gol", "inform", "<r><caps>(causative)</caps></r>"],
+            ["and<b>an</b>gol", "sympathize with", "<r><caps>(benefactive)</caps></r>"],
+            ["and<b>indir</b>gol", "know each other", "<r><caps>(reciprocative)</caps></r>"],
+            ["and<b>it</b>ugol", "remember", "<r><caps>(repetitive)</caps></r>"],
+            ["and<b>intin</b>gol", "remind", "<r><caps>(repetitive + causative)</caps></r>"],
+            ["and<b>inkin</b>agol", "pretend to know", "<r><caps>(simulative)</caps></r>"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We’ll look at a few of these infixes as they come up in the following chapters. There are two reasons to learn the system of infixes: ❶ They are often obligatory in grammatical situations; certain ideas (I went <i>with</i> her, he bought it <i>for</i> me, I cut it <i>with</i> a knife) can’t be expressed in any other way. ❷ One can sometimes figure out the meaning of a word by recognizing its infixes (<term>wel</term><term><u>d</u></term><term>ugol</term> = to be sweet together = to be friends; <term>jal</term><term><u>n</u></term><term>ugol</term> = to cause to laugh = to be funny)."
+        },
+        {
+          "type": "note",
+          "icon": "wisdom",
+          "blocks": [
+            {
+              "type": "proverb",
+              "pular": "Ko yahoowo feggotoo.",
+              "english": "You only stumble if you’re going somewhere."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Having said that, sometimes it makes more sense to simply learn a word’s meaning and usage without trying to deconstruct the root and the infixes it contains. By way of analogy, you couldn’t figure out the meaning of <term>research</term> by breaking it into <term>re + search</term>."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "the-incremental-infix-it",
+          "text": "The incremental infix <n>-it-</n>"
+        },
+        {
+          "type": "p",
+          "text": "This infix can have a <i>repetitive</i> function:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["yahugol", "go", "yah<b>it</b>ugol", "go again"],
+            ["andugol", "know", "and<b>it</b>ugol", "remember"],
+            ["arugol", "come", "ar<b>t</b>ugol", "return"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It can also have a <i>reversative</i> function:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["liilugol", "spread out to dry", "lil<b>t</b>ugol", "bring in from the sun"],
+            ["uddugol", "close", "udd<b>it</b>ugol", "open"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Its function is subtler and harder to generalize in other cases; these should just be learned as they come up."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "the-manner-infix-ir",
+          "text": "The manner infix <n>-ir-</n>"
+        },
+        {
+          "type": "p",
+          "text": "This infix is used to indicate <i>how</i> an action takes place; it often accompanies an adverb."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["waɗugol", "do", "waɗ<b>ir</b>gol ɗoy", "do slowly or carefully"],
+            ["faamugol", "understand", "faam<b>ir</b>gol karahan", "understand with difficulty"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It can have an <i>instrumental</i> function as well—that is, it can indicate the <i>means</i> or <i>instrument</i> used to perform an action."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["taƴugol", "cut", "taƴ<b>ir</b>gol laɓi", "cut <b>with</b> a knife"],
+            ["yahugol", "go", "yaa<b>r</b>ugol oto", "go <b>by</b> car"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It can also have a <i>locative</i> function, in which it indicates a <i>direction</i> or <i>location</i> and fills in for the English prepositions <term>at</term>, <term>from</term>, <term>to</term>, or <term>towards</term>."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["selugol", "turn", "sel<b>ir</b>gol", "turn towards"],
+            ["iwugol", "leave, originate", "iw<b>r</b>ugol", "come from"],
+            ["artugol", "return", "art<b>ir</b>gol", "return from"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There is an example in the text:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Ko honto ɗun won<b>ir</b>i?", "Whereabouts is that?"]]
+        },
+        {
+          "type": "p",
+          "text": "You will notice that the weak vowels <term>i</term> and <term>u</term> are often swallowed when a verb receives an infix:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "pular"],
+          "rows": [
+            ["iwugol → iw<b>r</b>ugol", "(<caps>not</caps> iw<b>ir</b>ugol)"],
+            ["selugol → sel<b>ir</b>gol", "(<caps>not</caps> sel<b>ir</b>ugol)"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "<term>EXCEPTION:</term> When the manner infix is used with a reflexive (<term>–agol</term>) verb it takes the form <term>-or-</term> instead of <term>-ir-</term>; and the verb becomes active (<term>–ugol</term>)."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Ko honto mi jooɗ<b>or</b>taa?", "Whereabouts will I sit?"],
+            ["O cipp<b>or</b>i doy.", "He got down carefully."]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "adverbs-and-modal-verbs",
+          "text": "Adverbs and modal verbs"
+        },
+        {
+          "type": "note",
+          "icon": "culture",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "What’d you bring me?",
+              "id": "whatd-you-bring-me"
+            },
+            {
+              "type": "p",
+              "text": "The concept of <b>neldugol</b> (see page <page to=\"travel-directions/gifts-and-village-hospitality\"/>) extends to bringing gifts when coming back from a trip. It is not a bad idea to pick up a few inexpensive gifts or trinkets for your friends and family while in Conakry, Dakar, the US, etc."
+            },
+            {
+              "type": "p",
+              "text": "When you come back from somewhere, you will often be asked <b>A neldaali lan?</b> (Didn’t you bring me anything?) Don’t take this too seriously, and don’t worry that you should have brought them something."
+            },
+            {
+              "type": "phrase",
+              "pular": "An kadi, a maranaali lan?",
+              "english": "And you, do you have something for me?"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko weltaare mi ardi.",
+              "english": "I brought happiness."
+            },
+            {
+              "type": "p",
+              "text": "You can also just make something up if you didn’t bring anything:"
+            },
+            {
+              "type": "phrase",
+              "pular": "Hii-hi, mi neldi ma pompiteeri.",
+              "english": "I brought you potatoes."
+            },
+            {
+              "type": "p",
+              "text": "<b>Marugol</b> means to save or keep; <b>marangol</b> is to save something for someone—i.e., food. The above responses are appropriate to the question “<b>Ko honɗun maranɗaa lan?</b>”"
+            },
+            {
+              "type": "phrase",
+              "pular": "Ko weltaare mi maranimaa.",
+              "english": "I saved you some happiness."
+            },
+            {
+              "type": "p",
+              "text": "etc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "<i>Adverbs</i> modify verbs. There are very few true adverbs in Pular. Here are the most common ones:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            ["<b>moƴƴa</b>", "well", "<b>Oo ɗoo defay moƴƴa.</b>", "He cooks well."],
+            ["<b>tinna</b>", "quickly", "<b>Yahu tinna!</b>", "Go quickly!"],
+            ["<b>kisan</b>", "immediately", "<b>O yalti kisan</b>", "He left immediately."],
+            [
+              "<b>karahan</b>",
+              "with difficulty",
+              "<b>Ko karahan mi laawori.</b>",
+              "I barely escaped."
+            ],
+            ["<b>ɗoy</b>", "slowly, carefully", "<b>Waɗu ɗoy!</b>", "Be careful!"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A Pular speaker is more likely to use a <i>modal verb</i> than an adverb to modify a verb."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english", "pular", "english"],
+          "rows": [
+            [
+              "<b>yaawugol</b>",
+              "to be quick",
+              "<b>O yaawii faamude.</b>",
+              "She understood quickly."
+            ],
+            [
+              "<b>wayrugol</b>",
+              "to be a long time since",
+              "<b>Mi wayrii maa yi’ude.</b>",
+              "I haven’t seen you for a while."
+            ],
+            [
+              "<b>ɗuuɗugol</b>",
+              "to be frequent, numerous",
+              "<b>Himo ɗuuɗi yahude.</b>",
+              "He goes often."
+            ],
+            [
+              "<b>juutugol</b>",
+              "to be long",
+              "<b>Mi juutii ɗaanaade.</b>",
+              "I slept for a long time."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This structure does not come easily to speakers of European languages; but it is worth your while to get the hang of it to make your Pular sound natural."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "comparisons",
+          "text": "Comparisons"
+        },
+        {
+          "type": "p",
+          "text": "The verb <term>ɓurugol</term> is used to make comparisons. By itself, it means “to be better.”"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Taksi no <b>ɓuri</b> kaar.", "A taxi is <b>better</b> than a bus."],
+            ["Lagine no <b>ɓuri</b> Senegal.", "Guinea is <b>better</b> than Senegal."],
+            ["Sellu no <b>ɓuri</b> Aliu.", "Cellou is <b>better</b> than Aliou."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These are all rather vague sentences. To be more precise, we use <term>burugol</term> as a modal verb, which makes another verb comparative."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            [
+              "Taksi no <b>ɓuri</b> kaar <b>sattude</b>.",
+              "A taxi is <b>more expensive</b> than a bus."
+            ],
+            [
+              "Lagine no <b>ɓuri</b> Senegal <b>laaɓeede</b>.",
+              "Guinea is <b>more beautiful</b> than Senegal."
+            ],
+            ["Sellu no <b>ɓuri</b> Aliu <b>kaanude</b>.", "Cellou is <b>uglier</b> than Aliou."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These structures also work:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            ["Taksi no <b>satti ɓuri</b> kaar.", "A taxi is <b>more expensive</b> than a bus."],
+            [
+              "Ko taksi <b>ɓuri</b> kaar <b>saatude</b>.",
+              "A taxi is <b>more expensive</b> than a bus."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This last form is more emphatic and would be used, for example, to contradict something that had been said."
+        },
+        {
+          "type": "p",
+          "text": "The word <term>ɓurugol</term> is also used for superlatives:"
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [
+            [
+              "Ko an <b>ɓuri</b> stajeerɓe ɓen <b>fow laɓeede</b>.",
+              "You are the <b>prettiest</b> trainee.<br/>(literally, “You are prettier than all the trainees.”)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "icon": "note",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "<b>Fotugol</b>, in the stative, means “nice” or “pretty.”"
+            },
+            {
+              "type": "phrase",
+              "pular": "Dalaba no foti.",
+              "english": "Dalaba is nice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The word <term>fotugol</term> is used to express equality. In this context it always takes the habitual form."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Hiɓe <b>fota</b>.", "They’re the same."]]
+        },
+        {
+          "type": "p",
+          "text": "This word can also be used as a modal verb to indicate in what way two items are the same."
+        },
+        {
+          "type": "examples",
+          "columns": ["pular", "english"],
+          "rows": [["Fatu e Binta no <b>fota juutude</b>.", "Fatu is <b>as tall as</b> Binta."]]
+        },
+        {
+          "type": "p",
+          "text": "Notice two differences between the usage of <term>fotugol</term> and <term>ɓurugol</term>: ❶ <term>fotugol</term> always takes the habitual form (<term>no</term> <term><n>fot</n></term><term>a</term>) and not the stative (<term>no</term> <term><n>ɓur</n></term><term>i</term>); and ❷ with <term>fotugol</term>, the items being compared are all in the subject (you <i>don’t</i> say *<term>Fatu no fota Binta juutude</term>)."
+        }
+      ]
     },
     {
-     "type": "cartoon-title",
-     "parts": [
-      {
-       "pular": "Ka saare",
-       "english": "In the big city"
-      }
-     ]
-    },
-    {
-     "type": "art",
-     "art": "directions-daka"
+      "kind": "exercises",
+      "blocks": [
+        {
+          "type": "exercise",
+          "id": "comparisons-part-1",
+          "title": "Comparisons, Part 1",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "taksi/kaar; yaawugol",
+                  "answers": [
+                    "Taksi no ɓuri kaar yaawude. <caps>(A taxi is quicker than a bus.)</caps>"
+                  ]
+                },
+                {
+                  "prompt": "Kankan/Kissidougou; woɗɗugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Umar/Ali; jangugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Mamou/Dalaba; ɓuuɓugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "banaana/buudi; welugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Bob/John; waawugol Pular",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "moto/welo; uuyugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Conakry/Dakar; wulugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "ataaya/kafe; haaɗugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "basan/leppi; fotugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Pullo/Susuujo; yeeyugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Alfa/Bubakar; gollugol",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Pular/Faransee; sattugol ekitaade",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "an/miñan maa; waawugol Angele",
+                  "answers": [""]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Bush-taxi travel",
+                  "id": "bush-taxi-travel"
+                },
+                {
+                  "type": "p",
+                  "text": "No amount of advice here could properly prepare you for the experience of traveling in Guinea. Here are a few basic pointers:"
+                },
+                {
+                  "type": "p",
+                  "text": "Your options are minibuses (<b>minibus</b>, <b>kaar</b>, <b>makbana</b>), small cars (<b>berliin</b>) and station wagons (<b>familial</b>). The minibuses are cheaper; the taxis are faster and marginally more comfortable."
+                },
+                {
+                  "type": "p",
+                  "text": "Most taxi parks have a syndicate of drivers that controls which car leaves first. Unless you want to hire an entire car you can’t choose between cars. The exception is on heavily traveled routes, such as Conakry-Labé, where there is a separate syndicate for each type of vehicle, so you have three choices."
+                },
+                {
+                  "type": "p",
+                  "text": "All vehicles leave only when full (and we do mean full). There are no fixed schedules."
+                },
+                {
+                  "type": "p",
+                  "text": "Most vehicles are old and poorly maintained; breakdowns are the rule, not the exception. The worst roads get the worst taxis."
+                },
+                {
+                  "type": "p",
+                  "text": "As a rule, fares are fixed. You will, however, need to bargain with the boys in the <i>gare voiture</i> who handle your bags, on the price for oversized or unusual luggage (e.g. bikes). A single reasonably-sized bag should cost nothing."
+                }
+              ]
+            }
+          ],
+          "instructions": "Write a comparative sentence using <b>burugol</b> or <b>fotugol</b> with each of the following set of words, then translate."
+        },
+        {
+          "type": "exercise",
+          "id": "comparisons-part-2",
+          "title": "Comparisons, Part 2",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "I am taller than you are.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Who is thinner, Umar or Makan?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Does Michael Jackson sing better than James Brown?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Mike Tyson is stronger than I am.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Faatu is prettier than your sister.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "A cat is quicker than a dog.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "This car is faster than that one.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "He speaks English best of all my students.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Render these sentences in Pular."
+        },
+        {
+          "type": "exercise",
+          "id": "taxi-park-essentials",
+          "title": "Taxi-park essentials",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Which car is going to Kundaara?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I’m going to Pita.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "How much is the fare to Maali?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Will it be a while before we leave?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Is the car full yet?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I’ll pay for three seats; let’s just go.",
+                  "answers": [""]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "key",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "suusugol – hulugol",
+                  "id": "suusugol-hulugol"
+                },
+                {
+                  "type": "p",
+                  "text": "<b>Suusugol</b> means the opposite of “to be afraid,” and so could be translated “to dare” or “to be brave with regards to.”"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Himo suusi mboddi.",
+                  "english": "He’s not afraid of snakes."
+                },
+                {
+                  "type": "p",
+                  "text": "It is mostly used in the negative, though:"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "O suusataa bareeru maa.",
+                  "english": "He’s afraid of your dog."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi suusataa <r>vitesse</r>.",
+                  "english": "I’m afraid of high speeds."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi suusataa basalle.",
+                  "english": "I can’t stand onions."
+                },
+                {
+                  "type": "p",
+                  "text": "<b>Hulugol</b> means “to fear” or “to be afraid of.”"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Wata a hulu, mi ƴakkataa ma.",
+                  "english": "Don’t be afraid, I won’t bite you."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Himo huli wata ɓe piyu mo.",
+                  "english": "He is afraid they’ll beat him."
+                },
+                {
+                  "type": "p",
+                  "text": "We also have"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Himo suusi reedu.",
+                  "english": "She is brave."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Himo huli reedu.",
+                  "english": "He is a coward."
+                }
+              ]
+            }
+          ],
+          "instructions": "Translate into Pular:"
+        },
+        {
+          "type": "exercise",
+          "id": "fear-loathing-in-the-fuuta",
+          "title": "Fear &amp; loathing in the Fuuta",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "I can’t stand that road.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "They shouldn’t be afraid, there are no snakes here.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "That baby’s afraid of white people.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "He’s afraid his head will be cut off.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Your kid’s a scaredy-cat.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I hate okra.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I’m scared of your wife.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Don’t be afraid, we won’t have an accident.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "I’m afraid he’ll steal my money.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Translate the following using <term>suusugol</term> or <term>hulugol</term>."
+        },
+        {
+          "type": "exercise",
+          "id": "taxi-park-small-talk",
+          "title": "Taxi-park small talk",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "A neeɓii Lagine?",
+                  "answers": ["Mi neeɓaali ɓuy."]
+                },
+                {
+                  "prompt": "A neeɓay ɗoo?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Hiɗa andi Pita?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "A yahay Konakiri?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Hiɗa waawi Pular?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "A gollii Amerik?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "A naɓortaa lan Amerik?",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Hiɗa mari ɓeyngu?",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Answer the following questions:"
+        },
+        {
+          "type": "exercise",
+          "id": "giving-directions-part-1",
+          "title": "Giving directions: Part 1",
+          "blocks": [
+            {
+              "type": "columns",
+              "columns": [
+                {
+                  "prompt": "From Maali to Fello Luura",
+                  "lines": 6
+                },
+                {
+                  "prompt": "From Dirmoli to Siligeme",
+                  "lines": 6
+                }
+              ]
+            },
+            {
+              "type": "art",
+              "art": "map-maali"
+            }
+          ],
+          "instructions": "The following map shows the countryside in the area of Maali-Ville. Give directions in Pular for someone wanting to go:"
+        },
+        {
+          "type": "exercise",
+          "id": "incremental-infix",
+          "title": "Incremental infix",
+          "blocks": [
+            {
+              "type": "grid",
+              "columns": ["prompt", "prompt"],
+              "rows": [
+                [
+                  "ɗaɓɓugol<br/>ɗaɓɓitugol",
+                  [
+                    "<i>to look for (something one doesn’t have)</i>",
+                    "to look for (something one had and lost)"
+                  ]
+                ],
+                ["wallugol<br/>wallitagol", ["<i>to help</i>", ""]],
+                ["ɗonɗegol<br/>ɗonɗitugol", ["<i>to be thirsty</i>", ""]],
+                ["lannugol<br/>lannitagol", ["<i>to finish</i>", ""]],
+                ["miijagol<br/>miijitagol", ["<i>to think</i>", ""]],
+                ["taƴugol<br/>taƴitugol", ["<i>to cut</i>", ""]],
+                ["ɓeydugol<br/>ɓeyditugol", ["<i>to increase</i>", ""]],
+                ["wonugol<br/>wontugol", ["<i>to be</i>", ""]]
+              ]
+            }
+          ],
+          "instructions": "Ask a native Pular speaker to explain the difference in nuance between the following words with and without the <b>-it-</b> infix."
+        },
+        {
+          "type": "exercise",
+          "id": "fun-with-pronouns",
+          "title": "Fun with pronouns",
+          "blocks": [
+            {
+              "type": "grid",
+              "columns": ["prompt", "answer", "answer"],
+              "rows": [
+                ["mi", "Miɗo waawi Pular.", "Mi waawataa Pular."],
+                ["a", "", ""],
+                ["men", "", ""],
+                ["ɓe", "", ""],
+                ["en", "", ""],
+                ["on", "", ""],
+                ["o", "", ""]
+              ]
+            },
+            {
+              "type": "instructions",
+              "text": "Again."
+            },
+            {
+              "type": "grid",
+              "columns": ["prompt", "answer", "answer"],
+              "rows": [
+                ["o", "Himo faala yahude.", "O faalaaka yahude."],
+                ["a", "", ""],
+                ["mi", "", ""],
+                ["men", "", ""],
+                ["ɓe", "", ""],
+                ["en", "", ""],
+                ["on", "", ""]
+              ]
+            }
+          ],
+          "instructions": "Write out this sentence for each person, then its negative."
+        },
+        {
+          "type": "exercise",
+          "id": "translation-drill-duudugol",
+          "title": "Translation drill: ɗuuɗugol",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "There are too many people at the well.",
+                  "answers": ["Yimɓe no ɗuuɗi ka woynɗu"]
+                },
+                {
+                  "prompt": "You have a lot of work.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "You don’t go to school very often.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "He’s not very bright. <en>(hint:</en> <en><b>hakkil</b></en> <en>= intelligence)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "There are a lot of white people in Conakry.",
+                  "answers": [""]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "culture",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Gifts and village hospitality",
+                  "id": "gifts-and-village-hospitality"
+                },
+                {
+                  "type": "p",
+                  "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandugol</b>; the gift is <b>fandaare nden</b>)"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi neldii on bireedi e sukkar.",
+                  "english": "I brought you bread and sugar."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ɓe fandii lan gertogal.",
+                  "english": "They gave me a chicken (to take home)."
+                },
+                {
+                  "type": "p",
+                  "text": "If you are going from a town to a village, take items that aren’t readily available in the <b>fulawa</b>: bread, tea, sugar, kola nuts, candy. Sardines and other canned things are well received; so is cash. In return you may be given peanuts, fonio, rice, or even a chicken or a goat if they really like you."
+                },
+                {
+                  "type": "p",
+                  "text": "<b>Teddingol</b> is literally “to make heavy” and means to take seriously, to respect, or to honor. <b>Teddungal ngal</b> is the corresponding noun, meaning “respect” or “honor”."
+                },
+                {
+                  "type": "p",
+                  "text": "A useful phrase to indicate that a gift is made in the spirit of friendship and respect, and not as a payment or commercial transaction, is"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ko teddungal mo’on.",
+                  "english": "Out of respect to you."
+                },
+                {
+                  "type": "p",
+                  "text": "You can always give thanks by saying <b>on jaraama buy</b>; there are more effusive ways as well."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Albarka.",
+                  "english": "God bless. (used to thank s/o for food or gifts)"
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Mi weltike ɓuy.",
+                  "english": "I’m very pleased."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Ko min weltike.",
+                  "english": "It is I who is pleased."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Miɗo jarni on.",
+                  "english": "I thank you."
+                },
+                {
+                  "type": "phrase",
+                  "pular": "Min kadi, miɗo jarni on.",
+                  "english": "I also thank you."
+                }
+              ]
+            }
+          ],
+          "instructions": "Translate the following using <b>ɗuuɗugol</b>."
+        },
+        {
+          "type": "exercise",
+          "id": "giving-directions-part-2",
+          "title": "Giving directions: Part 2",
+          "blocks": [
+            {
+              "type": "columns",
+              "columns": [
+                {
+                  "prompt": "From the Peace Corps house to the Bicigui office",
+                  "lines": 6
+                },
+                {
+                  "prompt": "From the market to the hospital",
+                  "lines": 6
+                }
+              ]
+            },
+            {
+              "type": "art",
+              "art": "map-labe"
+            }
+          ],
+          "instructions": "The following map shows some of the highlights of the city of Labe. Give directions in Pular for someone wanting to go:"
+        },
+        {
+          "type": "exercise",
+          "id": "using-instruments",
+          "title": "Using instruments",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Mi taƴii bireedi on. <en>(laɓi)</en>",
+                  "answers": [
+                    "Mi taƴiri bireedi on kii laɓi. <caps>(I cut the bread with this knife.)</caps>"
+                  ]
+                },
+                {
+                  "prompt": "Mi yahay Labe. <en>(otowal)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Mi sooday mafeeji. <en>(mbuudi)</en>",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "O hooti. <en>(velo)</en>",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Rewrite the following sentences using the manner infix <b>-ir-</b> and adding the instrument given in parentheses; then translate."
+        },
+        {
+          "type": "exercise",
+          "id": "review-of-imperatives",
+          "title": "Review of imperatives",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Wata a jokku ngol laawol.",
+                  "answers": ["Jokku ngol laawol. <caps>(Follow this road.)</caps>"]
+                },
+                {
+                  "prompt": "Yahu ka maakiti.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Yo ɓe aru.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Yahen ka makko jango.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Wata on cippo ka oto.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Jonnu mo kaalisi on.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Wata ɓe okkor mo ndiyan.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Naɓoree lan Labe.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Wata en hawju.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Fowto.",
+                  "answers": [""]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "wisdom",
+              "blocks": [
+                {
+                  "type": "proverb",
+                  "pular": "Wayno waynito ko daɓɓere fannda.",
+                  "english": "Two many goodbyes mean you’re waiting for a gift."
+                }
+              ]
+            }
+          ],
+          "instructions": "Contradict the following phrases, then translate."
+        },
+        {
+          "type": "exercise",
+          "id": "another-way-to-give-instructions",
+          "title": "Another way to give instructions",
+          "blocks": [
+            {
+              "type": "items",
+              "items": [
+                {
+                  "prompt": "Ɗowtu oo Portojo haa ka saare.",
+                  "answers": [
+                    "A ɗowtay oo Portojo haa ka saare. <caps>(you will accompany this Porto into town)</caps>."
+                  ]
+                },
+                {
+                  "prompt": "Artir e oto an on.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Addu mbuudi makko jango.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Jooɗo takko jiwo an on.",
+                  "answers": [""]
+                },
+                {
+                  "prompt": "Lootu suudu ndun fow.",
+                  "answers": [""]
+                }
+              ]
+            }
+          ],
+          "instructions": "Imperatives can be implied using the future tense. Follow the example given."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "kind": "vocabulary",
-   "blocks": [
+  ],
+  "title": "Enee, Porto! A majju?",
+  "contents": [
     {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Jon hundukko majjataa.",
-       "english": "If you have a mouth you can’t get lost."
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "verbs",
-     "text": "Verbs"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "selugol",
-       "turn"
-      ],
-      [
-       "hewtugol",
-       "arrive"
-      ],
-      [
-       "dowtugol",
-       "guide"
-      ],
-      [
-       "jokkugol",
-       "follow"
-      ],
-      [
-       "rewugol",
-       "pass (by)"
-      ],
-      [
-       "taƴitugol",
-       "cut across"
-      ],
-      [
-       "woɗɗugol",
-       "be far"
-      ],
-      [
-       "ɓadagol",
-       "be near"
-      ],
-      [
-       "yiltagol",
-       "turn back"
-      ],
-      [
-       "lumbugol",
-       "cross (river, village)"
+      "head": "Vocabulary",
+      "items": [
+        {
+          "text": "Verbs",
+          "to": "verbs"
+        },
+        {
+          "text": "Adverbs",
+          "to": "adverbs"
+        },
+        {
+          "text": "Directions",
+          "to": "directions"
+        },
+        {
+          "text": "Phrasebook: Lost and found",
+          "to": "phrasebook-lost-and-found"
+        },
+        {
+          "text": "Places",
+          "to": "places"
+        },
+        {
+          "text": "Everybody talks about the weather…",
+          "to": "everybody-talks-about-the-weather"
+        },
+        {
+          "text": "Phrasebook: Weather",
+          "to": "phrasebook-weather"
+        },
+        {
+          "text": "At the taxi park",
+          "to": "at-the-taxi-park"
+        },
+        {
+          "text": "Phrasebook: Traveling",
+          "to": "phrasebook-traveling"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "adverbs",
-     "text": "Adverbs"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "ɗoy",
-       "slowly, carefully"
-      ],
-      [
-       "tinna",
-       "quickly"
-      ],
-      [
-       "karahan",
-       "with difficulty"
-      ],
-      [
-       "kisan",
-       "immediately"
+      "head": "Grammar",
+      "items": [
+        {
+          "text": "Introduction to infixes",
+          "to": "introduction-to-infixes"
+        },
+        {
+          "text": "The incremental infix <b>-it-</b>",
+          "to": "the-incremental-infix-it"
+        },
+        {
+          "text": "The manner infix <b>-ir-</b>",
+          "to": "the-manner-infix-ir"
+        },
+        {
+          "text": "Adverbs and modal verbs",
+          "to": "adverbs-and-modal-verbs"
+        },
+        {
+          "text": "Comparisons",
+          "to": "comparisons"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "directions",
-     "text": "Directions"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "nano",
-       "left"
-      ],
-      [
-       "ñaamo",
-       "right"
-      ],
-      [
-       "telen",
-       "towards"
+      "head": "Cultural Notes",
+      "items": [
+        {
+          "text": "Gifts and village hospitality",
+          "to": "gifts-and-village-hospitality"
+        },
+        {
+          "text": "What’d you bring me?",
+          "to": "whatd-you-bring-me"
+        },
+        {
+          "text": "Bush-taxi travel",
+          "to": "bush-taxi-travel"
+        }
       ]
-     ]
     },
     {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-lost-and-found",
-     "text": "Phrasebook: Lost and found"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko Tensira mi faalaa yahude.",
-       "I want to go to Tensira."
-      ],
-      [
-       "Ko honno mi yahirta Tensira?",
-       "How do I get to Tensira?"
-      ],
-      [
-       "Miɗo ɗaɓɓitude laawol Tensira.",
-       "I’m looking for the road to Tensira."
-      ],
-      [
-       "No woɗɗi?",
-       "Is it far?"
-      ],
-      [
-       "No woɗɗi.",
-       "It is far."
-      ],
-      [
-       "Woɗɗaa.",
-       "It is not far."
-      ],
-      [
-       "Ko haa honto?",
-       "To what point?"
-      ],
-      [
-       "Jokku ngol laawol ɗoo.",
-       "Follow this road here."
-      ],
-      [
-       "Selir ka ñaamo.",
-       "Turn right."
-      ],
-      [
-       "Selir ka nano.",
-       "Turn left."
-      ],
-      [
-       "Yahu hara a selaali.",
-       "Go without turning."
-      ],
-      [
-       "Ko honno ɗoo innetee?",
-       "What is this place called?"
-      ],
-      [
-       "Ko honto nii?",
-       "Where am I?"
-      ],
-      [
-       "Mi majjii.",
-       "I’ve gotten lost."
-      ],
-      [
-       "Yo Alla welnu laawol ngol.",
-       "May God make your path easy."
+      "head": "Key Words",
+      "items": [
+        {
+          "text": "ɗuuɗugol",
+          "to": "duudugol"
+        },
+        {
+          "text": "suusugol – hulugol",
+          "to": "suusugol-hulugol"
+        }
       ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "places",
-     "text": "Places"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "buruure <n>nden</n>",
-       "bush"
-      ],
-      [
-       "fulawa <n>on</n>",
-       "countryside"
-      ],
-      [
-       "traawo <n>on</n>",
-       "public road (from “travaux publiques”)"
-      ],
-      [
-       "laawol <n>ngol</n>",
-       "road, path"
-      ],
-      [
-       "ɗatal <n>ngal</n>",
-       "path"
-      ],
-      [
-       "hoɗo <n>ngon</n>",
-       "village"
-      ],
-      [
-       "fello <n>ngon</n>",
-       "hill, mountain"
-      ],
-      [
-       "caangol <n>ngol</n>",
-       "river"
-      ],
-      [
-       "jurnde <n>nden</n>",
-       "waterfall"
-      ],
-      [
-       "maayo <n>ngon</n>",
-       "large river, ocean"
-      ],
-      [
-       "jaami’u <n>on</n>",
-       "mosque"
-      ],
-      [
-       "juulirde <n>nden</n>",
-       "mosque"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Most places in a city are called by their French names."
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "farmasii <n>on</n>",
-       "pharmacy"
-      ],
-      [
-       "garwatiir <n>on</n>",
-       "taxi park"
-      ],
-      [
-       "restoran <n>on</n>",
-       "restaurant"
-      ],
-      [
-       "",
-       "etc."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "everybody-talks-about-the-weather",
-     "text": "Everybody talks about the weather…"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "ɓuuɓugol",
-       "be cold or wet (said of the weather)"
-      ],
-      [
-       "jaangegol",
-       "be cold (said of a person)"
-      ],
-      [
-       "wulugol",
-       "be hot (said of the weather)"
-      ],
-      [
-       "ngulegol",
-       "be hot (said of a person)"
-      ],
-      [
-       "lakkegol",
-       "be sweaty"
-      ],
-      [
-       "niɓɓugol",
-       "be dark (or late in the day)"
-      ],
-      [
-       "naange <n>ngen</n>",
-       "sun"
-      ],
-      [
-       "hendu <n>ndun</n>",
-       "wind"
-      ],
-      [
-       "ndiyan <n>ɗan</n>",
-       "rain or water"
-      ],
-      [
-       "jaangol <n>ngol</n>",
-       "cold"
-      ],
-      [
-       "nguleendi <n>ndin</n>",
-       "heat"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-weather",
-     "text": "Phrasebook: Weather"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Miɗo jaanga.",
-       "I’m cold."
-      ],
-      [
-       "Hande no ɓuuɓi.",
-       "It’s cold today."
-      ],
-      [
-       "Miɗo ngulaa.",
-       "I’m hot."
-      ],
-      [
-       "Hendu no waɗi.",
-       "The wind is blowing."
-      ],
-      [
-       "Naange ngen no wuli.",
-       "The sun is hot."
-      ],
-      [
-       "No niɓɓiti.",
-       "It’s dark."
-      ],
-      [
-       "Ndiyan aray hande.",
-       "It will rain today. (LIT. water will come today)"
-      ],
-      [
-       "Jaangol no ton.",
-       "It’s cold there."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "at-the-taxi-park",
-     "text": "At the taxi park"
-    },
-    {
-     "type": "p",
-     "text": "For obvious reasons, most taxi-park vocabulary is borrowed from French."
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "paasi",
-       "fare"
-      ],
-      [
-       "aparanti",
-       "driver’s helper"
-      ],
-      [
-       "bagaasi",
-       "baggage"
-      ],
-      [
-       "pilaasi",
-       "seat"
-      ],
-      [
-       "kilyan",
-       "passenger"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Here are some useful verbs to know:"
-    },
-    {
-     "type": "vocab",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "wayaasugol",
-       "to travel"
-      ],
-      [
-       "yaawugol",
-       "to be quick"
-      ],
-      [
-       "neeɓugol",
-       "to take a long time"
-      ],
-      [
-       "keldugol",
-       "to be solid or in good condition"
-      ],
-      [
-       "paanugol",
-       "to break down (car, etc.)"
-      ],
-      [
-       "muññagol",
-       "to be patient"
-      ],
-      [
-       "tampugol",
-       "to suffer"
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "phrasebook-traveling",
-     "text": "Phrasebook: Traveling"
-    },
-    {
-     "type": "phrases",
-     "rows": [
-      [
-       "Ko oto hombo woni e yahude Labe?",
-       "Which car is going to Labé?"
-      ],
-      [
-       "Ko Labe mi yahata.",
-       "I’m going to Labé."
-      ],
-      [
-       "Mi yobay pilaasi ɗiɗi.",
-       "I’ll pay for two seats."
-      ],
-      [
-       "Oto on heewi?",
-       "Is the car full?"
-      ],
-      [
-       "On siwaa yahude?",
-       "Will it be a while before you leave?"
-      ],
-      [
-       "Ko kilyanɓe njelo manki?",
-       "How many more pasengers do you need?"
-      ],
-      [
-       "En yahay kisan?",
-       "Will we leave immediately?"
-      ],
-      [
-       "Mi hoolaaki ɗun.",
-       "Yeah, right."
-      ],
-      [
-       "Paasi on ko jelu?",
-       "How much is the fare?"
-      ],
-      [
-       "Kun sakun yoɓetaake.",
-       "I shouldn’t have to pay for that little bag."
-      ],
-      [
-       "Ko ka haakunde mi wonata.",
-       "I’ll sit in the middle."
-      ],
-      [
-       "Mahen.",
-       "Let’s go."
-      ]
-     ]
     }
-   ]
-  },
-  {
-   "kind": "grammar",
-   "blocks": [
-    {
-     "type": "note",
-     "icon": "key",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "ɗuuɗugol",
-       "id": "duudugol"
-      },
-      {
-       "type": "p",
-       "text": "<b>Ɗuuɗugol</b> is a very important verb in Pular that has no direct equivalent in English. It means to be numerous, excessive, common, or frequent."
-      },
-      {
-       "type": "phrase",
-       "pular": "Fulɓe no ɗuuɗi Abidjan.",
-       "english": "There are a lot of Fulɓe in Abidjan."
-      },
-      {
-       "type": "phrase",
-       "pular": "Ɗate no ɗuuɗi, a majjay.",
-       "english": "There are too many paths, you’ll get lost."
-      },
-      {
-       "type": "phrase",
-       "pular": "Yimɓe ɗuuɗaa rewirde ton.",
-       "english": "People don’t pass that way very often."
-      },
-      {
-       "type": "phrase",
-       "pular": "Himo ɗuuɗi arsike.",
-       "english": "He has a lot of luck."
-      },
-      {
-       "type": "phrase",
-       "pular": "Ɓe ɗuuɗaa haala.",
-       "english": "They don’t talk much."
-      },
-      {
-       "type": "p",
-       "text": "The trick is to get out of the habit of using <b>buy</b> (a lot, very) where <b>ɗuuɗugol</b> can be used. <b>Fulɓe buy no Abidjan</b> (Many Fulɓe are in Abidjan) would be correct, but the above example is much more natural."
-      }
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "introduction-to-infixes",
-     "text": "Introduction to infixes"
-    },
-    {
-     "type": "p",
-     "text": "In English we have <i>prefixes</i> (particles that attach to the beginning of a word) and <i>suffixes</i> (particles that go after a word). Verbs in particular can take a variety of prefixes with predictable results: we have <term>tie</term> and <term><u>un</u></term><term>tie</term> (reversative); <term>do</term> and <term><u>re</u></term><term>do</term> (repetitive); and so on."
-    },
-    {
-     "type": "p",
-     "text": "In Pular, verbs can take a number of <i>infixes</i> or <i>verbal extensions</i> that fit inside the verb, between the root and the ending. Here are a few examples:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "english"
-     ],
-     "rows": [
-      [
-       "soodugol",
-       "buy",
-       ""
-      ],
-      [
-       "sood<b>an</b>gol",
-       "buy for",
-       "<r><caps>(benefactive)</caps></r>"
-      ],
-      [
-       "sood<b>oy</b>gol",
-       "go and buy",
-       "<r><caps>(distantive)</caps></r>"
-      ],
-      [
-       "yahugol",
-       "go",
-       ""
-      ],
-      [
-       "yaa<b>d</b>ugol",
-       "go with",
-       "<r><caps>(associative)</caps></r>"
-      ],
-      [
-       "yaa<b>r</b>ugol",
-       "go in a certain manner",
-       "<r><caps>(manner)</caps></r>"
-      ],
-      [
-       "yah<b>it</b>ugol",
-       "go again",
-       "<r><caps>(repetitive)</caps></r>"
-      ],
-      [
-       "yah<b>an</b>gol",
-       "go for",
-       "<r><caps>(benefactive)</caps></r>"
-      ],
-      [
-       "andugol",
-       "know",
-       ""
-      ],
-      [
-       "and<b>in</b>gol",
-       "inform",
-       "<r><caps>(causative)</caps></r>"
-      ],
-      [
-       "and<b>an</b>gol",
-       "sympathize with",
-       "<r><caps>(benefactive)</caps></r>"
-      ],
-      [
-       "and<b>indir</b>gol",
-       "know each other",
-       "<r><caps>(reciprocative)</caps></r>"
-      ],
-      [
-       "and<b>it</b>ugol",
-       "remember",
-       "<r><caps>(repetitive)</caps></r>"
-      ],
-      [
-       "and<b>intin</b>gol",
-       "remind",
-       "<r><caps>(repetitive + causative)</caps></r>"
-      ],
-      [
-       "and<b>inkin</b>agol",
-       "pretend to know",
-       "<r><caps>(simulative)</caps></r>"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "We’ll look at a few of these infixes as they come up in the following chapters. There are two reasons to learn the system of infixes: ❶ They are often obligatory in grammatical situations; certain ideas (I went <i>with</i> her, he bought it <i>for</i> me, I cut it <i>with</i> a knife) can’t be expressed in any other way. ❷ One can sometimes figure out the meaning of a word by recognizing its infixes (<term>wel</term><term><u>d</u></term><term>ugol</term> = to be sweet together = to be friends; <term>jal</term><term><u>n</u></term><term>ugol</term> = to cause to laugh = to be funny)."
-    },
-    {
-     "type": "note",
-     "icon": "wisdom",
-     "blocks": [
-      {
-       "type": "proverb",
-       "pular": "Ko yahoowo feggotoo.",
-       "english": "You only stumble if you’re going somewhere."
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "icon": "culture",
-     "blocks": [
-      {
-       "type": "heading",
-       "text": "What’d you bring me?",
-       "id": "whatd-you-bring-me"
-      },
-      {
-       "type": "p",
-       "text": "The concept of <b>neldugol</b> (see page <page to=\"travel-directions/gifts-and-village-hospitality\"/>) extends to bringing gifts when coming back from a trip. It is not a bad idea to pick up a few inexpensive gifts or trinkets for your friends and family while in Conakry, Dakar, the US, etc."
-      },
-      {
-       "type": "p",
-       "text": "When you come back from somewhere, you will often be asked <b>A neldaali lan?</b> (Didn’t you bring me anything?) Don’t take this too seriously, and don’t worry that you should have brought them something."
-      },
-      {
-       "type": "phrase",
-       "pular": "An kadi, a maranaali lan?",
-       "english": "And you, do you have something for me?"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko weltaare mi ardi.",
-       "english": "I brought happiness."
-      },
-      {
-       "type": "p",
-       "text": "You can also just make something up if you didn’t bring anything:"
-      },
-      {
-       "type": "phrase",
-       "pular": "Hii-hi, mi neldi ma pompiteeri.",
-       "english": "I brought you potatoes."
-      },
-      {
-       "type": "p",
-       "text": "<b>Marugol</b> means to save or keep; <b>marangol</b> is to save something for someone—i.e., food. The above responses are appropriate to the question “<b>Ko honɗun maranɗaa lan?</b>”"
-      },
-      {
-       "type": "phrase",
-       "pular": "Ko weltaare mi maranimaa.",
-       "english": "I saved you some happiness."
-      },
-      {
-       "type": "p",
-       "text": "etc."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Having said that, sometimes it makes more sense to simply learn a word’s meaning and usage without trying to deconstruct the root and the infixes it contains. By way of analogy, you couldn’t figure out the meaning of <term>research</term> by breaking it into <term>re + search</term>."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "the-incremental-infix-it",
-     "text": "The incremental infix <n>-it-</n>"
-    },
-    {
-     "type": "p",
-     "text": "This infix can have a <i>repetitive</i> function:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "yahugol",
-       "go",
-       "yah<b>it</b>ugol",
-       "go again"
-      ],
-      [
-       "andugol",
-       "know",
-       "and<b>it</b>ugol",
-       "remember"
-      ],
-      [
-       "arugol",
-       "come",
-       "ar<b>t</b>ugol",
-       "return"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "It can also have a <i>reversative</i> function:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "liilugol",
-       "spread out to dry",
-       "lil<b>t</b>ugol",
-       "bring in from the sun"
-      ],
-      [
-       "uddugol",
-       "close",
-       "udd<b>it</b>ugol",
-       "open"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Its function is subtler and harder to generalize in other cases; these should just be learned as they come up."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "the-manner-infix-ir",
-     "text": "The manner infix <n>-ir-</n>"
-    },
-    {
-     "type": "p",
-     "text": "This infix is used to indicate <i>how</i> an action takes place; it often accompanies an adverb."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "waɗugol",
-       "do",
-       "waɗ<b>ir</b>gol ɗoy",
-       "do slowly or carefully"
-      ],
-      [
-       "faamugol",
-       "understand",
-       "faam<b>ir</b>gol karahan",
-       "understand with difficulty"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "It can have an <i>instrumental</i> function as well—that is, it can indicate the <i>means</i> or <i>instrument</i> used to perform an action."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "taƴugol",
-       "cut",
-       "taƴ<b>ir</b>gol laɓi",
-       "cut <b>with</b> a knife"
-      ],
-      [
-       "yahugol",
-       "go",
-       "yaa<b>r</b>ugol oto",
-       "go <b>by</b> car"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "It can also have a <i>locative</i> function, in which it indicates a <i>direction</i> or <i>location</i> and fills in for the English prepositions <term>at</term>, <term>from</term>, <term>to</term>, or <term>towards</term>."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "selugol",
-       "turn",
-       "sel<b>ir</b>gol",
-       "turn towards"
-      ],
-      [
-       "iwugol",
-       "leave, originate",
-       "iw<b>r</b>ugol",
-       "come from"
-      ],
-      [
-       "artugol",
-       "return",
-       "art<b>ir</b>gol",
-       "return from"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "There is an example in the text:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko honto ɗun won<b>ir</b>i?",
-       "Whereabouts is that?"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "You will notice that the weak vowels <term>i</term> and <term>u</term> are often swallowed when a verb receives an infix:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "pular"
-     ],
-     "rows": [
-      [
-       "iwugol → iw<b>r</b>ugol",
-       "(<caps>not</caps> iw<b>ir</b>ugol)"
-      ],
-      [
-       "selugol → sel<b>ir</b>gol",
-       "(<caps>not</caps> sel<b>ir</b>ugol)"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "<term>EXCEPTION:</term> When the manner infix is used with a reflexive (<term>–agol</term>) verb it takes the form <term>-or-</term> instead of <term>-ir-</term>; and the verb becomes active (<term>–ugol</term>)."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko honto mi jooɗ<b>or</b>taa?",
-       "Whereabouts will I sit?"
-      ],
-      [
-       "O cipp<b>or</b>i doy.",
-       "He got down carefully."
-      ]
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "adverbs-and-modal-verbs",
-     "text": "Adverbs and modal verbs"
-    },
-    {
-     "type": "p",
-     "text": "<i>Adverbs</i> modify verbs. There are very few true adverbs in Pular. Here are the most common ones:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>moƴƴa</b>",
-       "well",
-       "<b>Oo ɗoo defay moƴƴa.</b>",
-       "He cooks well."
-      ],
-      [
-       "<b>tinna</b>",
-       "quickly",
-       "<b>Yahu tinna!</b>",
-       "Go quickly!"
-      ],
-      [
-       "<b>kisan</b>",
-       "immediately",
-       "<b>O yalti kisan</b>",
-       "He left immediately."
-      ],
-      [
-       "<b>karahan</b>",
-       "with difficulty",
-       "<b>Ko karahan mi laawori.</b>",
-       "I barely escaped."
-      ],
-      [
-       "<b>ɗoy</b>",
-       "slowly, carefully",
-       "<b>Waɗu ɗoy!</b>",
-       "Be careful!"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "A Pular speaker is more likely to use a <i>modal verb</i> than an adverb to modify a verb."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english",
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "<b>yaawugol</b>",
-       "to be quick",
-       "<b>O yaawii faamude.</b>",
-       "She understood quickly."
-      ],
-      [
-       "<b>wayrugol</b>",
-       "to be a long time since",
-       "<b>Mi wayrii maa yi’ude.</b>",
-       "I haven’t seen you for a while."
-      ],
-      [
-       "<b>ɗuuɗugol</b>",
-       "to be frequent, numerous",
-       "<b>Himo ɗuuɗi yahude.</b>",
-       "He goes often."
-      ],
-      [
-       "<b>juutugol</b>",
-       "to be long",
-       "<b>Mi juutii ɗaanaade.</b>",
-       "I slept for a long time."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "This structure does not come easily to speakers of European languages; but it is worth your while to get the hang of it to make your Pular sound natural."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "id": "comparisons",
-     "text": "Comparisons"
-    },
-    {
-     "type": "p",
-     "text": "The verb <term>ɓurugol</term> is used to make comparisons. By itself, it means “to be better.”"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Taksi no <b>ɓuri</b> kaar.",
-       "A taxi is <b>better</b> than a bus."
-      ],
-      [
-       "Lagine no <b>ɓuri</b> Senegal.",
-       "Guinea is <b>better</b> than Senegal."
-      ],
-      [
-       "Sellu no <b>ɓuri</b> Aliu.",
-       "Cellou is <b>better</b> than Aliou."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "These are all rather vague sentences. To be more precise, we use <term>burugol</term> as a modal verb, which makes another verb comparative."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Taksi no <b>ɓuri</b> kaar <b>sattude</b>.",
-       "A taxi is <b>more expensive</b> than a bus."
-      ],
-      [
-       "Lagine no <b>ɓuri</b> Senegal <b>laaɓeede</b>.",
-       "Guinea is <b>more beautiful</b> than Senegal."
-      ],
-      [
-       "Sellu no <b>ɓuri</b> Aliu <b>kaanude</b>.",
-       "Cellou is <b>uglier</b> than Aliou."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "These structures also work:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Taksi no <b>satti ɓuri</b> kaar.",
-       "A taxi is <b>more expensive</b> than a bus."
-      ],
-      [
-       "Ko taksi <b>ɓuri</b> kaar <b>saatude</b>.",
-       "A taxi is <b>more expensive</b> than a bus."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "This last form is more emphatic and would be used, for example, to contradict something that had been said."
-    },
-    {
-     "type": "p",
-     "text": "The word <term>ɓurugol</term> is also used for superlatives:"
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Ko an <b>ɓuri</b> stajeerɓe ɓen <b>fow laɓeede</b>.",
-       "You are the <b>prettiest</b> trainee.<br/>(literally, “You are prettier than all the trainees.”)"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "icon": "note",
-     "blocks": [
-      {
-       "type": "p",
-       "text": "<b>Fotugol</b>, in the stative, means “nice” or “pretty.”"
-      },
-      {
-       "type": "phrase",
-       "pular": "Dalaba no foti.",
-       "english": "Dalaba is nice."
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "text": "The word <term>fotugol</term> is used to express equality. In this context it always takes the habitual form."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Hiɓe <b>fota</b>.",
-       "They’re the same."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "This word can also be used as a modal verb to indicate in what way two items are the same."
-    },
-    {
-     "type": "examples",
-     "columns": [
-      "pular",
-      "english"
-     ],
-     "rows": [
-      [
-       "Fatu e Binta no <b>fota juutude</b>.",
-       "Fatu is <b>as tall as</b> Binta."
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "text": "Notice two differences between the usage of <term>fotugol</term> and <term>ɓurugol</term>: ❶ <term>fotugol</term> always takes the habitual form (<term>no</term> <term><n>fot</n></term><term>a</term>) and not the stative (<term>no</term> <term><n>ɓur</n></term><term>i</term>); and ❷ with <term>fotugol</term>, the items being compared are all in the subject (you <i>don’t</i> say *<term>Fatu no fota Binta juutude</term>)."
-    }
-   ]
-  },
-  {
-   "kind": "exercises",
-   "blocks": [
-    {
-     "type": "exercise",
-     "id": "comparisons-part-1",
-     "title": "Comparisons, Part 1",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "taksi/kaar; yaawugol",
-         "answers": [
-          "Taksi no ɓuri kaar yaawude. <caps>(A taxi is quicker than a bus.)</caps>"
-         ]
-        },
-        {
-         "prompt": "Kankan/Kissidougou; woɗɗugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Umar/Ali; jangugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Mamou/Dalaba; ɓuuɓugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "banaana/buudi; welugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Bob/John; waawugol Pular",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "moto/welo; uuyugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Conakry/Dakar; wulugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "ataaya/kafe; haaɗugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "basan/leppi; fotugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Pullo/Susuujo; yeeyugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Alfa/Bubakar; gollugol",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Pular/Faransee; sattugol ekitaade",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "an/miñan maa; waawugol Angele",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Bush-taxi travel",
-         "id": "bush-taxi-travel"
-        },
-        {
-         "type": "p",
-         "text": "No amount of advice here could properly prepare you for the experience of traveling in Guinea. Here are a few basic pointers:"
-        },
-        {
-         "type": "p",
-         "text": "Your options are minibuses (<b>minibus</b>, <b>kaar</b>, <b>makbana</b>), small cars (<b>berliin</b>) and station wagons (<b>familial</b>). The minibuses are cheaper; the taxis are faster and marginally more comfortable."
-        },
-        {
-         "type": "p",
-         "text": "Most taxi parks have a syndicate of drivers that controls which car leaves first. Unless you want to hire an entire car you can’t choose between cars. The exception is on heavily traveled routes, such as Conakry-Labé, where there is a separate syndicate for each type of vehicle, so you have three choices."
-        },
-        {
-         "type": "p",
-         "text": "All vehicles leave only when full (and we do mean full). There are no fixed schedules."
-        },
-        {
-         "type": "p",
-         "text": "Most vehicles are old and poorly maintained; breakdowns are the rule, not the exception. The worst roads get the worst taxis."
-        },
-        {
-         "type": "p",
-         "text": "As a rule, fares are fixed. You will, however, need to bargain with the boys in the <i>gare voiture</i> who handle your bags, on the price for oversized or unusual luggage (e.g. bikes). A single reasonably-sized bag should cost nothing."
-        }
-       ]
-      }
-     ],
-     "instructions": "Write a comparative sentence using <b>burugol</b> or <b>fotugol</b> with each of the following set of words, then translate."
-    },
-    {
-     "type": "exercise",
-     "id": "comparisons-part-2",
-     "title": "Comparisons, Part 2",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "I am taller than you are.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Who is thinner, Umar or Makan?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Does Michael Jackson sing better than James Brown?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Mike Tyson is stronger than I am.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Faatu is prettier than your sister.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "A cat is quicker than a dog.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "This car is faster than that one.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "He speaks English best of all my students.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Render these sentences in Pular."
-    },
-    {
-     "type": "exercise",
-     "id": "taxi-park-essentials",
-     "title": "Taxi-park essentials",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Which car is going to Kundaara?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I’m going to Pita.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "How much is the fare to Maali?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Will it be a while before we leave?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Is the car full yet?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I’ll pay for three seats; let’s just go.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "key",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "suusugol – hulugol",
-         "id": "suusugol-hulugol"
-        },
-        {
-         "type": "p",
-         "text": "<b>Suusugol</b> means the opposite of “to be afraid,” and so could be translated “to dare” or “to be brave with regards to.”"
-        },
-        {
-         "type": "phrase",
-         "pular": "Himo suusi mboddi.",
-         "english": "He’s not afraid of snakes."
-        },
-        {
-         "type": "p",
-         "text": "It is mostly used in the negative, though:"
-        },
-        {
-         "type": "phrase",
-         "pular": "O suusataa bareeru maa.",
-         "english": "He’s afraid of your dog."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi suusataa <r>vitesse</r>.",
-         "english": "I’m afraid of high speeds."
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi suusataa basalle.",
-         "english": "I can’t stand onions."
-        },
-        {
-         "type": "p",
-         "text": "<b>Hulugol</b> means “to fear” or “to be afraid of.”"
-        },
-        {
-         "type": "phrase",
-         "pular": "Wata a hulu, mi ƴakkataa ma.",
-         "english": "Don’t be afraid, I won’t bite you."
-        },
-        {
-         "type": "phrase",
-         "pular": "Himo huli wata ɓe piyu mo.",
-         "english": "He is afraid they’ll beat him."
-        },
-        {
-         "type": "p",
-         "text": "We also have"
-        },
-        {
-         "type": "phrase",
-         "pular": "Himo suusi reedu.",
-         "english": "She is brave."
-        },
-        {
-         "type": "phrase",
-         "pular": "Himo huli reedu.",
-         "english": "He is a coward."
-        }
-       ]
-      }
-     ],
-     "instructions": "Translate into Pular:"
-    },
-    {
-     "type": "exercise",
-     "id": "fear-loathing-in-the-fuuta",
-     "title": "Fear &amp; loathing in the Fuuta",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "I can’t stand that road.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "They shouldn’t be afraid, there are no snakes here.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "That baby’s afraid of white people.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "He’s afraid his head will be cut off.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Your kid’s a scaredy-cat.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I hate okra.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I’m scared of your wife.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Don’t be afraid, we won’t have an accident.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "I’m afraid he’ll steal my money.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Translate the following using <term>suusugol</term> or <term>hulugol</term>."
-    },
-    {
-     "type": "exercise",
-     "id": "taxi-park-small-talk",
-     "title": "Taxi-park small talk",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "A neeɓii Lagine?",
-         "answers": [
-          "Mi neeɓaali ɓuy."
-         ]
-        },
-        {
-         "prompt": "A neeɓay ɗoo?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɗa andi Pita?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "A yahay Konakiri?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɗa waawi Pular?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "A gollii Amerik?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "A naɓortaa lan Amerik?",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Hiɗa mari ɓeyngu?",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Answer the following questions:"
-    },
-    {
-     "type": "exercise",
-     "id": "giving-directions-part-1",
-     "title": "Giving directions: Part 1",
-     "blocks": [
-      {
-       "type": "columns",
-       "columns": [
-        {
-         "prompt": "From Maali to Fello Luura",
-         "lines": 6
-        },
-        {
-         "prompt": "From Dirmoli to Siligeme",
-         "lines": 6
-        }
-       ]
-      },
-      {
-       "type": "art",
-       "art": "map-maali"
-      }
-     ],
-     "instructions": "The following map shows the countryside in the area of Maali-Ville. Give directions in Pular for someone wanting to go:"
-    },
-    {
-     "type": "exercise",
-     "id": "incremental-infix",
-     "title": "Incremental infix",
-     "blocks": [
-      {
-       "type": "grid",
-       "columns": [
-        "prompt",
-        "prompt"
-       ],
-       "rows": [
-        [
-         "ɗaɓɓugol<br/>ɗaɓɓitugol",
-         [
-          "<i>to look for (something one doesn’t have)</i>",
-          "to look for (something one had and lost)"
-         ]
-        ],
-        [
-         "wallugol<br/>wallitagol",
-         [
-          "<i>to help</i>",
-          ""
-         ]
-        ],
-        [
-         "ɗonɗegol<br/>ɗonɗitugol",
-         [
-          "<i>to be thirsty</i>",
-          ""
-         ]
-        ],
-        [
-         "lannugol<br/>lannitagol",
-         [
-          "<i>to finish</i>",
-          ""
-         ]
-        ],
-        [
-         "miijagol<br/>miijitagol",
-         [
-          "<i>to think</i>",
-          ""
-         ]
-        ],
-        [
-         "taƴugol<br/>taƴitugol",
-         [
-          "<i>to cut</i>",
-          ""
-         ]
-        ],
-        [
-         "ɓeydugol<br/>ɓeyditugol",
-         [
-          "<i>to increase</i>",
-          ""
-         ]
-        ],
-        [
-         "wonugol<br/>wontugol",
-         [
-          "<i>to be</i>",
-          ""
-         ]
-        ]
-       ]
-      }
-     ],
-     "instructions": "Ask a native Pular speaker to explain the difference in nuance between the following words with and without the <b>-it-</b> infix."
-    },
-    {
-     "type": "exercise",
-     "id": "fun-with-pronouns",
-     "title": "Fun with pronouns",
-     "blocks": [
-      {
-       "type": "grid",
-       "columns": [
-        "prompt",
-        "answer",
-        "answer"
-       ],
-       "rows": [
-        [
-         "mi",
-         "Miɗo waawi Pular.",
-         "Mi waawataa Pular."
-        ],
-        [
-         "a",
-         "",
-         ""
-        ],
-        [
-         "men",
-         "",
-         ""
-        ],
-        [
-         "ɓe",
-         "",
-         ""
-        ],
-        [
-         "en",
-         "",
-         ""
-        ],
-        [
-         "on",
-         "",
-         ""
-        ],
-        [
-         "o",
-         "",
-         ""
-        ]
-       ]
-      },
-      {
-       "type": "instructions",
-       "text": "Again."
-      },
-      {
-       "type": "grid",
-       "columns": [
-        "prompt",
-        "answer",
-        "answer"
-       ],
-       "rows": [
-        [
-         "o",
-         "Himo faala yahude.",
-         "O faalaaka yahude."
-        ],
-        [
-         "a",
-         "",
-         ""
-        ],
-        [
-         "mi",
-         "",
-         ""
-        ],
-        [
-         "men",
-         "",
-         ""
-        ],
-        [
-         "ɓe",
-         "",
-         ""
-        ],
-        [
-         "en",
-         "",
-         ""
-        ],
-        [
-         "on",
-         "",
-         ""
-        ]
-       ]
-      }
-     ],
-     "instructions": "Write out this sentence for each person, then its negative."
-    },
-    {
-     "type": "exercise",
-     "id": "translation-drill-duudugol",
-     "title": "Translation drill: ɗuuɗugol",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "There are too many people at the well.",
-         "answers": [
-          "Yimɓe no ɗuuɗi ka woynɗu"
-         ]
-        },
-        {
-         "prompt": "You have a lot of work.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "You don’t go to school very often.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "He’s not very bright. <en>(hint:</en> <en><b>hakkil</b></en> <en>= intelligence)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "There are a lot of white people in Conakry.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "culture",
-       "blocks": [
-        {
-         "type": "heading",
-         "text": "Gifts and village hospitality",
-         "id": "gifts-and-village-hospitality"
-        },
-        {
-         "type": "p",
-         "text": "Gifts are an important part of hospitality—on both ends: the guest may bring gifts with them to present on arrival (<b>neldugol</b>; the gift is <b>neldaare nden</b>), and the host may offer the departing visitor a gift to take home with them (<b>fandugol</b>; the gift is <b>fandaare nden</b>)"
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi neldii on bireedi e sukkar.",
-         "english": "I brought you bread and sugar."
-        },
-        {
-         "type": "phrase",
-         "pular": "Ɓe fandii lan gertogal.",
-         "english": "They gave me a chicken (to take home)."
-        },
-        {
-         "type": "p",
-         "text": "If you are going from a town to a village, take items that aren’t readily available in the <b>fulawa</b>: bread, tea, sugar, kola nuts, candy. Sardines and other canned things are well received; so is cash. In return you may be given peanuts, fonio, rice, or even a chicken or a goat if they really like you."
-        },
-        {
-         "type": "p",
-         "text": "<b>Teddingol</b> is literally “to make heavy” and means to take seriously, to respect, or to honor. <b>Teddungal ngal</b> is the corresponding noun, meaning “respect” or “honor”."
-        },
-        {
-         "type": "p",
-         "text": "A useful phrase to indicate that a gift is made in the spirit of friendship and respect, and not as a payment or commercial transaction, is"
-        },
-        {
-         "type": "phrase",
-         "pular": "Ko teddungal mo’on.",
-         "english": "Out of respect to you."
-        },
-        {
-         "type": "p",
-         "text": "You can always give thanks by saying <b>on jaraama buy</b>; there are more effusive ways as well."
-        },
-        {
-         "type": "phrase",
-         "pular": "Albarka.",
-         "english": "God bless. (used to thank s/o for food or gifts)"
-        },
-        {
-         "type": "phrase",
-         "pular": "Mi weltike ɓuy.",
-         "english": "I’m very pleased."
-        },
-        {
-         "type": "phrase",
-         "pular": "Ko min weltike.",
-         "english": "It is I who is pleased."
-        },
-        {
-         "type": "phrase",
-         "pular": "Miɗo jarni on.",
-         "english": "I thank you."
-        },
-        {
-         "type": "phrase",
-         "pular": "Min kadi, miɗo jarni on.",
-         "english": "I also thank you."
-        }
-       ]
-      }
-     ],
-     "instructions": "Translate the following using <b>ɗuuɗugol</b>."
-    },
-    {
-     "type": "exercise",
-     "id": "giving-directions-part-2",
-     "title": "Giving directions: Part 2",
-     "blocks": [
-      {
-       "type": "columns",
-       "columns": [
-        {
-         "prompt": "From the Peace Corps house to the Bicigui office",
-         "lines": 6
-        },
-        {
-         "prompt": "From the market to the hospital",
-         "lines": 6
-        }
-       ]
-      },
-      {
-       "type": "art",
-       "art": "map-labe"
-      }
-     ],
-     "instructions": "The following map shows some of the highlights of the city of Labe. Give directions in Pular for someone wanting to go:"
-    },
-    {
-     "type": "exercise",
-     "id": "using-instruments",
-     "title": "Using instruments",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Mi taƴii bireedi on. <en>(laɓi)</en>",
-         "answers": [
-          "Mi taƴiri bireedi on kii laɓi. (<caps>i cut the bread with this knife.)</caps>"
-         ]
-        },
-        {
-         "prompt": "Mi yahay Labe. <en>(otowal)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Mi sooday mafeeji. <en>(mbuudi)</en>",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "O hooti. <en>(velo)</en>",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Rewrite the following sentences using the manner infix <b>-ir-</b> and adding the instrument given in parentheses; then translate."
-    },
-    {
-     "type": "exercise",
-     "id": "review-of-imperatives",
-     "title": "Review of imperatives",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Wata a jokku ngol laawol.",
-         "answers": [
-          "Jokku ngol laawol. <caps>(Follow this road.</caps>)"
-         ]
-        },
-        {
-         "prompt": "Yahu ka maakiti.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Yo ɓe aru.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Yahen ka makko jango.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Wata on cippo ka oto.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Jonnu mo kaalisi on.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Wata ɓe okkor mo ndiyan.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Naɓoree lan Labe.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Wata en hawju.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Fowto.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      },
-      {
-       "type": "note",
-       "icon": "wisdom",
-       "blocks": [
-        {
-         "type": "proverb",
-         "pular": "Wayno waynito ko daɓɓere fannda.",
-         "english": "Two many goodbyes mean you’re waiting for a gift."
-        }
-       ]
-      }
-     ],
-     "instructions": "Contradict the following phrases, then translate."
-    },
-    {
-     "type": "exercise",
-     "id": "another-way-to-give-instructions",
-     "title": "Another way to give instructions",
-     "blocks": [
-      {
-       "type": "items",
-       "items": [
-        {
-         "prompt": "Ɗowtu oo Portojo haa ka saare.",
-         "answers": [
-          "A ɗowtay oo Portojo haa ka saare. (YOU WILL ACCOMPANY THIS PORTO INTO TOWN)."
-         ]
-        },
-        {
-         "prompt": "Artir e oto an on.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Addu mbuudi makko jango.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Jooɗo takko jiwo an on.",
-         "answers": [
-          ""
-         ]
-        },
-        {
-         "prompt": "Lootu suudu ndun fow.",
-         "answers": [
-          ""
-         ]
-        }
-       ]
-      }
-     ],
-     "instructions": "Imperatives can be implied using the future tense. Follow the example given."
-    }
-   ]
-  }
- ],
- "title": "Enee, Porto! A majju?",
- "contents": [
-  {
-   "head": "Vocabulary",
-   "items": [
-    {
-     "text": "Verbs",
-     "to": "verbs"
-    },
-    {
-     "text": "Adverbs",
-     "to": "adverbs"
-    },
-    {
-     "text": "Directions",
-     "to": "directions"
-    },
-    {
-     "text": "Phrasebook: Lost and found",
-     "to": "phrasebook-lost-and-found"
-    },
-    {
-     "text": "Places",
-     "to": "places"
-    },
-    {
-     "text": "Everybody talks about the weather…",
-     "to": "everybody-talks-about-the-weather"
-    },
-    {
-     "text": "Phrasebook: Weather",
-     "to": "phrasebook-weather"
-    },
-    {
-     "text": "At the taxi park",
-     "to": "at-the-taxi-park"
-    },
-    {
-     "text": "Phrasebook: Traveling",
-     "to": "phrasebook-traveling"
-    }
-   ]
-  },
-  {
-   "head": "Grammar",
-   "items": [
-    {
-     "text": "Introduction to infixes",
-     "to": "introduction-to-infixes"
-    },
-    {
-     "text": "The incremental infix <b>-it-</b>",
-     "to": "the-incremental-infix-it"
-    },
-    {
-     "text": "The manner infix <b>-ir-</b>",
-     "to": "the-manner-infix-ir"
-    },
-    {
-     "text": "Adverbs and modal verbs",
-     "to": "adverbs-and-modal-verbs"
-    },
-    {
-     "text": "Comparisons",
-     "to": "comparisons"
-    }
-   ]
-  },
-  {
-   "head": "Cultural Notes",
-   "items": [
-    {
-     "text": "Gifts and village hospitality",
-     "to": "gifts-and-village-hospitality"
-    },
-    {
-     "text": "What’d you bring me?",
-     "to": "whatd-you-bring-me"
-    },
-    {
-     "text": "Bush-taxi travel",
-     "to": "bush-taxi-travel"
-    }
-   ]
-  },
-  {
-   "head": "Key Words",
-   "items": [
-    {
-     "text": "ɗuuɗugol",
-     "to": "duudugol"
-    },
-    {
-     "text": "suusugol – hulugol",
-     "to": "suusugol-hulugol"
-    }
-   ]
-  }
- ],
- "english": "Hey, white boy! Are you lost?"
+  ],
+  "english": "Hey, white boy! Are you lost?"
 }
