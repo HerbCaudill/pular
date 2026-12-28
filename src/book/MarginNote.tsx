@@ -38,11 +38,11 @@ export function MarginNote(
             )
           case "proverb":
             return (
-              <div key={index} id={id} className="my-2">
-                <p lang="ff" className="font-hand text-3xl leading-[1.05]">
+              <div key={index} id={id} className="my-4">
+                <p lang="ff" className="font-hand text-3xl leading-[0.95]">
                   <InlineText source={block.pular} />
                 </p>
-                <p className="mt-1.5 font-bold">
+                <p className="mt-3 font-bold">
                   <InlineText source={block.english} />
                 </p>
               </div>
