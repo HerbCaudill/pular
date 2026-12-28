@@ -244,7 +244,8 @@
       voice: if kind in ("text", "example") and not small { "serif" } else { "condensed" },
       plain: if is-heading(cell) { 300 } else { 400 },
     )
-    set par(leading: .54em)
+    // a heading's lines are set tightly, as in the printed book; the web's line height matches
+    set par(leading: if is-heading(cell) { .36em } else { .54em })
     set text(weight: 400)
     if is-brace(cell.text) { brace(cell.text) } else if kind in ("head", "head2") {
       condensed(size: heading-size * scale, weight: 700, label-capitals(body))

@@ -84,7 +84,7 @@
     font-family: var(--font-condensed);
     font-size: 0.75rem;
     font-weight: 700;
-    line-height: 1.45; /* sits level with the full-size words beside it */
+    line-height: 1.05; /* a heading's lines are set tightly, as in the printed book */
     letter-spacing: 0.04em; /* any wider, and the verb tables outgrow their column */
     text-transform: uppercase;
   }
