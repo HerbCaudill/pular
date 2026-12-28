@@ -70,9 +70,9 @@
 
 #let note-labels = (
   wisdom: ("icon-cow", "Ancient wisdom\nof the Fulɓe"),
-  key: ("icon-key", "Key words"),
-  culture: ("icon-hut", "Cultural notes"),
-  note: ("icon-lightbulb", "Please note"),
+  key: ("icon-key", "Key\nwords"),
+  culture: ("icon-hut", "Cultural\nnotes"),
+  note: ("icon-lightbulb", "Please\nnote"),
 )
 
 /// Put something in the margin beside the current line.
@@ -87,9 +87,9 @@
   body,
 )
 
-/// A margin note's own title, in capitals one size up from its label.
+/// A margin note's own title, one size up from its label.
 #let note-heading(nodes, target: none) = {
-  ruled-title(label-capitals(tracking: .025em, inline(nodes, voice: "condensed")), size: 8.4pt, above: 10pt, below: 7pt)
+  ruled-title(inline(nodes, voice: "condensed"), size: 8.4pt, above: 10pt, below: 7pt)
   if target != none { place(top, [#metadata("note")#label(target)]) }
 }
 
@@ -102,7 +102,7 @@
       set par(leading: .28em)
       inline(item.pular, voice: "hand")
     }))
-    block(text(weight: 700, inline(item.english, voice: "condensed")))
+    block(text(weight: 300, inline(item.english, voice: "condensed")))
   } else if kind == "phrase" {
     block(breakable: false, above: 6pt, below: 6pt, {
       set par(leading: .45em)
@@ -135,7 +135,8 @@
   grid(
     columns: (auto, 1fr),
     column-gutter: 5pt,
-    align: horizon,
+    // the label's last line stands level with the foot of its drawing
+    align: bottom,
     image(art-path(icon), height: if item.icon == "key" { 11pt } else { 20pt }),
     text(font: sans, stretch: 100%, weight: 800, size: 6.8pt, {
       set par(leading: .45em)

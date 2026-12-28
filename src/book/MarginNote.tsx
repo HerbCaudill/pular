@@ -19,20 +19,17 @@ export function MarginNote(
           <InlineText source={note.title} />
         </p>
       )}
-      <p className="mb-3 flex items-center gap-2.5 font-sans text-xs leading-tight font-extrabold tracking-wider uppercase">
+      {/* the label's last line stands level with the foot of its drawing */}
+      <p className="mb-3 flex items-baseline-last gap-2.5 font-sans text-xs leading-tight font-extrabold tracking-wider uppercase">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
-        <span className="max-w-[9em]">{label}</span>
+        <span className="whitespace-pre-line">{label}</span>
       </p>
       {note.blocks.map((block, index) => {
         const id = address(blockAnchor(`${path}-${index}`))
         switch (block.type) {
           case "heading":
             return (
-              <h4
-                key={index}
-                id={address(block.id)}
-                className="book-ruled mt-4 mb-2 text-base tracking-wide uppercase"
-              >
+              <h4 key={index} id={address(block.id)} className="book-ruled mt-4 mb-2 text-base">
                 <InlineText source={block.text} />
               </h4>
             )
@@ -48,7 +45,7 @@ export function MarginNote(
                 <p lang="ff" className="font-hand text-3xl leading-[0.95] font-normal">
                   <InlineText source={block.pular} />
                 </p>
-                <p className="mt-3 font-bold">
+                <p className="mt-3 font-light">
                   <InlineText source={block.english} />
                 </p>
               </div>
@@ -93,11 +90,12 @@ export function MarginNote(
   )
 }
 
+/** Each kind of note's drawing and label. Every label is set on two lines. */
 const kinds = {
-  wisdom: { icon: "cow", label: "Ancient wisdom of the Fulɓe" },
-  key: { icon: "key", label: "Key words" },
-  culture: { icon: "hut", label: "Cultural notes" },
-  note: { icon: "lightbulb", label: "Please note" },
+  wisdom: { icon: "cow", label: "Ancient wisdom\nof the Fulɓe" },
+  key: { icon: "key", label: "Key\nwords" },
+  culture: { icon: "hut", label: "Cultural\nnotes" },
+  note: { icon: "lightbulb", label: "Please\nnote" },
 } as const
 
 type Props = {
