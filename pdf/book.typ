@@ -39,8 +39,7 @@
   top: page-top,
   bottom: page-bottom,
   book: true,
-  // between one margin note and the next, clearly more than between the parts of one
-  clearance: 28pt,
+  clearance: 18pt,
 )
 
 #show heading: set text(font: sans, stretch: 100%, weight: 800, fill: ink)

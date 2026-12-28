@@ -133,7 +133,9 @@
   } else if kind == "art" { image(art-path(item.art), width: 100%) } else { panic("No margin style for " + kind) }
 }
 
-#let note(item, chapter) = in-margin({
+#let note(item, chapter) = in-margin(block(inset: (bottom: 10pt), {
+  // the space under it sets one note clearly further from the next than its own parts are apart;
+  // here rather than in the clearance, which would also spread out a story's glosses
   if "title" in item {
     block(below: 14pt, text(font: serif, stretch: 100%, size: 12pt, inline(item.title)))
   }
@@ -152,7 +154,7 @@
   // a proverb, in large handwriting, needs more room under the label than text does
   v(if item.blocks.first().type == "proverb" { 17pt } else { 13pt }, weak: true)
   for part in item.blocks { note-block(part, chapter) }
-})
+}))
 
 #let gloss(item) = in-margin({
   set par(leading: .45em, spacing: .5em, hanging-indent: 7pt)
@@ -862,14 +864,16 @@
   } else if chapter.kind == "reference" { reference-tables(section.blocks, chapter) } else { render-all(section.blocks, chapter) }
 }
 
-/// "In this chapter", in the margin of a chapter's first page.
+/// "In this chapter", in the margin of a chapter's first page. The note starts at the title's
+/// baseline, so that the title stands on the same line as whatever the note is put beside.
 #let chapter-contents(chapter) = in-margin({
-  text(font: serif, stretch: 100%, size: 13pt)[In this chapter]
-  for group in chapter.contents {
-    ruled-title(inline(group.head), size: 7.6pt, above: 18pt, below: 8pt)
+  text(font: serif, stretch: 100%, size: 13pt, top-edge: "baseline")[In this chapter]
+  for (index, group) in chapter.contents.enumerate() {
+    // a little tighter than other margin headings, so that a story's glosses fit under the list
+    ruled-title(inline(group.head), size: 7.6pt, above: if index == 0 { 14pt } else { 16pt }, below: 7.5pt)
     set par(leading: .45em)
     list(
-      spacing: 5pt,
+      spacing: 4.5pt,
       body-indent: 5pt,
       marker: square-marker,
       ..group.items.map(entry => link(label(chapter.id + "/" + entry.to), inline(entry.text, voice: "condensed"))),
@@ -878,8 +882,13 @@
 })
 
 #let chapter-opening(chapter) = {
-  if "contents" in chapter and chapter.contents.len() > 0 { chapter-contents(chapter) }
-  if "number" in chapter { block(below: 10pt, running-label(chapter, scale: 1.35)) }
+  let contents = if "contents" in chapter and chapter.contents.len() > 0 { chapter-contents(chapter) }
+  if "number" in chapter {
+    block(below: 10pt, {
+      contents
+      running-label(chapter, scale: 1.35)
+    })
+  } else { contents }
   set par(leading: .35em)
   let title = inline(chapter.at("title", default: chapter.topic))
   [#block(below: 10pt)[#heading(level: 1, title)]#label(chapter.id)]
