@@ -87,9 +87,11 @@
     set text(font: sans, stretch: 75%, size: 9pt)
     set par(spacing: 1em)
     block(width: 72%)[
+      _Miɗo waawi Pular!_ means “I can speak Pular!”
+
       © 2001 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to reproduce this book in whole or in part, as long as this notice is included in all subsequent copies.
 
-      Last updated May 2001. Reset in new type, December 2026.
+      Second edition, May 2001. Corrected and reset, December 2026.
 
       U.S. Peace Corps, Conakry, Guinea.
 
