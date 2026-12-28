@@ -13,7 +13,7 @@ export function CartoonTitle(
           key={index}
           className="bg-foreground font-condensed text-background flex-1 px-2.5 py-1 text-base"
         >
-          <b lang="ff">
+          <b lang="ff" className="font-sans text-base">
             <InlineText source={part.pular} />
           </b>
           {part.english && (

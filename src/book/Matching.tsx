@@ -24,8 +24,11 @@ export function Matching(
                     cell && (
                       <span className="flex items-baseline gap-2 pt-2">
                         <span className="shrink-0 font-sans text-xs font-bold">{mark}</span>
+                        {/* the outer span keeps both lists on the same baseline, whatever their fonts */}
                         <span>
-                          <InlineText source={cell} />
+                          <span className={cn(kind === "match" && "book-words")}>
+                            <InlineText source={cell} />
+                          </span>
                         </span>
                       </span>
                     )

@@ -64,10 +64,13 @@ function Result(
       className="hover:bg-muted focus-visible:bg-muted -mx-3 block rounded-md px-3 py-2"
     >
       <span
-        className={cn("font-serif text-lg leading-snug", pair && "sm:grid sm:grid-cols-2 sm:gap-5")}
+        className={cn(
+          "text-lg leading-snug",
+          pair ? "font-condensed sm:grid sm:grid-cols-2 sm:gap-5" : "font-serif",
+        )}
       >
         {entry.pular && (
-          <span lang="ff" className={cn("block", pair && "font-condensed font-bold")}>
+          <span lang="ff" className={cn("block", pair && "font-bold")}>
             <Highlighted text={snippet(entry.pular, query)} query={query} />
           </span>
         )}
