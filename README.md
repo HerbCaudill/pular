@@ -1,13 +1,19 @@
 # Miɗo waawi Pular!
 
-A learner's guide to Pular, the language of the Fulɓe of the Fuuta Jallon, in Guinea. Herb Caudill and Ousmane Besseko Diallo wrote it for Peace Corps volunteers and published it in 2001. This is the modern edition.
+A learner's guide to Pular, the language of the Fulɓe of the Fuuta Jallon, in Guinea. Herb Caudill and Ousmane Besseko Diallo wrote it for Peace Corps volunteers and published it in 2001. This 2026 edition uses Unicode fonts, and the web version and the PDFs are generated from the same structured content.
 
 - **[Read it online](https://pular.herbcaudill.com)**, and search it in Pular or English
 - **Print it:** [letter PDF](https://pular.herbcaudill.com/pdf/mido-waawi-pular-letter.pdf) or [A4 PDF](https://pular.herbcaudill.com/pdf/mido-waawi-pular-a4.pdf)
 
 ![Cartoon of a young woman greeting an old man in Pular: “On jaraama.” “Tanaa alaa?” “Jam tun.”](docs/greetings.png)
 
-The book has nine chapters built around cartoon dialogues and four built around texts by native speakers, with vocabulary, grammar, exercises, cultural notes and reference tables.
+The book has nine chapters built around cartoon dialogues and four built around texts by native speakers. It features funny pictures, dialogues, vocabulary, phrasebooks, grammar, exercises, cultural notes, reference tables, historical background, and lots of unsolicited advice.
+
+## About Pular
+
+**Pular** is spoken in the area that once comprised the theocratic kingdom of the Fuuta Jallon (most of which is in modern-day Guinea). Other dialects in the area are **Fulakunda**, spoken in Casamance (southern Senegal) and parts of Guinea-Bissau and Gambia; and **Pulaar**, the language of the Torooɓe (Toucouleur) in northern and southeastern Senegal and southern Mauritania (as well as in Dinguiraye in Guinea). Other forms of Pular are spoken in Niger, Mali, Nigeria, Burkina Faso, and Cameroon. Linguists sometimes refer to Pular and its first cousins by the generic name of **Fulfulde**.
+
+It is a useful language in West Africa, not only because it has relatives in so many different countries, but also because the Fulɓe-Fuuta are everywhere. As a result of large emigration movements over the last 50–60 years, every West African capital has a colony of Fulɓe traders, merchants, etc. Today there are over 2.5 million speakers of the Fuuta Jallon dialect, out of around 14 million Pular speakers total.
 
 ## What's here
 
