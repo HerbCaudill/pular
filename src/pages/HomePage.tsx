@@ -4,9 +4,7 @@ import { CoverIncludes } from "@/book/CoverIncludes"
 import { Drawing } from "@/book/Drawing"
 import { InlineText } from "@/book/InlineText"
 import { OverviewTable } from "@/book/OverviewTable"
-import { findChapter } from "@/content/findChapter"
 import { pdfs } from "@/content/pdfs"
-import { Link } from "@/router/Link"
 
 /** The cover and the overview of the book. */
 export function HomePage(
@@ -28,12 +26,10 @@ export function HomePage(
         </p>
         <CoverIncludes className="book mt-3 text-center text-[0.9375rem] leading-[2.3] text-balance" />
         <nav aria-label="Contents" className="mt-14">
-          <ChapterLink id="introduction" />
-          <h2 id="overview" className="mt-8 mb-4 font-serif text-4xl">
+          <h2 id="overview" className="mb-4 font-serif text-4xl">
             Overview
           </h2>
           <OverviewTable labelledBy="overview" />
-          <ChapterLink id="reference-tables" className="mt-6" />
         </nav>
         <section className="mt-10 mb-8">
           <h2 className="book-ruled mb-4 font-sans text-base">Print the book</h2>
@@ -57,30 +53,6 @@ export function HomePage(
       </div>
     </div>
   )
-}
-
-/** A link to a chapter that the overview leaves out. */
-function ChapterLink(
-  /** What to show. */
-  { id, className }: ChapterLinkProps,
-) {
-  return (
-    <p className={className}>
-      <Link
-        href={`/${id}`}
-        className="hover:bg-muted hover:text-link -mx-3 block rounded-md px-3 py-2 font-sans font-bold"
-      >
-        <InlineText source={findChapter(id)!.topic} />
-      </Link>
-    </p>
-  )
-}
-
-type ChapterLinkProps = {
-  /** The chapter's id. */
-  id: string
-  /** Classes for the line it is on. */
-  className?: string
 }
 
 type Props = Record<string, never>
