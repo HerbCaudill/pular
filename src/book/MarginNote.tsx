@@ -17,9 +17,9 @@ export function MarginNote(
           <InlineText source={note.title} />
         </p>
       )}
-      <p className="mb-2 flex items-center gap-2 font-sans text-xs leading-tight font-bold">
+      <p className="mb-3 flex items-center gap-2.5 font-sans text-sm leading-tight font-extrabold tracking-wider uppercase">
         <Icon name={icon} className={icon === "key" ? "h-4" : "h-7"} />
-        <span className="max-w-28">{label}</span>
+        <span className="max-w-[9em]">{label}</span>
       </p>
       {note.blocks.map((block, index) => {
         const id = blockAnchor(`${path}-${index}`)
