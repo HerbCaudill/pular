@@ -649,7 +649,7 @@
   }
 })
 
-/// The larger, looser type of the stories.
+/// The larger, looser type of the stories and of the reference tables' introductions.
 #let story-text(body) = {
   set text(size: 11.4pt)
   set par(leading: .78em, spacing: 1em)
@@ -670,7 +670,7 @@
     examples(item)
   } else if kind == "table" {
     if chapter.kind == "reference" {
-      block(above: 8pt, below: 16pt, breakable: is-longer-than-a-page(item), reference-table(item))
+      block(above: 12pt, below: 16pt, breakable: is-longer-than-a-page(item), reference-table(item))
     } else { block(above: if "title" in item { 14pt } else { 10pt }, below: 12pt, breakable: item.rows.len() > 16, data-table(item)) }
   } else if kind == "cartoon-title" {
     // a story starts on a page with room for a good part of it
@@ -780,7 +780,7 @@
       notes = ()
     } else if item.type in ("p", "story") and "dropCap" not in item {
       let paragraph = {
-        show: body => if item.type == "story" { story-text(body) } else { body }
+        show: body => if item.type == "story" or chapter.kind == "reference" { story-text(body) } else { body }
         par({
           for item in notes { item }
           inline(item.text)
