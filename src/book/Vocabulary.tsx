@@ -11,23 +11,37 @@ export function Vocabulary(
 ) {
   const address = useAddress()
   if (block.columns.length === 3) return <Forms block={block} path={path} />
+  const inTwo = block.rows.length > 7
   return (
-    <dl className={cn("my-4 book-words", block.rows.length > 7 && "columns-[17rem] gap-x-8")}>
-      {readingOrder(block).map(({ id, cells: [word, meaning] }) => (
-        <div
-          key={id}
-          id={address(blockAnchor(path, id))}
-          className="grid break-inside-avoid grid-cols-[45%_1fr] gap-x-3 py-0.5"
-        >
-          <dt lang="ff" className="font-bold">
-            <InlineText source={word} />
-          </dt>
-          <dd className="font-light italic">
-            <InlineText source={meaning} />
-          </dd>
-        </div>
-      ))}
-    </dl>
+    // the grid can't be set in columns itself, but its rows break across the columns around it
+    <div className={cn("my-4", inTwo && "columns-[17rem] gap-x-8")}>
+      {/*
+        The words' column is as wide as the longest of them, and the third column takes up what is left.
+        One long phrase wraps rather than move every meaning away from its word. In a list set in two,
+        where there is less room, the words and meanings give way to each other evenly instead.
+      */}
+      <dl
+        className={cn(
+          "book-words grid",
+          inTwo ? "grid-cols-[auto_auto_1fr]" : "grid-cols-[fit-content(45%)_auto_1fr]",
+        )}
+      >
+        {readingOrder(block).map(({ id, cells: [word, meaning] }) => (
+          <div
+            key={id}
+            id={address(blockAnchor(path, id))}
+            className="col-span-full grid break-inside-avoid grid-cols-subgrid py-0.5"
+          >
+            <dt lang="ff" className={cn("pr-4 font-bold", inTwo ? "@xl:pr-6" : "@xl:pr-12")}>
+              <InlineText source={word} />
+            </dt>
+            <dd className="font-light italic">
+              <InlineText source={meaning} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </div>
   )
 }
 
@@ -36,12 +50,12 @@ function Forms({ block, path }: Props) {
   const address = useAddress()
   return (
     <div data-sideways className="my-4 overflow-x-auto">
-      <table className="book-words w-full max-w-2xl">
+      <table className="book-words">
         {block.head && (
           <thead>
             <tr>
               {block.head.map((cell, index) => (
-                <th key={index} className="book-label pr-3 pb-1 text-left">
+                <th key={index} className="book-label pr-4 pb-1 text-left @xl:pr-10">
                   <InlineText source={cell} />
                 </th>
               ))}
@@ -56,7 +70,7 @@ function Forms({ block, path }: Props) {
                   key={column}
                   {...languageProps[block.columns[column]]}
                   className={cn(
-                    "w-1/3 py-0.5 pr-3 align-top",
+                    "py-0.5 pr-4 align-top @xl:pr-10",
                     block.columns[column] === "pular" ? "font-bold" : "font-light italic",
                   )}
                 >
