@@ -12,12 +12,12 @@ export function HomePage(
   _props: Props,
 ) {
   return (
-    <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-5 py-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:px-10">
+    <div className="grid max-w-6xl gap-x-14 gap-y-8 px-5 py-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:px-10">
       <div>
         <h1 className="sr-only">
           <span lang="ff">Miɗo waawi Pular!</span> Learner’s guide to Pular (Fuuta Jallon)
         </h1>
-        <Drawing name="cover" className="mx-auto max-w-md" />
+        <Drawing name="cover" className="max-w-md" />
       </div>
       <div>
         <nav aria-label="Contents">

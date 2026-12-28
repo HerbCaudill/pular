@@ -20,7 +20,7 @@ export const ChapterPage = memo(function ChapterPage(
   const index = chapters.indexOf(chapter)
   const reference = chapter.kind === "reference"
   return (
-    <div className={cn("@container mx-auto", reference ? "max-w-6xl" : "max-w-60rem")}>
+    <div className={cn("@container", reference ? "max-w-6xl" : "max-w-60rem")}>
       <article className={cn("book book-page", !reference && "book-with-margin")}>
         <header className="mb-8">
           {chapter.number && (

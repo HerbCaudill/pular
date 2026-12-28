@@ -6,7 +6,7 @@ export function NotFoundPage(
   _props: Props,
 ) {
   return (
-    <div className="px-5 py-16 text-center">
+    <div className="px-5 py-16 md:px-10">
       <h1 className="font-serif text-3xl">There’s no page here</h1>
       <Link href="/" className="book-link mt-4 inline-block py-2">
         Go to the contents

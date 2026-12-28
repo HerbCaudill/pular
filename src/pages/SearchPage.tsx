@@ -17,7 +17,7 @@ export function SearchPage(
   const found = useMemo(() => searchEntries(searchIndex(), query), [query])
   const blank = query.trim() === ""
   return (
-    <div className="mx-auto max-w-3xl px-5 py-6 md:px-10">
+    <div className="max-w-3xl px-5 py-6 md:px-10">
       <h1 className="sr-only">Search</h1>
       <p role="status" className="text-muted-foreground text-sm">
         {blank
