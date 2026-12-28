@@ -43,6 +43,8 @@ export function useScrollToRoute(
 
     let looking: ReturnType<typeof setTimeout> | undefined
     const look = () => {
+      // or a look made at once would leave one waiting, and the next scroll would start another
+      clearTimeout(looking)
       looking = undefined
       followReading(element)
     }

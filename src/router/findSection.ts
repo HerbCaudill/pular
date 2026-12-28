@@ -30,8 +30,7 @@ export function findSection(
   }
 
   // an address can lead into a note in the margin, which its position alone would pass over
-  const aside = arrivedAt?.closest("aside")
-  const arrivedIn = aside && [...aside.querySelectorAll("h4")].findLast(nameOf)
+  const arrivedIn = arrivedAt && noteHeading(arrivedAt, nameOf)
   if (arrivedIn) return nameOf(arrivedIn)
 
   const line = arrivedAt ? offsetIn(scroller, arrivedAt) : readingLine(scroller)
@@ -72,6 +71,23 @@ export function findSection(
   const heading = inText.findLast(heading => offsetIn(scroller, heading) <= line)
   const boxed = noted.find(note => !note.inMargin)?.name
   return (boxed ?? (heading && nameOf(heading))) || (noted[0]?.name ?? "")
+}
+
+/** The heading that something in a note comes under; one box can hold several notes. */
+const noteHeading = (
+  /** Something that may be in a note. */
+  element: Element,
+  /** What the outline calls a heading, if it lists it. */
+  nameOf: (heading: Element) => string,
+) => {
+  const headings = [...(element.closest("aside")?.querySelectorAll("h4") ?? [])].filter(nameOf)
+  const above = headings.findLast(
+    heading =>
+      heading === element ||
+      heading.compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING,
+  )
+  // a note's first words can come before its heading
+  return above ?? headings[0]
 }
 
 /** How far down what scrolls something ends. */

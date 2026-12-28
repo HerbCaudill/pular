@@ -72,6 +72,14 @@ test.describe("beside the chapter list", () => {
     await expect(marked(page)).toHaveText("Write your own")
   })
 
+  test("marks the one picked of two notes that share a box", async ({ page }) => {
+    await open(page, "/greetings")
+    for (const name of ["Body language", "The will of God"]) {
+      await chapters(page).getByRole("link", { name }).click()
+      await expect(marked(page)).toHaveText(name)
+    }
+  })
+
   test("marks the section a search result is in", async ({ page }) => {
     await open(page, "/food#at-2-2-0")
     await expect(marked(page)).toHaveText("The stative")
