@@ -7,11 +7,8 @@ export function Instructions(
   { source }: Props,
 ) {
   return (
-    <p className="my-3 flex gap-2.5 font-sans text-base leading-normal">
-      <span className="bg-foreground mt-2 size-2 shrink-0" />
-      <span>
-        <InlineText source={source} />
-      </span>
+    <p className="my-3 text-base leading-normal italic">
+      <InlineText source={source} />
     </p>
   )
 }
