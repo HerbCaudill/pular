@@ -1042,6 +1042,14 @@
                   "answers": []
                 },
                 {
+                  "prompt": "yettugol <en>(to thank)</en><br/>ƴettugol <en>(to take)</en>",
+                  "answers": []
+                },
+                {
+                  "prompt": "wallugol <en>(to help)</en><br/>waalugol <en>(to pass the night)</en>",
+                  "answers": []
+                },
+                {
                   "prompt": "haaɗugol <en>(to be spicy)</en><br/>haɗugol <en>(to prevent)</en>",
                   "answers": []
                 },
@@ -1074,15 +1082,7 @@
                   "answers": []
                 },
                 {
-                  "prompt": "yettugol <en>(to thank)</en><br/>ƴettugol <en>(to take)</en>",
-                  "answers": []
-                },
-                {
                   "prompt": "ɗuuɗugol <en>(to be numerous)</en><br/>duudegol <en>(to long for)</en>",
-                  "answers": []
-                },
-                {
-                  "prompt": "wallugol <en>(to help)</en><br/>waalugol <en>(to pass the night)</en>",
                   "answers": []
                 },
                 {
@@ -1128,7 +1128,7 @@
               ]
             }
           ],
-          "instructions": "Have someone pronounce the following sets of words; notice the short/long consonants (b/bb, etc.), short/long vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. Start with sets 1, 2, 11, and 13. (Don’t worry about the meaning of the words, just their pronunciation.)"
+          "instructions": "Have someone pronounce the following sets of words; notice the short/long consonants (b/bb, etc.), short/long vowels (a/aa, etc.), and normal/funky consonants (b/ɓ, etc.). Then try to pronounce the words yourself, and see if your helper understands which word you are saying. (Don’t worry about the meaning of the words, just their pronunciation.)"
         },
         {
           "type": "exercise",
