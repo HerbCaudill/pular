@@ -289,8 +289,8 @@
         {
           "type": "heading",
           "level": 3,
-          "id": "about-the-2001-edition",
-          "text": "About the 2001 edition"
+          "id": "about-the-2000-edition",
+          "text": "About the 2000 edition"
         },
         {
           "type": "p",
@@ -346,7 +346,7 @@
         },
         {
           "type": "p",
-          "text": "With lots of help from robot friends, I’ve modernized this document. It’s now available as a web app as well as a PDF in letter and A4 sizes, with a single set of content feeding into all three versions and bypassing Microsoft Word altogether. I’ve fixed a bunch of little issues that have nagged me for the last 26 years: little mistakes, typographic glitches, and so on. Beyond that, Claude helped me find hundreds more—most of them in Pular! The spelling now follows Barrie Evans’s dictionary and the Pular New Testament, so some words differ from the 2001 edition: <term>ɓeynguure</term>, for instance, used to be <term>ɓeyngure</term>."
+          "text": "With lots of help from robot friends, I’ve modernized this document. It’s now available as a web app as well as a PDF in letter and A4 sizes, with a single set of content feeding into all three versions and bypassing Microsoft Word altogether. I’ve fixed a bunch of little issues that have nagged me for the last 26 years: little mistakes, typographic glitches, and so on. Beyond that, Claude helped me find hundreds more—most of them in Pular! The spelling now follows Barrie Evans’s dictionary and the Pular New Testament, so some words differ from the 2000 edition: <term>ɓeynguure</term>, for instance, used to be <term>ɓeyngure</term>."
         },
         {
           "type": "p",
