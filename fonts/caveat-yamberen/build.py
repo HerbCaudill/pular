@@ -12,6 +12,7 @@ It writes the .ttf for the PDFs and drawings and the .woff2 for the app.
 - Letters that end in a stroke reach out to the next one. Those forms end in `.join`.
 - The spacing of small letters is worked out from their outlines: they touch where a stroke leads into
   the next letter, and otherwise sit close.
+- Last of all, every letter moves a little closer to the next, by TRACKING.
 - Before a small letter, an apostrophe drops into the gap. A few other pairs have forms of their own.
 """
 import copy
@@ -463,6 +464,14 @@ gsub.FeatureList.FeatureRecord=[records[i] for i in tags]; gsub.FeatureList.Feat
 for script in gsub.ScriptList.ScriptRecord:
     for language in [script.Script.DefaultLangSys,*[r.LangSys for r in script.Script.LangSysRecord]]:
         if language: language.FeatureIndex=sorted(tags.index(i) for i in [0,*[i+1 for i in language.FeatureIndex]]); language.FeatureCount=len(language.FeatureIndex)
+
+# --- Tracking ---
+
+# The clearances above settle how letters sit against each other. This draws all of them a little closer,
+# in thousandths of an em, but leaves the space between words as wide as it was.
+TRACKING=-15
+for name,(adv,lsb) in list(t['hmtx'].metrics.items()):
+    if adv and name!=c[0x20]: t['hmtx'][name]=(max(adv+TRACKING,0),lsb)
 
 # --- Names and files ---
 
