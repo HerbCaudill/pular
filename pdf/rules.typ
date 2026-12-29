@@ -1,4 +1,4 @@
-// The lines in a table, which follow the 2001 book. content/README.md describes a table's `rules`,
+// The lines in a table, which follow the 2000 book. content/README.md describes a table's `rules`,
 // and src/book/cellEdges.ts does the same for the web edition.
 
 #import "text.typ": *

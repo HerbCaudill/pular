@@ -39,7 +39,7 @@ export function HomePage(
           </div>
         </section>
         <p className="font-condensed text-muted-foreground text-sm">
-          © 2001 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to
+          © 2000 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to
           reproduce this book in whole or in part, as long as this notice is included in all
           subsequent copies. U.S. Peace Corps, Conakry, Guinea.
         </p>

@@ -22,7 +22,7 @@
   body
 }
 
-/// The three lines that the 2001 cover sets what the book holds in, each given as the drawings that
+/// The three lines that the 2000 cover sets what the book holds in, each given as the drawings that
 /// part its items. The web edition runs the same items together with a drawing before each.
 #let cover-lines = (("chicken", "speech"), ("hut", "book", "pencil", "cow"), ("key", "lightbulb"))
 
@@ -68,7 +68,7 @@
 
 #let front-matter(book, size, running-foot, margin-rule) = {
   let picture-width = size.width * .94
-  // the title and the lines under it make one box, as wide beside the picture as on the 2001 cover
+  // the title and the lines under it make one box, as wide beside the picture as on the 2000 cover
   let words-width = picture-width * .87
   page(margin: 0pt, footer: none, {
     set align(center)
@@ -89,9 +89,9 @@
     block(width: 72%)[
       _Miɗo waawi Pular!_ means “I can speak Pular!”
 
-      © 2001 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to reproduce this book in whole or in part, as long as this notice is included in all subsequent copies.
+      © 2000 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to reproduce this book in whole or in part, as long as this notice is included in all subsequent copies.
 
-      Second edition, May 2001. Corrected and reset, December 2026.
+      Second edition, July 2000. Corrected and reset, December 2026.
 
       U.S. Peace Corps, Conakry, Guinea.
 

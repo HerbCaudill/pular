@@ -1,6 +1,6 @@
 # Pular spelling and grammar rulings
 
-A proofreading pass in December 2026 found 94 slips in the book's English and 198 possible slips in its Pular, all from the 2001 edition. They have all been settled, and the book has been corrected. This page records what was decided, so that new text and later corrections follow the same forms.
+A proofreading pass in December 2026 found 94 slips in the book's English and 198 possible slips in its Pular, all from the 2000 edition. They have all been settled, and the book has been corrected. This page records what was decided, so that new text and later corrections follow the same forms.
 
 ## Sources
 
@@ -8,18 +8,18 @@ A proofreading pass in December 2026 found 94 slips in the book's English and 19
 - The [Pular New Testament](https://ebible.org/pdf/fuf/fuf_nt.pdf) in the Fuuta Jallon dialect (Pioneer Bible Translators, 2010), about 190,000 words
 - The university's Pular–French dictionary and the _Tinndi e Taali_ stories, both in Herb's files
 
-Herb chose to follow them, even where the 2001 edition mostly had another form.
+Herb chose to follow them, even where the 2000 edition mostly had another form.
 
 ## Words
 
 - **faalaa**, **maafe**, **nebban**, **kamɓe**
 - **ɓeynguure**, **miññiraawo**, **leemunneere**, **tanaa**, **kiikiiɗe**, **dow**, **conci**, **lingii**, **doy**, and **bee** for “must”
 - **labegol**, “be beautiful”, and **fandagol**, “give a gift”
-- **nangugol**, “catch”, keeps its n in every form, also in the proverbs with nangodotaako and nangataa, which the 2001 edition spelled nagodotaako and nagataa
+- **nangugol**, “catch”, keeps its n in every form, also in the proverbs with nangodotaako and nangataa, which the 2000 edition spelled nagodotaako and nagataa
 - **laaɓal**, “cleanliness”, and **huunde**, “thing”, in the titles of Text 3 and Competence 9; and **piindi**, “flower”
 - **haaliree**, “speak”; **silɓadere**; and the long vowel of **biiniiri** and **ñaariiru** in their plurals, **biiniije** and **ñaariiji**
 - **Alla** in Pular, “Allah” in English; and **Saajo** and **Maamu**, not Sajo and Maamun
-- **jaaraama**, with a long first a, from **jaarugol**, “praise”. The 2001 edition had jaraama throughout, but no other source does.
+- **jaaraama**, with a long first a, from **jaarugol**, “praise”. The 2000 edition had jaraama throughout, but no other source does.
 - The greetings **A waalii e jam?**, **On ñallii e jam?**, **On hiirii e jam?**, **On belike e jam?** and **Beloɗen e jam**; **Si Alla jaɓii**; **Alhamdulillaahi**; and **oo-o!** for “bye”
 - **yettugol**, “thank”, as in **Ko yettude Alla**, against **ƴettugol**, “take”
 - **salmingol**, “greet”; **ekkitagol**, “learn”; and **neeɓugol**, “take a long time”
@@ -34,7 +34,7 @@ Herb chose to follow them, even where the 2001 edition mostly had another form.
 - **artirgol**, “bring back”, as in “Artir oto an on”
 - **hebulagol**, “get ready”; **nanugol**, “understand”, against **naana**, “mint”; **juulugol**, “pray”, against **jullugol**, “dip”; **alansaraa**; **Talaata**; and **siiwugol**, “pour”
 - **tiggaare**, “veil”, against **tigaare**, “peanut”; **jombajjo**, “bride”; **loowannde**, “shot”; **nokkun**, “place”; **yejjitugol**, “forget”; and **waalagol**, “lie down”, against **wallugol**, “help”
-- **boyli**, “wells”; **e nder**, “in”; and **e kene**, “outside, openly”, which the 2001 edition took for “sometimes”
+- **boyli**, “wells”; **e nder**, “in”; and **e kene**, “outside, openly”, which the 2000 edition took for “sometimes”
 - **teewu**, “meat”, not teew; **Suumayee**, “Ramadan”; and **Ko toolii!**, “Welcome!”
 - **ngin** is the article (baalii ngin); **ngii** is “this” and the pronoun (ngii linngii)
 - **cappanɗe** and **noogay**, “tens” and “twenty”; **horde**, “calabash”; **suddaare**, “blanket”; **saadere**, “small pile for sale”; and **mbuuɗi ɗin**
@@ -98,7 +98,7 @@ The sources don't settle these, so each follows what seemed most likely, or what
 - _Andugol fii Dandugol_ for the title of Aliou Diallo's book, which the introduction spelled “Anndugol fii Danndugol”. The printed title hasn't been checked.
 - **traawo**, “public road”, although Barrie’s dictionary has tarawo
 - “Mi taƴiri bireedi on kii laɓi”, with the short ending. Barrie’s grammar has it only inside a longer sentence, so taƴirii may be right too.
-- **koyngal baawowal**, “hind leg”, in the fable, and **caɗi**, “rabbits”, in the proverb with nangodotaako. No other source has either word, so both stay as they were in 2001.
+- **koyngal baawowal**, “hind leg”, in the fable, and **caɗi**, “rabbits”, in the proverb with nangodotaako. No other source has either word, so both stay as they were in 2000.
 - **siyon** for siyooru, in the exercise “Mixed demonstratives”
 - **mbasan** for basan, though Barrie's grammar has basan
 - **Almaami on felli mo** for “Almaamii felli mo”, in the oral history

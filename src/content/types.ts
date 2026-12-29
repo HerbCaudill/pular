@@ -111,11 +111,11 @@ export type Block =
       /** Set beside this many of the blocks after it, in the PDFs. */
       beside?: number
       /**
-       * The share of the text column it takes in the PDFs, as in the 2001 book, when that isn't all of
+       * The share of the text column it takes in the PDFs, as in the 2000 book, when that isn't all of
        * it. A table that needs more room for its words takes more.
        */
       width?: number
-      /** Runs over the margin in the PDFs, as in the 2001 book. */
+      /** Runs over the margin in the PDFs, as in the 2000 book. */
       wide?: true
       /** The title over the rest of it, if the PDFs carry it over to another page. */
       continued?: string

@@ -271,7 +271,7 @@
 )))
 
 /// How wide a table is at the least, given the width of the text it belongs to. It takes the same share
-/// of that as in the 2001 book, all of it unless its `width` says otherwise. One without lines is a list,
+/// of that as in the 2000 book, all of it unless its `width` says otherwise. One without lines is a list,
 /// and keeps its columns close together.
 #let table-width(item, available) = if item.rules != "none" { item.at("width", default: 1) * available }
 
@@ -762,7 +762,7 @@
 #let dialogue(item) = {
   let side(lines) = for line in lines { block(spacing: 5pt, condensed(size: 10.4pt, inline(line, voice: "condensed"))) }
   block(breakable: false, above: 10pt, below: 12pt, if "right" in item {
-    // the picture is a third of the column, as in the 2001 book, which leaves room for the lines beside it
+    // the picture is a third of the column, as in the 2000 book, which leaves room for the lines beside it
     grid(columns: (1fr, 33%, 1fr), column-gutter: 14pt, align: (right + horizon, center, left + horizon), side(item.lines), image(
       art-path(item.art),
       width: 100%,
@@ -1009,7 +1009,7 @@
   if section.kind != "opening" {
     if section.kind == "vocabulary" { pagebreak(weak: true) } else {
       v(24pt, weak: true)
-      // these two start on a new page, as in the 2001 book; Fable's has a long note for a margin of its own
+      // these two start on a new page, as in the 2000 book; Fable's has a long note for a margin of its own
       let new-page = section.kind == "grammar" and chapter.id in ("greetings", "fable")
       need-room(if new-page { 600pt } else { 190pt })
     }
@@ -1075,7 +1075,7 @@
 
 /// A chapter's title with its cartoons, all on one page. If they are a little too tall for it, they are
 /// set narrower, together with the bars over them, by no more than it takes. If that isn't enough, as
-/// with the two family trees, they keep their size and run on to a second page, as in the 2001 book.
+/// with the two family trees, they keep their size and run on to a second page, as in the 2000 book.
 #let cartoon-opening(chapter) = {
   let blocks = chapter.sections.filter(section => section.kind == "opening").map(section => section.blocks).flatten()
   chapter-opening(chapter)
@@ -1167,7 +1167,7 @@
   [#metadata("end")#end]
 }
 
-/// The introduction, in two columns as in the 2001 book. Its map belongs at the head of the second
+/// The introduction, in two columns as in the 2000 book. Its map belongs at the head of the second
 /// column, so it comes after the first topic: by then it no longer fits in the first one. `width` is that
 /// of the two columns together.
 #let in-two-columns(chapter, width, reach) = {

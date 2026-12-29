@@ -1,6 +1,6 @@
 # Miɗo waawi Pular!
 
-A learner's guide to Pular, the language of the Fulɓe of the Fuuta Jallon, in Guinea. Herb Caudill and Ousmane Besseko Diallo wrote it for Peace Corps volunteers and published it in 2001. This 2026 edition uses Unicode fonts, and the web version and the PDFs are generated from the same structured content.
+A learner's guide to Pular, the language of the Fulɓe of the Fuuta Jallon, in Guinea. Herb Caudill and Ousmane Besseko Diallo wrote it for Peace Corps volunteers and finished it in 2000. This 2026 edition uses Unicode fonts, and the web version and the PDFs are generated from the same structured content.
 
 - **[Read it online](https://pular.herbcaudill.com)**, and search it in Pular or English
 - **Print it:** [letter PDF](https://pular.herbcaudill.com/pdf/mido-waawi-pular-letter.pdf) or [A4 PDF](https://pular.herbcaudill.com/pdf/mido-waawi-pular-a4.pdf)
@@ -27,6 +27,6 @@ To run the site, use `pnpm install` and then `pnpm dev:app`. To build the PDFs, 
 
 ## Copyright
 
-© 2001 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to reproduce this book in whole or in part, as long as this notice is included in all subsequent copies. U.S. Peace Corps, Conakry, Guinea.
+© 2000 Herb Caudill and Ousmane Besseko Diallo. The authors hereby grant permission to reproduce this book in whole or in part, as long as this notice is included in all subsequent copies. U.S. Peace Corps, Conakry, Guinea.
 
 The fonts are under the [SIL Open Font License](fonts/licenses).
